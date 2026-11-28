@@ -237,6 +237,43 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   `research_notes/2026-11-28-new-themes.md`.
 - Taps installed vs water actually flowing (Jal Jeevan
   Mission) — parked by John, 2026-11-28. Left out for now.
+- Make the map readable + actionable — proposed by
+  vikas.singh.76, 2026-11-28, after the user said the map shows
+  lots of points but not what matters or what to do about them.
+  User liked all of these; no order picked yet.
+  - Severity-first map: size / colour markers by impact (BOD
+    load, failing vs passing) instead of all pins equal; a
+    "worst first" mode that dims the rest. (Severity tint is
+    already on the Action list, PR #13.)
+  - One marker per town: collapse ~2,000 points into ~679 town
+    markers, each showing its worst problem; tap to expand
+    into that town's drains and plants.
+  - Preset lenses: one-tap questions instead of seven layer
+    toggles — failing plants only, untapped drains over
+    50 MLD, towns with no treatment at all.
+  - River scorecards: one row per river — total untreated
+    load, share of plants failing, worst town.
+  - "Fix this first" cards: each Action-list item gets the
+    fix (tap drain X into plant Y), the owner / authority,
+    and the impact in numbers (how much load it removes).
+  - Town briefs: a one-page printable summary per town —
+    problems, failing plants, untreated gap, sources — to
+    hand to an official.
+  - Deep links: a link to any single plant, drain or town,
+    so a specific problem can be shared with the person who
+    can act on it. (Same idea as the "Share / embed view"
+    above — do once, not twice.)
+  - Track change over time: snapshot the data monthly and
+    show what improved / got worse — the Action list
+    becomes a tracker, not a one-time snapshot. (Same as
+    the action tracker proposed 2026-11-27 — one item.)
+  - "Report a correction" button: visitors flag a wrong
+    location or number; opens a pre-filled GitHub issue.
+  - Water-quality trend views where comparable points exist
+    (proposed 2026-11-27; the data is snapshots today).
+  - Already tracked elsewhere, not repeated here: the
+    data-validation check (P0 above) and the next-river
+    scaffold (P1 next river above).
 
 ## In Progress
 
@@ -257,6 +294,13 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 - Log both s.advitya research entries in MUSE_BACKLOG.md (s.advitya,
   2026-11-27): webcams / live panel + Varanasi people contacts.
   Branch `s.advitya/backlog-2026-11-27`.
+
+- Backlog dashboard at /backlog (vikas.singh.76, 2026-11-28):
+  render this file as a web dashboard (`backlog/index.html`,
+  fetches MUSE_BACKLOG.md and renders it live) + a footer link
+  from the map, so the user can read the backlog at
+  india-river-pollution-map.vercel.app/backlog/. Branch
+  `vikas.singh.76/backlog-dashboard`.
 
 ## Open questions for the user
 
@@ -596,3 +640,18 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the repo (`research_notes/2026-11-28-new-themes.md`)
   so the other accounts can see the sources, not just
   the backlog line.
+
+- 2026-11-28 — vikas.singh.76: User said the map shows lots of
+  points but not what matters or what to do about them, and
+  asked what to do next to make the data actionable. Proposed
+  ten ideas (see Ideas / parked): severity-first map, one
+  marker per town, preset lenses, river scorecards, "Fix this
+  first" cards, town briefs, deep links, track change over
+  time, "Report a correction" button, water-quality trend
+  views. User liked all of them; no order picked yet. Also
+  building a backlog dashboard: this file rendered as a web
+  page at /backlog/ (`backlog/index.html`, fetches
+  MUSE_BACKLOG.md and renders it live, with open/done/in
+  progress counts) + a "Project backlog" link in the site
+  footer, so the user can read the backlog without opening
+  GitHub. Branch `vikas.singh.76/backlog-dashboard`.
