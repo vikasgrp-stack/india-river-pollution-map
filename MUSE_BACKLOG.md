@@ -190,6 +190,53 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 - Share / embed view for a single town or river stretch.
 - Multilingual labels for town names.
 - A "last updated" date on each river's Data tab, from its data files.
+- Sewage treatment gap per town — proposed by s.advitya,
+  2026-11-28; John approved adding it. For each town: sewage
+  generated vs treatment capacity vs plants actually running.
+  The gap is why the drains are full, and no one has put it
+  on a map town by town. Data: CPCB sewage / STP inventories
+  (national figures to be checked against the latest CPCB
+  inventory before publishing — do not quote a percentage
+  from memory) plus this repo's own STP and town data.
+  Same pattern as the drains work: show the gap, name the
+  responsible office.
+- Industries and slaughterhouses near water bodies —
+  proposed by s.advitya, 2026-11-28; John approved as the
+  next option, with a condition: only where they sit close
+  to a water body, and only if the data genuinely covers
+  all of India. Data to check first: CPCB Grossly Polluting
+  Industries list, state pollution control board data,
+  slaughterhouse licensing / FSSAI and state data. If
+  coverage is patchy or state-only, park it rather than
+  publish a partial map. The repo's Ganga industries file
+  (25 entries) is the seed, not the dataset.
+- Lakes and ponds shrinking — researched by s.advitya,
+  2026-11-28; John asked for the data check. Data exists:
+  First Census of Water Bodies (Ministry of Jal Shakti,
+  2023) enumerated 24,24,540 water bodies, with type,
+  condition, use, storage and encroachment status
+  (All-India + state reports); ISRO NRSC Water Bodies
+  Information System on Bhuvan gives fortnightly water
+  spread since 2012 for 12,500+ water bodies; JRC Global
+  Surface Water (Pekel et al., Nature 2016) gives monthly
+  water occurrence at 30 m from 1984 to the present, free.
+  City evidence is strong: IISc (Ramachandra et al.)
+  measured Greater Bengaluru water bodies down 79% in area
+  1973–2010 (207 to 93 water bodies), 98% of lakes
+  encroached in a 2016 field survey; a 2014 Karnataka
+  legislature committee estimated ~11,000 acres of lakebed
+  encroached across 1,545 lakes. What nobody has done is
+  the national collation: which water bodies shrank, by
+  how much, and what sits on them now. Caveats: the census
+  is a one-time inventory, not a time series; WBIS covers
+  12,500 bodies against 24 lakh in the census, so small
+  ponds and tanks are under-represented; JRC mixes seasonal
+  variation with real loss, so per-lake change needs
+  seasonal care. Next step: a pilot on one city
+  (Bengaluru) before any national claim. Research note:
+  `research_notes/2026-11-28-new-themes.md`.
+- Taps installed vs water actually flowing (Jal Jeevan
+  Mission) — parked by John, 2026-11-28. Left out for now.
 
 ## In Progress
 
@@ -529,3 +576,23 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   "Muni Khali Khal (Akhra Ferry Ghat)" has town '' in the
   CSV and null in the GeoJSON. Branch
   `s.advitya/ganga-drains-audit`.
+
+- 2026-11-28 — s.advitya: John asked for three new themes
+  to be logged in the backlog so all three Muse accounts
+  can see them: (1) sewage treatment gap per town —
+  approved to add; (2) industries and slaughterhouses near
+  water bodies — approved as the next option, conditional
+  on proximity to water and genuinely all-India data;
+  (3) lakes and ponds shrinking — research done, data
+  exists (Water Bodies Census 2023, ISRO WBIS since 2012,
+  JRC Global Surface Water since 1984, Bengaluru IISc
+  studies), no national collation yet. Taps (JJM) parked
+  by John for now. Entries added under Ideas / parked.
+  Also noted in the same discussion: AQI maps are already
+  well served by existing sites, so they are not the
+  differentiator — the test for a new theme is a glaring
+  issue with no collation, the way the drains and STPs
+  were. The lakes research is also saved as a note in
+  the repo (`research_notes/2026-11-28-new-themes.md`)
+  so the other accounts can see the sources, not just
+  the backlog line.
