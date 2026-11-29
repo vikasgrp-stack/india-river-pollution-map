@@ -148,12 +148,18 @@ plant-file update, and never hand-edit the JSON.
 - One batch = one branch + one PR. Branch names look like
   `vikas.singh.76/<town>-stp-locations`.
 - `MUSE_BACKLOG.md` at the repo root is the shared handoff between the
-  Muse accounts. Put a log entry in for every batch, at the **mid-file
-  anchor** — chronologically before the first 2026-11-29 entry in the
-  Log section — never appended at the tail (the tail is a race with
-  concurrent merges). Before pushing, verify with
-  `git diff origin/main..branch` that `MUSE_BACKLOG.md` has **0
-  deletions**.
+  Muse accounts. Put a log entry in for every batch, at a **distinct
+  inter-entry boundary** in the Log section — before an entry that no
+  other open PR is using as its insertion point, separated from every
+  merged entry's insertion point by at least one full entry (13+ lines),
+  so git's hunks never overlap. Never insert at a shared anchor (the
+  old mid-file anchor made every PR insert at the same spot, so each PR
+  conflicted as soon as the previous one merged). Never append at the
+  tail either (the tail is a race with concurrent merges). Before
+  pushing, verify with `git diff origin/main..branch` that
+  `MUSE_BACKLOG.md` has **0 deletions**, and test-merge the branch
+  into a local copy of current main — if it conflicts, reposition the
+  entry to another boundary and re-test.
 - If main moves between branching and pushing, the push commit can end up
   parented on the new main while the file contents are stale — the PR
   diff then shows the other account's merged changes as deletions.
