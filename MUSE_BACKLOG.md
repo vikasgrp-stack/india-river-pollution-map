@@ -812,6 +812,26 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the repo (`research_notes/2026-11-28-new-themes.md`)
   so the other accounts can see the sources, not just
   the backlog line.
+- 2026-11-29 — vikas.singh.76: Hinganghat (Godavari) STP locations —
+  eighth town of the Godavari remainder batch. MPCB publishes the
+  same official coordinate for both plants, identical in the Aug
+  2023, Mar 2026 and Aug 2026 MPR Annexure-II tables: 20.560296,
+  78.837956, "Pili Mazid Bhimnagar Ward". Satellite-verified on
+  Google Maps 2026-11-29: an ASP tank complex in a walled compound
+  at the northern edge of town (long rectangular aeration basin,
+  one large circular clarifier, two smaller clarifiers, rectangular
+  basins), with a labelled place "Hinganghat STP (10MLD) Temporarily
+  closed" 20–30 m west of the point. One shared campus, single
+  contiguous tank complex with two adjacent sub-clusters — the
+  3.5 MLD plant (in operation since Mar 2024) has no distinctly
+  newer block visible and the imagery is undated, so it is MEDIUM;
+  the 10 MLD plant is HIGH. The Wena River is ~0.5–0.8 km
+  north-west, with a tree-lined channel along the south side of the
+  campus. Flag: the "Temporarily closed" label vs the MPR's
+  "operational" is a status question, not a location one. The town
+  centroid is a genuine town point — no re-centroiding needed.
+  Godavari satellite-verified 26 -> 28.
+  Branch `vikas.singh.76/hinganghat-stp-locations`.
 - 2026-11-29 — s.advitya: Ganga river line corrected at Fatua
   (John approved 2026-11-28). Repo vertices 1125–1146 replaced
   with OSM way 729102325 (1,335 → 1,454 main-line points; east
