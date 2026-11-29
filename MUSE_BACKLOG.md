@@ -94,7 +94,14 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   / ghat / bridge named in the source. — unclaimed
 - [ ] Drains (Ganga): 609 Point, 603 distinct coords, no
   `coord_accuracy` field. Audit whether each point is a true outfall
-  or a town offset. — unclaimed
+  or a town offset. — claimed by s.advitya, 2026-11-28. Batch 1
+  done (see Log): 21 courses mapped, 14 misses checked on
+  satellite — 4 were not misses at all (on a river bank), 9
+  marked `coord_accuracy` in the drains data (8 town-centroid,
+  1 unlocated). Repo river line found wrong at Fatua (~11 km)
+  and Munger (~3.6 km) — the triage distances there are
+  unreliable; the line needs a correction pass. Working note:
+  `data/ganga/drains_audit_NOTES.md`.
 - [ ] Industries (Ganga): 25 Point, `coord_status` = approximate,
   plotted at town / in an area. Find exact sites where published. — unclaimed
 - [x] Nashik / Godavari STPs: satellite-verified 2026-11-27 by
@@ -183,17 +190,117 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 - Share / embed view for a single town or river stretch.
 - Multilingual labels for town names.
 - A "last updated" date on each river's Data tab, from its data files.
+- Sewage treatment gap per town — proposed by s.advitya,
+  2026-11-28; John approved adding it. For each town: sewage
+  generated vs treatment capacity vs plants actually running.
+  The gap is why the drains are full, and no one has put it
+  on a map town by town. Data: CPCB sewage / STP inventories
+  (national figures to be checked against the latest CPCB
+  inventory before publishing — do not quote a percentage
+  from memory) plus this repo's own STP and town data.
+  Same pattern as the drains work: show the gap, name the
+  responsible office.
+- Industries and slaughterhouses near water bodies —
+  proposed by s.advitya, 2026-11-28; John approved as the
+  next option, with a condition: only where they sit close
+  to a water body, and only if the data genuinely covers
+  all of India. Data to check first: CPCB Grossly Polluting
+  Industries list, state pollution control board data,
+  slaughterhouse licensing / FSSAI and state data. If
+  coverage is patchy or state-only, park it rather than
+  publish a partial map. The repo's Ganga industries file
+  (25 entries) is the seed, not the dataset.
+- Lakes and ponds shrinking — researched by s.advitya,
+  2026-11-28; John asked for the data check. Data exists:
+  First Census of Water Bodies (Ministry of Jal Shakti,
+  2023) enumerated 24,24,540 water bodies, with type,
+  condition, use, storage and encroachment status
+  (All-India + state reports); ISRO NRSC Water Bodies
+  Information System on Bhuvan gives fortnightly water
+  spread since 2012 for 12,500+ water bodies; JRC Global
+  Surface Water (Pekel et al., Nature 2016) gives monthly
+  water occurrence at 30 m from 1984 to the present, free.
+  City evidence is strong: IISc (Ramachandra et al.)
+  measured Greater Bengaluru water bodies down 79% in area
+  1973–2010 (207 to 93 water bodies), 98% of lakes
+  encroached in a 2016 field survey; a 2014 Karnataka
+  legislature committee estimated ~11,000 acres of lakebed
+  encroached across 1,545 lakes. What nobody has done is
+  the national collation: which water bodies shrank, by
+  how much, and what sits on them now. Caveats: the census
+  is a one-time inventory, not a time series; WBIS covers
+  12,500 bodies against 24 lakh in the census, so small
+  ponds and tanks are under-represented; JRC mixes seasonal
+  variation with real loss, so per-lake change needs
+  seasonal care. Next step: a pilot on one city
+  (Bengaluru) before any national claim. Research note:
+  `research_notes/2026-11-28-new-themes.md`.
+- Taps installed vs water actually flowing (Jal Jeevan
+  Mission) — parked by John, 2026-11-28. Left out for now.
 
 ## In Progress
 
-- Ganga / all-rivers plant counts (vikas.singh.76, 2026-11-27):
-  header and Data-tab figures used the stale 145-plant total;
-  correct them to 151 (507 all rivers), on branch
-  `vikas.singh.76/ganga-plant-counts`.
+- Ganga drains location audit (s.advitya, 2026-11-28): verify each
+  of the 609 drains against its receiving watercourse and move pins
+  to true outfalls where visible on satellite; worst first
+  (main-stem drains >2 km from the river, 52). Branch
+  `s.advitya/ganga-drains-audit`.
+
+- Ganga river line correction (s.advitya, 2026-11-29): the repo
+  `ganga_river.geojson` line is wrong at Fatua (~11 km) and Munger
+  (~3.6 km). Replace the Fatua segment (vertices 1125–1146) with
+  OSM way 729102325 (draft verified: 95 of 104 centreline points
+  inside the OSM water polygon; 6 Fatua drains go from ~11 km to
+  459–816 m from the line), re-validate the 4 held-back Fatua
+  courses, fetch and splice the Munger segment the same way, and
+  mark Chetawala (Hastinapur) "on unmapped channel". Approved by
+  John 2026-11-28. Branch `s.advitya/ganga-river-line-fix`.
+
+- Ganga drains batch 2 (s.advitya, 2026-11-29): the 25 main-stem
+  drains 1–2 km from the river (8.79 tpd BOD) — OSM waterway check
+  + course tracing, same method as batch 1. None sits in the
+  Fatua/Munger error zones, so it is not blocked by the line fix.
+  Approved by John 2026-11-28. Branch
+  `s.advitya/ganga-drains-batch2`.
 
 - Log both s.advitya research entries in MUSE_BACKLOG.md (s.advitya,
   2026-11-27): webcams / live panel + Varanasi people contacts.
   Branch `s.advitya/backlog-2026-11-27`.
+
+- Log the three new-theme research notes into the repo
+  (s.advitya, 2026-11-29): treatment gap, industries /
+  slaughterhouses, lakes Bengaluru pilot — copy the verified
+  research notes from `~/workspace/work/new-themes/` into
+  `research_notes/` with the lakes results CSV as supporting
+  data. Large raw JRC GeoTIFFs stay in the workspace, not the
+  repo. Approved by John 2026-11-28. Branch
+  `s.advitya/new-themes-notes`.
+
+- Nehru Drain satellite look + Allenganj Nala outfall check,
+  Prayagraj (s.advitya, 2026-11-29): Nehru Drain (batch 2,
+  1,893 m, BOD 0.05 tpd) needs a closer satellite look;
+  Allenganj Nala (1,585 m, 1.60 tpd) sits on a disconnected
+  canal stub with its `river` field questionable — trace its
+  channel south and check for a published CPCB outfall
+  coordinate (RTI only with John's say-so). Approved by John
+  2026-11-28. Branch `s.advitya/drains-nehru-allenganj`.
+
+- 10 km corridor buffer re-check (s.advitya, 2026-11-29):
+  `data/ganga/ganga_corridor_buffer.geojson` was built around
+  the old river line; the Fatua correction moved the line by
+  up to ~11 km. Recompute membership under the corrected
+  line and rebuild the buffer if materially wrong. 10 km
+  width unchanged — that is John's open question, not ours.
+  Approved by John 2026-11-28. Branch
+  `s.advitya/ganga-corridor-buffer`.
+
+- Tributary drains audit (s.advitya, 2026-11-29): the 199
+  drains whose `river` field names tributaries, not the
+  Ganga — check each against its own river/channel (the
+  batch-1 lesson), course-trace the on-channel ones, mark
+  genuine misses. Ship verified batches; do not rush
+  unverified courses. Approved by John 2026-11-28. Branch
+  `s.advitya/ganga-tributary-drains`.
 
 ## Open questions for the user
 
@@ -433,3 +540,219 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   now reads "151 treatment plants (145 + 6 commissioned
   2024–2026)". No data files touched. Branch
   `vikas.singh.76/ganga-plant-counts`.
+
+- 2026-11-28 — s.advitya: Took on the Ganga drains location audit
+  (user asked s.advitya to fix the drains properly). Triage, computed
+  from the live files: 609 drains, all CPCB Pre-Monsoon 2023, no
+  `coord_accuracy` field, `coords_corrected` False for 608 and True
+  for 1. Distance to the Ganga main-stem line: <500 m 249, 500 m–
+  1 km 84, 1–2 km 25, 2–5 km 28, >5 km 24 for the 410 main-stem
+  drains; 147 of the 199 tributary drains are >5 km from the main
+  stem, as expected. No pin exactly matches its town's coordinate
+  in `people.geojson` (0 of 609). Pilot satellite checks (Esri
+  World Imagery): Gola Ghat Drain, Varanasi is on the riverfront
+  (plausibly right, outfall not visible — MEDIUM at best, not
+  claimed verified); Pagal Baba Masjid Drain sits on the Varuna
+  channel, so audit each drain against its own `river` field, not
+  the Ganga line; Sadar Bazar Drain, Varanasi, Loni River/Drain,
+  Unnao (20.52 km, in farmland) and Rooma Drain, Kanpur (2.01 km,
+  in farmland) are not at outfalls — but the true outfall was not
+  visible in the tiles, so no coordinates were moved and none
+  invented. Method and open items in
+  `data/ganga/drains_audit_NOTES.md`. Overpass (OSM waterways)
+  timed out from this environment on 2026-11-28 — retry, or get
+  the CPCB inventory's outfall coordinates, before moving pins
+  satellite alone cannot place. Branch
+  `s.advitya/ganga-drains-audit`.
+
+- 2026-11-28 — s.advitya: Ganga drains audit, batch 1 done. The
+  first triage (distance to the Ganga line) misled: checked
+  against OSM waterways, 38 of the 52 main-stem drains >2 km
+  from the Ganga are within 500 m of a mapped channel (21
+  within 100 m — e.g. Bans Ghat, Patna 10 m from a stream;
+  Kassavan, Haridwar 4 m from a river; Rajapur, Patna 1 m
+  from a drain; Loni, Unnao 13 m from a river). The CPCB pin
+  is a measurement point on the drain's own channel, not the
+  outfall into the Ganga, so the fix for those 38 is to map
+  the course from the pin to the river (as the existing 20
+  courses in drain_courses.geojson do), not to move the pin.
+  Genuine misses (14): Rooma, Kanpur (1,176 m); Shankarpur,
+  Dighwara (1,134 m); Sadar Bazar, Prayagraj (1,020 m);
+  Near milan telecom, Swargashram (1,552 m); Dargah shareef,
+  Chunar (1,303 m); Mumfordganj, Prayagraj (856 m); Kodra,
+  Prayagraj (771 m); DN Singh, Bhagalpur (724 m); Chetawala,
+  Hastinapur, Lal Darwaja and ITC, Munger, Hathikhana,
+  Farrukhabad (no waterway in a ±1.5 km box); Makshudpur
+  East/West, Fatua (508/534 m from an OSM way named Ganga).
+  Method: Overpass is unreachable from this environment; the
+  OSM API map call works (small bboxes — Prayagraj hits the
+  50,000-node limit, use ±0.008° boxes). No coordinates moved
+  yet. Open discrepancies in drains_audit_NOTES.md: Fatua
+  (OSM Ganga way ~0.5 km from the Makshudpur pins vs repo
+  river line ~10.8 km away), several Fatua drains near the
+  Punpun although their river field says Ganga, and Dargah
+  shareef 81.34 km from the Ganga line. Branch
+  `s.advitya/ganga-drains-audit`.
+
+- 2026-11-28 — s.advitya: Ganga drains audit, batch 1 courses
+  mapped. Traced 21 new drain courses from the CPCB pin along the
+  OSM waterway to the Ganga confluence (Dijkstra shortest path on
+  the waterway graph; gaps up to 200 m bridged; each course
+  verified: pin within 500 m of the line, end 0–75 m from the
+  Ganga line). `drain_courses.geojson` now 41 lines (was 20);
+  app.js Data-tab label updated 20 → 41 lines. The 21: Bans Ghat
+  and Rajapur (Patna), Pandey Wala, Lal Mandir, Awas Vikas
+  (Haridwar), NTPC (Dalmau), Lakkar Ghat (Rishikesh), Gopalpul
+  (Sahebganj), Green belt canal (Haldia), and 12 Bhagalpur
+  drains on the shared Champa Nala channel (Champa Nala-1/-2,
+  Khirni, Koyal, Kuppa, Sarkikal, Hathiya Tilak Manjhi,
+  Hathiya intake well, Sahebganj Miyabari, Saklichand, STP
+  Nala, Adampur). Did NOT map (17): Mokama 3 (Tapaswi,
+  Kamaleshwari, Chaudhary — OSM path 97 km, the channel
+  connection to the Ganga is missing, so the graph route goes
+  the long way round); Khanua (Chapra), Jagjeetpur and Matra
+  Sadan (Haridwar), Raghopur (Baktiyarpur), Phuldera (Hapur) —
+  paths 41–60 km, same wandering problem; Loni (Unnao),
+  Kassavan (Haridwar), Bagad (Bijnor) — no path in OSM, the
+  channel does not connect to the Ganga in the data; Fatua 4
+  (Mastana, Kalighat, Kataiya, Devanti) — OSM "Ganga" way
+  ends 10.6 km from the repo Ganga line, the Fatua
+  discrepancy is still unresolved; Ponghat (Prayagraj) —
+  OSM API fetch failed (dense city, 50k-node limit). No
+  drain pins moved. The 14 genuine misses from batch 1 are
+  still open and are mostly low-BOD (highest is Rooma,
+  Kanpur, 2.64 tpd) — next: satellite check for a channel
+  OSM lacks, or mark town-centroid. Branch
+  `s.advitya/ganga-drains-audit`.
+
+- 2026-11-28 — s.advitya: Ganga drains audit, batch 1 misses
+  checked on Esri satellite imagery. Of the 14 genuine
+  misses, 4 are NOT misses: Kodra Drain (Prayagraj) sits on
+  the Yamuna bank, Lal Darwaja Drain (Munger) and Makshudpur
+  East/West (Fatua) sit on the Ganga bank — the repo
+  `ganga_river.geojson` line is wrong there (Fatua: line
+  10.98 km from the pin, real river ~100 m north; Munger:
+  line 3.65 km away, real river ~200 m north). The Fatua
+  discrepancy is resolved: OSM's "Ganga" way is the real
+  river; the repo line does not follow the bend. The 4 Fatua
+  courses from batch 1 should be re-traced against the
+  corrected line. 9 drains marked `coord_accuracy` in
+  `drains.csv` + `drains.geojson` (new column, empty for the
+  other 600; no coordinates moved): 8 town-centroid — Rooma
+  (Kanpur, farmland, channel 1.2 km east), Shankarpur Road
+  Nala (Dighwara, fields south of town), Sadar Bazar Nala and
+  Mumfordganj (Prayagraj, dense urban), DN Singh (Bhagalpur,
+  urban), ITC (Munger, urban), Hathikhana (Farrukhabad, town
+  edge), Near milan telecome nala (Swargashram, forest, a
+  seasonal stream ~150 m west) — and 1 unlocated: Dargah
+  shareef (Chunar), pin in forest 81 km from the river, a bad
+  coordinate that needs CPCB data. Chetawala (Hastinapur):
+  a dark winding band (possible unmapped channel) runs
+  through the pin — not marked yet, needs a closer look.
+  Pre-existing quirk found while validating lockstep:
+  "Muni Khali Khal (Akhra Ferry Ghat)" has town '' in the
+  CSV and null in the GeoJSON. Branch
+  `s.advitya/ganga-drains-audit`.
+
+- 2026-11-28 — s.advitya: John asked for three new themes
+  to be logged in the backlog so all three Muse accounts
+  can see them: (1) sewage treatment gap per town —
+  approved to add; (2) industries and slaughterhouses near
+  water bodies — approved as the next option, conditional
+  on proximity to water and genuinely all-India data;
+  (3) lakes and ponds shrinking — research done, data
+  exists (Water Bodies Census 2023, ISRO WBIS since 2012,
+  JRC Global Surface Water since 1984, Bengaluru IISc
+  studies), no national collation yet. Taps (JJM) parked
+  by John for now. Entries added under Ideas / parked.
+  Also noted in the same discussion: AQI maps are already
+  well served by existing sites, so they are not the
+  differentiator — the test for a new theme is a glaring
+  issue with no collation, the way the drains and STPs
+  were. The lakes research is also saved as a note in
+  the repo (`research_notes/2026-11-28-new-themes.md`)
+  so the other accounts can see the sources, not just
+  the backlog line.
+- 2026-11-29 — s.advitya: Ganga river line corrected at Fatua
+  (John approved 2026-11-28). Repo vertices 1125–1146 replaced
+  with OSM way 729102325 (1,335 → 1,454 main-line points; east
+  join 298 m, flagged in the PR). 6 Fatua drains go from ~11 km
+  to 459–816 m from the line; Punpun confluence now 0 m from
+  the line. The 4 held-back Fatua courses re-validated (pins
+  197–383 m from the course, ends 0 m from the corrected line)
+  and shipped — drain courses 41 → 45 lines. Munger checked
+  with a fresh OSM fetch: NO splice needed, the repo line there
+  is already the OSM centreline (max deviation 0.6 m); Lal
+  Darwaja is on the south bank of a side channel, marked
+  `coord_accuracy` "on south bank of southern channel".
+  Chetawala marked "on unmapped channel" (closer satellite
+  look: real but unmapped channel through the pin). No
+  coordinates moved. Branch `s.advitya/ganga-river-line-fix`.
+- 2026-11-29 — s.advitya: Ganga drains batch 2 done (John
+  approved 2026-11-28). The 25 main-stem drains 1–2 km from
+  the river: 17 on or near a mapped channel, 16 courses
+  verified and shipped (45 → 61 lines), covering 6.46 of
+  8.79 tpd BOD. Top loads shipped: City Jail Drain Unnao
+  (3.18), Kurzi Drain Patna (1.68), Kowa Drain Kahalgaon
+  (0.99). 9 failed, no course: Allenganj Nala Prayagraj
+  (1.60 tpd — pin on a disconnected canal stub; satellite
+  shows its channel heading south toward Yamuna-side
+  drainage, so the `river` field is questionable; needs
+  CPCB outfall data) plus Nehru Drain Prayagraj (545 m,
+  needs a satellite look) and 7 no-channel drains. No
+  coordinates moved. Branch `s.advitya/ganga-drains-batch2`.
+- 2026-11-29 — s.advitya: Three new-theme research notes
+  copied into the repo (John asked 2026-11-28 to keep research
+  in the repo under s.advitya's name, data in the repo not
+  only in the workspace).
+  `research_notes/2026-11-28-treatment-gap.md` — treatment
+  gap is buildable: nationally 72,368 MLD sewage generated,
+  31,841 MLD (44%) capacity installed, 20,235 MLD (28%)
+  actually treated (CPCB National Inventory, March 2021);
+  Ganga-front towns 77 towns 3,558.5 generated / 2,913.5
+  installed / 2,042.6 treated, gap 1,515.9 MLD (43%).
+  `research_notes/2026-11-28-industries-slaughterhouses.md`
+  — verdict PARTIAL, do not build all-India: CPCB inspects
+  3,703 grossly polluting industries/yr (Ganga 1,296,
+  Yamuna 2,407), compliance 39% to 70% since 2017, but the
+  public report gives only sector/state totals — no unit
+  list or addresses. Ganga+Yamuna pilot possible if the
+  list is obtained (portal, then RTI), starting with 95
+  slaughterhouse units, 65 running.
+  `research_notes/2026-11-28-lakes-bengaluru-pilot.md` +
+  `research_notes/lakes-bengaluru-pilot-results.csv` —
+  Bengaluru pilot (JRC Global Surface Water): whole-window
+  net loss ~2,018 ha (4,282 lost vs 2,265 gained,
+  1984–1999 vs 2000–2021); 14 large lakes show more open
+  water recently (survivorship bias — the loss was small
+  tanks that vanished); Bellandur the clear loser (103.6
+  to 65.0 ha yearly average, January water −65%). Caveats
+  in the note: thin late-1980s baseline, hyacinth cover
+  means JRC sees open water only. The large raw JRC
+  GeoTIFFs (~345 MB) stay in the workspace and are
+  referenced in the note, not in the repo. Branch
+  `s.advitya/new-themes-notes`.
+- 2026-11-29 — s.advitya: Nehru Drain + Allenganj Nala
+  satellite look, Prayagraj (John approved 2026-11-28).
+  Nehru Drain CLOSED: the pin sits exactly on a dark
+  vegetated channel SW–NE through the town's northern edge
+  (western ~849 m mapped in OSM as unnamed river way
+  825988597, eastern part unmapped); marked
+  `coord_accuracy` "on unmapped channel" (markings 11 → 12);
+  pin not moved, no course shipped (no visible confluence —
+  the last stretch to the Ganga near Phaphamau is a pale
+  dry scar in dry-season tiles). Allenganj Nala / Buxi Bund
+  Nala STILL OPEN, not town-centroid: the pin is on a real
+  channel system (mapped 350 m canal stub + open-water N–S
+  channel); traced south ~1.9 km, the channel ends in
+  floodplain fields ~100 m short of the Ganga's west bank
+  with no visible confluence, and does NOT reach the Yamuna
+  (the batch-2 "Yamuna-side drainage" suggestion is
+  refuted). New discrepancy: CPCB Pre-Monsoon 2022 row 81
+  lists Allenganj at 25.458907, 81.879148 — 2,828 m south of
+  the repo pin, on the bund of the Salori STPs, marked FCM
+  (unapproachable site). Needs CPCB outfall data; RTI
+  wording drafted in the audit notes (not filed). `river`
+  field unchanged. Full record:
+  `data/ganga/drains_audit_NOTES.md`. Branch
+  `s.advitya/drains-nehru-allenganj`.
