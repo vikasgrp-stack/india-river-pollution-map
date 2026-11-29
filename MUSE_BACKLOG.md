@@ -715,6 +715,26 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the repo (`research_notes/2026-11-28-new-themes.md`)
   so the other accounts can see the sources, not just
   the backlog line.
+- 2026-11-28 — vikas.singh.76: Sambhajinagar (Chhatrapati
+  Sambhajinagar, Godavari) STP locations — first town of the
+  Godavari remainder batch. MPCB publishes lat/long for every STP
+  in the Monthly Progress Report Annexure-II; the coordinates are
+  identical in the Aug 2023 and Mar 2026 editions. Satellite-
+  verified on Google Maps 2026-11-28: Kanchanwadi 161 MLD
+  (19.837306, 75.288389, HIGH — labelled "Sewage Treatment
+  Plant", 8-basin SBR complex) and Zalta 35 MLD (19.853028,
+  75.418389, HIGH — labelled "STP Plant Corporation,
+  Aurangabad", beside the Sukhna River) both land on their
+  plants; Padegaon 10 MLD (19.886056, 75.293000, MEDIUM —
+  small tank block ~50 m west of the point, unlabelled).
+  Salim Ali Lake 5 MLD NOT moved: the MPCB point is in the
+  lake water and no plant footprint is visible anywhere on
+  the lake perimeter — the plant is under upgradation with
+  sewage diverted to Kanchanwadi. Banewadi 10 MLD stays at
+  the centroid (proposed, no footprint). Kanchanwadi is also
+  known as Nakshatrawadi (same plant, not a second one).
+  Godavari satellite-verified 15 -> 18. Branch
+  `vikas.singh.76/sambhajinagar-stp-locations`.
 - 2026-11-29 — s.advitya: Ganga river line corrected at Fatua
   (John approved 2026-11-28). Repo vertices 1125–1146 replaced
   with OSM way 729102325 (1,335 → 1,454 main-line points; east
