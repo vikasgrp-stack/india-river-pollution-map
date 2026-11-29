@@ -1253,6 +1253,26 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   phone-width rendering still unverified (cloud browser cannot
   resize to 390px) and needs a real-phone check.
 
+- 2026-11-29 — vikas.singh.76: Hinganghat (Godavari) STP locations —
+  eighth town of the Godavari remainder batch. MPCB publishes the
+  same official coordinate for both plants, identical in the Aug
+  2023, Mar 2026 and Aug 2026 MPR Annexure-II tables: 20.560296,
+  78.837956, "Pili Mazid Bhimnagar Ward". Satellite-verified on
+  Google Maps 2026-11-29: an ASP tank complex in a walled compound
+  at the northern edge of town (long rectangular aeration basin,
+  one large circular clarifier, two smaller clarifiers, rectangular
+  basins), with a labelled place "Hinganghat STP (10MLD) Temporarily
+  closed" 20–30 m west of the point. One shared campus, single
+  contiguous tank complex with two adjacent sub-clusters — the
+  3.5 MLD plant (in operation since Mar 2024) has no distinctly
+  newer block visible and the imagery is undated, so it is MEDIUM;
+  the 10 MLD plant is HIGH. The Wena River is ~0.5–0.8 km
+  north-west, with a tree-lined channel along the south side of the
+  campus. Flag: the "Temporarily closed" label vs the MPR's
+  "operational" is a status question, not a location one. The town
+  centroid is a genuine town point — no re-centroiding needed.
+  Godavari satellite-verified 26 -> 28.
+  Branch `vikas.singh.76/hinganghat-stp-locations-2`.
 - 2026-11-29 — s.advitya: Layers discoverability + sheet close (John's
   live-site feedback after PR #30 merged). (A) First-visit hint bubble
   above the Layers button ("Layers — choose what the map shows") + a
