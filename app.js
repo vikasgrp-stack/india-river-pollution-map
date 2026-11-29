@@ -251,12 +251,22 @@ function setBasemap(which) {
     if (!map.hasLayer(streetLayer)) streetLayer.addTo(map);
     $('#basemapAttr').textContent = OSM_ATTR;
   }
-  ['bmStreets', 'lgBmStreets'].forEach((id) => { const el = document.getElementById(id); if (el) el.classList.toggle('active', which === 'streets'); });
-  ['bmSatellite', 'lgBmSatellite'].forEach((id) => { const el = document.getElementById(id); if (el) el.classList.toggle('active', which === 'satellite'); });
+  syncBasemapBtn();
   renderFlyoutControls();
 }
-$('#lgBmStreets').addEventListener('click', () => setBasemap('streets'));
-$('#lgBmSatellite').addEventListener('click', () => setBasemap('satellite'));
+/* The one basemap control: a labeled pill beside the top-right icon
+   buttons. Its label names the basemap a tap switches TO. */
+function syncBasemapBtn() {
+  const btn = $('#basemapBtn');
+  if (!btn) return;
+  const onSat = state.basemap === 'satellite';
+  $('#basemapBtnLabel').textContent = onSat ? 'Streets' : 'Satellite';
+  btn.title = onSat ? 'Switch to street map' : 'Switch to satellite imagery';
+  btn.setAttribute('aria-label', btn.title);
+  btn.classList.toggle('active', onSat);
+}
+$('#basemapBtn').addEventListener('click', () => setBasemap(state.basemap === 'streets' ? 'satellite' : 'streets'));
+syncBasemapBtn();
 
 /* ============================== marker builders ============================== */
 /* Encoding (strict): shape = type, size = magnitude, colour = status.
@@ -581,8 +591,6 @@ function toggleLayer(key) {
    layers as round icon buttons with the label beneath. One render keeps
    every button's active state in sync with the map. */
 const RB_ICON = {
-  streets: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg>',
-  satellite: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg>',
   corridor: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 2"><rect x="4" y="4" width="16" height="16" rx="2"/></svg>',
   shortcomings: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3Z"/><line x1="12" y1="10" x2="12" y2="14"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>',
   all: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>',
@@ -602,8 +610,6 @@ function roundBtn(key, label, icon, color, active) {
 function renderFlyoutControls() {
   const allOn = state.activeLayers.length === LAYER_DEFS.length;
   $('#mapSettingsRow').innerHTML =
-    roundBtn('streets', 'Streets', RB_ICON.streets, '#5f7d1a', state.basemap === 'streets') +
-    roundBtn('satellite', 'Satellite', RB_ICON.satellite, '#5f7d1a', state.basemap === 'satellite') +
     roundBtn('corridor', '10 km corridor', RB_ICON.corridor, '#3b82f6', state.activeLayers.indexOf('corridor') !== -1) +
     roundBtn('shortcomings', 'Shortcomings', RB_ICON.shortcomings, '#b45309', state.shortcomingsOnly);
   $('#layerRoundBtns').innerHTML =
@@ -611,9 +617,7 @@ function renderFlyoutControls() {
     LAYER_DEFS.map((d) => roundBtn(d.key, d.label, layerIcon(d.key), d.color, state.activeLayers.indexOf(d.key) !== -1)).join('');
   $('#mapSettingsRow').querySelectorAll('.round-btn').forEach((b) => b.addEventListener('click', () => {
     const k = b.getAttribute('data-rb');
-    if (k === 'streets') setBasemap('streets');
-    else if (k === 'satellite') setBasemap('satellite');
-    else if (k === 'corridor') toggleLayer('corridor');
+    if (k === 'corridor') toggleLayer('corridor');
     else if (k === 'shortcomings') { state.shortcomingsOnly = !state.shortcomingsOnly; buildLayers(); }
   }));
   $('#layerRoundBtns').querySelectorAll('.round-btn').forEach((b) => b.addEventListener('click', () => {
@@ -714,28 +718,30 @@ $('#legendBody').addEventListener('click', (e) => {
   renderLegend();
 });
 
-/* ============================== bottom flyouts ============================== */
-/* Layers and Legend open ONLY from the bottom bar, as bottom sheets docked
-   just above it. Tapping the same icon again (or Close, or Escape)
-   closes; tapping the other icon swaps the content. Nothing opens by default. */
+/* ============================== flyouts: left drawers on desktop, bottom sheets on phones ============================== */
+/* Layers and Legend open ONLY from the main nav. On wide screens they are
+   left drawers docked right of the sidebar; on phones they are bottom
+   sheets docked just above the bottom bar. Tapping the same nav item
+   again (or Close, or Escape) closes; tapping the other item swaps the
+   content. Nothing opens by default. */
 function openFlyout(which) {
   $('#detailPanel').hidden = true;
   markLayersHintSeen();
   if (which === 'layers') { $('#controlPanel').classList.add('open'); $('#legendPanel').hidden = true; }
   else { $('#controlPanel').classList.remove('open'); $('#legendPanel').hidden = false; renderLegend(); }
-  syncBottomNav();
+  syncMainNav();
   requestAnimationFrame(syncSheetFades);
 }
 function closeFlyouts() {
   $('#controlPanel').classList.remove('open');
   $('#legendPanel').hidden = true;
-  syncBottomNav();
+  syncMainNav();
 }
 function toggleFlyout(which) {
   const isOpen = which === 'layers' ? $('#controlPanel').classList.contains('open') : !$('#legendPanel').hidden;
   if (isOpen) closeFlyouts(); else openFlyout(which);
 }
-function syncBottomNav() {
+function syncMainNav() {
   $('#navLayers').classList.toggle('active', $('#controlPanel').classList.contains('open'));
   $('#navLegend').classList.toggle('active', !$('#legendPanel').hidden);
 }
@@ -747,8 +753,8 @@ function syncBottomNav() {
    (maybeShowLayersHint runs once, at init). Reduced motion disables the
    pulse in CSS; the bubble alone still shows. The hint never reappears
    on view switches or after a sheet is closed — it is only ever shown
-   from init, and opening any bottom-bar sheet ends it (the user has
-   found the bar by then). */
+   from init, and opening any main-nav sheet ends it (the user has
+   found the nav by then). */
 const LAYERS_HINT_KEY = 'layersHintSeen';
 function layersHintSeen() {
   try { return localStorage.getItem(LAYERS_HINT_KEY) === '1'; } catch (e) { return false; }
@@ -1778,7 +1784,7 @@ $('#tabAction').addEventListener('click', () => switchTab('action'));
 $('#tabData').addEventListener('click', () => switchTab('data'));
 $('#tabLive').addEventListener('click', () => switchTab('live'));
 
-/* ============================== GNW chrome: menu, bottom bar, share ============================== */
+/* ============================== GNW chrome: menu, main nav, share ============================== */
 /* Share = a deep link to the exact map view (centre, zoom, river, layers),
    read back on load by readShareParams() in init. */
 function shareUrl() {
@@ -1920,7 +1926,7 @@ function readShareParams() {
   // fallback: if the data failed to load, applyRiverScope never ran, so the
   // shared view was not applied there — apply it here instead
   if (state._shareView) map.setView([state._shareView.lat, state._shareView.lng], state._shareView.zoom);
-  // flyouts open only from the bottom bar — nothing open by default; make
+  // flyouts open only from the main nav — nothing open by default; make
   // sure the top bar is never clipped by a restored scroll offset
   window.scrollTo(0, 0);
   // first-visit Layers hint (bubble + pulse) — once per visitor, never again

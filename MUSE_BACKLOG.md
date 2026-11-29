@@ -118,6 +118,24 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   background as the fallback) so the map stays visible behind them.
   — claimed by s.advitya, 2026-11-29. Branch
   `s.advitya/layers-discoverability`.
+- [ ] Google Maps-style left panels on desktop (John, 2026-11-29 — he
+  clarified the navigation/panels belong on the LEFT, like Google
+  Maps (panels/directions on the left) and GNW desktop (left sidebar
+  + left drawers), not the right). Supersedes the smaller left-anchor
+  round (sheets docked bottom-left), which never started. On wide
+  screens (>760px): the bottom bar becomes a left sidebar (~72px,
+  icon + label, same four items (Report removed by the repo-links removal, main 39fcf7cd)); Layers and Legend open as left
+  drawers docked right of the sidebar (~300px, frosted, Close
+  top-right) instead of bottom sheets; the town detail panel docks
+  to the left too; a compact Streets/Satellite toggle moves to the
+  top-right icon row and is removed from the Layers sheet MAP
+  SETTINGS and the Legend basemap bar (exactly one basemap control);
+  sheet transparency 0.88 → ~0.80 with blur(8px), readable on both
+  basemaps. On phones (≤760px) everything stays as it is: bottom
+  bar + bottom sheets. The first-visit hint anchors to the Layers
+  button wherever it lives. Presentation only — index.html,
+  styles.css, app.js; no data files touched, no counts changed. —
+  claimed by s.advitya, 2026-11-29. Branch `s.advitya/left-panels`.
 - [ ] Verify the live Vercel site loads all 5 rivers, the Data tab,
   and the Action list, and note the result + date here. — unclaimed
 - [ ] Add a data-validation check (script or checklist): string
@@ -392,6 +410,20 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Leaflet's attribution control carries them) and both sheets get a
   frosted-glass treatment so the map stays visible behind them.
   Branch `s.advitya/layers-discoverability`.
+
+- Google Maps-style left panels on desktop (s.advitya, 2026-11-29):
+  John clarified the navigation/panels belong on the LEFT, like
+  Google Maps (panels/directions on the left) and GNW desktop (left
+  sidebar + left drawers). On wide screens the bottom bar becomes a
+  left sidebar, Layers/Legend open as left drawers, the town detail
+  panel docks left, and a Streets/Satellite toggle moves to the
+  top-right icon row (removed from both sheets, one basemap control).
+  Sheets go more transparent (0.88 → ~0.80, blur kept). Phones
+  unchanged: bottom bar + bottom sheets. Supersedes the smaller
+  left-anchor round, which never started (its fresh clone was flagged
+  by a security check and left untouched; this branch starts from
+  the verified layers-discoverability work dir, byte-identical to
+  main 7a729ee9). Branch `s.advitya/left-panels`.
 
 
 ## Open questions for the user
@@ -1044,3 +1076,34 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   (folderBody allowlisted as dynamically created); no leftover
   references to navReport/feedbackBtn/ISSUE_URL/github.com.
   Branch `s.advitya/remove-repo-links`.
+
+- 2026-11-29 — s.advitya: Google Maps-style left panels on desktop
+  (John clarified: panels on the LEFT, like Google Maps and GNW
+  desktop — not the right). On wide screens (>760px) the bottom bar
+  becomes a left sidebar (~72px, icon + label, same five items);
+  Layers/Legend open as left drawers docked right of the sidebar
+  (~320px, frosted, Close top-right) instead of bottom sheets; the
+  town detail panel docks left too (top-right icon buttons clear by
+  construction); a compact Streets/Satellite pill moves to the
+  top-right icon row and is removed from the Layers sheet MAP
+  SETTINGS and the Legend basemap bar (exactly one basemap control,
+  label names the basemap a tap switches to); sheets go more
+  transparent (rgba 0.88 → 0.80, blur 8px kept). Phones (≤760px)
+  unchanged: bottom bar + bottom sheets. The first-visit hint
+  anchors to the Layers button wherever it lives (beside the
+  sidebar's Layers button on desktop, arrow pointing left; above
+  the bottom bar on phones as before). Supersedes the smaller
+  left-anchor round, which never started — its fresh clone was
+  flagged by a security check and left untouched; this branch
+  starts from the verified layers-discoverability work dir,
+  byte-identical to main 7a729ee9 (re-verified by hash against
+  raw.githubusercontent before editing). No transparency slider in
+  this round (fixed increase instead; a slider can follow if John
+  asks). Code checks: node --check OK, HTML parses, CSS braces
+  257/257, all 59 distinct $(#id)/getElementById refs resolve
+  (folderBody allowlisted as dynamically created); hint logic
+  re-tested 19/19 after the edits. NOT visually verified — the
+  preview is behind Vercel Authentication; phone-width rendering
+  still unverified (cloud browser cannot resize to 390px) and needs
+  a real-phone check. Branch `s.advitya/left-panels`.
+  Rebased 2026-11-29 onto main 39fcf7cd (repo-links removal merged): the Report sidebar item and the feedback icon button are removed from this branch too, so the sidebar/bottom bar now have four items and no github.com link remains in the served files (index.html, styles.css, app.js). No other change in the rebase.
