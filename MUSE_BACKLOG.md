@@ -707,3 +707,27 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   GeoTIFFs (~345 MB) stay in the workspace and are
   referenced in the note, not in the repo. Branch
   `s.advitya/new-themes-notes`.
+- 2026-11-29 — s.advitya: Nehru Drain + Allenganj Nala
+  satellite look, Prayagraj (John approved 2026-11-28).
+  Nehru Drain CLOSED: the pin sits exactly on a dark
+  vegetated channel SW–NE through the town's northern edge
+  (western ~849 m mapped in OSM as unnamed river way
+  825988597, eastern part unmapped); marked
+  `coord_accuracy` "on unmapped channel" (markings 11 → 12);
+  pin not moved, no course shipped (no visible confluence —
+  the last stretch to the Ganga near Phaphamau is a pale
+  dry scar in dry-season tiles). Allenganj Nala / Buxi Bund
+  Nala STILL OPEN, not town-centroid: the pin is on a real
+  channel system (mapped 350 m canal stub + open-water N–S
+  channel); traced south ~1.9 km, the channel ends in
+  floodplain fields ~100 m short of the Ganga's west bank
+  with no visible confluence, and does NOT reach the Yamuna
+  (the batch-2 "Yamuna-side drainage" suggestion is
+  refuted). New discrepancy: CPCB Pre-Monsoon 2022 row 81
+  lists Allenganj at 25.458907, 81.879148 — 2,828 m south of
+  the repo pin, on the bund of the Salori STPs, marked FCM
+  (unapproachable site). Needs CPCB outfall data; RTI
+  wording drafted in the audit notes (not filed). `river`
+  field unchanged. Full record:
+  `data/ganga/drains_audit_NOTES.md`. Branch
+  `s.advitya/drains-nehru-allenganj`.
