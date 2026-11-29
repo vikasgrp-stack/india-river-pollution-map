@@ -6100,6 +6100,710 @@
     "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the Ganga line 2026-11-28",
     "notes": "Course runs from the channel's upstream end (86.90242, 25.22574) through the CPCB point (25.26874, 87.01256; 130 m from the nearest OSM waterway) to the Ganga confluence at (87.03687, 25.27202). Straight-line pin to Ganga 2.34 km; course 15.97 km. Shares the Champa Nala channel with the other Bhagalpur drains on this list; the courses overlap along the shared lower reach."
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      85.27648,
+      25.51101
+     ],
+     [
+      85.27681,
+      25.51035
+     ],
+     [
+      85.27736,
+      25.50993
+     ],
+     [
+      85.27781,
+      25.5098
+     ],
+     [
+      85.27854,
+      25.50973
+     ],
+     [
+      85.27923,
+      25.50986
+     ],
+     [
+      85.27983,
+      25.51008
+     ],
+     [
+      85.28049,
+      25.51048
+     ],
+     [
+      85.28094,
+      25.51095
+     ],
+     [
+      85.28142,
+      25.51177
+     ],
+     [
+      85.28186,
+      25.51305
+     ],
+     [
+      85.28236,
+      25.51411
+     ],
+     [
+      85.2831,
+      25.51485
+     ],
+     [
+      85.28386,
+      25.51501
+     ],
+     [
+      85.28441,
+      25.51494
+     ],
+     [
+      85.28515,
+      25.51458
+     ],
+     [
+      85.28589,
+      25.51404
+     ],
+     [
+      85.28638,
+      25.51343
+     ],
+     [
+      85.28675,
+      25.5127
+     ],
+     [
+      85.28698,
+      25.51166
+     ],
+     [
+      85.28753,
+      25.51025
+     ],
+     [
+      85.28834,
+      25.50996
+     ],
+     [
+      85.28903,
+      25.50982
+     ],
+     [
+      85.28988,
+      25.50993
+     ],
+     [
+      85.29066,
+      25.51019
+     ],
+     [
+      85.2911,
+      25.51063
+     ],
+     [
+      85.29168,
+      25.51194
+     ],
+     [
+      85.29285,
+      25.51372
+     ],
+     [
+      85.29368,
+      25.51471
+     ],
+     [
+      85.29485,
+      25.51501
+     ],
+     [
+      85.29562,
+      25.51516
+     ],
+     [
+      85.2971,
+      25.51524
+     ],
+     [
+      85.29893,
+      25.51501
+     ],
+     [
+      85.3012,
+      25.5143
+     ],
+     [
+      85.3029,
+      25.51402
+     ],
+     [
+      85.30349,
+      25.51402
+     ],
+     [
+      85.30651,
+      25.51443
+     ],
+     [
+      85.31757,
+      25.51702
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Mastana Ghat",
+    "town": "Fatua",
+    "state": "Bihar",
+    "bod_load_tpd": 0.1,
+    "flow_mld": 1.32,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 5.2,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (Dijkstra shortest path on the waterway graph); pin verified on channel, course end re-validated on the corrected Ganga line 2026-11-29 (Fatua splice, OSM way 729102325)",
+    "notes": "Course runs from the channel's upstream end (85.27648, 25.51101) through the CPCB point (25.51239, 85.30469; 197 m from the nearest OSM waterway) to the Punpun confluence at (85.31757, 25.51702), which sits on the corrected Ganga line. Straight-line pin to Ganga (old line) 11.33 km; course 5.2 km. Shares the Punpun channel with the other Fatua drains on this list; the courses overlap along the shared lower reach."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      85.27648,
+      25.51101
+     ],
+     [
+      85.27681,
+      25.51035
+     ],
+     [
+      85.27736,
+      25.50993
+     ],
+     [
+      85.27781,
+      25.5098
+     ],
+     [
+      85.27854,
+      25.50973
+     ],
+     [
+      85.27923,
+      25.50986
+     ],
+     [
+      85.27983,
+      25.51008
+     ],
+     [
+      85.28049,
+      25.51048
+     ],
+     [
+      85.28094,
+      25.51095
+     ],
+     [
+      85.28142,
+      25.51177
+     ],
+     [
+      85.28186,
+      25.51305
+     ],
+     [
+      85.28236,
+      25.51411
+     ],
+     [
+      85.2831,
+      25.51485
+     ],
+     [
+      85.28386,
+      25.51501
+     ],
+     [
+      85.28441,
+      25.51494
+     ],
+     [
+      85.28515,
+      25.51458
+     ],
+     [
+      85.28589,
+      25.51404
+     ],
+     [
+      85.28638,
+      25.51343
+     ],
+     [
+      85.28675,
+      25.5127
+     ],
+     [
+      85.28698,
+      25.51166
+     ],
+     [
+      85.28753,
+      25.51025
+     ],
+     [
+      85.28834,
+      25.50996
+     ],
+     [
+      85.28903,
+      25.50982
+     ],
+     [
+      85.28988,
+      25.50993
+     ],
+     [
+      85.29066,
+      25.51019
+     ],
+     [
+      85.2911,
+      25.51063
+     ],
+     [
+      85.29168,
+      25.51194
+     ],
+     [
+      85.29285,
+      25.51372
+     ],
+     [
+      85.29368,
+      25.51471
+     ],
+     [
+      85.29485,
+      25.51501
+     ],
+     [
+      85.29562,
+      25.51516
+     ],
+     [
+      85.2971,
+      25.51524
+     ],
+     [
+      85.29893,
+      25.51501
+     ],
+     [
+      85.3012,
+      25.5143
+     ],
+     [
+      85.3029,
+      25.51402
+     ],
+     [
+      85.30349,
+      25.51402
+     ],
+     [
+      85.30651,
+      25.51443
+     ],
+     [
+      85.31757,
+      25.51702
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Kalighat, Samaspur",
+    "town": "Fatua",
+    "state": "Bihar",
+    "bod_load_tpd": 0.01,
+    "flow_mld": 0.72,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 5.2,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (Dijkstra shortest path on the waterway graph); pin verified on channel, course end re-validated on the corrected Ganga line 2026-11-29 (Fatua splice, OSM way 729102325)",
+    "notes": "Course runs from the channel's upstream end (85.27648, 25.51101) through the CPCB point (25.51708, 85.30016; 257 m from the nearest OSM waterway) to the Punpun confluence at (85.31757, 25.51702), which sits on the corrected Ganga line. Straight-line pin to Ganga (old line) 10.66 km; course 5.2 km. Shares the Punpun channel with the other Fatua drains on this list; the courses overlap along the shared lower reach."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      85.27648,
+      25.51101
+     ],
+     [
+      85.27681,
+      25.51035
+     ],
+     [
+      85.27736,
+      25.50993
+     ],
+     [
+      85.27781,
+      25.5098
+     ],
+     [
+      85.27854,
+      25.50973
+     ],
+     [
+      85.27923,
+      25.50986
+     ],
+     [
+      85.27983,
+      25.51008
+     ],
+     [
+      85.28049,
+      25.51048
+     ],
+     [
+      85.28094,
+      25.51095
+     ],
+     [
+      85.28142,
+      25.51177
+     ],
+     [
+      85.28186,
+      25.51305
+     ],
+     [
+      85.28236,
+      25.51411
+     ],
+     [
+      85.2831,
+      25.51485
+     ],
+     [
+      85.28386,
+      25.51501
+     ],
+     [
+      85.28441,
+      25.51494
+     ],
+     [
+      85.28515,
+      25.51458
+     ],
+     [
+      85.28589,
+      25.51404
+     ],
+     [
+      85.28638,
+      25.51343
+     ],
+     [
+      85.28675,
+      25.5127
+     ],
+     [
+      85.28698,
+      25.51166
+     ],
+     [
+      85.28753,
+      25.51025
+     ],
+     [
+      85.28834,
+      25.50996
+     ],
+     [
+      85.28903,
+      25.50982
+     ],
+     [
+      85.28988,
+      25.50993
+     ],
+     [
+      85.29066,
+      25.51019
+     ],
+     [
+      85.2911,
+      25.51063
+     ],
+     [
+      85.29168,
+      25.51194
+     ],
+     [
+      85.29285,
+      25.51372
+     ],
+     [
+      85.29368,
+      25.51471
+     ],
+     [
+      85.29485,
+      25.51501
+     ],
+     [
+      85.29562,
+      25.51516
+     ],
+     [
+      85.2971,
+      25.51524
+     ],
+     [
+      85.29893,
+      25.51501
+     ],
+     [
+      85.3012,
+      25.5143
+     ],
+     [
+      85.3029,
+      25.51402
+     ],
+     [
+      85.30349,
+      25.51402
+     ],
+     [
+      85.30651,
+      25.51443
+     ],
+     [
+      85.31757,
+      25.51702
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Kataiya Ghat",
+    "town": "Fatua",
+    "state": "Bihar",
+    "bod_load_tpd": 0.01,
+    "flow_mld": 0.3,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 5.2,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (Dijkstra shortest path on the waterway graph); pin verified on channel, course end re-validated on the corrected Ganga line 2026-11-29 (Fatua splice, OSM way 729102325)",
+    "notes": "Course runs from the channel's upstream end (85.27648, 25.51101) through the CPCB point (25.51127, 85.30823; 383 m from the nearest OSM waterway) to the Punpun confluence at (85.31757, 25.51702), which sits on the corrected Ganga line. Straight-line pin to Ganga (old line) 11.88 km; course 5.2 km. Shares the Punpun channel with the other Fatua drains on this list; the courses overlap along the shared lower reach."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      85.27648,
+      25.51101
+     ],
+     [
+      85.27681,
+      25.51035
+     ],
+     [
+      85.27736,
+      25.50993
+     ],
+     [
+      85.27781,
+      25.5098
+     ],
+     [
+      85.27854,
+      25.50973
+     ],
+     [
+      85.27923,
+      25.50986
+     ],
+     [
+      85.27983,
+      25.51008
+     ],
+     [
+      85.28049,
+      25.51048
+     ],
+     [
+      85.28094,
+      25.51095
+     ],
+     [
+      85.28142,
+      25.51177
+     ],
+     [
+      85.28186,
+      25.51305
+     ],
+     [
+      85.28236,
+      25.51411
+     ],
+     [
+      85.2831,
+      25.51485
+     ],
+     [
+      85.28386,
+      25.51501
+     ],
+     [
+      85.28441,
+      25.51494
+     ],
+     [
+      85.28515,
+      25.51458
+     ],
+     [
+      85.28589,
+      25.51404
+     ],
+     [
+      85.28638,
+      25.51343
+     ],
+     [
+      85.28675,
+      25.5127
+     ],
+     [
+      85.28698,
+      25.51166
+     ],
+     [
+      85.28753,
+      25.51025
+     ],
+     [
+      85.28834,
+      25.50996
+     ],
+     [
+      85.28903,
+      25.50982
+     ],
+     [
+      85.28988,
+      25.50993
+     ],
+     [
+      85.29066,
+      25.51019
+     ],
+     [
+      85.2911,
+      25.51063
+     ],
+     [
+      85.29168,
+      25.51194
+     ],
+     [
+      85.29285,
+      25.51372
+     ],
+     [
+      85.29368,
+      25.51471
+     ],
+     [
+      85.29485,
+      25.51501
+     ],
+     [
+      85.29562,
+      25.51516
+     ],
+     [
+      85.2971,
+      25.51524
+     ],
+     [
+      85.29893,
+      25.51501
+     ],
+     [
+      85.3012,
+      25.5143
+     ],
+     [
+      85.3029,
+      25.51402
+     ],
+     [
+      85.30349,
+      25.51402
+     ],
+     [
+      85.30651,
+      25.51443
+     ],
+     [
+      85.31757,
+      25.51702
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Devanti Ghat",
+    "town": "Fatua",
+    "state": "Bihar",
+    "bod_load_tpd": 0.0,
+    "flow_mld": 0.1,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 5.2,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (Dijkstra shortest path on the waterway graph); pin verified on channel, course end re-validated on the corrected Ganga line 2026-11-29 (Fatua splice, OSM way 729102325)",
+    "notes": "Course runs from the channel's upstream end (85.27648, 25.51101) through the CPCB point (25.51153, 85.30634; 316 m from the nearest OSM waterway) to the Punpun confluence at (85.31757, 25.51702), which sits on the corrected Ganga line. Straight-line pin to Ganga (old line) 11.49 km; course 5.2 km. Shares the Punpun channel with the other Fatua drains on this list; the courses overlap along the shared lower reach."
+   }
   }
  ]
 }

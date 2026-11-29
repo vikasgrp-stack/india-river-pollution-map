@@ -2888,7 +2888,7 @@
     "coords_corrected": false,
     "source": "CPCB Pre-Monsoon 2023",
     "as_of": "2023",
-    "coord_accuracy": ""
+    "coord_accuracy": "on unmapped channel"
    }
   },
   {
@@ -10368,7 +10368,7 @@
     "coords_corrected": false,
     "source": "CPCB Pre-Monsoon 2023",
     "as_of": "2023",
-    "coord_accuracy": ""
+    "coord_accuracy": "on south bank of southern channel"
    }
   },
   {

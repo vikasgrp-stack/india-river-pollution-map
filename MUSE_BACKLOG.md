@@ -250,6 +250,23 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   (main-stem drains >2 km from the river, 52). Branch
   `s.advitya/ganga-drains-audit`.
 
+- Ganga river line correction (s.advitya, 2026-11-29): the repo
+  `ganga_river.geojson` line is wrong at Fatua (~11 km) and Munger
+  (~3.6 km). Replace the Fatua segment (vertices 1125–1146) with
+  OSM way 729102325 (draft verified: 95 of 104 centreline points
+  inside the OSM water polygon; 6 Fatua drains go from ~11 km to
+  459–816 m from the line), re-validate the 4 held-back Fatua
+  courses, fetch and splice the Munger segment the same way, and
+  mark Chetawala (Hastinapur) "on unmapped channel". Approved by
+  John 2026-11-28. Branch `s.advitya/ganga-river-line-fix`.
+
+- Ganga drains batch 2 (s.advitya, 2026-11-29): the 25 main-stem
+  drains 1–2 km from the river (8.79 tpd BOD) — OSM waterway check
+  + course tracing, same method as batch 1. None sits in the
+  Fatua/Munger error zones, so it is not blocked by the line fix.
+  Approved by John 2026-11-28. Branch
+  `s.advitya/ganga-drains-batch2`.
+
 - Log both s.advitya research entries in MUSE_BACKLOG.md (s.advitya,
   2026-11-27): webcams / live panel + Varanasi people contacts.
   Branch `s.advitya/backlog-2026-11-27`.
@@ -596,3 +613,18 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the repo (`research_notes/2026-11-28-new-themes.md`)
   so the other accounts can see the sources, not just
   the backlog line.
+- 2026-11-29 — s.advitya: Ganga river line corrected at Fatua
+  (John approved 2026-11-28). Repo vertices 1125–1146 replaced
+  with OSM way 729102325 (1,335 → 1,454 main-line points; east
+  join 298 m, flagged in the PR). 6 Fatua drains go from ~11 km
+  to 459–816 m from the line; Punpun confluence now 0 m from
+  the line. The 4 held-back Fatua courses re-validated (pins
+  197–383 m from the course, ends 0 m from the corrected line)
+  and shipped — drain courses 41 → 45 lines. Munger checked
+  with a fresh OSM fetch: NO splice needed, the repo line there
+  is already the OSM centreline (max deviation 0.6 m); Lal
+  Darwaja is on the south bank of a side channel, marked
+  `coord_accuracy` "on south bank of southern channel".
+  Chetawala marked "on unmapped channel" (closer satellite
+  look: real but unmapped channel through the pin). No
+  coordinates moved. Branch `s.advitya/ganga-river-line-fix`.

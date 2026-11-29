@@ -83,7 +83,7 @@ Suryodaya Nala,Haridwar,Uttarakhand,Domestic,Ganga,main stem,29.95331,78.16834,T
 Bagad Drain,Bijnor,Uttar Pradesh,Mixed,Ganga,main stem,28.80646,78.21688,False,Untapped,Dry,0.0,0.0,,,measured,,,,False,False,CPCB Pre-Monsoon 2023,2023,
 Garh Drain,Garhmukhteshwar,Uttar Pradesh,Domestic,Ganga,main stem,28.77294,78.1295,False,Untapped,Backflow/Flooding condition,,,,,unmeasured,,,,False,False,CPCB Pre-Monsoon 2023,2023,
 Phuldera Drain,Hapur,Uttar Pradesh,Domestic,Ganga,main stem,28.64572,78.06888,False,Untapped,Dry,0.0,0.0,,,measured,,,,False,False,CPCB Pre-Monsoon 2023,2023,
-Chetawala Drain,Hastinapur,Uttar Pradesh,River water/field water only,Ganga,main stem,29.16642,78.02759,False,Untapped,21.60,21.6,0.22,10.0,39.0,measured,,,,False,False,CPCB Pre-Monsoon 2023,2023,
+Chetawala Drain,Hastinapur,Uttar Pradesh,River water/field water only,Ganga,main stem,29.16642,78.02759,False,Untapped,21.60,21.6,0.22,10.0,39.0,measured,,,,False,False,CPCB Pre-Monsoon 2023,2023,on unmapped channel
 Dhinapur Drain,Farrukhabad,Uttar Pradesh,Mixed,Ganga,main stem,27.40147,79.62268,False,Untapped,3.16,3.16,0.05,15.6,68.6,measured,,,,False,False,CPCB Pre-Monsoon 2023,2023,
 Bhairoghat Drain,Farrukhabad,Uttar Pradesh,Mixed,Ganga,main stem,27.40369,79.61655,False,Untapped,15.55,15.55,0.37,23.7,61.2,measured,,,,False,False,CPCB Pre-Monsoon 2023,2023,
 Hathikhana Drain,Farrukhabad,Uttar Pradesh,Domestic,Ganga,main stem,27.3533,79.63476,,Partially tapped,9.95,9.95,0.11,10.6,46.5,measured,,,,False,False,CPCB Pre-Monsoon 2023,2023,town-centroid
@@ -303,7 +303,7 @@ Tapaswi Ghat Nala,Mokama,Bihar,Domestic,Ganga,main stem,25.40238,85.91673,False,
 "Chaudhary Ghat, Pipal Tal, Mokama",Mokama,Bihar,Domestic,Ganga,main stem,25.40089,85.91852,False,Untapped,0.97,0.97,0.08,85.0,380.0,measured,,,,False,False,CPCB Pre-Monsoon 2023,2023,
 "Kamaleshwari Asthan Drain, Mokama",Mokama,Bihar,Domestic,Ganga,main stem,25.4011,85.92,False,Untapped,FCM,4.4902,1.1225,22.0,108.0,estimated,"Estimated (v1.1): town sewage = Census 2011 population 60,678 x 185 lpcd water supply x 0.8 = 8.98 MLD, apportioned equally across the town's 2 unmeasured drain(s); BOD load at 250 mg/l typical domestic sewage. Earlier version assigned the full town total to each drain (double-counting); corrected 2026-11-23.",60678,Census of India 2011 — Mokameh (Mokama) Nagar Parishad,False,False,CPCB Pre-Monsoon 2023,2023,
 ITC Drain,Munger,Bihar,Domestic,Ganga,main stem,25.38431,86.48575,False,Untapped,Dry,0.0,0.0,,,measured,,,,False,False,CPCB Pre-Monsoon 2023,2023,town-centroid
-Lal Darwaja Drain,Munger,Bihar,Domestic,Ganga,main stem,25.39535,86.49061,False,Untapped,18.43,18.43,0.18,10.0,84.0,measured,,,,False,False,CPCB Pre-Monsoon 2023,2023,
+Lal Darwaja Drain,Munger,Bihar,Domestic,Ganga,main stem,25.39535,86.49061,False,Untapped,18.43,18.43,0.18,10.0,84.0,measured,,,,False,False,CPCB Pre-Monsoon 2023,2023,on south bank of southern channel
 Champa Nala-2,Bhalgalpur,Bihar,Domestic,Ganga,main stem,25.24064,86.92312,False,Untapped,18.14,18.14,0.58,32.0,196.0,measured,,,,False,False,CPCB Pre-Monsoon 2023,2023,
 Champa Nala-1,Bhalgalpur,Bihar,Domestic,Ganga,main stem,25.24175,86.92382,False,Untapped,16.85,16.85,0.64,38.0,204.0,measured,,,,False,False,CPCB Pre-Monsoon 2023,2023,
 Sahebganj Miyabari Nala,Bhalgalpur,Bihar,Domestic,Ganga,main stem,25.25142,86.9455,False,Untapped,4.84,4.84,0.04,9.0,64.0,measured,,,,False,False,CPCB Pre-Monsoon 2023,2023,
