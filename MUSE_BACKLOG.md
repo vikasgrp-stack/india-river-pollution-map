@@ -628,3 +628,16 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Chetawala marked "on unmapped channel" (closer satellite
   look: real but unmapped channel through the pin). No
   coordinates moved. Branch `s.advitya/ganga-river-line-fix`.
+- 2026-11-29 — s.advitya: Ganga drains batch 2 done (John
+  approved 2026-11-28). The 25 main-stem drains 1–2 km from
+  the river: 17 on or near a mapped channel, 16 courses
+  verified and shipped (45 → 61 lines), covering 6.46 of
+  8.79 tpd BOD. Top loads shipped: City Jail Drain Unnao
+  (3.18), Kurzi Drain Patna (1.68), Kowa Drain Kahalgaon
+  (0.99). 9 failed, no course: Allenganj Nala Prayagraj
+  (1.60 tpd — pin on a disconnected canal stub; satellite
+  shows its channel heading south toward Yamuna-side
+  drainage, so the `river` field is questionable; needs
+  CPCB outfall data) plus Nehru Drain Prayagraj (545 m,
+  needs a satellite look) and 7 no-channel drains. No
+  coordinates moved. Branch `s.advitya/ganga-drains-batch2`.
