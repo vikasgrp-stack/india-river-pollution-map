@@ -137,8 +137,12 @@ anything here, edit that file — the dashboard follows it.</p>
     var open = (md.match(/^ *- \[ \]/gm) || []).length;
     var done = (md.match(/^ *- \[x\]/gm) || []).length;
     var doing = 0;
-    var m = md.match(/^## In Progress\n([\s\S]*?)(?:\n## |$)/m);
-    if (m) doing = (m[1].match(/^ *- /gm) || []).length;
+    var start = md.indexOf('## In Progress');
+    if (start !== -1) {
+      var end = md.indexOf('\n## ', start + 1);
+      var section = end === -1 ? md.slice(start) : md.slice(start, end);
+      doing = (section.match(/^ *- /gm) || []).length;
+    }
     document.getElementById('statOpen').textContent = open;
     document.getElementById('statDone').textContent = done;
     document.getElementById('statDoing').textContent = doing;
