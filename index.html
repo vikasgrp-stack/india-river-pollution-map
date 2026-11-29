@@ -41,6 +41,7 @@
     <div id="map" aria-label="River pollution map"></div>
 
     <div class="map-panel flyout" id="controlPanel">
+      <div class="flyout-grip" aria-hidden="true"></div>
       <div class="panel-title-row">
         <h1 class="panel-title">Layers</h1>
         <label class="river-filter-label" for="riverFilter">River</label>
@@ -52,7 +53,7 @@
           <option value="cauvery">Cauvery</option>
           <option value="godavari">Godavari</option>
         </select>
-        <button id="layersClose" class="flyout-close" type="button" aria-label="Collapse layers panel">⌄</button>
+        <button id="layersClose" class="flyout-close" type="button" aria-label="Close layers panel">Close <span aria-hidden="true">×</span></button>
       </div>
       <div id="panelBody">
       <div class="control-row">
@@ -86,9 +87,10 @@
     </div>
 
     <div id="legendPanel" class="legend-panel flyout" hidden>
+      <div class="flyout-grip" aria-hidden="true"></div>
       <div class="flyout-head">
         <h3 class="flyout-title">Legend</h3>
-        <button id="legendClose" class="flyout-close" type="button" aria-label="Collapse legend">⌄</button>
+        <button id="legendClose" class="flyout-close" type="button" aria-label="Close legend">Close <span aria-hidden="true">×</span></button>
       </div>
       <div id="legendBody"></div>
       <div class="legend-basemap">
@@ -184,6 +186,7 @@
 
       <div class="data-section">
         <h3>Sources</h3>
+        <p class="page-intro">Built from government publications — CPCB, NMCG, Ganga Knowledge Portal, Census of India 2011, Election Commission of India, state pollution control boards. Non-government sources (GHSL, WorldPop, OpenStreetMap) are used only where no government equivalent exists and are labelled as such.</p>
         <ul class="source-list" id="sourceList"></ul>
       </div>
 
@@ -248,11 +251,11 @@
   <button id="navReport" class="nav-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg><span>Report</span></button>
 </nav>
 
-<div id="toast" class="toast" role="status" hidden></div>
+<!-- First-visit hint: points at the Layers button in the bottom bar.
+     Shown once per visitor by app.js (localStorage flag); hidden by default. -->
+<div id="layersHint" class="layers-hint" hidden><span>Layers — choose what the map shows</span><button id="layersHintDismiss" class="layers-hint-dismiss" type="button" aria-label="Dismiss hint">×</button></div>
 
-<footer class="site-footer">
-  <p>Built from government publications — CPCB, NMCG, Ganga Knowledge Portal, Census of India 2011, Election Commission of India, state pollution control boards. Non-government sources (GHSL, WorldPop, OpenStreetMap) are used only where no government equivalent exists and are labelled as such. Satellite imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community. Street map © OpenStreetMap contributors.</p>
-</footer>
+<div id="toast" class="toast" role="status" hidden></div>
 
 <div id="chartTip" class="chart-tip" hidden></div>
 
