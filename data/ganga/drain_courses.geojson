@@ -6804,6 +6804,2322 @@
     "method": "OSM waterway ways (Dijkstra shortest path on the waterway graph); pin verified on channel, course end re-validated on the corrected Ganga line 2026-11-29 (Fatua splice, OSM way 729102325)",
     "notes": "Course runs from the channel's upstream end (85.27648, 25.51101) through the CPCB point (25.51153, 85.30634; 316 m from the nearest OSM waterway) to the Punpun confluence at (85.31757, 25.51702), which sits on the corrected Ganga line. Straight-line pin to Ganga (old line) 11.49 km; course 5.2 km. Shares the Punpun channel with the other Fatua drains on this list; the courses overlap along the shared lower reach."
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.51187,
+      26.38344
+     ],
+     [
+      80.51254,
+      26.38295
+     ],
+     [
+      80.51288,
+      26.38256
+     ],
+     [
+      80.51323,
+      26.38218
+     ],
+     [
+      80.51413,
+      26.38133
+     ],
+     [
+      80.51453,
+      26.38101
+     ],
+     [
+      80.51479,
+      26.38057
+     ],
+     [
+      80.51483,
+      26.38017
+     ],
+     [
+      80.51133,
+      26.38318
+     ],
+     [
+      80.50657,
+      26.38533
+     ],
+     [
+      80.49429,
+      26.38947
+     ],
+     [
+      80.48981,
+      26.39149
+     ],
+     [
+      80.48464,
+      26.39264
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "City Jail Drain",
+    "town": "Unnao",
+    "state": "Uttar Pradesh",
+    "bod_load_tpd": 3.18,
+    "flow_mld": 22.39,
+    "tapped_status": "Untapped",
+    "source_type": "Mixed",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 3.83,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (80.51187, 26.38344) through the CPCB point (26.38358, 80.51182; 9 m from the nearest OSM waterway) to the Ganga confluence at (80.48464, 26.39264). Straight-line pin to Ganga 1.8 km; course 3.83 km."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      85.10499,
+      25.64389
+     ],
+     [
+      85.10488,
+      25.64401
+     ],
+     [
+      85.10484,
+      25.64409
+     ],
+     [
+      85.1048,
+      25.64419
+     ],
+     [
+      85.10477,
+      25.64427
+     ],
+     [
+      85.10477,
+      25.64431
+     ],
+     [
+      85.10479,
+      25.64437
+     ],
+     [
+      85.1049,
+      25.64453
+     ],
+     [
+      85.1058,
+      25.64553
+     ],
+     [
+      85.10593,
+      25.64566
+     ],
+     [
+      85.10603,
+      25.64602
+     ],
+     [
+      85.10659,
+      25.64678
+     ],
+     [
+      85.10663,
+      25.6469
+     ],
+     [
+      85.10649,
+      25.647
+     ],
+     [
+      85.10661,
+      25.64707
+     ],
+     [
+      85.10688,
+      25.64721
+     ],
+     [
+      85.10691,
+      25.64737
+     ],
+     [
+      85.107,
+      25.64748
+     ],
+     [
+      85.10694,
+      25.64778
+     ],
+     [
+      85.10683,
+      25.64795
+     ],
+     [
+      85.10686,
+      25.64809
+     ],
+     [
+      85.10696,
+      25.64818
+     ],
+     [
+      85.10728,
+      25.64821
+     ],
+     [
+      85.10748,
+      25.64814
+     ],
+     [
+      85.10756,
+      25.64795
+     ],
+     [
+      85.10788,
+      25.64791
+     ],
+     [
+      85.10822,
+      25.64799
+     ],
+     [
+      85.10842,
+      25.64775
+     ],
+     [
+      85.10855,
+      25.64771
+     ],
+     [
+      85.10871,
+      25.6477
+     ],
+     [
+      85.10876,
+      25.64752
+     ],
+     [
+      85.10868,
+      25.64736
+     ],
+     [
+      85.10857,
+      25.64725
+     ],
+     [
+      85.10857,
+      25.64716
+     ],
+     [
+      85.10916,
+      25.64677
+     ],
+     [
+      85.10977,
+      25.64598
+     ],
+     [
+      85.11008,
+      25.64588
+     ],
+     [
+      85.11011,
+      25.64578
+     ],
+     [
+      85.11058,
+      25.64545
+     ],
+     [
+      85.11054,
+      25.64532
+     ],
+     [
+      85.11072,
+      25.64526
+     ],
+     [
+      85.11084,
+      25.6453
+     ],
+     [
+      85.11084,
+      25.64548
+     ],
+     [
+      85.11093,
+      25.64562
+     ],
+     [
+      85.11114,
+      25.64565
+     ],
+     [
+      85.11136,
+      25.64553
+     ],
+     [
+      85.11138,
+      25.64541
+     ],
+     [
+      85.11167,
+      25.64518
+     ],
+     [
+      85.11157,
+      25.64564
+     ],
+     [
+      85.11149,
+      25.64617
+     ],
+     [
+      85.11166,
+      25.64684
+     ],
+     [
+      85.11205,
+      25.64732
+     ],
+     [
+      85.11437,
+      25.65022
+     ],
+     [
+      85.11878,
+      25.65518
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Kurzi Drain",
+    "town": "Patna",
+    "state": "Bihar",
+    "bod_load_tpd": 1.68,
+    "flow_mld": 119.8,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 2.69,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (85.10499, 25.64389) through the CPCB point (25.64554, 85.10574; 5 m from the nearest OSM waterway) to the Ganga confluence at (85.11878, 25.65518). Straight-line pin to Ganga 1.46 km; course 2.69 km."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      87.23056,
+      25.25213
+     ],
+     [
+      87.23016,
+      25.25202
+     ],
+     [
+      87.22955,
+      25.2522
+     ],
+     [
+      87.22838,
+      25.25253
+     ],
+     [
+      87.22736,
+      25.25283
+     ],
+     [
+      87.2264,
+      25.25329
+     ],
+     [
+      87.22533,
+      25.25371
+     ],
+     [
+      87.22481,
+      25.25391
+     ],
+     [
+      87.22445,
+      25.25531
+     ],
+     [
+      87.22437,
+      25.25726
+     ],
+     [
+      87.22444,
+      25.25943
+     ],
+     [
+      87.22436,
+      25.26775
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Kowa Drain",
+    "town": "Kahalgaon",
+    "state": "Bihar",
+    "bod_load_tpd": 0.99,
+    "flow_mld": 248.0,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 2.16,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); 1 gap(s) up to 200 m bridged straight; pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (87.23056, 25.25213) through the CPCB point (25.25155, 87.22965; 65 m from the nearest OSM waterway) to the Ganga confluence at (87.22436, 25.26775). Straight-line pin to Ganga 1.87 km; course 2.16 km. Channel is the Koa Nadi."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      84.14662,
+      25.73981
+     ],
+     [
+      84.14589,
+      25.73966
+     ],
+     [
+      84.14529,
+      25.73943
+     ],
+     [
+      84.14448,
+      25.73896
+     ],
+     [
+      84.14417,
+      25.73876
+     ],
+     [
+      84.1439,
+      25.73834
+     ],
+     [
+      84.14351,
+      25.73768
+     ],
+     [
+      84.14331,
+      25.73751
+     ],
+     [
+      84.14272,
+      25.73748
+     ],
+     [
+      84.14217,
+      25.73739
+     ],
+     [
+      84.14115,
+      25.73721
+     ],
+     [
+      84.14088,
+      25.73733
+     ],
+     [
+      84.14063,
+      25.73734
+     ],
+     [
+      84.14029,
+      25.73725
+     ],
+     [
+      84.14005,
+      25.73707
+     ],
+     [
+      84.13918,
+      25.73628
+     ],
+     [
+      84.13883,
+      25.73588
+     ],
+     [
+      84.13841,
+      25.73539
+     ],
+     [
+      84.1379,
+      25.735
+     ],
+     [
+      84.1377,
+      25.73482
+     ],
+     [
+      84.13736,
+      25.73416
+     ],
+     [
+      84.13714,
+      25.73313
+     ],
+     [
+      84.1383,
+      25.73298
+     ],
+     [
+      84.14014,
+      25.73255
+     ],
+     [
+      84.14087,
+      25.73231
+     ],
+     [
+      84.14317,
+      25.73086
+     ],
+     [
+      84.14961,
+      25.72653
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Kathal Drain",
+    "town": "Balia",
+    "state": "Uttar Pradesh",
+    "bod_load_tpd": 0.26,
+    "flow_mld": 9.3,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 2.79,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (84.14662, 25.73981) through the CPCB point (25.73861, 84.14404; 3 m from the nearest OSM waterway) to the Ganga confluence at (84.14961, 25.72653). Straight-line pin to Ganga 1.28 km; course 2.79 km."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      81.05684,
+      26.0864
+     ],
+     [
+      81.05621,
+      26.08668
+     ],
+     [
+      81.05535,
+      26.08682
+     ],
+     [
+      81.05439,
+      26.08675
+     ],
+     [
+      81.05352,
+      26.08641
+     ],
+     [
+      81.03855,
+      26.07273
+     ],
+     [
+      81.03165,
+      26.06782
+     ],
+     [
+      81.02867,
+      26.06743
+     ],
+     [
+      81.02776,
+      26.06658
+     ],
+     [
+      81.02685,
+      26.06594
+     ],
+     [
+      81.02626,
+      26.06526
+     ],
+     [
+      81.02509,
+      26.06136
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Padwa Drain Muraibagh, Shankar Nagar",
+    "town": "Dalmau",
+    "state": "Uttar Pradesh",
+    "bod_load_tpd": 0.1847,
+    "flow_mld": 0.7387,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 4.45,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (81.05684, 26.0864) through the CPCB point (26.07065, 81.02847; 355 m from the nearest OSM waterway) to the Ganga confluence at (81.02509, 26.06136). Straight-line pin to Ganga 1.08 km; course 4.45 km. Shares its CPCB point (and this course) with Bada Math aur Chhota math ke beech ka naala, Sherandajpur - the two drains have identical coordinates in the CPCB file."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      85.03397,
+      25.63189
+     ],
+     [
+      85.03449,
+      25.63153
+     ],
+     [
+      85.03485,
+      25.63157
+     ],
+     [
+      85.03527,
+      25.63198
+     ],
+     [
+      85.03665,
+      25.63309
+     ],
+     [
+      85.0376,
+      25.63321
+     ],
+     [
+      85.04053,
+      25.63344
+     ],
+     [
+      85.04204,
+      25.63382
+     ],
+     [
+      85.04379,
+      25.6348
+     ],
+     [
+      85.04462,
+      25.6351
+     ],
+     [
+      85.04491,
+      25.63538
+     ],
+     [
+      85.04504,
+      25.6358
+     ],
+     [
+      85.04473,
+      25.63634
+     ],
+     [
+      85.0446,
+      25.63688
+     ],
+     [
+      85.04441,
+      25.63782
+     ],
+     [
+      85.04426,
+      25.63834
+     ],
+     [
+      85.04419,
+      25.63907
+     ],
+     [
+      85.04411,
+      25.63979
+     ],
+     [
+      85.04417,
+      25.64021
+     ],
+     [
+      85.04507,
+      25.64091
+     ],
+     [
+      85.0474,
+      25.64116
+     ],
+     [
+      85.04954,
+      25.64256
+     ],
+     [
+      85.05494,
+      25.64389
+     ],
+     [
+      85.06137,
+      25.64919
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Danapur Cantt Drain",
+    "town": "Danapur",
+    "state": "Bihar",
+    "bod_load_tpd": 0.13,
+    "flow_mld": 9.15,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 3.84,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (85.03397, 25.63189) through the CPCB point (25.63979, 85.04424; 13 m from the nearest OSM waterway) to the Ganga confluence at (85.06137, 25.64919). Straight-line pin to Ganga 1.64 km; course 3.84 km."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      86.90242,
+      25.22574
+     ],
+     [
+      86.90308,
+      25.22508
+     ],
+     [
+      86.90367,
+      25.2248
+     ],
+     [
+      86.90409,
+      25.22494
+     ],
+     [
+      86.90434,
+      25.22563
+     ],
+     [
+      86.90451,
+      25.22635
+     ],
+     [
+      86.90482,
+      25.22667
+     ],
+     [
+      86.9074,
+      25.22875
+     ],
+     [
+      86.90862,
+      25.23045
+     ],
+     [
+      86.90929,
+      25.23094
+     ],
+     [
+      86.9113,
+      25.23166
+     ],
+     [
+      86.91299,
+      25.23235
+     ],
+     [
+      86.91482,
+      25.2342
+     ],
+     [
+      86.91587,
+      25.23479
+     ],
+     [
+      86.91776,
+      25.2354
+     ],
+     [
+      86.9182,
+      25.23563
+     ],
+     [
+      86.91854,
+      25.23599
+     ],
+     [
+      86.91872,
+      25.23716
+     ],
+     [
+      86.91862,
+      25.23869
+     ],
+     [
+      86.91909,
+      25.23965
+     ],
+     [
+      86.9198,
+      25.24044
+     ],
+     [
+      86.92099,
+      25.24103
+     ],
+     [
+      86.92283,
+      25.24162
+     ],
+     [
+      86.92433,
+      25.24362
+     ],
+     [
+      86.92577,
+      25.24614
+     ],
+     [
+      86.92853,
+      25.25081
+     ],
+     [
+      86.92951,
+      25.25256
+     ],
+     [
+      86.93085,
+      25.25473
+     ],
+     [
+      86.93232,
+      25.25604
+     ],
+     [
+      86.93388,
+      25.25628
+     ],
+     [
+      86.93425,
+      25.25634
+     ],
+     [
+      86.9375,
+      25.25619
+     ],
+     [
+      86.93983,
+      25.25589
+     ],
+     [
+      86.94472,
+      25.25514
+     ],
+     [
+      86.94847,
+      25.25438
+     ],
+     [
+      86.9537,
+      25.25263
+     ],
+     [
+      86.9566,
+      25.25194
+     ],
+     [
+      86.96031,
+      25.2519
+     ],
+     [
+      86.96078,
+      25.25197
+     ],
+     [
+      86.96137,
+      25.25206
+     ],
+     [
+      86.96491,
+      25.25226
+     ],
+     [
+      86.96731,
+      25.25276
+     ],
+     [
+      86.97217,
+      25.25446
+     ],
+     [
+      86.97488,
+      25.2559
+     ],
+     [
+      86.97806,
+      25.25722
+     ],
+     [
+      86.98066,
+      25.25809
+     ],
+     [
+      86.981,
+      25.25821
+     ],
+     [
+      86.98507,
+      25.25975
+     ],
+     [
+      86.99022,
+      25.2627
+     ],
+     [
+      86.9954,
+      25.26515
+     ],
+     [
+      87.00081,
+      25.26636
+     ],
+     [
+      87.00808,
+      25.26927
+     ],
+     [
+      87.01141,
+      25.26967
+     ],
+     [
+      87.02165,
+      25.27218
+     ],
+     [
+      87.02936,
+      25.27233
+     ],
+     [
+      87.03687,
+      25.27202
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Neel Kothi nala",
+    "town": "Bhalgalpur",
+    "state": "Bihar",
+    "bod_load_tpd": 0.03,
+    "flow_mld": 1.3,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 15.97,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (86.90242, 25.22574) through the CPCB point (25.26985, 87.02036; 215 m from the nearest OSM waterway) to the Ganga confluence at (87.03687, 25.27202). Straight-line pin to Ganga 1.59 km; course 15.97 km. Shares the Champa Nala channel with the other Bhagalpur drains on this list and the 12 batch-1 Bhagalpur drains; the courses overlap along the shared lower reach."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      86.90242,
+      25.22574
+     ],
+     [
+      86.90308,
+      25.22508
+     ],
+     [
+      86.90367,
+      25.2248
+     ],
+     [
+      86.90409,
+      25.22494
+     ],
+     [
+      86.90434,
+      25.22563
+     ],
+     [
+      86.90451,
+      25.22635
+     ],
+     [
+      86.90482,
+      25.22667
+     ],
+     [
+      86.9074,
+      25.22875
+     ],
+     [
+      86.90862,
+      25.23045
+     ],
+     [
+      86.90929,
+      25.23094
+     ],
+     [
+      86.9113,
+      25.23166
+     ],
+     [
+      86.91299,
+      25.23235
+     ],
+     [
+      86.91482,
+      25.2342
+     ],
+     [
+      86.91587,
+      25.23479
+     ],
+     [
+      86.91776,
+      25.2354
+     ],
+     [
+      86.9182,
+      25.23563
+     ],
+     [
+      86.91854,
+      25.23599
+     ],
+     [
+      86.91872,
+      25.23716
+     ],
+     [
+      86.91862,
+      25.23869
+     ],
+     [
+      86.91909,
+      25.23965
+     ],
+     [
+      86.9198,
+      25.24044
+     ],
+     [
+      86.92099,
+      25.24103
+     ],
+     [
+      86.92283,
+      25.24162
+     ],
+     [
+      86.92433,
+      25.24362
+     ],
+     [
+      86.92577,
+      25.24614
+     ],
+     [
+      86.92853,
+      25.25081
+     ],
+     [
+      86.92951,
+      25.25256
+     ],
+     [
+      86.93085,
+      25.25473
+     ],
+     [
+      86.93232,
+      25.25604
+     ],
+     [
+      86.93388,
+      25.25628
+     ],
+     [
+      86.93425,
+      25.25634
+     ],
+     [
+      86.9375,
+      25.25619
+     ],
+     [
+      86.93983,
+      25.25589
+     ],
+     [
+      86.94472,
+      25.25514
+     ],
+     [
+      86.94847,
+      25.25438
+     ],
+     [
+      86.9537,
+      25.25263
+     ],
+     [
+      86.9566,
+      25.25194
+     ],
+     [
+      86.96031,
+      25.2519
+     ],
+     [
+      86.96078,
+      25.25197
+     ],
+     [
+      86.96137,
+      25.25206
+     ],
+     [
+      86.96491,
+      25.25226
+     ],
+     [
+      86.96731,
+      25.25276
+     ],
+     [
+      86.97217,
+      25.25446
+     ],
+     [
+      86.97488,
+      25.2559
+     ],
+     [
+      86.97806,
+      25.25722
+     ],
+     [
+      86.98066,
+      25.25809
+     ],
+     [
+      86.981,
+      25.25821
+     ],
+     [
+      86.98507,
+      25.25975
+     ],
+     [
+      86.99022,
+      25.2627
+     ],
+     [
+      86.9954,
+      25.26515
+     ],
+     [
+      87.00081,
+      25.26636
+     ],
+     [
+      87.00808,
+      25.26927
+     ],
+     [
+      87.01141,
+      25.26967
+     ],
+     [
+      87.02165,
+      25.27218
+     ],
+     [
+      87.02936,
+      25.27233
+     ],
+     [
+      87.03687,
+      25.27202
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Pipalli Dham nalla-2",
+    "town": "Bhalgalpur",
+    "state": "Bihar",
+    "bod_load_tpd": 0.01,
+    "flow_mld": 1.07,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 15.97,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (86.90242, 25.22574) through the CPCB point (25.26952, 87.01674; 156 m from the nearest OSM waterway) to the Ganga confluence at (87.03687, 25.27202). Straight-line pin to Ganga 1.93 km; course 15.97 km. Shares the Champa Nala channel with the other Bhagalpur drains on this list and the 12 batch-1 Bhagalpur drains; the courses overlap along the shared lower reach."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      86.90242,
+      25.22574
+     ],
+     [
+      86.90308,
+      25.22508
+     ],
+     [
+      86.90367,
+      25.2248
+     ],
+     [
+      86.90409,
+      25.22494
+     ],
+     [
+      86.90434,
+      25.22563
+     ],
+     [
+      86.90451,
+      25.22635
+     ],
+     [
+      86.90482,
+      25.22667
+     ],
+     [
+      86.9074,
+      25.22875
+     ],
+     [
+      86.90862,
+      25.23045
+     ],
+     [
+      86.90929,
+      25.23094
+     ],
+     [
+      86.9113,
+      25.23166
+     ],
+     [
+      86.91299,
+      25.23235
+     ],
+     [
+      86.91482,
+      25.2342
+     ],
+     [
+      86.91587,
+      25.23479
+     ],
+     [
+      86.91776,
+      25.2354
+     ],
+     [
+      86.9182,
+      25.23563
+     ],
+     [
+      86.91854,
+      25.23599
+     ],
+     [
+      86.91872,
+      25.23716
+     ],
+     [
+      86.91862,
+      25.23869
+     ],
+     [
+      86.91909,
+      25.23965
+     ],
+     [
+      86.9198,
+      25.24044
+     ],
+     [
+      86.92099,
+      25.24103
+     ],
+     [
+      86.92283,
+      25.24162
+     ],
+     [
+      86.92433,
+      25.24362
+     ],
+     [
+      86.92577,
+      25.24614
+     ],
+     [
+      86.92853,
+      25.25081
+     ],
+     [
+      86.92951,
+      25.25256
+     ],
+     [
+      86.93085,
+      25.25473
+     ],
+     [
+      86.93232,
+      25.25604
+     ],
+     [
+      86.93388,
+      25.25628
+     ],
+     [
+      86.93425,
+      25.25634
+     ],
+     [
+      86.9375,
+      25.25619
+     ],
+     [
+      86.93983,
+      25.25589
+     ],
+     [
+      86.94472,
+      25.25514
+     ],
+     [
+      86.94847,
+      25.25438
+     ],
+     [
+      86.9537,
+      25.25263
+     ],
+     [
+      86.9566,
+      25.25194
+     ],
+     [
+      86.96031,
+      25.2519
+     ],
+     [
+      86.96078,
+      25.25197
+     ],
+     [
+      86.96137,
+      25.25206
+     ],
+     [
+      86.96491,
+      25.25226
+     ],
+     [
+      86.96731,
+      25.25276
+     ],
+     [
+      86.97217,
+      25.25446
+     ],
+     [
+      86.97488,
+      25.2559
+     ],
+     [
+      86.97806,
+      25.25722
+     ],
+     [
+      86.98066,
+      25.25809
+     ],
+     [
+      86.981,
+      25.25821
+     ],
+     [
+      86.98507,
+      25.25975
+     ],
+     [
+      86.99022,
+      25.2627
+     ],
+     [
+      86.9954,
+      25.26515
+     ],
+     [
+      87.00081,
+      25.26636
+     ],
+     [
+      87.00808,
+      25.26927
+     ],
+     [
+      87.01141,
+      25.26967
+     ],
+     [
+      87.02165,
+      25.27218
+     ],
+     [
+      87.02936,
+      25.27233
+     ],
+     [
+      87.03687,
+      25.27202
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Pipalli Dham drain-1",
+    "town": "Bhalgalpur",
+    "state": "Bihar",
+    "bod_load_tpd": 0.0,
+    "flow_mld": 0.49,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 15.97,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (86.90242, 25.22574) through the CPCB point (25.26952, 87.01727; 169 m from the nearest OSM waterway) to the Ganga confluence at (87.03687, 25.27202). Straight-line pin to Ganga 1.88 km; course 15.97 km. Shares the Champa Nala channel with the other Bhagalpur drains on this list and the 12 batch-1 Bhagalpur drains; the courses overlap along the shared lower reach."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      86.90242,
+      25.22574
+     ],
+     [
+      86.90308,
+      25.22508
+     ],
+     [
+      86.90367,
+      25.2248
+     ],
+     [
+      86.90409,
+      25.22494
+     ],
+     [
+      86.90434,
+      25.22563
+     ],
+     [
+      86.90451,
+      25.22635
+     ],
+     [
+      86.90482,
+      25.22667
+     ],
+     [
+      86.9074,
+      25.22875
+     ],
+     [
+      86.90862,
+      25.23045
+     ],
+     [
+      86.90929,
+      25.23094
+     ],
+     [
+      86.9113,
+      25.23166
+     ],
+     [
+      86.91299,
+      25.23235
+     ],
+     [
+      86.91482,
+      25.2342
+     ],
+     [
+      86.91587,
+      25.23479
+     ],
+     [
+      86.91776,
+      25.2354
+     ],
+     [
+      86.9182,
+      25.23563
+     ],
+     [
+      86.91854,
+      25.23599
+     ],
+     [
+      86.91872,
+      25.23716
+     ],
+     [
+      86.91862,
+      25.23869
+     ],
+     [
+      86.91909,
+      25.23965
+     ],
+     [
+      86.9198,
+      25.24044
+     ],
+     [
+      86.92099,
+      25.24103
+     ],
+     [
+      86.92283,
+      25.24162
+     ],
+     [
+      86.92433,
+      25.24362
+     ],
+     [
+      86.92577,
+      25.24614
+     ],
+     [
+      86.92853,
+      25.25081
+     ],
+     [
+      86.92951,
+      25.25256
+     ],
+     [
+      86.93085,
+      25.25473
+     ],
+     [
+      86.93232,
+      25.25604
+     ],
+     [
+      86.93388,
+      25.25628
+     ],
+     [
+      86.93425,
+      25.25634
+     ],
+     [
+      86.9375,
+      25.25619
+     ],
+     [
+      86.93983,
+      25.25589
+     ],
+     [
+      86.94472,
+      25.25514
+     ],
+     [
+      86.94847,
+      25.25438
+     ],
+     [
+      86.9537,
+      25.25263
+     ],
+     [
+      86.9566,
+      25.25194
+     ],
+     [
+      86.96031,
+      25.2519
+     ],
+     [
+      86.96078,
+      25.25197
+     ],
+     [
+      86.96137,
+      25.25206
+     ],
+     [
+      86.96491,
+      25.25226
+     ],
+     [
+      86.96731,
+      25.25276
+     ],
+     [
+      86.97217,
+      25.25446
+     ],
+     [
+      86.97488,
+      25.2559
+     ],
+     [
+      86.97806,
+      25.25722
+     ],
+     [
+      86.98066,
+      25.25809
+     ],
+     [
+      86.981,
+      25.25821
+     ],
+     [
+      86.98507,
+      25.25975
+     ],
+     [
+      86.99022,
+      25.2627
+     ],
+     [
+      86.9954,
+      25.26515
+     ],
+     [
+      87.00081,
+      25.26636
+     ],
+     [
+      87.00808,
+      25.26927
+     ],
+     [
+      87.01141,
+      25.26967
+     ],
+     [
+      87.02165,
+      25.27218
+     ],
+     [
+      87.02936,
+      25.27233
+     ],
+     [
+      87.03687,
+      25.27202
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Barari Ghat Drain",
+    "town": "Bhalgalpur",
+    "state": "Bihar",
+    "bod_load_tpd": 0.0,
+    "flow_mld": 0.3,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 15.97,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (86.90242, 25.22574) through the CPCB point (25.26942, 87.02695; 317 m from the nearest OSM waterway) to the Ganga confluence at (87.03687, 25.27202). Straight-line pin to Ganga 1.02 km; course 15.97 km. Shares the Champa Nala channel with the other Bhagalpur drains on this list and the 12 batch-1 Bhagalpur drains; the courses overlap along the shared lower reach."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      87.76639,
+      25.1087
+     ],
+     [
+      87.76555,
+      25.10692
+     ],
+     [
+      87.766,
+      25.10441
+     ],
+     [
+      87.77076,
+      25.10002
+     ],
+     [
+      87.77928,
+      25.09236
+     ],
+     [
+      87.7857,
+      25.08688
+     ],
+     [
+      87.7904,
+      25.08072
+     ],
+     [
+      87.79917,
+      25.06675
+     ],
+     [
+      87.80312,
+      25.05979
+     ],
+     [
+      87.80771,
+      25.05761
+     ],
+     [
+      87.81449,
+      25.05609
+     ],
+     [
+      87.82316,
+      25.05792
+     ],
+     [
+      87.82827,
+      25.05851
+     ],
+     [
+      87.84131,
+      25.06257
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Nilkothi Drain",
+    "town": "Rajmahal",
+    "state": "Jharkhand",
+    "bod_load_tpd": null,
+    "flow_mld": null,
+    "tapped_status": "Tapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 10.8,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (87.76639, 25.1087) through the CPCB point (25.05739, 87.82791; 118 m from the nearest OSM waterway) to the Ganga confluence at (87.84131, 25.06257). Straight-line pin to Ganga 1.15 km; course 10.8 km. Shares this channel with the other two Rajmahal drains on this list (Mahajan Toli, Kasimbazar); the courses overlap along the shared reach."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      87.76639,
+      25.1087
+     ],
+     [
+      87.76555,
+      25.10692
+     ],
+     [
+      87.766,
+      25.10441
+     ],
+     [
+      87.77076,
+      25.10002
+     ],
+     [
+      87.77928,
+      25.09236
+     ],
+     [
+      87.7857,
+      25.08688
+     ],
+     [
+      87.7904,
+      25.08072
+     ],
+     [
+      87.79917,
+      25.06675
+     ],
+     [
+      87.80312,
+      25.05979
+     ],
+     [
+      87.80771,
+      25.05761
+     ],
+     [
+      87.81449,
+      25.05609
+     ],
+     [
+      87.82316,
+      25.05792
+     ],
+     [
+      87.82827,
+      25.05851
+     ],
+     [
+      87.84131,
+      25.06257
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Mahajan Toli Drain",
+    "town": "Rajmahal",
+    "state": "Jharkhand",
+    "bod_load_tpd": null,
+    "flow_mld": null,
+    "tapped_status": "Tapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 10.8,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (87.76639, 25.1087) through the CPCB point (25.05681, 87.82558; 152 m from the nearest OSM waterway) to the Ganga confluence at (87.84131, 25.06257). Straight-line pin to Ganga 1.32 km; course 10.8 km. Shares this channel with the other two Rajmahal drains on this list (Nilkothi, Kasimbazar); the courses overlap along the shared reach."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      87.76639,
+      25.1087
+     ],
+     [
+      87.76555,
+      25.10692
+     ],
+     [
+      87.766,
+      25.10441
+     ],
+     [
+      87.77076,
+      25.10002
+     ],
+     [
+      87.77928,
+      25.09236
+     ],
+     [
+      87.7857,
+      25.08688
+     ],
+     [
+      87.7904,
+      25.08072
+     ],
+     [
+      87.79917,
+      25.06675
+     ],
+     [
+      87.80312,
+      25.05979
+     ],
+     [
+      87.80771,
+      25.05761
+     ],
+     [
+      87.81449,
+      25.05609
+     ],
+     [
+      87.82316,
+      25.05792
+     ],
+     [
+      87.82827,
+      25.05851
+     ],
+     [
+      87.84131,
+      25.06257
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Kasimbazar Drain",
+    "town": "Rajmahal",
+    "state": "Jharkhand",
+    "bod_load_tpd": null,
+    "flow_mld": null,
+    "tapped_status": "Tapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 10.8,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (87.76639, 25.1087) through the CPCB point (25.05539, 87.82983; 377 m from the nearest OSM waterway) to the Ganga confluence at (87.84131, 25.06257). Straight-line pin to Ganga 1.25 km; course 10.8 km. Shares this channel with the other two Rajmahal drains on this list (Nilkothi, Mahajan Toli); the courses overlap along the shared reach."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      87.57644,
+      25.27868
+     ],
+     [
+      87.57858,
+      25.27842
+     ],
+     [
+      87.58132,
+      25.27791
+     ],
+     [
+      87.58332,
+      25.27638
+     ],
+     [
+      87.58454,
+      25.27504
+     ],
+     [
+      87.58564,
+      25.27452
+     ],
+     [
+      87.58626,
+      25.27346
+     ],
+     [
+      87.58706,
+      25.27297
+     ],
+     [
+      87.58746,
+      25.2725
+     ],
+     [
+      87.58788,
+      25.27229
+     ],
+     [
+      87.58896,
+      25.27155
+     ],
+     [
+      87.58975,
+      25.27122
+     ],
+     [
+      87.59112,
+      25.26965
+     ],
+     [
+      87.59303,
+      25.26881
+     ],
+     [
+      87.59426,
+      25.26812
+     ],
+     [
+      87.60119,
+      25.26653
+     ],
+     [
+      87.61238,
+      25.26269
+     ],
+     [
+      87.62244,
+      25.25593
+     ],
+     [
+      87.6269,
+      25.25316
+     ],
+     [
+      87.62836,
+      25.25255
+     ],
+     [
+      87.62944,
+      25.25248
+     ],
+     [
+      87.63975,
+      25.24923
+     ],
+     [
+      87.64439,
+      25.24926
+     ],
+     [
+      87.64917,
+      25.25027
+     ],
+     [
+      87.65628,
+      25.25018
+     ],
+     [
+      87.65704,
+      25.25017
+     ],
+     [
+      87.66405,
+      25.25302
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Jharna Nallah",
+    "town": "Sahebganj",
+    "state": "Jharkhand",
+    "bod_load_tpd": null,
+    "flow_mld": null,
+    "tapped_status": "Tapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 9.85,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (87.57644, 25.27868) through the CPCB point (25.24777, 87.64222; 163 m from the nearest OSM waterway) to the Ganga confluence at (87.66405, 25.25302). Straight-line pin to Ganga 1.84 km; course 9.85 km. Channel is the Samda Nadi."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.03106,
+      29.92653
+     ],
+     [
+      78.03312,
+      29.9262
+     ],
+     [
+      78.03673,
+      29.92745
+     ],
+     [
+      78.03895,
+      29.92766
+     ],
+     [
+      78.0419,
+      29.92733
+     ],
+     [
+      78.04263,
+      29.92728
+     ],
+     [
+      78.04444,
+      29.92709
+     ],
+     [
+      78.04559,
+      29.92697
+     ],
+     [
+      78.0472,
+      29.92642
+     ],
+     [
+      78.05118,
+      29.9237
+     ],
+     [
+      78.05242,
+      29.92337
+     ],
+     [
+      78.07862,
+      29.92055
+     ],
+     [
+      78.09407,
+      29.91989
+     ],
+     [
+      78.09762,
+      29.91979
+     ],
+     [
+      78.10048,
+      29.91971
+     ],
+     [
+      78.10338,
+      29.91963
+     ],
+     [
+      78.10429,
+      29.91961
+     ],
+     [
+      78.11126,
+      29.91992
+     ],
+     [
+      78.11638,
+      29.92086
+     ],
+     [
+      78.12445,
+      29.92351
+     ],
+     [
+      78.12855,
+      29.92533
+     ],
+     [
+      78.13209,
+      29.92735
+     ],
+     [
+      78.1365,
+      29.92989
+     ],
+     [
+      78.13751,
+      29.93057
+     ],
+     [
+      78.15079,
+      29.93873
+     ],
+     [
+      78.15477,
+      29.94146
+     ],
+     [
+      78.15881,
+      29.94388
+     ],
+     [
+      78.16152,
+      29.94664
+     ],
+     [
+      78.16444,
+      29.94961
+     ],
+     [
+      78.16509,
+      29.95012
+     ],
+     [
+      78.17045,
+      29.95428
+     ],
+     [
+      78.17195,
+      29.95633
+     ],
+     [
+      78.17229,
+      29.95684
+     ],
+     [
+      78.173,
+      29.95791
+     ],
+     [
+      78.17526,
+      29.95813
+     ],
+     [
+      78.17899,
+      29.95772
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Devpura Nala",
+    "town": "Haridwar",
+    "state": "Uttarakhand",
+    "bod_load_tpd": null,
+    "flow_mld": null,
+    "tapped_status": "Tapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 15.93,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); 1 gap(s) up to 200 m bridged straight; pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (78.03106, 29.92653) through the CPCB point (29.93812, 78.14848; 73 m from the nearest OSM waterway) to the Ganga confluence at (78.17899, 29.95772). Straight-line pin to Ganga 1.06 km; course 15.93 km. Same Ganga Canal course (same upstream end and confluence) as the batch-1 shipped Lal Mandir Nala course."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      81.05684,
+      26.0864
+     ],
+     [
+      81.05621,
+      26.08668
+     ],
+     [
+      81.05535,
+      26.08682
+     ],
+     [
+      81.05439,
+      26.08675
+     ],
+     [
+      81.05352,
+      26.08641
+     ],
+     [
+      81.03855,
+      26.07273
+     ],
+     [
+      81.03165,
+      26.06782
+     ],
+     [
+      81.02867,
+      26.06743
+     ],
+     [
+      81.02776,
+      26.06658
+     ],
+     [
+      81.02685,
+      26.06594
+     ],
+     [
+      81.02626,
+      26.06526
+     ],
+     [
+      81.02509,
+      26.06136
+     ]
+    ]
+   },
+   "properties": {
+    "drain_name": "Bada Math aur Chhota math ke beech ka naala, Sherandajpur",
+    "town": "Dalmau",
+    "state": "Uttar Pradesh",
+    "bod_load_tpd": 0.0,
+    "flow_mld": 0.0,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ganga",
+    "course_status": "mapped",
+    "course_length_km": 4.45,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
+    "notes": "Course runs from the channel's upstream end (81.05684, 26.0864) through the CPCB point (26.07065, 81.02847; 355 m from the nearest OSM waterway) to the Ganga confluence at (81.02509, 26.06136). Straight-line pin to Ganga 1.08 km; course 4.45 km. Shares its CPCB point (and this course) with Padwa Drain Muraibagh, Shankar Nagar - the two drains have identical coordinates in the CPCB file."
+   }
   }
  ]
 }

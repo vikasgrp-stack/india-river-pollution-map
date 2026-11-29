@@ -355,13 +355,74 @@ here.
 **`coord_accuracy` markings now total 11** (9 from PR #16
 + Chetawala + Lal Darwaja). No coordinates moved.
 
+## Batch 2 — the 25 main-stem drains 1–2 km from the Ganga (2026-11-29)
+
+Same method as batch 1 (OSM API map call, nearest
+waterway, Dijkstra trace on the waterway graph). River
+reference is the corrected line (Fatua splice); none of
+the 25 sits in the Fatua/Munger error zones, so the
+correction does not change their verdicts. No pin moved.
+
+**17 of the 25 sit on or near a mapped channel** (≤500 m):
+7 within 100 m, 10 at 100–500 m — the same pattern as
+batch 1. **16 courses verified and shipped** (45 → 61
+lines; every shipped course passes pin ≤500 m from the
+course line and end 0–75 m from the corrected Ganga
+line, re-checked independently). Shipped courses cover
+6.46 of the batch's 8.79 tpd BOD.
+
+Shipped (16): City Jail Drain, Unnao (3.18 tpd, 3.83 km);
+Kurzi Drain, Patna (1.68, 2.69 km); Kowa Drain, Kahalgaon
+(0.99, 2.16 km); Kathal Drain, Balia (2.79 km); Padwa
+Drain Muraibagh + Bada Math aur Chhota math ke beech ka
+naala, Dalmau (same CPCB pin, same 4.45 km course —
+two features, one geometry); Danapur Cantt Drain
+(3.84 km); 4 Bhagalpur drains on the shared Champa Nala
+channel (Barari Ghat, Neel Kothi, Pipalli Dham drain-1
+and nalla-2 — geometry identical to the batch-1 shipped
+Champa course, 15.97 km); 3 Rajmahal drains on a shared
+10.80 km channel (Kasimbazar, Mahajan Toli, Nilkothi);
+Jharna Nallah, Sahebganj (9.85 km, Samda Nadi); Devpura
+Nala, Haridwar (15.93 km, Ganga Canal — same head and
+confluence as the batch-1 Lal Mandir course).
+`app.js` Data-tab label updated 45 → 61 lines.
+
+**9 failed — no course shipped.** Only one carries real
+load: Allenganj Nala / Buxi Bund Nala, Prayagraj (1.60
+tpd). Its pin is 22 m from a canal, but the canal is a
+disconnected 350 m stub with no OSM path to the Ganga;
+satellite (Esri z15/z16) shows a dark N–S channel just
+east of the pin heading south, away from the Ganga —
+likely Yamuna-side drainage, so the `river` field
+(Ganga) is questionable, as with Kodra in batch 1. Needs
+CPCB outfall data; NOT marked town-centroid yet (the pin
+is on a real channel stub; the question is where that
+channel goes). The other 8: Nehru Drain, Prayagraj
+(545 m — just over the 500 m line, needs a satellite
+look); Srinagar Drain (New) + Ravidas Nagar, Shuklaganj;
+Bagher Khal, Kanchrapara; Jhikhurkhali, Haldia; Mavaiya
+Drain, Prayagraj; Garh Drain, Garhmukhteshwar; Bargadia
+Ghat Drain, Farrukhabad — no channel at the pins
+(nearest waterway 949–1,714 m, mostly the Ganga itself).
+None of the 8 was marked `coord_accuracy` — that step
+needs the satellite look first, as in batch 1 (PR #16).
+
+Caveat: 17 of the 25 have BOD 0.13 or 0 tpd; BOD 0 in
+the CPCB file means unmeasured/zero, not clean. Do not
+read the course count as a pollution ranking.
+
+Data-quality flag (not fixed here): Padwa Drain and Bada
+Math share identical CPCB coordinates (81.02847,
+26.07065) — worth flagging upstream.
+
 ## What is still open
 
-- The 25 main-stem drains at 1–2 km (batch 2) — OSM
-  check + course tracing, same method as batch 1. None
-  sits in the Fatua/Munger error zones, so the line fix
-  does not block it. In progress on branch
-  `s.advitya/ganga-drains-batch2`.
+- Allenganj Nala (Prayagraj): CPCB outfall coordinate
+  (or a wider satellite trace of the N–S channel south
+  to the Yamuna confluence) before any course or
+  `coord_accuracy` marking.
+- Satellite look for Nehru Drain, then the 7 other
+  no-channel drains from batch 2.
 - Then the 199 tributary drains (needs tributary lines).
 - The same audit is still unclaimed for water-quality
   stations (115 Ganga) and industries (25 Ganga), and for
