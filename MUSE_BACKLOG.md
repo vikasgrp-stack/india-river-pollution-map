@@ -1303,6 +1303,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   browser cannot resize to 390px) and needs a real-phone check.
   Branch `s.advitya/layers-discoverability`.
 
+- 2026-11-29 — vikas.singh.76: Siddipet (Godavari) STP locations, round 2 — added the labelled 2 MLD STP (STP-TS-079, satellite-verified HIGH, 18.1189908, 78.8866824) and flagged STP-TS-003 (15 MLD Yellamagutta) with an asterisk: CPCB lists it under Siddipet but every Telangana MPR lists it under Nizamabad, and no Yellammagutta plant exists in Siddipet — kept, treated as unconfirmed. Branch vikas.singh.76/siddipet-2mld-asterisk.
 - 2026-11-29 — s.advitya: Remove repo links from the site (John: the
   site must not expose the git repo — first change, deploy it). The
   only repo link on the site was the correction-issue link (ISSUE_URL

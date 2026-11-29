@@ -2091,7 +2091,8 @@
     "source": "CPCB National Inventory of Sewage Treatment Plants, March 2021 (data as of 30.06.2020), Telangana annexure",
     "as_of": "2021-03",
     "coord_source": "Siddipet town coordinate from data/godavari/people.csv (Wikipedia article coordinates); previous point was the Nominatim administrative-boundary centroid, ~11.69 km SSE of the city. No footprint found in Siddipet on Google Maps satellite 2026-11-29 — the 15 MLD plant may be Nizamabad's, misattributed by the CPCB inventory; removal is a data decision, not made here",
-    "coord_confidence": ""
+    "coord_confidence": "",
+    "notes": "Listed under Siddipet in the CPCB inventory (Mar 2021), but every Telangana progress report (2021-2026) lists this 15 MLD plant under Nizamabad, and no Yellamagutta site exists in Siddipet - no labelled place and no tank block found on satellite (Nov 2026). Kept here pending a decision; treat as unconfirmed, not a confirmed Siddipet plant."
    },
    "geometry": {
     "type": "Point",
@@ -4234,6 +4235,37 @@
     "coordinates": [
      81.7804732,
      17.0050454
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TS-079",
+    "plant_name": "Siddipet 2 MLD STP",
+    "town": "Siddipet",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "2",
+    "operational_status": "",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "satellite-verified",
+    "geocode_display_name": "Siddipet, Telangana, India",
+    "source": "Google Maps labelled place '2MLD STP Siddipet' + satellite imagery, Nov 2026",
+    "as_of": "2026-11",
+    "coord_source": "Google Maps labelled place '2MLD STP Siddipet', Nov 2026 (pin 18.1189908, 78.8866824); satellite footprint verified 2026-11-29 by vikas.singh.76 - four large circular concrete tanks in a 2x2 group, a rectangular block of ~20 cells, a fifth circular tank, inlet structure, in farmland east of Siddipet town",
+    "coord_confidence": "HIGH",
+    "notes": "Labelled place '2MLD STP Siddipet' on Google Maps with a visible treatment-plant footprint (four circular tanks, a rectangular cell block, a fifth circular tank). Capacity 2 MLD is from the place label only. Operational status is unconfirmed - the satellite imagery is undated and the place photo shows construction."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.8866824,
+     18.1189908
     ]
    }
   }
