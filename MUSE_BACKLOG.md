@@ -63,6 +63,26 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 ## Backlog
 
 ### P0 — do first
+- [ ] Bring back the Layers "Start here" cue (John, 2026-11-29): the
+  focus on Layers saying "start here" is missing from the live site.
+  Cause: PR #34's hint was once-per-visitor — the localStorage flag
+  `layersHintSeen` was set by opening any sheet, so anyone who had
+  ever opened Layers never saw it again. Fix: the bubble + pulse show
+  on every fresh page load until the user explicitly dismisses them
+  with the bubble's × (the only path that sets the flag); opening
+  Layers or any other sheet only hides the cue for that load. Reword
+  the bubble to "Start here — Layers: choose what the map shows".
+  — claimed by s.advitya, 2026-11-29. Branch
+  `s.advitya/layers-hint-back`.
+- [ ] FIRST — Remove every link to the git repo from the site (John,
+  2026-11-29): the site must not expose the repo. The only repo link
+  on the site is the Report/feedback correction-issue link
+  (`ISSUE_URL` in app.js, used by the bottom-bar Report item and the
+  top-right feedback icon button). Remove the constant, the
+  `reportIssueUrl()` helper, both buttons and their listeners. No
+  replacement reporting channel is named yet — the Report entry goes
+  away until John picks one. — claimed by s.advitya, 2026-11-29.
+  Branch `s.advitya/remove-repo-links`.
 - [x] Fix Ganga STP locations: satellite-verify the plants that were
   plotted at town centroids. Done 2026-11-27 by vikas.singh.76 —
   33 plants located on 24 sites (Prayagraj 8, Varanasi 6, Kanpur 6,
@@ -90,6 +110,43 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   size = magnitude, colour = status), with a cap so markers do not
   get absurd at very high zoom. Check on desktop and phone at street
   zoom (z13–15). — unclaimed, next item
+- [ ] Make the bottom bar's Layers button discoverable and the sheet
+  close control obvious (John's live-site feedback 2026-11-29, after
+  PR #30 merged): first-time visitors do not notice the bottom bar,
+  and the chevron-down close icon is not intuitive. Fix: a first-visit
+  hint bubble above the Layers button ("Layers — choose what the map
+  shows") + a gentle lime pulse on the Layers button until first tap,
+  shown once per visitor (localStorage `layersHintSeen`, reduced-motion
+  disables the pulse); replace the chevron with a labeled "Close ×"
+  button on both sheets + a drag-handle bar at the top edge. Keep the
+  other close paths (same bottom-bar icon, Escape). Also in this branch
+  (John, same review): (C) the footer attribution block is deleted —
+  the "Built from government publications…" sourcing sentence moves to
+  the top of the Data view's Sources section, the Esri/OSM credits are
+  not duplicated (Leaflet's attribution control already carries them);
+  (D) both sheets get a frosted-glass treatment
+  (rgba(255,255,255,0.88) + backdrop-filter blur(8px), translucent
+  background as the fallback) so the map stays visible behind them.
+  — claimed by s.advitya, 2026-11-29. Branch
+  `s.advitya/layers-discoverability`.
+- [ ] Google Maps-style left panels on desktop (John, 2026-11-29 — he
+  clarified the navigation/panels belong on the LEFT, like Google
+  Maps (panels/directions on the left) and GNW desktop (left sidebar
+  + left drawers), not the right). Supersedes the smaller left-anchor
+  round (sheets docked bottom-left), which never started. On wide
+  screens (>760px): the bottom bar becomes a left sidebar (~72px,
+  icon + label, same four items (Report removed by the repo-links removal, main 39fcf7cd)); Layers and Legend open as left
+  drawers docked right of the sidebar (~300px, frosted, Close
+  top-right) instead of bottom sheets; the town detail panel docks
+  to the left too; a compact Streets/Satellite toggle moves to the
+  top-right icon row and is removed from the Layers sheet MAP
+  SETTINGS and the Legend basemap bar (exactly one basemap control);
+  sheet transparency 0.88 → ~0.80 with blur(8px), readable on both
+  basemaps. On phones (≤760px) everything stays as it is: bottom
+  bar + bottom sheets. The first-visit hint anchors to the Layers
+  button wherever it lives. Presentation only — index.html,
+  styles.css, app.js; no data files touched, no counts changed. —
+  claimed by s.advitya, 2026-11-29. Branch `s.advitya/left-panels`.
 - [ ] Verify the live Vercel site loads all 5 rivers, the Data tab,
   and the Action list, and note the result + date here. — unclaimed
 - [ ] Add a data-validation check (script or checklist): string
@@ -251,6 +308,16 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 
 ## In Progress
 
+- Layers "Start here" cue back (s.advitya, 2026-11-29): the hint
+  bubble + pulse show on every fresh load until explicitly dismissed
+  with the ×; opening a sheet only hides them for that load. See P0.
+  Branch `s.advitya/layers-hint-back`.
+
+- Remove repo links from the site (s.advitya, 2026-11-29): the site
+  must not expose the git repo — remove the correction-issue link
+  (ISSUE_URL) behind the Report item and feedback button. Branch
+  `s.advitya/remove-repo-links`.
+
 - Multi-select layer chips (vikas.singh.76, 2026-11-27): layer
   chips toggle on/off so any combination of layers can be shown,
   on branch `vikas.singh.76/layer-multi-select`.
@@ -344,6 +411,36 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   (deep links #7, report-a-correction #9) — noted here only,
   his PRs not touched. DO NOT MERGE until John reviews the
   Vercel preview. Branch `s.advitya/gnw-restyle`.
+
+- Layers discoverability + sheet close (s.advitya, 2026-11-29):
+  John's live-site feedback after PR #30 merged — first-time
+  visitors do not notice the bottom-bar Layers button, and the
+  chevron-down close icon is not intuitive. First-visit hint
+  bubble above the Layers button + a gentle lime pulse on the
+  button until first tap (once per visitor, localStorage flag,
+  reduced-motion disables the pulse); labeled "Close ×" button
+  on both sheets + a drag-handle bar at the top edge; same-icon
+  and Escape close paths kept. Also in this branch (John, same review):
+  the footer attribution block is deleted (sourcing sentence moved to
+  the Data view's Sources section; Esri/OSM credits not duplicated —
+  Leaflet's attribution control carries them) and both sheets get a
+  frosted-glass treatment so the map stays visible behind them.
+  Branch `s.advitya/layers-discoverability`.
+
+- Google Maps-style left panels on desktop (s.advitya, 2026-11-29):
+  John clarified the navigation/panels belong on the LEFT, like
+  Google Maps (panels/directions on the left) and GNW desktop (left
+  sidebar + left drawers). On wide screens the bottom bar becomes a
+  left sidebar, Layers/Legend open as left drawers, the town detail
+  panel docks left, and a Streets/Satellite toggle moves to the
+  top-right icon row (removed from both sheets, one basemap control).
+  Sheets go more transparent (0.88 → ~0.80, blur kept). Phones
+  unchanged: bottom bar + bottom sheets. Supersedes the smaller
+  left-anchor round, which never started (its fresh clone was flagged
+  by a security check and left untouched; this branch starts from
+  the verified layers-discoverability work dir, byte-identical to
+  main 7a729ee9). Branch `s.advitya/left-panels`.
+
 
 ## Open questions for the user
 
@@ -715,6 +812,30 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the repo (`research_notes/2026-11-28-new-themes.md`)
   so the other accounts can see the sources, not just
   the backlog line.
+- 2026-11-28 — vikas.singh.76: Data-validation check built (P0, first
+  recommended improvement from 2026-11-27). New
+  `scripts/validate_data.py` (stdlib only, no build step): every CSV
+  parses, every GeoJSON parses, GeoJSON <-> CSV parity per layer
+  (composite ids where the data needs them — drains/industries by
+  name+town, towns by town+state, WQ by station code falling back to
+  the station name), coordinates in range with geometry matching the
+  lat/lon properties (0.001 deg tolerance for rounded properties),
+  duplicate ids, numeric sanity (capacities, populations, BOD/DO/pH/FC
+  bounds, earliest year <= latest year), town references, and every
+  file app.js loads exists. New `.github/workflows/validate-data.yml`
+  runs it on every PR touching data/, the script or app.js, and on
+  push to main. Fixed the one error it found: Meerut was in
+  `data/ganga/people.geojson` but missing from `people.csv` — the row
+  was restored from the GeoJSON feature (pop. 1,305,429), Ganga towns
+  493 -> 494 in the CSV. Validator now exits 0 on main (0 errors).
+  What it surfaces as warnings (reported, not failing): 25 plants
+  running above installed capacity (overloaded — real CPCB data, not
+  a data error), 26 Yamuna WQ stations with no station code, shared
+  town-centre coordinates (by design), 237 Ganga drain towns and 51
+  Ganga / 51 Yamuna STP towns not matching people.csv town names
+  (naming variants — a normalisation job, not fixed here), and empty
+  drain-course layers for Sabarmati/Cauvery/Godavari. Branch
+  `vikas.singh.76/data-validation`.
 - 2026-11-29 — vikas.singh.76: Sewage treatment gap per town (approved
   theme, first pass by s.advitya in
   research_notes/2026-11-28-treatment-gap.md; second pass
@@ -979,3 +1100,105 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   verified — the preview is behind Vercel Authentication;
   phone-width rendering still unverified (cloud browser cannot
   resize to 390px) and needs a real-phone check.
+
+- 2026-11-29 — s.advitya: Layers discoverability + sheet close (John's
+  live-site feedback after PR #30 merged). (A) First-visit hint bubble
+  above the Layers button ("Layers — choose what the map shows") + a
+  gentle lime pulse on the button until first tap, shown once per
+  visitor (localStorage `layersHintSeen`; reduced-motion disables the
+  pulse, bubble alone shows; if localStorage is unavailable it shows
+  only on that one page load). Tapping Layers or the bubble's × ends
+  both; opening any bottom-bar sheet ends them too. (B) The chevron-down
+  close is replaced by a labeled "Close ×" button on both sheets, plus
+  a drag-handle bar at the top edge (visual only); same-icon and Escape
+  close paths kept. (C) The footer attribution block is deleted — the
+  "Built from government publications…" sourcing sentence moved to the
+  top of the Data view's Sources section; the Esri/OSM credits are not
+  duplicated anywhere (Leaflet's attribution control carries them).
+  Page bottom padding unchanged (.page-wrap 100px), so the lowest
+  content still clears the bottom bar. (D) Both sheets are now frosted
+  glass (rgba(255,255,255,0.88) + backdrop-filter blur(8px), with the
+  -webkit- prefix; the translucent background alone is the fallback)
+  so the map stays visible behind them. Code checks: node --check OK,
+  HTML parses, CSS braces 249/249, all 58 distinct $(#id) refs resolve
+  (folderBody allowlisted as dynamically created); hint logic node-tested
+  19/19 (fresh visitor shows bubble + pulse; tap/dismiss persists the
+  flag and hides both; returning visitor never sees it; localStorage
+  denied throws nothing). NOT visually verified — the preview is behind
+  Vercel Authentication; phone-width rendering still unverified (cloud
+  browser cannot resize to 390px) and needs a real-phone check.
+  Branch `s.advitya/layers-discoverability`.
+
+- 2026-11-29 — s.advitya: Remove repo links from the site (John: the
+  site must not expose the git repo — first change, deploy it). The
+  only repo link on the site was the correction-issue link (ISSUE_URL
+  in app.js) behind the bottom-bar Report item and the top-right
+  feedback icon button. Removed the constant, reportIssueUrl(), both
+  buttons and their listeners; no other github.com link exists in the
+  served files (index.html, styles.css, app.js) — the remaining
+  "GitHub" mentions are prose in MUSE_BACKLOG.md itself, which is not
+  served by the site. The bottom bar now has four items (flex
+  reflows, no CSS change needed). No replacement reporting channel
+  yet — the Report entry is gone until John picks one. Note: the repo
+  itself is still public on GitHub, so removing the links stops the
+  site advertising it but the repo stays findable there; making it
+  private is a separate decision. Code checks: node --check OK, HTML
+  parses, CSS braces 249/249, all 57 distinct $(#id) refs resolve
+  (folderBody allowlisted as dynamically created); no leftover
+  references to navReport/feedbackBtn/ISSUE_URL/github.com.
+  Branch `s.advitya/remove-repo-links`.
+
+- 2026-11-29 — s.advitya: Google Maps-style left panels on desktop
+  (John clarified: panels on the LEFT, like Google Maps and GNW
+  desktop — not the right). On wide screens (>760px) the bottom bar
+  becomes a left sidebar (~72px, icon + label, same five items);
+  Layers/Legend open as left drawers docked right of the sidebar
+  (~320px, frosted, Close top-right) instead of bottom sheets; the
+  town detail panel docks left too (top-right icon buttons clear by
+  construction); a compact Streets/Satellite pill moves to the
+  top-right icon row and is removed from the Layers sheet MAP
+  SETTINGS and the Legend basemap bar (exactly one basemap control,
+  label names the basemap a tap switches to); sheets go more
+  transparent (rgba 0.88 → 0.80, blur 8px kept). Phones (≤760px)
+  unchanged: bottom bar + bottom sheets. The first-visit hint
+  anchors to the Layers button wherever it lives (beside the
+  sidebar's Layers button on desktop, arrow pointing left; above
+  the bottom bar on phones as before). Supersedes the smaller
+  left-anchor round, which never started — its fresh clone was
+  flagged by a security check and left untouched; this branch
+  starts from the verified layers-discoverability work dir,
+  byte-identical to main 7a729ee9 (re-verified by hash against
+  raw.githubusercontent before editing). No transparency slider in
+  this round (fixed increase instead; a slider can follow if John
+  asks). Code checks: node --check OK, HTML parses, CSS braces
+  257/257, all 59 distinct $(#id)/getElementById refs resolve
+  (folderBody allowlisted as dynamically created); hint logic
+  re-tested 19/19 after the edits. NOT visually verified — the
+  preview is behind Vercel Authentication; phone-width rendering
+  still unverified (cloud browser cannot resize to 390px) and needs
+  a real-phone check. Branch `s.advitya/left-panels`.
+  Rebased 2026-11-29 onto main 39fcf7cd (repo-links removal merged): the Report sidebar item and the feedback icon button are removed from this branch too, so the sidebar/bottom bar now have four items and no github.com link remains in the served files (index.html, styles.css, app.js). No other change in the rebase.
+
+- 2026-11-29 — s.advitya: Bring back the Layers "Start here" cue (John:
+  the cue was missing from the live site). Cause: PR #34's hint was
+  once-per-visitor — the `layersHintSeen` flag was set by opening any
+  sheet, so anyone who had ever opened Layers never saw it again.
+  New semantics: the bubble + pulse show on EVERY fresh page load (map
+  view only) until the user explicitly dismisses them with the bubble's
+  ×, which is now the only path that sets the flag; opening the Layers
+  drawer or any other sheet only hides the cue for that load (new
+  `hideLayersHintForLoad()`, called from openFlyout instead of
+  `markLayersHintSeen()`). Bubble reworded to "Start here — Layers:
+  choose what the map shows". Pulse, reduced-motion, localStorage-
+  unavailable and once-per-load behaviour unchanged; bubble position
+  unchanged (beside the sidebar Layers button on desktop, above the
+  bottom-bar button on phones). Hint logic node-tested 25/25 (fresh
+  visitor shows; sheet open hides for the load without setting the
+  flag, cue returns next load; × sets the flag permanently; storage
+  denied throws nothing; wiring checks). Code checks: node --check OK,
+  HTML parses, CSS braces 257/257, all 57 distinct $(#id) refs
+  resolve (folderBody allowlisted as dynamically created). NOT
+  visually verified — the preview is behind Vercel Authentication;
+  phone-width rendering still unverified (cloud browser cannot resize
+  to 390px) and needs a real-phone check. Branch
+  `s.advitya/layers-hint-back`.
