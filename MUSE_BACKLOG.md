@@ -731,3 +731,28 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   field unchanged. Full record:
   `data/ganga/drains_audit_NOTES.md`. Branch
   `s.advitya/drains-nehru-allenganj`.
+- 2026-11-29 — s.advitya: 10 km corridor buffer re-checked
+  and rebuilt (John approved 2026-11-28). The old buffer was
+  never built from the repo river line — it came from OSM
+  relation ways as-is (all braid channels, Padma included,
+  Bhagirathi upstream of Devprayag missing) — so the Fatua
+  line fix (PR #19) was not its only error. Rebuilt from the
+  corrected `ganga_river.geojson` (10 km, Lambert Azimuthal
+  Equal-Area 83E/26N, shapely, same format; width unchanged
+  — that is John's open question). Area 46,308 → 46,392
+  km²; gross change 6,827 km² (14.7%): Bhagirathi upstream
+  +3,208 km², Padma −1,288 km², Fatua window −231 km²,
+  braided reaches narrowed 2,091 km² to exactly 10 km from
+  the displayed centreline. Membership: 6 drains OUT → IN
+  (all Uttarkashi, Bhagirathi upstream) and 5 towns IN →
+  OUT — Soron, Shamsabad, Achalganj, Patra, and Mahnar
+  Bazar (48,293 people; 2,321 m from the old line, 11,533 m
+  from the corrected line — the line fix itself). All 7
+  Fatua drains stay in the corridor. Munger unaffected.
+  FLAG: the population totals in the buffer properties
+  (GHSL 81,221,324 / WorldPop 74,230,320), `population.json`
+  and the "74–81M" headline in `app.js` were summed over
+  the OLD buffer and are stale until re-summed over the new
+  geometry — no new totals invented here. Full record:
+  `data/ganga/drains_audit_NOTES.md`. Branch
+  `s.advitya/ganga-corridor-buffer`.
