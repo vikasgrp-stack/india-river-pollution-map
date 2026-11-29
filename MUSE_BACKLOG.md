@@ -641,3 +641,4 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   CPCB outfall data) plus Nehru Drain Prayagraj (545 m,
   needs a satellite look) and 7 no-channel drains. No
   coordinates moved. Branch `s.advitya/ganga-drains-batch2`.
+- 2026-11-28 — vikas.singh.76: STP location evidence notes added to the repo (research_notes/stp-location-corrections.md) — the satellite-verification record behind PR #1 (Ganga, 33 plants) and PR #3 (Godavari, 15 plants), plus the all-layers location audit. Branch vikas.singh.76/stp-location-notes.
