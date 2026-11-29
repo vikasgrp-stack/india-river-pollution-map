@@ -851,6 +851,37 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Chetawala marked "on unmapped channel" (closer satellite
   look: real but unmapped channel through the pin). No
   coordinates moved. Branch `s.advitya/ganga-river-line-fix`.
+- 2026-11-29 — vikas.singh.76: Sewage treatment gap per town (approved
+  theme, first pass by s.advitya in
+  research_notes/2026-11-28-treatment-gap.md; second pass
+  research_notes/2026-11-29-sewage-gap-second-pass.md). New
+  `data/treatment_gap.json` (228 town rows + Delhi/Kolkata metro
+  aggregates + national/Ganga-front/NMCG context), built by new
+  `scripts/build_treatment_gap.py` from new
+  `data/treatment_gap_sources.csv` (39 published generation figures)
+  joined to the live plant files — rerun the script after any plant-file
+  update. Headline: generation published for only 39 of 228 towns (83%
+  of plant towns have no published generation figure); 17 towns have a
+  computable gap — biggest Bengaluru 1,799.98 MLD, Ahmedabad 625,
+  Kanpur 441.44, Faridabad 334, Sambhajinagar 216. Delhi metro gap
+  1,115.81 (DPCC 2026 generation 3,637), Kolkata metro 3,331.75.
+  installed_mld excludes "proposed" plants (Godavari has 80);
+  treated_measured is false where no plant reports a flow or every
+  reporting plant's flow exactly equals its capacity (placeholder —
+  Nashik, Nagpur, Trimbakeshwar); Patna's treated flow (208.13 MLD)
+  comes from the Bihar MPR Nov 2025, not the repo. Delhi/Kolkata town
+  rows carry no generation figure or gap — those live on the metro
+  aggregates. Verified: every per-town sum in the research table
+  recomputed from live main and matched (0 mismatches); the JSON's
+  placeholder flags are computed from the live data — 2 of the research
+  table's 31 flags do not hold (Badrinath, Kirti Nagar: no plant's flow
+  equals its capacity). Follow-ups logged in the research note, not done
+  here: Bihar plant-file gaps (13 towns with completed plants missing
+  from the Ganga file), Haryana undercounts (Gurugram missing ~8 plants
+  / ~190 MLD, Faridabad, Karnal, Panipat, Sonepat, Yamuna Nagar),
+  Delhi ~623 MLD and Bengaluru ~24 plants missing; no UI yet — the gap
+  layer/display wording is still to be built. Branch
+  `vikas.singh.76/sewage-gap`.
 - 2026-11-29 — s.advitya: Ganga drains batch 2 done (John
   approved 2026-11-28). The 25 main-stem drains 1–2 km from
   the river: 17 on or near a mapped channel, 16 courses
