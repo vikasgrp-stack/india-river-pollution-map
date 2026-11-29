@@ -321,6 +321,30 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   unverified courses. Approved by John 2026-11-28. Branch
   `s.advitya/ganga-tributary-drains`.
 
+- GNW-style restyle (s.advitya, 2026-11-29): restyle the whole
+  site after Global Nature Watch, the direction John chose
+  2026-11-29 — white top bar with a green logo block, the top
+  tabs moved into a MORE ☰ hamburger menu top-right, a bottom
+  anchor nav bar (Layers / Legend / Action list / Data /
+  Report), top-right icon buttons (search, share, locate,
+  feedback), light pills instead of dark navy layer chips,
+  softer marker/cluster colours (same encoding: shape = type,
+  size = magnitude, colour = status), Libre Franklin sans,
+  dark charcoal hero bands on the Data / Action / Live views
+  with bold numbers inline, a bold dark outline on the 10 km
+  corridor, a collapsible filters panel at ALL screen widths,
+  a working share deep link (?lat=&lng=&zoom=&river=&layers=,
+  read on load) and a report-a-correction button (prefilled
+  GitHub issue, no backend). Presentation only — index.html,
+  styles.css, app.js; no data files touched, no counts
+  changed, marker-builder functions left intact. The
+  zoom-relative icon-size fix (P0, PR #28) waits for this
+  restyle to merge (app.js ordering). Overlaps
+  vikas.singh.76's open PR #13 (style polish) and PR #18
+  (deep links #7, report-a-correction #9) — noted here only,
+  his PRs not touched. DO NOT MERGE until John reviews the
+  Vercel preview. Branch `s.advitya/gnw-restyle`.
+
 ## Open questions for the user
 
 - Which river next: Narmada, Krishna, Brahmaputra, Tapi, or Mahanadi?
@@ -831,3 +855,19 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   stations 17 px, towns 10–34 px, industries 20 px) with no zoom
   handling. Not started yet — queued behind the design-references
   page in progress. Branch `s.advitya/zoom-marker-icons`.
+- 2026-11-29 — s.advitya: GNW-style restyle started (John chose
+  Global Nature Watch as the design direction 2026-11-29 and
+  approved building it on a separate branch, iterating to that
+  quality; DO NOT MERGE until he reviews the Vercel preview).
+  Branch `s.advitya/gnw-restyle`. Presentation only:
+  index.html (green logo block, MORE ☰ menu with the 4 views,
+  bottom nav bar, top-right icon buttons, hero bands on the
+  Data / Action / Live views), styles.css (Libre Franklin,
+  lime-green accent, light layer pills, collapsible panel at
+  all widths), app.js (bold dark corridor outline, softer
+  marker/cluster colours with the encoding unchanged, share
+  deep link + read-back on load, report-a-correction via
+  prefilled GitHub issue). No data files touched, no counts
+  changed, marker builders intact. Icon-size fix stays queued
+  after this restyle. Overlaps vikas.singh.76's open PR #13
+  and PR #18 — noted only, his PRs untouched.

@@ -59,7 +59,7 @@ const RIVERS = {
   },
 };
 const ANCHOR_TOWNS = ['Haridwar', 'Kanpur', 'Prayagraj', 'Varanasi', 'Patna', 'Bhagalpur', 'Kolkata'];
-const PARTY_COLORS = { 'BJP': '#f97316', 'SP': '#dc2626', 'INC': '#38bdf8', 'AITC': '#16a34a',
+const PARTY_COLORS = { 'BJP': '#f97316', 'SP': '#cf4444', 'INC': '#38bdf8', 'AITC': '#16a34a',
   'BSP': '#2563eb', 'JD(U)': '#9333ea', 'BJP-led NDA': '#f97316', 'NDA': '#f97316', 'JMM-led': '#65a30d' };
 const STATE_AGENCY_DEFAULT = 'state executing agency + State Pollution Control Board';
 
@@ -266,9 +266,9 @@ function drainColor(p) {
   const load = +p.bod_load_tpd;
   if (p.data_status === 'unmeasured' || load == null || isNaN(load)) return '#9ca3af';
   if (load < 1) return '#f59e0b';
-  if (load < 10) return '#ea580c';
-  if (load < 50) return '#dc2626';
-  return '#7f1d1d';
+  if (load < 10) return '#dd6b20';
+  if (load < 50) return '#cf4444';
+  return '#8f3535';
 }
 function drainSize(p, maxLoad) {
   const load = +p.bod_load_tpd;
@@ -287,7 +287,7 @@ function dropletIcon(p, maxLoad) {
 }
 function stpColor(p) {
   if (p.ngt_compliant === true) return '#16a34a';
-  if (p.ngt_compliant === false) return '#dc2626';
+  if (p.ngt_compliant === false) return '#cf4444';
   return '#9ca3af';
 }
 function stpSize(p, maxCap) {
@@ -311,7 +311,7 @@ function stpIcon(p, maxCap) {
 }
 function wqIcon(p) {
   const bod = +p.bod_latest;
-  const color = (bod == null || isNaN(bod)) ? '#9ca3af' : (bod <= 3 ? '#16a34a' : '#dc2626');
+  const color = (bod == null || isNaN(bod)) ? '#9ca3af' : (bod <= 3 ? '#16a34a' : '#cf4444');
   const s = 17;
   return L.divIcon({ html: '<div style="width:' + s + 'px;height:' + s + 'px;border-radius:50%;background:' + color + ';border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4)"></div>',
     className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
@@ -428,12 +428,12 @@ function buildLayers() {
   activeRivers().forEach((river) => {
     const data = state.data[river];
     riverLines.push(L.geoJSON(data.riverGeo, { style: { color: '#1d4ed8', weight: 3.5, opacity: 0.9 } }));
-    corridors.push(L.geoJSON(data.corridor, { style: { color: '#3b82f6', weight: 1, fillColor: '#3b82f6', fillOpacity: 0.05 } }));
+    corridors.push(L.geoJSON(data.corridor, { style: { color: '#1a1a1a', weight: 3, opacity: 0.9, fillColor: '#3b82f6', fillOpacity: 0.04 } }));
   });
   L_.river = L.layerGroup(riverLines).addTo(map);
   L_.corridor = L.layerGroup(corridors);
   // --- drains (clustered) ---
-  const dc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#b91c1c'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
+  const dc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#c04545'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
   activeRivers().forEach((river) => {
     const R = RIVERS[river], data = state.data[river];
     data.drains.features.forEach((f) => {
@@ -446,7 +446,7 @@ function buildLayers() {
   });
   L_.drains = dc;
   // --- STPs (clustered) ---
-  const sc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#6d28d9'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
+  const sc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#7c53d6'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
   activeRivers().forEach((river) => {
     const R = RIVERS[river], data = state.data[river];
     // plants at one town share a centroid — spread duplicates on a tiny
@@ -477,7 +477,7 @@ function buildLayers() {
   });
   L_.stps = sc;
   // --- water quality (clustered) ---
-  const wc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#0369a1'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
+  const wc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#2f7ea8'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
   activeRivers().forEach((river) => {
     const data = state.data[river];
     data.wq.features.forEach((f) => {
@@ -510,7 +510,7 @@ function buildLayers() {
     const data = state.data[river];
     courseLayers.push(L.geoJSON(data.courses, { style: (f) => {
       const load = +f.properties.bod_load_tpd || 0;
-      return { color: load > 50 ? '#991b1b' : load > 10 ? '#dc2626' : '#ea580c',
+      return { color: load > 50 ? '#991b1b' : load > 10 ? '#cf4444' : '#dd6b20',
                weight: Math.max(2, Math.min(6, 2 + load / 40)), opacity: 0.85,
                dashArray: (f.properties.course_status && /approx/i.test(f.properties.course_status)) ? '7 5' : null };
     }, onEachFeature: (f, l) => { l.on('click', () => showCourse(f.properties)); l.bindTooltip('<b>' + esc(f.properties.drain_name) + '</b><br>' + num(f.properties.bod_load_tpd) + ' t/day BOD · ' + num(f.properties.course_length_km) + ' km'); } }));
@@ -552,11 +552,11 @@ function applyLayers() {
 
 /* ============================== layer UI ============================== */
 const LAYER_DEFS = [
-  { key: 'drains', label: 'Drains', color: '#dc2626' },
-  { key: 'stps', label: 'Treatment plants', color: '#6d28d9' },
-  { key: 'wq', label: 'Water quality', color: '#0369a1' },
+  { key: 'drains', label: 'Drains', color: '#cf4444' },
+  { key: 'stps', label: 'Treatment plants', color: '#7c53d6' },
+  { key: 'wq', label: 'Water quality', color: '#2f7ea8' },
   { key: 'towns', label: 'Towns & people', color: '#2563eb' },
-  { key: 'courses', label: 'Drain courses', color: '#ea580c' },
+  { key: 'courses', label: 'Drain courses', color: '#dd6b20' },
   { key: 'industries', label: 'Industries', color: '#b45309' },
   { key: 'corridor', label: '10 km corridor', color: '#3b82f6' },
 ];
@@ -567,7 +567,7 @@ const LAYER_LEGENDS = {
   towns: '<b>Towns</b> · size = population (2011) · tap for people &amp; MLA',
   courses: '<b>Drain courses</b> · the drain&rsquo;s full stretch to the river · dashed = approximate',
   industries: '<b>Industries</b> · diamond · letters = type · position approximate',
-  corridor: '<b>10 km corridor</b> · shaded land within 10 km of the river',
+  corridor: '<b>10 km corridor</b> · bold-outlined land within 10 km of the river',
 };
 function allLayerKeys() { return LAYER_DEFS.map((d) => d.key); }
 function updateLayerChips() {
@@ -615,20 +615,20 @@ function renderLegend() {
   const dot = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="' + fill + '"/></svg>';
   $('#legendPanel').innerHTML =
     '<h4>How to read the map</h4>' +
-    '<div class="lg-row"><span class="swatch">' + drop('#dc2626', 20) + '</span><span><b>Drains</b><span class="lg-minis">' +
+    '<div class="lg-row"><span class="swatch">' + drop('#cf4444', 20) + '</span><span><b>Drains</b><span class="lg-minis">' +
     '<span class="lg-mini">' + drop('#f59e0b', 14) + '<i>low load</i></span>' +
-    '<span class="lg-mini">' + drop('#dc2626', 22) + '<i>high load</i></span>' +
-    '<span class="lg-mini">' + drop('#dc2626', 18, 0.35) + '<i>estimated</i></span>' +
+    '<span class="lg-mini">' + drop('#cf4444', 22) + '<i>high load</i></span>' +
+    '<span class="lg-mini">' + drop('#cf4444', 18, 0.35) + '<i>estimated</i></span>' +
     '<span class="lg-mini">' + drop('#16a34a', 18) + '<i>tapped</i></span></span>' +
     '<span class="lg-cap">Size = BOD load &middot; green = tapped, never &ldquo;clean&rdquo;</span></span></div>' +
     '<div class="lg-row"><span class="swatch">' + tank('#9ca3af', 20) + '</span><span><b>Treatment plants</b><span class="lg-minis">' +
     '<span class="lg-mini">' + tank('#16a34a', 20) + '<i>meets NGT</i></span>' +
-    '<span class="lg-mini">' + tank('#dc2626', 20) + '<i>fails</i></span>' +
+    '<span class="lg-mini">' + tank('#cf4444', 20) + '<i>fails</i></span>' +
     '<span class="lg-mini">' + tank('#9ca3af', 20) + '<i>not assessed</i></span></span>' +
     '<span class="lg-cap">Size = capacity (MLD)</span></span></div>' +
     '<div class="lg-row"><span class="swatch">' + dot('#16a34a', 18) + '</span><span><b>Water quality</b><span class="lg-minis">' +
     '<span class="lg-mini">' + dot('#16a34a', 16) + '<i>within 3 mg/l</i></span>' +
-    '<span class="lg-mini">' + dot('#dc2626', 16) + '<i>over limit</i></span>' +
+    '<span class="lg-mini">' + dot('#cf4444', 16) + '<i>over limit</i></span>' +
     '<span class="lg-mini">' + dot('#9ca3af', 16) + '<i>no reading</i></span></span>' +
     '<span class="lg-cap">Latest BOD vs the 3 mg/l bathing limit</span></span></div>' +
     '<div class="lg-row"><span class="swatch">' + dot('#2563eb', 18) + '</span><span><b>Towns</b><span class="lg-minis">' +
@@ -639,7 +639,7 @@ function renderLegend() {
     '<div class="legend-scale">' +
     [1, 10, 50, 260].map((v) => {
       const s = Math.round(13 + 26 * Math.sqrt(Math.min(v, maxLoad) / maxLoad));
-      return '<span class="sc">' + drop('#dc2626', s) + '<br>' + v + ' t/day</span>';
+      return '<span class="sc">' + drop('#cf4444', s) + '<br>' + v + ' t/day</span>';
     }).join('') + '</div>' +
     '<p style="font-size:12px;color:var(--muted);margin:4px 0 0">Drain load, tonnes per day. Zoom in: clusters split into single points. Plant locations: 33 of 151 Ganga plants and 15 of 149 Godavari plants are now plotted at their actual sites, verified on satellite imagery; the rest are town centroids.</p>';
 }
@@ -660,15 +660,17 @@ function openPanel(html) {
 function collapsePanelOnMobile() {
   if (window.innerWidth <= 760) {
     $('#controlPanel').classList.remove('open');
-    $('#panelToggle').setAttribute('aria-expanded', 'false');
-    $('#panelToggle').textContent = 'Controls';
+    syncPanelToggle();
   }
 }
-$('#panelToggle').addEventListener('click', () => {
-  const panel = $('#controlPanel');
-  const open = panel.classList.toggle('open');
+function syncPanelToggle() {
+  const open = $('#controlPanel').classList.contains('open');
   $('#panelToggle').setAttribute('aria-expanded', open ? 'true' : 'false');
   $('#panelToggle').textContent = open ? 'Hide controls' : 'Controls';
+}
+$('#panelToggle').addEventListener('click', () => {
+  $('#controlPanel').classList.toggle('open');
+  syncPanelToggle();
 });
 $('#panelClose').addEventListener('click', () => { $('#detailPanel').hidden = true; });
 function srcLine(source, asOf) {
@@ -717,7 +719,7 @@ function showDrain(p) {
     : load >= 50 ? 'One of the worst drains on this river — ' + num(load) + ' tonnes of BOD a day, ' + (p.tapped === true ? 'partly intercepted' : 'entirely untapped') + '.'
     : load >= 10 ? 'A large drain — ' + num(load) + ' tonnes of BOD a day into the river.'
     : 'A small drain by load — ' + num(load) + ' tonnes of BOD a day. Small, but still raw sewage: a drain is never green.';
-  let html = typeChip('Drain', 'Carries sewage and wastewater into the river.', '#dc2626') + '<h2>' + esc(p.name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.source_type || '') + ' · ' + esc(p.river || '') + '</p>';
+  let html = typeChip('Drain', 'Carries sewage and wastewater into the river.', '#cf4444') + '<h2>' + esc(p.name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.source_type || '') + ' · ' + esc(p.river || '') + '</p>';
   html += takeaway(take);
   html += '<p>' + statusBadge + ' <span class="badge ' + (measured ? 'green' : p.data_status === 'estimated' ? 'amber' : 'grey') + '">' + esc(p.data_status || 'unknown') + '</span></p>';
   html += '<div class="kv">' +
@@ -725,7 +727,7 @@ function showDrain(p) {
     '<div class="cell"><div class="k">BOD load added</div><div class="v">' + num(load) + ' <small>t/day</small></div></div>' +
     '<div class="cell"><div class="k">BOD concentration</div><div class="v">' + num(p.bod_mg_l) + ' <small>mg/l</small></div></div>' +
     '<div class="cell"><div class="k">COD</div><div class="v">' + num(p.cod_mg_l) + ' <small>mg/l</small></div></div></div>';
-  if (measured) html += '<div class="chart-title">Load vs the biggest drain on this river (' + num(R.maxDrainLoad) + ' t/day)</div>' + hbarRow('This drain', load, R.maxDrainLoad, '#dc2626', num(load) + ' t/day', 'This drain adds ' + num(load) + ' tonnes of BOD a day · biggest drain on the ' + R.label + ': ' + num(R.maxDrainLoad) + ' t/day');
+  if (measured) html += '<div class="chart-title">Load vs the biggest drain on this river (' + num(R.maxDrainLoad) + ' t/day)</div>' + hbarRow('This drain', load, R.maxDrainLoad, '#cf4444', num(load) + ' t/day', 'This drain adds ' + num(load) + ' tonnes of BOD a day · biggest drain on the ' + R.label + ': ' + num(R.maxDrainLoad) + ' t/day');
   if (p.data_status === 'estimated') html += '<p class="flag">Estimated load — ' + esc(p.estimation_method || 'apportioned from the town\u2019s estimated sewage (population × 185 litres per person per day × 0.8), shared equally across the town\u2019s unmeasured drains.') + '</p>';
   if (p.data_status === 'unmeasured') html += '<p class="flag">Never measured — the CPCB drain report lists this drain with no flow and no load. Its pollution is unquantified.</p>';
   html += actionBox(
@@ -748,7 +750,7 @@ function effluentBars(p) {
   lim.forEach(([label, v, l, unit]) => {
     if (v == null || isNaN(v)) { h += '<div class="hbar-row"><span>' + label + '</span><span style="color:var(--muted);font-size:13px">not published</span><span></span></div>'; return; }
     const verdict = v > l ? 'OVER the limit by ' + num(v - l) + ' ' + unit : 'within the limit';
-    h += hbarRow(label + ' (limit ' + l + ')', Math.min(v, l * 3), l * 3, v > l ? '#dc2626' : '#16a34a', num(v) + ' ' + unit,
+    h += hbarRow(label + ' (limit ' + l + ')', Math.min(v, l * 3), l * 3, v > l ? '#cf4444' : '#16a34a', num(v) + ' ' + unit,
       label + ': ' + num(v) + ' ' + unit + ' at the outlet vs the NGT metro-tier limit of ' + l + ' ' + unit + ' — ' + verdict);
   });
   h += '<p class="chart-sub">No per-plant total nitrogen value is published anywhere.</p>';
@@ -758,7 +760,7 @@ function showStp(p) {
   const R = RIVERS[p._river];
   const isNew = p.is_new_plant === true;
   const util = p.utilisation_pct != null ? +p.utilisation_pct : (p.capacity_mld && p.utilised_mld != null ? (+p.utilised_mld / +p.capacity_mld) * 100 : null);
-  let html = typeChip('Sewage treatment plant', 'Treats sewage before it reaches the river.', '#6d28d9') + '<h2>' + esc(p.plant_name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.technology || '') + (isNew ? ' · <b>commissioned 2024–2026</b>' : '') + '</p>';
+  let html = typeChip('Sewage treatment plant', 'Treats sewage before it reaches the river.', '#7c53d6') + '<h2>' + esc(p.plant_name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.technology || '') + (isNew ? ' · <b>commissioned 2024–2026</b>' : '') + '</p>';
   const take = p.ngt_compliant === true ? 'One of the few plants that meets NGT norms — ' + (p._river === 'ganga' ? 'only 19 of 151 plants on the Ganga do.' : p._river === 'yamuna' ? 'only 3 of 115 plants on the Yamuna do.' : p._river === 'sabarmati' ? 'the first on the Sabarmati to do so.' : p._river === 'cauvery' ? 'the first on the Cauvery to do so.' : 'one of only 3 plants on the Godavari that do — Shirdi (16 MLD), Pathanpura (45 MLD) and Rehmat Nagar (25 MLD).')
     : p.ngt_compliant === false ? 'Fails NGT norms' + (p.noncompliance_reason ? ' — ' + esc(p.noncompliance_reason) : '.') + ' Treated sewage that is still too dirty to meet the standard.'
     : 'Never assessed against NGT norms — its outlet quality is not publicly graded.';
@@ -769,7 +771,7 @@ function showStp(p) {
     '<div class="cell"><div class="k">Actually treated</div><div class="v">' + num(p.utilised_mld, 0) + ' <small>MLD</small></div></div>' +
     '<div class="cell"><div class="k">Utilisation</div><div class="v">' + (util != null ? Math.round(util) + '<small>%</small>' : '—') + '</div></div>' +
     '<div class="cell"><div class="k">Meets MoEFCC 2017</div><div class="v" style="font-size:14px">' + (p.moefcc_compliant === true ? 'Yes' : p.moefcc_compliant === false ? 'No' : 'Not assessed') + '</div></div></div>';
-  if (util != null) html += hbarRow('Utilisation', Math.min(util, 100), 100, util < 50 ? '#dc2626' : util < 75 ? '#ea580c' : '#16a34a', Math.round(util) + '% of capacity',
+  if (util != null) html += hbarRow('Utilisation', Math.min(util, 100), 100, util < 50 ? '#cf4444' : util < 75 ? '#dd6b20' : '#16a34a', Math.round(util) + '% of capacity',
     'Utilisation: ' + Math.round(util) + '% of ' + num(p.capacity_mld, 0) + ' MLD capacity — ' + num(p.utilised_mld, 0) + ' MLD actually treated');
   if (p.effluent_bod_mg_l != null || p.effluent_cod_mg_l != null) html += effluentBars(p);
   else if (p._river === 'ganga') html += '<p class="note-box">No effluent values published for this plant.</p>';
@@ -833,7 +835,7 @@ function showStp(p) {
 function showWq(p) {
   const bod = +p.bod_latest, doV = +p.do_latest;
   const over = !isNaN(bod) && bod > 3;
-  let html = typeChip('Water-quality monitoring station', 'Where river water is sampled and tested.', '#0369a1') + '<h2>' + esc(p.station) + '</h2><p class="sub">' + esc(p.state) + ' · water-quality station · ' + esc(p.source || 'Ganga Knowledge Portal') + '</p>';
+  let html = typeChip('Water-quality monitoring station', 'Where river water is sampled and tested.', '#2f7ea8') + '<h2>' + esc(p.station) + '</h2><p class="sub">' + esc(p.state) + ' · water-quality station · ' + esc(p.source || 'Ganga Knowledge Portal') + '</p>';
   html += takeaway(isNaN(bod) ? 'No recent BOD reading published for this station.'
     : over ? 'Latest BOD ' + num(bod) + ' mg/l — ' + Math.round(bod / 3 * 10) / 10 + '× the 3 mg/l bathing standard. This stretch is not safe for bathing.'
     : 'Latest BOD ' + num(bod) + ' mg/l — within the 3 mg/l bathing standard.');
@@ -842,15 +844,15 @@ function showWq(p) {
     '<div class="cell"><div class="k">DO — latest (' + esc(p.do_latest_year || '') + ')</div><div class="v">' + num(doV) + ' <small>mg/l</small></div></div>' +
     '<div class="cell"><div class="k">pH — latest</div><div class="v">' + num(p.ph_latest) + '</div></div>' +
     '<div class="cell"><div class="k">Faecal coliform — latest</div><div class="v" style="font-size:14px">' + num(p.fc_latest, 0) + ' <small>MPN/100 ml</small></div></div></div>';
-  if (!isNaN(bod)) html += '<div class="chart-title">BOD vs the 3 mg/l bathing standard</div>' + hbarRow('BOD', Math.min(bod, 12), 12, over ? '#dc2626' : '#16a34a', num(bod) + ' mg/l',
+  if (!isNaN(bod)) html += '<div class="chart-title">BOD vs the 3 mg/l bathing standard</div>' + hbarRow('BOD', Math.min(bod, 12), 12, over ? '#cf4444' : '#16a34a', num(bod) + ' mg/l',
     'BOD ' + num(bod) + ' mg/l vs the 3 mg/l bathing standard — ' + (over ? Math.round(bod / 3 * 10) / 10 + '× the limit' : 'within the limit'));
-  if (!isNaN(doV)) html += hbarRow('DO (fish need ≥ 5)', Math.min(doV, 10), 10, doV < 5 ? '#dc2626' : '#16a34a', num(doV) + ' mg/l',
+  if (!isNaN(doV)) html += hbarRow('DO (fish need ≥ 5)', Math.min(doV, 10), 10, doV < 5 ? '#cf4444' : '#16a34a', num(doV) + ' mg/l',
     'Dissolved oxygen ' + num(doV) + ' mg/l — fish need 5 mg/l or more, ' + (doV < 5 ? 'this stretch is below it' : 'this stretch is above it'));
   if (p.bod_earliest != null && p.bod_latest != null) {
     html += '<div class="chart-title">Change since ' + esc(p.bod_earliest_year) + '</div>' +
       hbarRow('Then (' + p.bod_earliest_year + ')', +p.bod_earliest, Math.max(+p.bod_earliest, +p.bod_latest, 3), '#94a3b8', num(p.bod_earliest) + ' mg/l',
         'BOD in ' + p.bod_earliest_year + ': ' + num(p.bod_earliest) + ' mg/l') +
-      hbarRow('Now (' + p.bod_latest_year + ')', +p.bod_latest, Math.max(+p.bod_earliest, +p.bod_latest, 3), over ? '#dc2626' : '#16a34a', num(p.bod_latest) + ' mg/l',
+      hbarRow('Now (' + p.bod_latest_year + ')', +p.bod_latest, Math.max(+p.bod_earliest, +p.bod_latest, 3), over ? '#cf4444' : '#16a34a', num(p.bod_latest) + ' mg/l',
         'BOD in ' + p.bod_latest_year + ': ' + num(p.bod_latest) + ' mg/l — ' + esc(p.bod_trend || '')) +
       '<p class="chart-sub">Trend: <b>' + esc(p.bod_trend || '—') + '</b> (' + (p.bod_change_pct != null ? (+p.bod_change_pct > 0 ? '+' : '') + p.bod_change_pct + '%' : 'change not computed') + ')</p>';
   }
@@ -858,7 +860,7 @@ function showWq(p) {
     const years = p._river === 'yamuna' ? [2021, 2022, 2023, 2024, 2025] : p._river === 'sabarmati' ? [2018, 2020, 2023] : p._river === 'cauvery' ? [2009, 2022, 2023, 2025] : p._river === 'godavari' ? [2021, 2025] : [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025];
     const vals = years.map((y) => { const v = +p['bod_' + y]; return isNaN(v) ? null : v; });
     if (vals.some((v) => v != null)) {
-      html += '<div class="chart-title">BOD by year, ' + years[0] + '–' + years[years.length - 1] + '</div>' + sparkline(vals, '#dc2626', years) +
+      html += '<div class="chart-title">BOD by year, ' + years[0] + '–' + years[years.length - 1] + '</div>' + sparkline(vals, '#cf4444', years) +
         '<p class="chart-sub">' + years.map((y, i) => y + ': ' + (vals[i] == null ? '—' : num(vals[i]))).join(' · ') + ' mg/l.' +
         (p._river === 'yamuna' ? ' No usable 2014–2020 series exists publicly.' : p._river === 'sabarmati' ? ' Three non-comparable snapshots: 2018 stretch maxima, 2020 lockdown-month samples, 2023 yearly averages — no continuous series.' : p._river === 'cauvery' ? ' Four non-comparable snapshots: 2009 CPCB values (Tamil Nadu stations only — shown in the &ldquo;Change since&rdquo; comparison; no per-year column exists for 2009), 2022 and 2023 KSPCB March samples, 2025 MPR single-month samples — no continuous series.' : p._river === 'godavari' ? ' Two non-comparable snapshots: 2021 values are CPCB 2019–21 stretch maxima plus Telangana June–July 2021 monthly samples; 2025 values are Andhra Pradesh January 2025 single-month samples — no continuous series.' : '') + ' Hover a dot for that year&rsquo;s reading.</p>';
     }
@@ -935,7 +937,7 @@ function townTabTreat(p, t, river) {
     '<div class="cell"><div class="k">Treatment plants</div><div class="v">' + t.stps + ' <small>· ' + num(t.capacity, 0) + ' MLD capacity</small></div></div>' +
     '<div class="cell"><div class="k">Plants meeting NGT norms</div><div class="v">' + t.compliant + ' <small>of ' + t.assessed + ' assessed</small></div></div></div>';
   h += '<div class="chart-title">Untapped flow vs treatment capacity</div>';
-  h += hbarRow('Untapped drains', t.untapped, Math.max(t.untapped, t.capacity, 1), '#dc2626', num(t.untapped) + ' MLD',
+  h += hbarRow('Untapped drains', t.untapped, Math.max(t.untapped, t.capacity, 1), '#cf4444', num(t.untapped) + ' MLD',
     'Untapped drains carry ' + num(t.untapped) + ' MLD straight into the river — no treatment at all');
   h += hbarRow('Treatment capacity', t.capacity, Math.max(t.untapped, t.capacity, 1), '#2563eb', num(t.capacity, 0) + ' MLD',
     'Treatment capacity: ' + num(t.capacity, 0) + ' MLD across ' + t.stps + ' plant' + (t.stps === 1 ? '' : 's'));
@@ -943,7 +945,7 @@ function townTabTreat(p, t, river) {
   h += '<div class="chart-title">Plants vs NGT norms — one dot per plant</div><div class="dot-row">' +
     Array.from({ length: t.stps }, (_, i) => {
       const st = state.data[river].stps.features.filter((f) => f.properties.town === p.town)[i];
-      const c = !st ? '#9ca3af' : st.properties.ngt_compliant === true ? '#16a34a' : st.properties.ngt_compliant === false ? '#dc2626' : '#9ca3af';
+      const c = !st ? '#9ca3af' : st.properties.ngt_compliant === true ? '#16a34a' : st.properties.ngt_compliant === false ? '#cf4444' : '#9ca3af';
       const status = !st ? 'unknown' : st.properties.ngt_compliant === true ? 'meets NGT norms' : st.properties.ngt_compliant === false ? 'fails NGT norms' : 'not assessed';
       const tip = st ? st.properties.plant_name + ' — ' + num(st.properties.capacity_mld, 0) + ' MLD · ' + status + ' · tap to open its card' : 'Plant ' + (i + 1);
       const open = st ? ' data-open="stp|' + river + '|' + esc(st.properties.plant_name) + '|' + esc(p.town) + '"' : '';
@@ -986,7 +988,7 @@ function townTabPeople(p, anchor, rr) {
     h += '<div class="chart-title">Religion — ' + esc(rr.religion_basis) + '</div>';
     const max = Math.max.apply(null, rr.religion.map((r) => r[1]));
     rr.religion.forEach(([name, v]) => {
-      h += hbarRow(name, v, max, name === 'Hindu' ? '#ea580c' : name === 'Muslim' ? '#16a34a' : '#94a3b8', v.toFixed(2) + '%',
+      h += hbarRow(name, v, max, name === 'Hindu' ? '#dd6b20' : name === 'Muslim' ? '#16a34a' : '#94a3b8', v.toFixed(2) + '%',
         name + ': ' + v.toFixed(2) + '% of the district population (Census of India 2011)');
     });
     h += '<p class="chart-sub">District-level shares, Census of India 2011. The two large groups are shown prominently; small slices are grouped legibly.</p>';
@@ -1135,7 +1137,7 @@ function buildActionList() {
     return '<li data-act="' + i + '" tabindex="0"><h3>' + esc(it.title) + '</h3>' +
       '<div class="where"><b>' + esc(riverLabel(it.river)) + '</b> · ' + esc(it.town) + ' · ' + esc(it.kind) + '</div>' +
       '<div class="fig">' + esc(it.fig) + '</div>' +
-      '<div class="action-bar"><div class="hbar-track"><div class="hbar-fill" style="width:' + bw + '%;background:#dc2626" data-tip="' + esc(it.barLabel + ' — ' + it.kind + ' in ' + it.town + ', ' + riverLabel(it.river)) + '"></div></div></div>' +
+      '<div class="action-bar"><div class="hbar-track"><div class="hbar-fill" style="width:' + bw + '%;background:#cf4444" data-tip="' + esc(it.barLabel + ' — ' + it.kind + ' in ' + it.town + ', ' + riverLabel(it.river)) + '"></div></div></div>' +
       '<p class="what"><b>What must happen:</b> ' + esc(it.what) + '</p>' +
       '<p class="who"><b>Who is responsible:</b> ' + esc(it.who) + '</p>' +
       '<button class="locate-btn" type="button">⌖ Show on map</button></li>';
@@ -1642,6 +1644,10 @@ function switchTab(name) {
     $('#tab' + t[0].toUpperCase() + t.slice(1)).classList.toggle('active', t === name);
     $('#' + t + 'View').hidden = t !== name;
   });
+  $('#viewMenu').hidden = true;
+  $('#menuBtn').setAttribute('aria-expanded', 'false');
+  $('#navAction').classList.toggle('active', name === 'action');
+  $('#navData').classList.toggle('active', name === 'data');
   if (name === 'map') setTimeout(() => map.invalidateSize(), 50);
   if (name === 'data') renderStandards();
   if (name === 'live') renderLivePanel();
@@ -1650,6 +1656,87 @@ $('#tabMap').addEventListener('click', () => switchTab('map'));
 $('#tabAction').addEventListener('click', () => switchTab('action'));
 $('#tabData').addEventListener('click', () => switchTab('data'));
 $('#tabLive').addEventListener('click', () => switchTab('live'));
+
+/* ============================== GNW chrome: menu, bottom bar, share, report ============================== */
+/* Share = a deep link to the exact map view (centre, zoom, river, layers),
+   read back on load by readShareParams() in init. Report = a prefilled
+   correction issue on the public repo — no backend, no account needed. */
+const ISSUE_URL = 'https://github.com/vikasgrp-stack/india-river-pollution-map/issues/new';
+function shareUrl() {
+  const c = map.getCenter();
+  const params = new URLSearchParams();
+  params.set('lat', c.lat.toFixed(4));
+  params.set('lng', c.lng.toFixed(4));
+  params.set('zoom', String(map.getZoom()));
+  params.set('river', state.riverFilter);
+  params.set('layers', state.activeLayers.join(','));
+  return location.origin + location.pathname + '?' + params.toString();
+}
+function reportIssueUrl() {
+  const body = 'What is wrong?\n\nWhere (town / river / drain / plant)?\n\nWhat should it be?\n\nSource (link or publication):\n\nMap view: ' + shareUrl();
+  return ISSUE_URL + '?title=' + encodeURIComponent('Correction: ') + '&body=' + encodeURIComponent(body);
+}
+let toastTimer = null;
+function showToast(msg) {
+  const t = $('#toast');
+  t.textContent = msg;
+  t.hidden = false;
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.hidden = true; }, 3500);
+}
+async function copyLink(url, msg) {
+  try { await navigator.clipboard.writeText(url); showToast(msg); }
+  catch (e) {
+    const ta = document.createElement('textarea');
+    ta.value = url; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); showToast(msg); }
+    catch (e2) { showToast('Copy this link: ' + url); }
+    ta.remove();
+  }
+}
+$('#menuBtn').addEventListener('click', (e) => {
+  e.stopPropagation();
+  const m = $('#viewMenu');
+  const open = m.hidden;
+  m.hidden = !open;
+  $('#menuBtn').setAttribute('aria-expanded', String(open));
+});
+document.addEventListener('click', (e) => {
+  const m = $('#viewMenu');
+  if (!m.hidden && !e.target.closest('.menu-wrap')) {
+    m.hidden = true;
+    $('#menuBtn').setAttribute('aria-expanded', 'false');
+  }
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') { $('#viewMenu').hidden = true; $('#menuBtn').setAttribute('aria-expanded', 'false'); }
+});
+$('#navLayers').addEventListener('click', () => {
+  switchTab('map');
+  $('#controlPanel').classList.add('open');
+  syncPanelToggle();
+});
+$('#navLegend').addEventListener('click', () => {
+  switchTab('map');
+  const p = $('#legendPanel');
+  const open = p.hidden;
+  p.hidden = !open;
+  $('#legendBtn').setAttribute('aria-expanded', String(open));
+  if (open) renderLegend();
+});
+$('#navAction').addEventListener('click', () => switchTab('action'));
+$('#navData').addEventListener('click', () => switchTab('data'));
+$('#navReport').addEventListener('click', () => window.open(reportIssueUrl(), '_blank', 'noopener'));
+$('#searchBtn').addEventListener('click', () => {
+  switchTab('map');
+  $('#controlPanel').classList.add('open');
+  syncPanelToggle();
+  $('#townSearch').focus();
+});
+$('#shareBtn').addEventListener('click', () => copyLink(shareUrl(), 'Link copied — it opens this exact map view.'));
+$('#locateBtn').addEventListener('click', () => { switchTab('map'); $('#locateMe').click(); });
+$('#feedbackBtn').addEventListener('click', () => window.open(reportIssueUrl(), '_blank', 'noopener'));
+$('#heroShare').addEventListener('click', () => copyLink(location.href, 'Page link copied.'));
 $('#shortcomingsOnly').addEventListener('change', (e) => {
   state.shortcomingsOnly = e.target.checked;
   buildLayers();
@@ -1706,9 +1793,27 @@ function fitScope() {
 }
 $('#riverFilter').addEventListener('change', (e) => setRiverFilter(e.target.value));
 
+/* ---- share links: ?lat=&lng=&zoom=&river=&layers= — read on load ---- */
+function readShareParams() {
+  const q = new URLSearchParams(location.search);
+  const lat = parseFloat(q.get('lat')), lng = parseFloat(q.get('lng')), zoom = parseInt(q.get('zoom'), 10);
+  const river = q.get('river');
+  const layers = (q.get('layers') || '').split(',').filter((k) => allLayerKeys().indexOf(k) !== -1);
+  if (layers.length) state.activeLayers = layers;
+  if (!isNaN(lat) && !isNaN(lng) && lat >= -90 && lat <= 90 && lng >= -180 && lng <= 180) {
+    state._shareView = { lat, lng, zoom: (!isNaN(zoom) && zoom >= 0 && zoom <= 19) ? zoom : 6 };
+  }
+  return (river && RIVERS[river]) ? river : 'all';
+}
+
 /* ============================== init ============================== */
 (async function init() {
   try { state.religionRuling = await fetchJSON('data/religion_ruling.json'); } catch (e) { state.religionRuling = {}; }
   renderStandards();
-  await setRiverFilter('all');
+  const shareRiver = readShareParams();
+  await setRiverFilter(shareRiver);
+  if (state._shareView) map.setView([state._shareView.lat, state._shareView.lng], state._shareView.zoom);
+  // the control panel starts open on desktop, collapsed on phones
+  $('#controlPanel').classList.toggle('open', window.innerWidth > 760);
+  syncPanelToggle();
 })();
