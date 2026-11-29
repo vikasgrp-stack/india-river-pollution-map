@@ -59,8 +59,8 @@ No build command, no environment variables.
 every GeoJSON parses, GeoJSON and CSV agree record-for-record per layer,
 coordinates are in range and match the plotted geometry, ids are unique,
 and the files the app loads all exist. It exits non-zero when it finds an
-error. The same check runs automatically on every pull request that touches
-`data/`, `scripts/validate_data.py` or `app.js` (see
-`.github/workflows/validate-data.yml`). Warnings (overloaded plants, shared
+error. Once `.github/workflows/validate-data.yml` is in place, the same
+check runs automatically on every pull request that touches `data/`,
+`scripts/validate_data.py` or `app.js`. Warnings (overloaded plants, shared
 town-centre coordinates, missing station codes) are reported but do not fail
 the check.
