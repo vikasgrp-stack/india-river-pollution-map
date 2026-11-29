@@ -321,6 +321,30 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   unverified courses. Approved by John 2026-11-28. Branch
   `s.advitya/ganga-tributary-drains`.
 
+- GNW-style restyle (s.advitya, 2026-11-29): restyle the whole
+  site after Global Nature Watch, the direction John chose
+  2026-11-29 — white top bar with a green logo block, the top
+  tabs moved into a MORE ☰ hamburger menu top-right, a bottom
+  anchor nav bar (Layers / Legend / Action list / Data /
+  Report), top-right icon buttons (search, share, locate,
+  feedback), light pills instead of dark navy layer chips,
+  softer marker/cluster colours (same encoding: shape = type,
+  size = magnitude, colour = status), Libre Franklin sans,
+  dark charcoal hero bands on the Data / Action / Live views
+  with bold numbers inline, a bold dark outline on the 10 km
+  corridor, a collapsible filters panel at ALL screen widths,
+  a working share deep link (?lat=&lng=&zoom=&river=&layers=,
+  read on load) and a report-a-correction button (prefilled
+  GitHub issue, no backend). Presentation only — index.html,
+  styles.css, app.js; no data files touched, no counts
+  changed, marker-builder functions left intact. The
+  zoom-relative icon-size fix (P0, PR #28) waits for this
+  restyle to merge (app.js ordering). Overlaps
+  vikas.singh.76's open PR #13 (style polish) and PR #18
+  (deep links #7, report-a-correction #9) — noted here only,
+  his PRs not touched. DO NOT MERGE until John reviews the
+  Vercel preview. Branch `s.advitya/gnw-restyle`.
+
 ## Open questions for the user
 
 - Which river next: Narmada, Krishna, Brahmaputra, Tapi, or Mahanadi?
@@ -831,3 +855,96 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   stations 17 px, towns 10–34 px, industries 20 px) with no zoom
   handling. Not started yet — queued behind the design-references
   page in progress. Branch `s.advitya/zoom-marker-icons`.
+- 2026-11-29 — s.advitya: GNW-style restyle started (John chose
+  Global Nature Watch as the design direction 2026-11-29 and
+  approved building it on a separate branch, iterating to that
+  quality; DO NOT MERGE until he reviews the Vercel preview).
+  Branch `s.advitya/gnw-restyle`. Presentation only:
+  index.html (green logo block, MORE ☰ menu with the 4 views,
+  bottom nav bar, top-right icon buttons, hero bands on the
+  Data / Action / Live views), styles.css (Libre Franklin,
+  lime-green accent, light layer pills, collapsible panel at
+  all widths), app.js (bold dark corridor outline, softer
+  marker/cluster colours with the encoding unchanged, share
+  deep link + read-back on load, report-a-correction via
+  prefilled GitHub issue). No data files touched, no counts
+  changed, marker builders intact. Icon-size fix stays queued
+  after this restyle. Overlaps vikas.singh.76's open PR #13
+  and PR #18 — noted only, his PRs untouched.
+- 2026-11-29 — s.advitya: GNW restyle fix round on PR #30
+  (same branch, not merged — John reviews the new preview).
+  John's five changes, using his phone screenshots of GNW
+  mobile as the spec: (1) Layers and Legend now open ONLY
+  from the bottom bar as bottom sheets docked just above it
+  (max 58vh, bottom bar stays visible with the tapped icon
+  highlighted, title row + chevron-down to collapse, tap the
+  same icon again / chevron / Escape to close, tap the other
+  icon to swap, nothing open by default, desktop and phone).
+  Action list and Data stay full-page views and Report stays
+  a GitHub-issue link — they are not sheets. (2) The Layers
+  sheet holds search + Fit map + Near me, then MAP SETTINGS
+  as round buttons (Streets / Satellite basemap, 10 km
+  corridor, Shortcomings) and LAYERS as round icon buttons
+  with labels beneath (All layers + Drains, Treatment plants,
+  Water quality, Towns & people, Drain courses, Industries,
+  10 km corridor) — the GNW DATASETS pattern. No separate
+  labels toggle: our map has no labels layer to toggle
+  (labels are baked into the OSM tiles). (3) MORE ☰ is flush
+  right at all widths (margin-left: auto — on phones the
+  header counts hide, so without it the menu sat mid-bar).
+  (4) The Legend pill is removed from the map; Legend lives
+  in the bottom bar only. (5) Legend sheet restyled from the
+  GNW Legend: sections split by 1px dividers, 16px charcoal
+  headings in regular weight, 12px swatches, 14px labels,
+  info + hide-layer round buttons per section, dark charcoal
+  basemap bar pinned at the bottom. Also fixed in the same
+  round: detail panel starts below the top-right icon buttons
+  (top 64px) so search / share / Near me / Report stay
+  reachable, and opening a flyout closes the detail panel
+  (and vice versa); page bottom padding 100px so the lowest
+  Action / Data card clears the bottom bar; Action hero now
+  has bold numbers on the all-rivers view (30 worst, 781
+  drains, 962.89 t/day BOD, 25 of 507 plants meeting NGT
+  norms) and the stale "both rivers" text is fixed. Stray
+  dark sliders button: no such element exists in the repo —
+  it is the Vercel Preview Comments toolbar on preview
+  deployments only, and will not appear on the live site.
+  Share round-trip tested in node (7/7 pass, incl.
+  build-then-parse; invalid lat / zoom / river / layer
+  values fall back safely). Header clip: mitigated with
+  scrollTo(0,0) on load and on switching to the map view,
+  plus overscroll-behavior none; not reproduced visually.
+  Code checks: node --check OK, HTML parses, CSS braces
+  236/236, all 57 $(#id) refs resolve. NOT visually verified
+  — the preview is behind Vercel Authentication. Marker
+  builders intact; icon-size fix still queued after this.
+- 2026-11-29 — s.advitya: GNW restyle bug-fix round on PR #30
+  (branch s.advitya/gnw-restyle), from the live browser check of the
+  preview at ~1920x1000. (1) Share round-trip fixed: the shared view
+  (?lat=&lng=&zoom=) now wins over the default fit-to-data — it is
+  applied last in the load flow (applyRiverScope) and the default fit
+  is skipped when a shared view is present; the view is consumed
+  once, so a later river-filter change fits its own scope. Node test
+  of the apply path: 13/13 pass (full Kanpur link, minimal link,
+  no-params, out-of-range, hash-only, consume-once). Note: no
+  post-load reset exists in the shipped code — the last automatic
+  view write was already init's setView, so the reset the browser
+  saw may also involve the preview's Vercel auth redirect; the
+  apply path is now provably last-write-wins either way. The
+  #map= hash is not a share format (the generated link uses query
+  params). (2) Legend × now toggles the layer back on — it shares
+  the Layers sheet toggle, so both controls and the footer counts
+  stay in sync both ways; a hidden layer's Legend section is dimmed
+  and the × reads "Show this layer". (3) Every view switch scrolls
+  to the top (was map-only). (4) Sheets no longer slice text
+  mid-line at the bottom edge: bottom padding plus a fade that shows
+  only while more content sits below the fold. (5) The dark sliders
+  button is NOT a bug — Vercel Preview Comments toolbar, preview
+  deployments only; no code change. (6) The open MORE dropdown hid
+  the top-right icon row — the row now hides while the menu is open
+  and returns when it closes. Code checks: node --check OK, HTML
+  parses, CSS braces 239/239, all 56 distinct $(#id) refs resolve
+  (folderBody allowlisted as dynamically created). NOT visually
+  verified — the preview is behind Vercel Authentication;
+  phone-width rendering still unverified (cloud browser cannot
+  resize to 390px) and needs a real-phone check.
