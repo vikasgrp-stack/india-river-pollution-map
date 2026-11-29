@@ -680,6 +680,22 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the repo (`research_notes/2026-11-28-new-themes.md`)
   so the other accounts can see the sources, not just
   the backlog line.
+- 2026-11-28 — vikas.singh.76: Nabadwip STP locations corrected (first
+  batch of the all-towns programme, PR #26). Both plants were plotted
+  on the Nabadwip town centroid (23.4086684, 88.3657991); research
+  found one campus at 23.396371, 88.369147 — labelled place
+  "Nabadwip Sewage Treatment Plant" (pin <1 m away) — and Google
+  Maps satellite (2026-11-28) confirmed both the WSP pond complex
+  (3+ large rectangular ponds, largest ~150 x 60-80 m) and the ASP
+  structures (2x2 tank block, circular clarifier) on the same site,
+  no second campus within 500 m. Both STP-WB-136 (10.5 MLD WSP,
+  non-operational) and STP-WB-137 (9.5 MLD ASP, operational, 4.1
+  MLD) moved to 23.396371, 88.369147, `coord_accuracy`
+  satellite-verified, confidence HIGH, in GeoJSON + CSV in lockstep
+  (Ganga satellite-verified 33 -> 35). Flagged, not changed: CAG
+  audit says the old WSP was installed 1995, repo data says 1988;
+  CAG/NMCG say the 9.5 MLD plant was commissioned 2022, repo data
+  says 2021. Branch `vikas.singh.76/nabadwip-stp-locations`.
 - 2026-11-29 — s.advitya: Ganga river line corrected at Fatua
   (John approved 2026-11-28). Repo vertices 1125–1146 replaced
   with OSM way 729102325 (1,335 → 1,454 main-line points; east
