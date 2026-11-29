@@ -1322,6 +1322,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   references to navReport/feedbackBtn/ISSUE_URL/github.com.
   Branch `s.advitya/remove-repo-links`.
 
+- 2026-11-29 — vikas.singh.76: Fixed wrong drain / water-quality points (Godavari) — 34 Nanded drains rows and 1 Chandrapur (Amal nalla) drains row re-centroided from wrong town points to the true town coordinates, and 5 Wardha water-quality stations moved to OSM river-centreline points. Branch vikas.singh.76/wardha-drain-wq-fixes.
 - 2026-11-29 — s.advitya: Google Maps-style left panels on desktop
   (John clarified: panels on the LEFT, like Google Maps and GNW
   desktop — not the right). On wide screens (>760px) the bottom bar
