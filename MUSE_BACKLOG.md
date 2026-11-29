@@ -795,6 +795,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   CSV and null in the GeoJSON. Branch
   `s.advitya/ganga-drains-audit`.
 
+- 2026-11-28 — vikas.singh.76: STP location evidence notes added to the repo (research_notes/stp-location-corrections.md) — the satellite-verification record behind PR #1 (Ganga, 33 plants) and PR #3 (Godavari, 15 plants), plus the all-layers location audit. Branch vikas.singh.76/stp-location-notes.
 - 2026-11-28 — s.advitya: John asked for three new themes
   to be logged in the backlog so all three Muse accounts
   can see them: (1) sewage treatment gap per town —
