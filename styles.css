@@ -67,8 +67,8 @@ p { margin: 0 0 12px; }
 .top-tab:hover { background: var(--accent-soft); color: var(--ink); }
 .top-tab.active { background: var(--accent-soft); border-left-color: var(--accent); color: var(--accent); }
 
-/* ---------- bottom anchor bar (GNW) — always visible, phone + desktop ---------- */
-.bottombar {
+/* ---------- main nav — bottom bar on phones, left sidebar on desktop (GNW) ---------- */
+.mainnav {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 1100; height: 60px;
   display: flex; background: #fff; border-top: 1px solid var(--line);
   box-shadow: 0 -2px 10px rgba(20,40,60,0.08);
@@ -140,19 +140,21 @@ p { margin: 0 0 12px; }
 #map { position: absolute; inset: 0; background: #dce8f2; z-index: 1; }
 .leaflet-container { font-family: inherit; }
 /* Leaflet's bottom-right corner (zoom + attribution) sits above the fixed
-   bottom bar instead of under it */
+   nav instead of under it (60px clears the phone bottom bar; 8px on
+   desktop, see the desktop block at the end) */
 .leaflet-bottom { bottom: 60px; }
-/* ---------- bottom-anchored flyouts — opened ONLY from the bottom bar ----------
-   Nothing opens by default; tapping a bottom-bar icon opens its flyout docked
-   just above the bar, tapping the same icon again (or the X, or Escape) closes
-   it, tapping the other icon swaps the content. Desktop and phone alike. */
+/* ---------- flyouts — opened ONLY from the main nav ----------
+   Nothing opens by default; tapping a nav item opens its flyout (a left
+   drawer on desktop, a bottom sheet docked just above the bar on phones),
+   tapping the same item again (or Close, or Escape) closes it, tapping
+   the other item swaps the content. */
 .flyout {
   position: absolute; left: 50%; transform: translateX(-50%); bottom: 0; z-index: 600;
   width: min(720px, calc(100vw - 16px)); max-height: 58vh;
   /* frosted glass: the map stays faintly visible behind the sheet; the
      translucent background alone is the fallback where backdrop-filter
      is unsupported, so the sheet is never fully transparent */
-  background: rgba(255,255,255,0.88);
+  background: rgba(255,255,255,0.80);
   -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
   border: 1px solid var(--line); border-bottom: 0;
   border-radius: 14px 14px 0 0; box-shadow: 0 -4px 24px rgba(20,40,60,0.18);
@@ -221,9 +223,6 @@ p { margin: 0 0 12px; }
   border-radius: 7px; padding: 7px 12px; font-size: 13.5px; font-weight: 600; cursor: pointer; white-space: nowrap;
 }
 .btn:hover { background: var(--accent-soft); }
-.basemap-toggle { display: inline-flex; border: 1px solid var(--line); border-radius: 7px; overflow: hidden; }
-.bm-btn { border: 0; background: #fff; padding: 6px 14px; font-size: 13.5px; font-weight: 600; color: var(--ink-soft); cursor: pointer; }
-.bm-btn.active { background: var(--accent); color: #fff; }
 /* top-right icon buttons over the map (GNW) */
 .map-actions { position: absolute; top: 12px; right: 12px; z-index: 500; display: flex; gap: 6px; }
 .map-action-btn {
@@ -233,6 +232,10 @@ p { margin: 0 0 12px; }
 }
 .map-action-btn:hover { color: var(--accent); border-color: var(--accent); }
 .map-action-btn svg { width: 19px; height: 19px; }
+/* the basemap toggle is a labeled pill beside the icon buttons — the one
+   basemap control (it was removed from the Layers sheet and the Legend) */
+.basemap-btn { width: auto; padding: 0 13px; gap: 6px; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.basemap-btn svg { width: 17px; height: 17px; flex: none; }
 /* the open MORE dropdown drops over the map's top-right icon row — hide the
    row while the menu is open (it returns when the menu closes) */
 body.menu-open .map-actions { display: none; }
@@ -297,14 +300,6 @@ body.menu-open .map-actions { display: none; }
 .legend-panel .lg-note { font-size: 13px; color: #555; line-height: 1.5; margin: 4px 0 0; }
 .legend-scale { display: flex; align-items: flex-end; gap: 12px; margin: 8px 0; }
 .legend-scale .sc { text-align: center; font-size: 11px; color: var(--muted); }
-/* dark charcoal basemap bar pinned at the panel bottom (GNW) */
-.legend-basemap {
-  flex: none; display: flex; align-items: center; gap: 10px;
-  background: #333; margin: 12px -16px 0; padding: 10px 16px;
-}
-.legend-basemap-label { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #bbb; }
-.legend-basemap .bm-btn { background: transparent; color: #ccc; border: 1px solid #555; border-radius: 999px; }
-.legend-basemap .bm-btn.active { background: var(--lime); border-color: var(--lime); color: #1c2410; }
 
 /* detail panel — starts BELOW the top-right icon buttons (64px), so search /
    share / Near me / Report stay visible and reachable while it is open */
@@ -482,3 +477,50 @@ svg [data-tip]:hover { opacity: 0.75; }
 .action-bar { margin-top: 8px; }
 .locate-ring { animation: ringpulse 1.1s ease-out infinite; }
 @keyframes ringpulse { 0% { opacity: 0.95; } 100% { opacity: 0.15; } }
+
+/* ---------- desktop: Google Maps / GNW-desktop left panels ----------
+   Wide screens only (>760px). The main nav becomes a left sidebar (~72px,
+   GNW style), Layers/Legend open as left drawers docked right of it, and
+   the town detail panel docks to the left too. Phones (<=760px) keep the
+   bottom bar + bottom sheets exactly as before. */
+@media (min-width: 761px) {
+  /* map view runs full height below the top bar — no bottom bar to clear */
+  #mapView { height: calc(100vh - 56px); }
+  /* Leaflet's bottom-right corner (zoom + attribution) sits just above the
+     viewport bottom on desktop; on phones it stays 60px up, above the bar */
+  .leaflet-bottom { bottom: 8px; }
+  /* left sidebar: full height below the top bar, icon + label per item */
+  .mainnav {
+    top: 56px; bottom: 0; left: 0; right: auto; width: 72px; height: auto;
+    flex-direction: column; border-top: 0; border-right: 1px solid var(--line);
+    box-shadow: 2px 0 10px rgba(20,40,60,0.08);
+  }
+  .nav-item {
+    flex: none; height: 64px; padding: 8px 2px;
+    border-top: 0; border-left: 3px solid transparent;
+  }
+  .nav-item.active { border-top-color: transparent; border-left-color: var(--accent); }
+  /* left drawers: docked to the left edge, right of the sidebar, full
+     height with a small margin — GNW-desktop style, not bottom sheets */
+  .flyout {
+    left: 84px; transform: none; top: 12px; bottom: 12px;
+    width: 320px; max-height: none;
+    border-radius: 14px; border-bottom: 1px solid var(--line);
+  }
+  /* the bottom-sheet drag handle has no meaning on a side drawer */
+  .flyout-grip { display: none; }
+  /* detail panel docks left, in the drawer area — the top-right icon
+     buttons are clear by construction */
+  .detail-panel { left: 84px; right: auto; top: 12px; max-height: calc(100% - 24px); }
+  /* first-visit hint: beside the sidebar's Layers button, arrow pointing
+     left at it (on phones it stays above the bottom bar, arrow down) */
+  .layers-hint { left: 80px; top: 68px; bottom: auto; }
+  .layers-hint::after {
+    left: -6px; right: auto; top: 50%; bottom: auto; margin-top: -6px;
+    border: 6px solid transparent; border-right-color: var(--ink); border-left: 0;
+  }
+  /* no bottom bar on desktop, so page content needs less bottom padding */
+  .page-wrap { padding-bottom: 40px; }
+  /* toast floats just above the viewport bottom on desktop */
+  .toast { bottom: 24px; }
+}
