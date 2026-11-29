@@ -83,10 +83,11 @@ p { margin: 0 0 12px; }
 .nav-item:hover { color: var(--ink); background: var(--accent-soft); }
 .nav-item.active { color: var(--accent); border-top-color: var(--accent); }
 
-/* ---------- first-visit Layers hint + pulse ---------- */
+/* ---------- Layers "Start here" hint + pulse ---------- */
 /* Small bubble anchored just above the Layers button, pointing down at it.
-   Shown once per visitor (app.js, localStorage flag); a small × dismisses it.
-   The Layers button also pulses gently until first tapped — soft, slow, lime. */
+   Shown on every fresh load until dismissed with the × (app.js,
+   localStorage flag). The Layers button also pulses gently while the
+   bubble shows — soft, slow, lime. */
 .layers-hint {
   position: fixed; left: 8px; bottom: 68px; z-index: 1101;
   display: flex; align-items: center; gap: 8px;
@@ -512,7 +513,7 @@ svg [data-tip]:hover { opacity: 0.75; }
   /* detail panel docks left, in the drawer area — the top-right icon
      buttons are clear by construction */
   .detail-panel { left: 84px; right: auto; top: 12px; max-height: calc(100% - 24px); }
-  /* first-visit hint: beside the sidebar's Layers button, arrow pointing
+  /* hint: beside the sidebar's Layers button, arrow pointing
      left at it (on phones it stays above the bottom bar, arrow down) */
   .layers-hint { left: 80px; top: 68px; bottom: auto; }
   .layers-hint::after {

@@ -243,10 +243,10 @@
   <button id="navData" class="nav-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg><span>Data</span></button>
 </nav>
 
-<!-- First-visit hint: points at the Layers button (bottom bar on phones,
-     left sidebar on desktop). Shown once per visitor by app.js
-     (localStorage flag); hidden by default. -->
-<div id="layersHint" class="layers-hint" hidden><span>Layers — choose what the map shows</span><button id="layersHintDismiss" class="layers-hint-dismiss" type="button" aria-label="Dismiss hint">×</button></div>
+<!-- Layers "Start here" hint: points at the Layers button (bottom bar on phones,
+     left sidebar on desktop). Shown on every fresh load by app.js until
+     dismissed with the × (localStorage flag); hidden by default. -->
+<div id="layersHint" class="layers-hint" hidden><span>Start here — Layers: choose what the map shows</span><button id="layersHintDismiss" class="layers-hint-dismiss" type="button" aria-label="Dismiss hint">×</button></div>
 
 <div id="toast" class="toast" role="status" hidden></div>
 

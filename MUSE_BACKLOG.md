@@ -63,6 +63,17 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 ## Backlog
 
 ### P0 — do first
+- [ ] Bring back the Layers "Start here" cue (John, 2026-11-29): the
+  focus on Layers saying "start here" is missing from the live site.
+  Cause: PR #34's hint was once-per-visitor — the localStorage flag
+  `layersHintSeen` was set by opening any sheet, so anyone who had
+  ever opened Layers never saw it again. Fix: the bubble + pulse show
+  on every fresh page load until the user explicitly dismisses them
+  with the bubble's × (the only path that sets the flag); opening
+  Layers or any other sheet only hides the cue for that load. Reword
+  the bubble to "Start here — Layers: choose what the map shows".
+  — claimed by s.advitya, 2026-11-29. Branch
+  `s.advitya/layers-hint-back`.
 - [ ] FIRST — Remove every link to the git repo from the site (John,
   2026-11-29): the site must not expose the repo. The only repo link
   on the site is the Report/feedback correction-issue link
@@ -296,6 +307,11 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Mission) — parked by John, 2026-11-28. Left out for now.
 
 ## In Progress
+
+- Layers "Start here" cue back (s.advitya, 2026-11-29): the hint
+  bubble + pulse show on every fresh load until explicitly dismissed
+  with the ×; opening a sheet only hides them for that load. See P0.
+  Branch `s.advitya/layers-hint-back`.
 
 - Remove repo links from the site (s.advitya, 2026-11-29): the site
   must not expose the git repo — remove the correction-issue link
@@ -1107,3 +1123,27 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   still unverified (cloud browser cannot resize to 390px) and needs
   a real-phone check. Branch `s.advitya/left-panels`.
   Rebased 2026-11-29 onto main 39fcf7cd (repo-links removal merged): the Report sidebar item and the feedback icon button are removed from this branch too, so the sidebar/bottom bar now have four items and no github.com link remains in the served files (index.html, styles.css, app.js). No other change in the rebase.
+
+- 2026-11-29 — s.advitya: Bring back the Layers "Start here" cue (John:
+  the cue was missing from the live site). Cause: PR #34's hint was
+  once-per-visitor — the `layersHintSeen` flag was set by opening any
+  sheet, so anyone who had ever opened Layers never saw it again.
+  New semantics: the bubble + pulse show on EVERY fresh page load (map
+  view only) until the user explicitly dismisses them with the bubble's
+  ×, which is now the only path that sets the flag; opening the Layers
+  drawer or any other sheet only hides the cue for that load (new
+  `hideLayersHintForLoad()`, called from openFlyout instead of
+  `markLayersHintSeen()`). Bubble reworded to "Start here — Layers:
+  choose what the map shows". Pulse, reduced-motion, localStorage-
+  unavailable and once-per-load behaviour unchanged; bubble position
+  unchanged (beside the sidebar Layers button on desktop, above the
+  bottom-bar button on phones). Hint logic node-tested 25/25 (fresh
+  visitor shows; sheet open hides for the load without setting the
+  flag, cue returns next load; × sets the flag permanently; storage
+  denied throws nothing; wiring checks). Code checks: node --check OK,
+  HTML parses, CSS braces 257/257, all 57 distinct $(#id) refs
+  resolve (folderBody allowlisted as dynamically created). NOT
+  visually verified — the preview is behind Vercel Authentication;
+  phone-width rendering still unverified (cloud browser cannot resize
+  to 390px) and needs a real-phone check. Branch
+  `s.advitya/layers-hint-back`.

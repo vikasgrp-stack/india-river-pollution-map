@@ -726,7 +726,7 @@ $('#legendBody').addEventListener('click', (e) => {
    content. Nothing opens by default. */
 function openFlyout(which) {
   $('#detailPanel').hidden = true;
-  markLayersHintSeen();
+  hideLayersHintForLoad();
   if (which === 'layers') { $('#controlPanel').classList.add('open'); $('#legendPanel').hidden = true; }
   else { $('#controlPanel').classList.remove('open'); $('#legendPanel').hidden = false; renderLegend(); }
   syncMainNav();
@@ -745,25 +745,29 @@ function syncMainNav() {
   $('#navLayers').classList.toggle('active', $('#controlPanel').classList.contains('open'));
   $('#navLegend').classList.toggle('active', !$('#legendPanel').hidden);
 }
-/* First-visit Layers hint: a bubble above the Layers button + a gentle
-   pulse on the button, until Layers is tapped or the hint is dismissed.
-   Shown once per new visitor (localStorage flag `layersHintSeen`); a
-   returning visitor never sees it again. If localStorage is unavailable
-   the flag cannot persist, so the hint shows only on that one page load
-   (maybeShowLayersHint runs once, at init). Reduced motion disables the
-   pulse in CSS; the bubble alone still shows. The hint never reappears
-   on view switches or after a sheet is closed — it is only ever shown
-   from init, and opening any main-nav sheet ends it (the user has
-   found the nav by then). */
+/* Layers "Start here" hint: a bubble beside the Layers button + a gentle
+   pulse on the button. It shows on EVERY fresh page load (map view only)
+   until the user explicitly dismisses it with the bubble's × — that is
+   the only path that sets the localStorage flag `layersHintSeen`. Opening
+   the Layers drawer or any other sheet only hides the cue for that load
+   (hideLayersHintForLoad), so it comes back on the next visit. If
+   localStorage is unavailable the flag cannot persist, so the hint shows
+   on that one page load (maybeShowLayersHint runs once, at init).
+   Reduced motion disables the pulse in CSS; the bubble alone still
+   shows. The hint never reappears on view switches or after a sheet is
+   closed — it is only ever shown from init. */
 const LAYERS_HINT_KEY = 'layersHintSeen';
 function layersHintSeen() {
   try { return localStorage.getItem(LAYERS_HINT_KEY) === '1'; } catch (e) { return false; }
 }
-function markLayersHintSeen() {
-  try { localStorage.setItem(LAYERS_HINT_KEY, '1'); } catch (e) { /* storage unavailable: this load only */ }
+function hideLayersHintForLoad() {
   const hint = $('#layersHint');
   if (hint) hint.hidden = true;
   $('#navLayers').classList.remove('layers-pulse');
+}
+function markLayersHintSeen() {
+  try { localStorage.setItem(LAYERS_HINT_KEY, '1'); } catch (e) { /* storage unavailable: this load only */ }
+  hideLayersHintForLoad();
 }
 function maybeShowLayersHint() {
   if (layersHintSeen()) return;
@@ -1929,6 +1933,6 @@ function readShareParams() {
   // flyouts open only from the main nav — nothing open by default; make
   // sure the top bar is never clipped by a restored scroll offset
   window.scrollTo(0, 0);
-  // first-visit Layers hint (bubble + pulse) — once per visitor, never again
+  // Layers "Start here" hint (bubble + pulse) — every fresh load until the × dismisses it
   maybeShowLayersHint();
 })();
