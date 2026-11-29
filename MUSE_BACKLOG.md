@@ -691,6 +691,30 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the repo (`research_notes/2026-11-28-new-themes.md`)
   so the other accounts can see the sources, not just
   the backlog line.
+- 2026-11-28 — vikas.singh.76: Data-validation check built (P0, first
+  recommended improvement from 2026-11-27). New
+  `scripts/validate_data.py` (stdlib only, no build step): every CSV
+  parses, every GeoJSON parses, GeoJSON <-> CSV parity per layer
+  (composite ids where the data needs them — drains/industries by
+  name+town, towns by town+state, WQ by station code falling back to
+  the station name), coordinates in range with geometry matching the
+  lat/lon properties (0.001 deg tolerance for rounded properties),
+  duplicate ids, numeric sanity (capacities, populations, BOD/DO/pH/FC
+  bounds, earliest year <= latest year), town references, and every
+  file app.js loads exists. New `.github/workflows/validate-data.yml`
+  runs it on every PR touching data/, the script or app.js, and on
+  push to main. Fixed the one error it found: Meerut was in
+  `data/ganga/people.geojson` but missing from `people.csv` — the row
+  was restored from the GeoJSON feature (pop. 1,305,429), Ganga towns
+  493 -> 494 in the CSV. Validator now exits 0 on main (0 errors).
+  What it surfaces as warnings (reported, not failing): 25 plants
+  running above installed capacity (overloaded — real CPCB data, not
+  a data error), 26 Yamuna WQ stations with no station code, shared
+  town-centre coordinates (by design), 237 Ganga drain towns and 51
+  Ganga / 51 Yamuna STP towns not matching people.csv town names
+  (naming variants — a normalisation job, not fixed here), and empty
+  drain-course layers for Sabarmati/Cauvery/Godavari. Branch
+  `vikas.singh.76/data-validation`.
 - 2026-11-29 — s.advitya: Ganga river line corrected at Fatua
   (John approved 2026-11-28). Repo vertices 1125–1146 replaced
   with OSM way 729102325 (1,335 → 1,454 main-line points; east
