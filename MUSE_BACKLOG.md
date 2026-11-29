@@ -796,6 +796,25 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the repo (`research_notes/2026-11-28-new-themes.md`)
   so the other accounts can see the sources, not just
   the backlog line.
+- 2026-11-28 — vikas.singh.76: Chandrapur (Godavari) STP locations —
+  fifth town of the Godavari remainder batch. MPCB Annexure-II
+  coordinates, identical Mar 2026 and Aug 2026. Satellite-verified
+  on Google Maps 2026-11-29: Pathanpura 45 MLD (19.933889, 79.298611,
+  HIGH — compact fenced MBBR compound at the exact point, rectangular
+  basins + one large circular clarifier) and Rehmat Nagar 25 MLD
+  (19.952222, 79.283889, HIGH — second distinct MBBR compound on the
+  east bank of the Erai, 2.55 km away). Label caveat on both: the
+  nearest Google places say "Water Treatment Plant" / "Water Filter
+  plant", not STP — the identification rests on the exact MPCB
+  coordinate match and the tank morphology. Azad Garden 0.5 MLD not
+  placed (no coordinates published, no footprint in the park) but
+  re-centroided: the old "town centroid" (20.0967555, 79.5045475)
+  was the Nominatim admin-area point at Peth, Zari, ~27 km NE of the
+  city — Azad Garden now sits on the repo's true Chandrapur town
+  coordinate (19.95, 79.297, people.csv). The same wrong point is
+  shared by 1 drains row and 5 Wardha water-quality stations, not
+  fixed in this batch. Godavari satellite-verified 21 -> 23. Branch
+  `vikas.singh.76/chandrapur-stp-locations`.
 - 2026-11-29 — s.advitya: Ganga river line corrected at Fatua
   (John approved 2026-11-28). Repo vertices 1125–1146 replaced
   with OSM way 729102325 (1,335 → 1,454 main-line points; east
