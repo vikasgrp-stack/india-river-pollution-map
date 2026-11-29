@@ -63,6 +63,15 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 ## Backlog
 
 ### P0 — do first
+- [ ] FIRST — Remove every link to the git repo from the site (John,
+  2026-11-29): the site must not expose the repo. The only repo link
+  on the site is the Report/feedback correction-issue link
+  (`ISSUE_URL` in app.js, used by the bottom-bar Report item and the
+  top-right feedback icon button). Remove the constant, the
+  `reportIssueUrl()` helper, both buttons and their listeners. No
+  replacement reporting channel is named yet — the Report entry goes
+  away until John picks one. — claimed by s.advitya, 2026-11-29.
+  Branch `s.advitya/remove-repo-links`.
 - [x] Fix Ganga STP locations: satellite-verify the plants that were
   plotted at town centroids. Done 2026-11-27 by vikas.singh.76 —
   33 plants located on 24 sites (Prayagraj 8, Varanasi 6, Kanpur 6,
@@ -270,6 +279,11 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 
 ## In Progress
 
+- Remove repo links from the site (s.advitya, 2026-11-29): the site
+  must not expose the git repo — remove the correction-issue link
+  (ISSUE_URL) behind the Report item and feedback button. Branch
+  `s.advitya/remove-repo-links`.
+
 - Multi-select layer chips (vikas.singh.76, 2026-11-27): layer
   chips toggle on/off so any combination of layers can be shown,
   on branch `vikas.singh.76/layer-multi-select`.
@@ -378,6 +392,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Leaflet's attribution control carries them) and both sheets get a
   frosted-glass treatment so the map stays visible behind them.
   Branch `s.advitya/layers-discoverability`.
+
 
 ## Open questions for the user
 
@@ -1010,3 +1025,22 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Vercel Authentication; phone-width rendering still unverified (cloud
   browser cannot resize to 390px) and needs a real-phone check.
   Branch `s.advitya/layers-discoverability`.
+
+- 2026-11-29 — s.advitya: Remove repo links from the site (John: the
+  site must not expose the git repo — first change, deploy it). The
+  only repo link on the site was the correction-issue link (ISSUE_URL
+  in app.js) behind the bottom-bar Report item and the top-right
+  feedback icon button. Removed the constant, reportIssueUrl(), both
+  buttons and their listeners; no other github.com link exists in the
+  served files (index.html, styles.css, app.js) — the remaining
+  "GitHub" mentions are prose in MUSE_BACKLOG.md itself, which is not
+  served by the site. The bottom bar now has four items (flex
+  reflows, no CSS change needed). No replacement reporting channel
+  yet — the Report entry is gone until John picks one. Note: the repo
+  itself is still public on GitHub, so removing the links stops the
+  site advertising it but the repo stays findable there; making it
+  private is a separate decision. Code checks: node --check OK, HTML
+  parses, CSS braces 249/249, all 57 distinct $(#id) refs resolve
+  (folderBody allowlisted as dynamically created); no leftover
+  references to navReport/feedbackBtn/ISSUE_URL/github.com.
+  Branch `s.advitya/remove-repo-links`.
