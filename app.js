@@ -59,7 +59,7 @@ const RIVERS = {
   },
 };
 const ANCHOR_TOWNS = ['Haridwar', 'Kanpur', 'Prayagraj', 'Varanasi', 'Patna', 'Bhagalpur', 'Kolkata'];
-const PARTY_COLORS = { 'BJP': '#f97316', 'SP': '#dc2626', 'INC': '#38bdf8', 'AITC': '#16a34a',
+const PARTY_COLORS = { 'BJP': '#f97316', 'SP': '#cf4444', 'INC': '#38bdf8', 'AITC': '#16a34a',
   'BSP': '#2563eb', 'JD(U)': '#9333ea', 'BJP-led NDA': '#f97316', 'NDA': '#f97316', 'JMM-led': '#65a30d' };
 const STATE_AGENCY_DEFAULT = 'state executing agency + State Pollution Control Board';
 
@@ -251,11 +251,22 @@ function setBasemap(which) {
     if (!map.hasLayer(streetLayer)) streetLayer.addTo(map);
     $('#basemapAttr').textContent = OSM_ATTR;
   }
-  $('#bmStreets').classList.toggle('active', which === 'streets');
-  $('#bmSatellite').classList.toggle('active', which === 'satellite');
+  syncBasemapBtn();
+  renderFlyoutControls();
 }
-$('#bmStreets').addEventListener('click', () => setBasemap('streets'));
-$('#bmSatellite').addEventListener('click', () => setBasemap('satellite'));
+/* The one basemap control: a labeled pill beside the top-right icon
+   buttons. Its label names the basemap a tap switches TO. */
+function syncBasemapBtn() {
+  const btn = $('#basemapBtn');
+  if (!btn) return;
+  const onSat = state.basemap === 'satellite';
+  $('#basemapBtnLabel').textContent = onSat ? 'Streets' : 'Satellite';
+  btn.title = onSat ? 'Switch to street map' : 'Switch to satellite imagery';
+  btn.setAttribute('aria-label', btn.title);
+  btn.classList.toggle('active', onSat);
+}
+$('#basemapBtn').addEventListener('click', () => setBasemap(state.basemap === 'streets' ? 'satellite' : 'streets'));
+syncBasemapBtn();
 
 /* ============================== marker builders ============================== */
 /* Encoding (strict): shape = type, size = magnitude, colour = status.
@@ -266,9 +277,9 @@ function drainColor(p) {
   const load = +p.bod_load_tpd;
   if (p.data_status === 'unmeasured' || load == null || isNaN(load)) return '#9ca3af';
   if (load < 1) return '#f59e0b';
-  if (load < 10) return '#ea580c';
-  if (load < 50) return '#dc2626';
-  return '#7f1d1d';
+  if (load < 10) return '#dd6b20';
+  if (load < 50) return '#cf4444';
+  return '#8f3535';
 }
 function drainSize(p, maxLoad) {
   const load = +p.bod_load_tpd;
@@ -287,7 +298,7 @@ function dropletIcon(p, maxLoad) {
 }
 function stpColor(p) {
   if (p.ngt_compliant === true) return '#16a34a';
-  if (p.ngt_compliant === false) return '#dc2626';
+  if (p.ngt_compliant === false) return '#cf4444';
   return '#9ca3af';
 }
 function stpSize(p, maxCap) {
@@ -311,7 +322,7 @@ function stpIcon(p, maxCap) {
 }
 function wqIcon(p) {
   const bod = +p.bod_latest;
-  const color = (bod == null || isNaN(bod)) ? '#9ca3af' : (bod <= 3 ? '#16a34a' : '#dc2626');
+  const color = (bod == null || isNaN(bod)) ? '#9ca3af' : (bod <= 3 ? '#16a34a' : '#cf4444');
   const s = 17;
   return L.divIcon({ html: '<div style="width:' + s + 'px;height:' + s + 'px;border-radius:50%;background:' + color + ';border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4)"></div>',
     className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
@@ -325,7 +336,7 @@ function townIcon(p) {
 }
 function industryIcon(p) {
   const s = 20;
-  return L.divIcon({ html: '<div style="width:' + (s - 6) + 'px;height:' + (s - 6) + 'px;background:#b45309;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4);transform:rotate(45deg);margin:3px"></div>',
+  return L.divIcon({ html: '<div style="width:' + (s - 6) + 'px;height:' + (s - 6) + 'px;background:#b45309;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4);transform:rotate(45deg) scale(var(--mk-scale,1));margin:3px"></div>',
     className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
 }
 function clusterIcon(color) {
@@ -336,6 +347,29 @@ function clusterIcon(color) {
       className: 'mk-icon', iconSize: [size, size] });
   };
 }
+
+/* ============================== zoom-relative marker size ============================== */
+/* Markers are fixed pixel sizes at creation, so after clicking a cluster
+   bubble the zoomed-in icons look tiny and are hard to tap (Kasganj).
+   Instead of rebuilding ~2,000 icons on every zoom, scale them with a CSS
+   variable: --mk-scale on the #map element, updated on zoomend. The CSS in
+   styles.css scales each icon's inner graphic; shape = type, size =
+   magnitude, colour = status are all preserved in relative terms, and the
+   tap target grows with the visual (transforms affect hit-testing).
+   Scale is 1 at the default zoom 6 and grows to a 1.75 cap by zoom 12,
+   so the largest markers (39-40 px) reach ~70 px and never get absurd
+   at very high zoom. Cluster bubbles are excluded: they are already
+   34-52 px and dissolve at zoom 12 (towns 10). Markers created later
+   (river switch, filter rebuild) inherit the current scale from #map,
+   so no per-marker bookkeeping is needed. */
+function markerScale() {
+  return Math.min(1.75, Math.max(1, 1 + 0.125 * (map.getZoom() - 6)));
+}
+function updateMarkerScale() {
+  map.getContainer().style.setProperty('--mk-scale', markerScale());
+}
+map.on('zoomend', updateMarkerScale);
+updateMarkerScale();
 
 /* ============================== data loading ============================== */
 async function loadRiverData(river) {
@@ -428,12 +462,12 @@ function buildLayers() {
   activeRivers().forEach((river) => {
     const data = state.data[river];
     riverLines.push(L.geoJSON(data.riverGeo, { style: { color: '#1d4ed8', weight: 3.5, opacity: 0.9 } }));
-    corridors.push(L.geoJSON(data.corridor, { style: { color: '#3b82f6', weight: 1, fillColor: '#3b82f6', fillOpacity: 0.05 } }));
+    corridors.push(L.geoJSON(data.corridor, { style: { color: '#1a1a1a', weight: 3, opacity: 0.9, fillColor: '#3b82f6', fillOpacity: 0.04 } }));
   });
   L_.river = L.layerGroup(riverLines).addTo(map);
   L_.corridor = L.layerGroup(corridors);
   // --- drains (clustered) ---
-  const dc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#b91c1c'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
+  const dc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#c04545'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
   activeRivers().forEach((river) => {
     const R = RIVERS[river], data = state.data[river];
     data.drains.features.forEach((f) => {
@@ -446,7 +480,7 @@ function buildLayers() {
   });
   L_.drains = dc;
   // --- STPs (clustered) ---
-  const sc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#6d28d9'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
+  const sc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#7c53d6'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
   activeRivers().forEach((river) => {
     const R = RIVERS[river], data = state.data[river];
     // plants at one town share a centroid — spread duplicates on a tiny
@@ -477,7 +511,7 @@ function buildLayers() {
   });
   L_.stps = sc;
   // --- water quality (clustered) ---
-  const wc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#0369a1'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
+  const wc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#2f7ea8'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
   activeRivers().forEach((river) => {
     const data = state.data[river];
     data.wq.features.forEach((f) => {
@@ -510,7 +544,7 @@ function buildLayers() {
     const data = state.data[river];
     courseLayers.push(L.geoJSON(data.courses, { style: (f) => {
       const load = +f.properties.bod_load_tpd || 0;
-      return { color: load > 50 ? '#991b1b' : load > 10 ? '#dc2626' : '#ea580c',
+      return { color: load > 50 ? '#991b1b' : load > 10 ? '#cf4444' : '#dd6b20',
                weight: Math.max(2, Math.min(6, 2 + load / 40)), opacity: 0.85,
                dashArray: (f.properties.course_status && /approx/i.test(f.properties.course_status)) ? '7 5' : null };
     }, onEachFeature: (f, l) => { l.on('click', () => showCourse(f.properties)); l.bindTooltip('<b>' + esc(f.properties.drain_name) + '</b><br>' + num(f.properties.bod_load_tpd) + ' t/day BOD · ' + num(f.properties.course_length_km) + ' km'); } }));
@@ -545,18 +579,18 @@ function applyLayers() {
   if (L_.courses) show('courses', L_.courses);
   if (L_.industries) show('industries', L_.industries);
   if (L_.corridor) show('corridor', L_.corridor);
-  updateLayerChips();
+  renderFlyoutControls();
   updateLayerLegends();
   updateLayerNote();
 }
 
 /* ============================== layer UI ============================== */
 const LAYER_DEFS = [
-  { key: 'drains', label: 'Drains', color: '#dc2626' },
-  { key: 'stps', label: 'Treatment plants', color: '#6d28d9' },
-  { key: 'wq', label: 'Water quality', color: '#0369a1' },
+  { key: 'drains', label: 'Drains', color: '#cf4444' },
+  { key: 'stps', label: 'Treatment plants', color: '#7c53d6' },
+  { key: 'wq', label: 'Water quality', color: '#2f7ea8' },
   { key: 'towns', label: 'Towns & people', color: '#2563eb' },
-  { key: 'courses', label: 'Drain courses', color: '#ea580c' },
+  { key: 'courses', label: 'Drain courses', color: '#dd6b20' },
   { key: 'industries', label: 'Industries', color: '#b45309' },
   { key: 'corridor', label: '10 km corridor', color: '#3b82f6' },
 ];
@@ -567,24 +601,54 @@ const LAYER_LEGENDS = {
   towns: '<b>Towns</b> · size = population (2011) · tap for people &amp; MLA',
   courses: '<b>Drain courses</b> · the drain&rsquo;s full stretch to the river · dashed = approximate',
   industries: '<b>Industries</b> · diamond · letters = type · position approximate',
-  corridor: '<b>10 km corridor</b> · shaded land within 10 km of the river',
+  corridor: '<b>10 km corridor</b> · bold-outlined land within 10 km of the river',
 };
 function allLayerKeys() { return LAYER_DEFS.map((d) => d.key); }
-function updateLayerChips() {
-  const el = $('#layerChips');
+function toggleLayer(key) {
+  const i = state.activeLayers.indexOf(key);
+  if (i !== -1) state.activeLayers.splice(i, 1);
+  else state.activeLayers.push(key);
+  applyLayers();
+}
+/* Layers flyout (GNW mobile sheet): MAP SETTINGS as round buttons, then the
+   layers as round icon buttons with the label beneath. One render keeps
+   every button's active state in sync with the map. */
+const RB_ICON = {
+  corridor: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 2"><rect x="4" y="4" width="16" height="16" rx="2"/></svg>',
+  shortcomings: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3Z"/><line x1="12" y1="10" x2="12" y2="14"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>',
+  all: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>',
+};
+function layerIcon(key) {
+  if (key === 'drains') return '<svg viewBox="0 0 24 24"><path d="M12 2.2C12 2.2 5.4 10.1 5.4 14.7a6.6 6.6 0 0 0 13.2 0C18.6 10.1 12 2.2 12 2.2Z" fill="currentColor"/></svg>';
+  if (key === 'stps') return '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="currentColor"/><circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.3"/><line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
+  if (key === 'courses') return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 16c3-6 6 6 9 0s6 6 9 0"/></svg>';
+  if (key === 'industries') return '<svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" fill="currentColor" transform="rotate(45 12 12)"/></svg>';
+  return '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/></svg>';
+}
+function roundBtn(key, label, icon, color, active) {
+  return '<button class="round-btn' + (active ? ' active' : '') + '" data-rb="' + key + '" type="button">' +
+    '<span class="rb-circle" style="color:' + (active ? color : '#777') + '">' + icon + '</span>' +
+    '<span class="rb-label">' + esc(label) + '</span></button>';
+}
+function renderFlyoutControls() {
   const allOn = state.activeLayers.length === LAYER_DEFS.length;
-  el.innerHTML = '<button class="chip' + (allOn ? ' active' : '') + '" data-layer="all" type="button">All layers</button>' +
-    LAYER_DEFS.map((d) => '<button class="chip' + (state.activeLayers.indexOf(d.key) !== -1 ? ' active' : '') + '" data-layer="' + d.key + '" type="button"><span class="dot" style="background:' + d.color + '"></span>' + d.label + '</button>').join('');
-  el.querySelectorAll('.chip').forEach((c) => c.addEventListener('click', () => {
-    const key = c.getAttribute('data-layer');
-    if (key === 'all') { state.activeLayers = allLayerKeys(); }
-    else {
-      const i = state.activeLayers.indexOf(key);
-      if (i !== -1) state.activeLayers.splice(i, 1);
-      else state.activeLayers.push(key);
-    }
-    applyLayers();
+  $('#mapSettingsRow').innerHTML =
+    roundBtn('corridor', '10 km corridor', RB_ICON.corridor, '#3b82f6', state.activeLayers.indexOf('corridor') !== -1) +
+    roundBtn('shortcomings', 'Shortcomings', RB_ICON.shortcomings, '#b45309', state.shortcomingsOnly);
+  $('#layerRoundBtns').innerHTML =
+    roundBtn('all', 'All layers', RB_ICON.all, '#5f7d1a', allOn) +
+    LAYER_DEFS.map((d) => roundBtn(d.key, d.label, layerIcon(d.key), d.color, state.activeLayers.indexOf(d.key) !== -1)).join('');
+  $('#mapSettingsRow').querySelectorAll('.round-btn').forEach((b) => b.addEventListener('click', () => {
+    const k = b.getAttribute('data-rb');
+    if (k === 'corridor') toggleLayer('corridor');
+    else if (k === 'shortcomings') { state.shortcomingsOnly = !state.shortcomingsOnly; buildLayers(); }
   }));
+  $('#layerRoundBtns').querySelectorAll('.round-btn').forEach((b) => b.addEventListener('click', () => {
+    const k = b.getAttribute('data-rb');
+    if (k === 'all') { state.activeLayers = allLayerKeys(); applyLayers(); }
+    else toggleLayer(k);
+  }));
+  syncSheetFades();
 }
 function updateLayerLegends() {
   const el = $('#layerLegends');
@@ -608,68 +672,155 @@ function updateLayerNote() {
   const labels = { drains: 'drains', stps: 'plants', wq: 'stations', towns: 'towns', courses: 'courses', industries: 'industries', corridor: '10 km corridor' };
   $('#layerNote').textContent = state.activeLayers.map((k) => (counts[k] == null ? labels[k] : counts[k] + ' ' + (labels[k] || k))).join(' · ') + ' shown';
 }
+/* Legend flyout (GNW Legend styling): sections split by 1px dividers, 16px
+   charcoal headings in regular weight, 12px swatches, 14px labels. Each
+   section has an info button (plain-English note) and an X that hides that
+   layer — no dead controls. */
+const LEGEND_INFO = {
+  drains: 'Drains carry sewage and wastewater to the river. Size = BOD load.',
+  stps: 'Treatment plants clean sewage before release. Size = capacity (MLD).',
+  wq: 'Water-quality stations sample the river. Colour = latest BOD vs the 3 mg/l bathing limit.',
+  towns: 'Towns on the river corridor. Size = population (2011).',
+  industries: 'Industries near the river. Position approximate.',
+};
+function legendTools(key) {
+  const off = state.activeLayers.indexOf(key) === -1;
+  return '<span class="lg-tools">' +
+    '<button class="lg-tool" type="button" title="' + esc(LEGEND_INFO[key] || '') + '" aria-label="About this layer">i</button>' +
+    '<button class="lg-tool" type="button" data-hide-layer="' + key + '" title="' + (off ? 'Show this layer' : 'Hide this layer') + '" aria-label="' + (off ? 'Show this layer' : 'Hide this layer') + '">×</button></span>';
+}
 function renderLegend() {
+  const secOff = (k) => state.activeLayers.indexOf(k) === -1 ? ' lg-off' : '';
   const maxLoad = Math.max.apply(null, activeRivers().map((r) => RIVERS[r].maxDrainLoad));
   const drop = (fill, size, op) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><path d="M12 2.2C12 2.2 5.4 10.1 5.4 14.7a6.6 6.6 0 0 0 13.2 0C18.6 10.1 12 2.2 12 2.2Z" fill="' + fill + '"' + (op ? ' fill-opacity="' + op + '"' : '') + '/></svg>';
   const tank = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="' + fill + '"/><circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.3"/><line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
   const dot = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="' + fill + '"/></svg>';
-  $('#legendPanel').innerHTML =
-    '<h4>How to read the map</h4>' +
-    '<div class="lg-row"><span class="swatch">' + drop('#dc2626', 20) + '</span><span><b>Drains</b><span class="lg-minis">' +
+  $('#legendBody').innerHTML =
+    '<div class="lg-section' + secOff('drains') + '"><div class="lg-head"><span class="lg-name">Drains</span>' + legendTools('drains') + '</div>' +
+    '<div class="lg-row"><span class="swatch">' + drop('#cf4444', 20) + '</span><span><span class="lg-minis">' +
     '<span class="lg-mini">' + drop('#f59e0b', 14) + '<i>low load</i></span>' +
-    '<span class="lg-mini">' + drop('#dc2626', 22) + '<i>high load</i></span>' +
-    '<span class="lg-mini">' + drop('#dc2626', 18, 0.35) + '<i>estimated</i></span>' +
+    '<span class="lg-mini">' + drop('#cf4444', 22) + '<i>high load</i></span>' +
+    '<span class="lg-mini">' + drop('#cf4444', 18, 0.35) + '<i>estimated</i></span>' +
     '<span class="lg-mini">' + drop('#16a34a', 18) + '<i>tapped</i></span></span>' +
-    '<span class="lg-cap">Size = BOD load &middot; green = tapped, never &ldquo;clean&rdquo;</span></span></div>' +
-    '<div class="lg-row"><span class="swatch">' + tank('#9ca3af', 20) + '</span><span><b>Treatment plants</b><span class="lg-minis">' +
+    '<span class="lg-cap">Size = BOD load &middot; green = tapped, never &ldquo;clean&rdquo;</span></span></div></div>' +
+    '<div class="lg-section' + secOff('stps') + '"><div class="lg-head"><span class="lg-name">Treatment plants</span>' + legendTools('stps') + '</div>' +
+    '<div class="lg-row"><span class="swatch">' + tank('#9ca3af', 20) + '</span><span><span class="lg-minis">' +
     '<span class="lg-mini">' + tank('#16a34a', 20) + '<i>meets NGT</i></span>' +
-    '<span class="lg-mini">' + tank('#dc2626', 20) + '<i>fails</i></span>' +
+    '<span class="lg-mini">' + tank('#cf4444', 20) + '<i>fails</i></span>' +
     '<span class="lg-mini">' + tank('#9ca3af', 20) + '<i>not assessed</i></span></span>' +
-    '<span class="lg-cap">Size = capacity (MLD)</span></span></div>' +
-    '<div class="lg-row"><span class="swatch">' + dot('#16a34a', 18) + '</span><span><b>Water quality</b><span class="lg-minis">' +
+    '<span class="lg-cap">Size = capacity (MLD)</span></span></div></div>' +
+    '<div class="lg-section' + secOff('wq') + '"><div class="lg-head"><span class="lg-name">Water quality</span>' + legendTools('wq') + '</div>' +
+    '<div class="lg-row"><span class="swatch">' + dot('#16a34a', 18) + '</span><span><span class="lg-minis">' +
     '<span class="lg-mini">' + dot('#16a34a', 16) + '<i>within 3 mg/l</i></span>' +
-    '<span class="lg-mini">' + dot('#dc2626', 16) + '<i>over limit</i></span>' +
+    '<span class="lg-mini">' + dot('#cf4444', 16) + '<i>over limit</i></span>' +
     '<span class="lg-mini">' + dot('#9ca3af', 16) + '<i>no reading</i></span></span>' +
-    '<span class="lg-cap">Latest BOD vs the 3 mg/l bathing limit</span></span></div>' +
-    '<div class="lg-row"><span class="swatch">' + dot('#2563eb', 18) + '</span><span><b>Towns</b><span class="lg-minis">' +
+    '<span class="lg-cap">Latest BOD vs the 3 mg/l bathing limit</span></span></div></div>' +
+    '<div class="lg-section' + secOff('towns') + '"><div class="lg-head"><span class="lg-name">Towns</span>' + legendTools('towns') + '</div>' +
+    '<div class="lg-row"><span class="swatch">' + dot('#2563eb', 18) + '</span><span><span class="lg-minis">' +
     '<span class="lg-mini">' + dot('#2563eb', 10) + '<i>small</i></span>' +
     '<span class="lg-mini">' + dot('#2563eb', 22) + '<i>large</i></span></span>' +
-    '<span class="lg-cap">Size = population (2011) &middot; tap for people &amp; MLA</span></span></div>' +
-    '<div class="lg-row"><span class="swatch">◆</span><span><b>Industries</b> &mdash; diamond, position approximate</span></div>' +
+    '<span class="lg-cap">Size = population (2011) &middot; tap for people &amp; MLA</span></span></div></div>' +
+    '<div class="lg-section' + secOff('industries') + '"><div class="lg-head"><span class="lg-name">Industries</span>' + legendTools('industries') + '</div>' +
+    '<div class="lg-row"><span class="swatch">◆</span><span>Diamond, position approximate</span></div></div>' +
+    '<div class="lg-section">' +
     '<div class="legend-scale">' +
     [1, 10, 50, 260].map((v) => {
       const s = Math.round(13 + 26 * Math.sqrt(Math.min(v, maxLoad) / maxLoad));
-      return '<span class="sc">' + drop('#dc2626', s) + '<br>' + v + ' t/day</span>';
+      return '<span class="sc">' + drop('#cf4444', s) + '<br>' + v + ' t/day</span>';
     }).join('') + '</div>' +
-    '<p style="font-size:12px;color:var(--muted);margin:4px 0 0">Drain load, tonnes per day. Zoom in: clusters split into single points. Plant locations: 33 of 151 Ganga plants and 15 of 149 Godavari plants are now plotted at their actual sites, verified on satellite imagery; the rest are town centroids.</p>';
+    '<p class="lg-note">Drain load, tonnes per day. Zoom in: clusters split into single points. Plant locations: 33 of 151 Ganga plants and 15 of 149 Godavari plants are now plotted at their actual sites, verified on satellite imagery; the rest are town centroids.</p></div>';
+  syncSheetFades();
 }
-$('#legendBtn').addEventListener('click', () => {
-  const p = $('#legendPanel');
-  const open = p.hidden;
-  p.hidden = !open;
-  $('#legendBtn').setAttribute('aria-expanded', String(open));
-  if (open) renderLegend();
+/* The Legend × toggles the layer — off, then back on again. It shares the
+   same toggle as the Layers sheet, so both controls (and the footer counts)
+   stay in sync in both directions. */
+$('#legendBody').addEventListener('click', (e) => {
+  const btn = e.target.closest('[data-hide-layer]');
+  if (!btn) return;
+  toggleLayer(btn.getAttribute('data-hide-layer'));
+  renderLegend();
 });
+
+/* ============================== flyouts: left drawers on desktop, bottom sheets on phones ============================== */
+/* Layers and Legend open ONLY from the main nav. On wide screens they are
+   left drawers docked right of the sidebar; on phones they are bottom
+   sheets docked just above the bottom bar. Tapping the same nav item
+   again (or Close, or Escape) closes; tapping the other item swaps the
+   content. Nothing opens by default. */
+function openFlyout(which) {
+  $('#detailPanel').hidden = true;
+  hideLayersHintForLoad();
+  if (which === 'layers') { $('#controlPanel').classList.add('open'); $('#legendPanel').hidden = true; }
+  else { $('#controlPanel').classList.remove('open'); $('#legendPanel').hidden = false; renderLegend(); }
+  syncMainNav();
+  requestAnimationFrame(syncSheetFades);
+}
+function closeFlyouts() {
+  $('#controlPanel').classList.remove('open');
+  $('#legendPanel').hidden = true;
+  syncMainNav();
+}
+function toggleFlyout(which) {
+  const isOpen = which === 'layers' ? $('#controlPanel').classList.contains('open') : !$('#legendPanel').hidden;
+  if (isOpen) closeFlyouts(); else openFlyout(which);
+}
+function syncMainNav() {
+  $('#navLayers').classList.toggle('active', $('#controlPanel').classList.contains('open'));
+  $('#navLegend').classList.toggle('active', !$('#legendPanel').hidden);
+}
+/* Layers "Start here" hint: a bubble beside the Layers button + a gentle
+   pulse on the button. It shows on EVERY fresh page load (map view only)
+   until the user explicitly dismisses it with the bubble's × — that is
+   the only path that sets the localStorage flag `layersHintSeen`. Opening
+   the Layers drawer or any other sheet only hides the cue for that load
+   (hideLayersHintForLoad), so it comes back on the next visit. If
+   localStorage is unavailable the flag cannot persist, so the hint shows
+   on that one page load (maybeShowLayersHint runs once, at init).
+   Reduced motion disables the pulse in CSS; the bubble alone still
+   shows. The hint never reappears on view switches or after a sheet is
+   closed — it is only ever shown from init. */
+const LAYERS_HINT_KEY = 'layersHintSeen';
+function layersHintSeen() {
+  try { return localStorage.getItem(LAYERS_HINT_KEY) === '1'; } catch (e) { return false; }
+}
+function hideLayersHintForLoad() {
+  const hint = $('#layersHint');
+  if (hint) hint.hidden = true;
+  $('#navLayers').classList.remove('layers-pulse');
+}
+function markLayersHintSeen() {
+  try { localStorage.setItem(LAYERS_HINT_KEY, '1'); } catch (e) { /* storage unavailable: this load only */ }
+  hideLayersHintForLoad();
+}
+function maybeShowLayersHint() {
+  if (layersHintSeen()) return;
+  const hint = $('#layersHint');
+  if (!hint) return;
+  hint.hidden = false;
+  $('#navLayers').classList.add('layers-pulse');
+}
+$('#layersHintDismiss').addEventListener('click', markLayersHintSeen);
+/* Bottom sheets must never slice text mid-line at their bottom edge: a fade
+   shows only while more content sits below the fold, and bottom padding lets
+   the last line scroll fully into view. */
+function syncSheetFade(el) {
+  if (!el) return;
+  el.classList.toggle('has-more', el.scrollHeight - el.scrollTop - el.clientHeight > 2);
+}
+function syncSheetFades() {
+  syncSheetFade($('#controlPanel'));
+  syncSheetFade($('#legendBody'));
+}
+$('#controlPanel').addEventListener('scroll', () => syncSheetFade($('#controlPanel')));
+$('#legendBody').addEventListener('scroll', () => syncSheetFade($('#legendBody')));
+window.addEventListener('resize', syncSheetFades);
 
 /* ============================== detail panel ============================== */
 function openPanel(html) {
   $('#panelContent').innerHTML = html;
   $('#detailPanel').hidden = false;
-  collapsePanelOnMobile();
+  closeFlyouts();
 }
-function collapsePanelOnMobile() {
-  if (window.innerWidth <= 760) {
-    $('#controlPanel').classList.remove('open');
-    $('#panelToggle').setAttribute('aria-expanded', 'false');
-    $('#panelToggle').textContent = 'Controls';
-  }
-}
-$('#panelToggle').addEventListener('click', () => {
-  const panel = $('#controlPanel');
-  const open = panel.classList.toggle('open');
-  $('#panelToggle').setAttribute('aria-expanded', open ? 'true' : 'false');
-  $('#panelToggle').textContent = open ? 'Hide controls' : 'Controls';
-});
 $('#panelClose').addEventListener('click', () => { $('#detailPanel').hidden = true; });
 function srcLine(source, asOf) {
   return '<p class="src">Source: ' + esc(source || '—') + (asOf ? ' · as of ' + esc(asOf) : '') + '. <a href="#" onclick="switchTab(\'data\');return false;">See methodology &amp; sources</a></p>';
@@ -717,7 +868,7 @@ function showDrain(p) {
     : load >= 50 ? 'One of the worst drains on this river — ' + num(load) + ' tonnes of BOD a day, ' + (p.tapped === true ? 'partly intercepted' : 'entirely untapped') + '.'
     : load >= 10 ? 'A large drain — ' + num(load) + ' tonnes of BOD a day into the river.'
     : 'A small drain by load — ' + num(load) + ' tonnes of BOD a day. Small, but still raw sewage: a drain is never green.';
-  let html = typeChip('Drain', 'Carries sewage and wastewater into the river.', '#dc2626') + '<h2>' + esc(p.name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.source_type || '') + ' · ' + esc(p.river || '') + '</p>';
+  let html = typeChip('Drain', 'Carries sewage and wastewater into the river.', '#cf4444') + '<h2>' + esc(p.name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.source_type || '') + ' · ' + esc(p.river || '') + '</p>';
   html += takeaway(take);
   html += '<p>' + statusBadge + ' <span class="badge ' + (measured ? 'green' : p.data_status === 'estimated' ? 'amber' : 'grey') + '">' + esc(p.data_status || 'unknown') + '</span></p>';
   html += '<div class="kv">' +
@@ -725,7 +876,7 @@ function showDrain(p) {
     '<div class="cell"><div class="k">BOD load added</div><div class="v">' + num(load) + ' <small>t/day</small></div></div>' +
     '<div class="cell"><div class="k">BOD concentration</div><div class="v">' + num(p.bod_mg_l) + ' <small>mg/l</small></div></div>' +
     '<div class="cell"><div class="k">COD</div><div class="v">' + num(p.cod_mg_l) + ' <small>mg/l</small></div></div></div>';
-  if (measured) html += '<div class="chart-title">Load vs the biggest drain on this river (' + num(R.maxDrainLoad) + ' t/day)</div>' + hbarRow('This drain', load, R.maxDrainLoad, '#dc2626', num(load) + ' t/day', 'This drain adds ' + num(load) + ' tonnes of BOD a day · biggest drain on the ' + R.label + ': ' + num(R.maxDrainLoad) + ' t/day');
+  if (measured) html += '<div class="chart-title">Load vs the biggest drain on this river (' + num(R.maxDrainLoad) + ' t/day)</div>' + hbarRow('This drain', load, R.maxDrainLoad, '#cf4444', num(load) + ' t/day', 'This drain adds ' + num(load) + ' tonnes of BOD a day · biggest drain on the ' + R.label + ': ' + num(R.maxDrainLoad) + ' t/day');
   if (p.data_status === 'estimated') html += '<p class="flag">Estimated load — ' + esc(p.estimation_method || 'apportioned from the town\u2019s estimated sewage (population × 185 litres per person per day × 0.8), shared equally across the town\u2019s unmeasured drains.') + '</p>';
   if (p.data_status === 'unmeasured') html += '<p class="flag">Never measured — the CPCB drain report lists this drain with no flow and no load. Its pollution is unquantified.</p>';
   html += actionBox(
@@ -748,7 +899,7 @@ function effluentBars(p) {
   lim.forEach(([label, v, l, unit]) => {
     if (v == null || isNaN(v)) { h += '<div class="hbar-row"><span>' + label + '</span><span style="color:var(--muted);font-size:13px">not published</span><span></span></div>'; return; }
     const verdict = v > l ? 'OVER the limit by ' + num(v - l) + ' ' + unit : 'within the limit';
-    h += hbarRow(label + ' (limit ' + l + ')', Math.min(v, l * 3), l * 3, v > l ? '#dc2626' : '#16a34a', num(v) + ' ' + unit,
+    h += hbarRow(label + ' (limit ' + l + ')', Math.min(v, l * 3), l * 3, v > l ? '#cf4444' : '#16a34a', num(v) + ' ' + unit,
       label + ': ' + num(v) + ' ' + unit + ' at the outlet vs the NGT metro-tier limit of ' + l + ' ' + unit + ' — ' + verdict);
   });
   h += '<p class="chart-sub">No per-plant total nitrogen value is published anywhere.</p>';
@@ -758,7 +909,7 @@ function showStp(p) {
   const R = RIVERS[p._river];
   const isNew = p.is_new_plant === true;
   const util = p.utilisation_pct != null ? +p.utilisation_pct : (p.capacity_mld && p.utilised_mld != null ? (+p.utilised_mld / +p.capacity_mld) * 100 : null);
-  let html = typeChip('Sewage treatment plant', 'Treats sewage before it reaches the river.', '#6d28d9') + '<h2>' + esc(p.plant_name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.technology || '') + (isNew ? ' · <b>commissioned 2024–2026</b>' : '') + '</p>';
+  let html = typeChip('Sewage treatment plant', 'Treats sewage before it reaches the river.', '#7c53d6') + '<h2>' + esc(p.plant_name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.technology || '') + (isNew ? ' · <b>commissioned 2024–2026</b>' : '') + '</p>';
   const take = p.ngt_compliant === true ? 'One of the few plants that meets NGT norms — ' + (p._river === 'ganga' ? 'only 19 of 151 plants on the Ganga do.' : p._river === 'yamuna' ? 'only 3 of 115 plants on the Yamuna do.' : p._river === 'sabarmati' ? 'the first on the Sabarmati to do so.' : p._river === 'cauvery' ? 'the first on the Cauvery to do so.' : 'one of only 3 plants on the Godavari that do — Shirdi (16 MLD), Pathanpura (45 MLD) and Rehmat Nagar (25 MLD).')
     : p.ngt_compliant === false ? 'Fails NGT norms' + (p.noncompliance_reason ? ' — ' + esc(p.noncompliance_reason) : '.') + ' Treated sewage that is still too dirty to meet the standard.'
     : 'Never assessed against NGT norms — its outlet quality is not publicly graded.';
@@ -769,7 +920,7 @@ function showStp(p) {
     '<div class="cell"><div class="k">Actually treated</div><div class="v">' + num(p.utilised_mld, 0) + ' <small>MLD</small></div></div>' +
     '<div class="cell"><div class="k">Utilisation</div><div class="v">' + (util != null ? Math.round(util) + '<small>%</small>' : '—') + '</div></div>' +
     '<div class="cell"><div class="k">Meets MoEFCC 2017</div><div class="v" style="font-size:14px">' + (p.moefcc_compliant === true ? 'Yes' : p.moefcc_compliant === false ? 'No' : 'Not assessed') + '</div></div></div>';
-  if (util != null) html += hbarRow('Utilisation', Math.min(util, 100), 100, util < 50 ? '#dc2626' : util < 75 ? '#ea580c' : '#16a34a', Math.round(util) + '% of capacity',
+  if (util != null) html += hbarRow('Utilisation', Math.min(util, 100), 100, util < 50 ? '#cf4444' : util < 75 ? '#dd6b20' : '#16a34a', Math.round(util) + '% of capacity',
     'Utilisation: ' + Math.round(util) + '% of ' + num(p.capacity_mld, 0) + ' MLD capacity — ' + num(p.utilised_mld, 0) + ' MLD actually treated');
   if (p.effluent_bod_mg_l != null || p.effluent_cod_mg_l != null) html += effluentBars(p);
   else if (p._river === 'ganga') html += '<p class="note-box">No effluent values published for this plant.</p>';
@@ -833,7 +984,7 @@ function showStp(p) {
 function showWq(p) {
   const bod = +p.bod_latest, doV = +p.do_latest;
   const over = !isNaN(bod) && bod > 3;
-  let html = typeChip('Water-quality monitoring station', 'Where river water is sampled and tested.', '#0369a1') + '<h2>' + esc(p.station) + '</h2><p class="sub">' + esc(p.state) + ' · water-quality station · ' + esc(p.source || 'Ganga Knowledge Portal') + '</p>';
+  let html = typeChip('Water-quality monitoring station', 'Where river water is sampled and tested.', '#2f7ea8') + '<h2>' + esc(p.station) + '</h2><p class="sub">' + esc(p.state) + ' · water-quality station · ' + esc(p.source || 'Ganga Knowledge Portal') + '</p>';
   html += takeaway(isNaN(bod) ? 'No recent BOD reading published for this station.'
     : over ? 'Latest BOD ' + num(bod) + ' mg/l — ' + Math.round(bod / 3 * 10) / 10 + '× the 3 mg/l bathing standard. This stretch is not safe for bathing.'
     : 'Latest BOD ' + num(bod) + ' mg/l — within the 3 mg/l bathing standard.');
@@ -842,15 +993,15 @@ function showWq(p) {
     '<div class="cell"><div class="k">DO — latest (' + esc(p.do_latest_year || '') + ')</div><div class="v">' + num(doV) + ' <small>mg/l</small></div></div>' +
     '<div class="cell"><div class="k">pH — latest</div><div class="v">' + num(p.ph_latest) + '</div></div>' +
     '<div class="cell"><div class="k">Faecal coliform — latest</div><div class="v" style="font-size:14px">' + num(p.fc_latest, 0) + ' <small>MPN/100 ml</small></div></div></div>';
-  if (!isNaN(bod)) html += '<div class="chart-title">BOD vs the 3 mg/l bathing standard</div>' + hbarRow('BOD', Math.min(bod, 12), 12, over ? '#dc2626' : '#16a34a', num(bod) + ' mg/l',
+  if (!isNaN(bod)) html += '<div class="chart-title">BOD vs the 3 mg/l bathing standard</div>' + hbarRow('BOD', Math.min(bod, 12), 12, over ? '#cf4444' : '#16a34a', num(bod) + ' mg/l',
     'BOD ' + num(bod) + ' mg/l vs the 3 mg/l bathing standard — ' + (over ? Math.round(bod / 3 * 10) / 10 + '× the limit' : 'within the limit'));
-  if (!isNaN(doV)) html += hbarRow('DO (fish need ≥ 5)', Math.min(doV, 10), 10, doV < 5 ? '#dc2626' : '#16a34a', num(doV) + ' mg/l',
+  if (!isNaN(doV)) html += hbarRow('DO (fish need ≥ 5)', Math.min(doV, 10), 10, doV < 5 ? '#cf4444' : '#16a34a', num(doV) + ' mg/l',
     'Dissolved oxygen ' + num(doV) + ' mg/l — fish need 5 mg/l or more, ' + (doV < 5 ? 'this stretch is below it' : 'this stretch is above it'));
   if (p.bod_earliest != null && p.bod_latest != null) {
     html += '<div class="chart-title">Change since ' + esc(p.bod_earliest_year) + '</div>' +
       hbarRow('Then (' + p.bod_earliest_year + ')', +p.bod_earliest, Math.max(+p.bod_earliest, +p.bod_latest, 3), '#94a3b8', num(p.bod_earliest) + ' mg/l',
         'BOD in ' + p.bod_earliest_year + ': ' + num(p.bod_earliest) + ' mg/l') +
-      hbarRow('Now (' + p.bod_latest_year + ')', +p.bod_latest, Math.max(+p.bod_earliest, +p.bod_latest, 3), over ? '#dc2626' : '#16a34a', num(p.bod_latest) + ' mg/l',
+      hbarRow('Now (' + p.bod_latest_year + ')', +p.bod_latest, Math.max(+p.bod_earliest, +p.bod_latest, 3), over ? '#cf4444' : '#16a34a', num(p.bod_latest) + ' mg/l',
         'BOD in ' + p.bod_latest_year + ': ' + num(p.bod_latest) + ' mg/l — ' + esc(p.bod_trend || '')) +
       '<p class="chart-sub">Trend: <b>' + esc(p.bod_trend || '—') + '</b> (' + (p.bod_change_pct != null ? (+p.bod_change_pct > 0 ? '+' : '') + p.bod_change_pct + '%' : 'change not computed') + ')</p>';
   }
@@ -858,7 +1009,7 @@ function showWq(p) {
     const years = p._river === 'yamuna' ? [2021, 2022, 2023, 2024, 2025] : p._river === 'sabarmati' ? [2018, 2020, 2023] : p._river === 'cauvery' ? [2009, 2022, 2023, 2025] : p._river === 'godavari' ? [2021, 2025] : [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025];
     const vals = years.map((y) => { const v = +p['bod_' + y]; return isNaN(v) ? null : v; });
     if (vals.some((v) => v != null)) {
-      html += '<div class="chart-title">BOD by year, ' + years[0] + '–' + years[years.length - 1] + '</div>' + sparkline(vals, '#dc2626', years) +
+      html += '<div class="chart-title">BOD by year, ' + years[0] + '–' + years[years.length - 1] + '</div>' + sparkline(vals, '#cf4444', years) +
         '<p class="chart-sub">' + years.map((y, i) => y + ': ' + (vals[i] == null ? '—' : num(vals[i]))).join(' · ') + ' mg/l.' +
         (p._river === 'yamuna' ? ' No usable 2014–2020 series exists publicly.' : p._river === 'sabarmati' ? ' Three non-comparable snapshots: 2018 stretch maxima, 2020 lockdown-month samples, 2023 yearly averages — no continuous series.' : p._river === 'cauvery' ? ' Four non-comparable snapshots: 2009 CPCB values (Tamil Nadu stations only — shown in the &ldquo;Change since&rdquo; comparison; no per-year column exists for 2009), 2022 and 2023 KSPCB March samples, 2025 MPR single-month samples — no continuous series.' : p._river === 'godavari' ? ' Two non-comparable snapshots: 2021 values are CPCB 2019–21 stretch maxima plus Telangana June–July 2021 monthly samples; 2025 values are Andhra Pradesh January 2025 single-month samples — no continuous series.' : '') + ' Hover a dot for that year&rsquo;s reading.</p>';
     }
@@ -935,7 +1086,7 @@ function townTabTreat(p, t, river) {
     '<div class="cell"><div class="k">Treatment plants</div><div class="v">' + t.stps + ' <small>· ' + num(t.capacity, 0) + ' MLD capacity</small></div></div>' +
     '<div class="cell"><div class="k">Plants meeting NGT norms</div><div class="v">' + t.compliant + ' <small>of ' + t.assessed + ' assessed</small></div></div></div>';
   h += '<div class="chart-title">Untapped flow vs treatment capacity</div>';
-  h += hbarRow('Untapped drains', t.untapped, Math.max(t.untapped, t.capacity, 1), '#dc2626', num(t.untapped) + ' MLD',
+  h += hbarRow('Untapped drains', t.untapped, Math.max(t.untapped, t.capacity, 1), '#cf4444', num(t.untapped) + ' MLD',
     'Untapped drains carry ' + num(t.untapped) + ' MLD straight into the river — no treatment at all');
   h += hbarRow('Treatment capacity', t.capacity, Math.max(t.untapped, t.capacity, 1), '#2563eb', num(t.capacity, 0) + ' MLD',
     'Treatment capacity: ' + num(t.capacity, 0) + ' MLD across ' + t.stps + ' plant' + (t.stps === 1 ? '' : 's'));
@@ -943,7 +1094,7 @@ function townTabTreat(p, t, river) {
   h += '<div class="chart-title">Plants vs NGT norms — one dot per plant</div><div class="dot-row">' +
     Array.from({ length: t.stps }, (_, i) => {
       const st = state.data[river].stps.features.filter((f) => f.properties.town === p.town)[i];
-      const c = !st ? '#9ca3af' : st.properties.ngt_compliant === true ? '#16a34a' : st.properties.ngt_compliant === false ? '#dc2626' : '#9ca3af';
+      const c = !st ? '#9ca3af' : st.properties.ngt_compliant === true ? '#16a34a' : st.properties.ngt_compliant === false ? '#cf4444' : '#9ca3af';
       const status = !st ? 'unknown' : st.properties.ngt_compliant === true ? 'meets NGT norms' : st.properties.ngt_compliant === false ? 'fails NGT norms' : 'not assessed';
       const tip = st ? st.properties.plant_name + ' — ' + num(st.properties.capacity_mld, 0) + ' MLD · ' + status + ' · tap to open its card' : 'Plant ' + (i + 1);
       const open = st ? ' data-open="stp|' + river + '|' + esc(st.properties.plant_name) + '|' + esc(p.town) + '"' : '';
@@ -986,7 +1137,7 @@ function townTabPeople(p, anchor, rr) {
     h += '<div class="chart-title">Religion — ' + esc(rr.religion_basis) + '</div>';
     const max = Math.max.apply(null, rr.religion.map((r) => r[1]));
     rr.religion.forEach(([name, v]) => {
-      h += hbarRow(name, v, max, name === 'Hindu' ? '#ea580c' : name === 'Muslim' ? '#16a34a' : '#94a3b8', v.toFixed(2) + '%',
+      h += hbarRow(name, v, max, name === 'Hindu' ? '#dd6b20' : name === 'Muslim' ? '#16a34a' : '#94a3b8', v.toFixed(2) + '%',
         name + ': ' + v.toFixed(2) + '% of the district population (Census of India 2011)');
     });
     h += '<p class="chart-sub">District-level shares, Census of India 2011. The two large groups are shown prominently; small slices are grouped legibly.</p>';
@@ -1128,14 +1279,16 @@ function buildActionList() {
     });
   const ordered = items.slice(0, 30);
   state.actionItems = ordered;
-  const scope = state.riverFilter === 'all' ? 'both rivers' : 'the ' + RIVERS[state.riverFilter].label;
-  $('#actionIntro').textContent = 'The worst problems on ' + scope + ', worst first — the biggest untapped drains, the biggest failing treatment plants, and the towns with the largest untreated gap. Each one says what must happen and who is responsible. Tap any row to fly the map to it.';
+  const scope = state.riverFilter === 'all' ? 'all five rivers' : 'the ' + RIVERS[state.riverFilter].label;
+  $('#actionIntro').innerHTML = state.riverFilter === 'all'
+    ? 'The <b>30</b> worst problems across all five rivers, worst first — drawn from <b>781</b> drains carrying <b>962.89 tonnes</b> of BOD a day, while only <b>25 of 507</b> treatment plants meet NGT norms. Each one says what must happen and who is responsible. Tap any row to fly the map to it.'
+    : 'The <b>30</b> worst problems on ' + scope + ', worst first — the biggest untapped drains, the biggest failing treatment plants, and the towns with the largest untreated gap. Each one says what must happen and who is responsible. Tap any row to fly the map to it.';
   $('#actionList').innerHTML = ordered.map((it, i) => {
     const bw = it.barMax > 0 ? Math.max(2, Math.min(100, (it.barValue / it.barMax) * 100)) : 0;
     return '<li data-act="' + i + '" tabindex="0"><h3>' + esc(it.title) + '</h3>' +
       '<div class="where"><b>' + esc(riverLabel(it.river)) + '</b> · ' + esc(it.town) + ' · ' + esc(it.kind) + '</div>' +
       '<div class="fig">' + esc(it.fig) + '</div>' +
-      '<div class="action-bar"><div class="hbar-track"><div class="hbar-fill" style="width:' + bw + '%;background:#dc2626" data-tip="' + esc(it.barLabel + ' — ' + it.kind + ' in ' + it.town + ', ' + riverLabel(it.river)) + '"></div></div></div>' +
+      '<div class="action-bar"><div class="hbar-track"><div class="hbar-fill" style="width:' + bw + '%;background:#cf4444" data-tip="' + esc(it.barLabel + ' — ' + it.kind + ' in ' + it.town + ', ' + riverLabel(it.river)) + '"></div></div></div>' +
       '<p class="what"><b>What must happen:</b> ' + esc(it.what) + '</p>' +
       '<p class="who"><b>Who is responsible:</b> ' + esc(it.who) + '</p>' +
       '<button class="locate-btn" type="button">⌖ Show on map</button></li>';
@@ -1642,7 +1795,14 @@ function switchTab(name) {
     $('#tab' + t[0].toUpperCase() + t.slice(1)).classList.toggle('active', t === name);
     $('#' + t + 'View').hidden = t !== name;
   });
-  if (name === 'map') setTimeout(() => map.invalidateSize(), 50);
+  setMenuOpen(false);
+  $('#navAction').classList.toggle('active', name === 'action');
+  $('#navData').classList.toggle('active', name === 'data');
+  if (name !== 'map') closeFlyouts();
+  // every view switch starts at the top — otherwise a scrolled-down Action
+  // list carries its scroll position into the Data view (hero out of view)
+  window.scrollTo(0, 0);
+  if (name === 'map') { setTimeout(() => map.invalidateSize(), 50); }
   if (name === 'data') renderStandards();
   if (name === 'live') renderLivePanel();
 }
@@ -1650,10 +1810,66 @@ $('#tabMap').addEventListener('click', () => switchTab('map'));
 $('#tabAction').addEventListener('click', () => switchTab('action'));
 $('#tabData').addEventListener('click', () => switchTab('data'));
 $('#tabLive').addEventListener('click', () => switchTab('live'));
-$('#shortcomingsOnly').addEventListener('change', (e) => {
-  state.shortcomingsOnly = e.target.checked;
-  buildLayers();
+
+/* ============================== GNW chrome: menu, main nav, share ============================== */
+/* Share = a deep link to the exact map view (centre, zoom, river, layers),
+   read back on load by readShareParams() in init. */
+function shareUrl() {
+  const c = map.getCenter();
+  const params = new URLSearchParams();
+  params.set('lat', c.lat.toFixed(4));
+  params.set('lng', c.lng.toFixed(4));
+  params.set('zoom', String(map.getZoom()));
+  params.set('river', state.riverFilter);
+  params.set('layers', state.activeLayers.join(','));
+  return location.origin + location.pathname + '?' + params.toString();
+}
+let toastTimer = null;
+function showToast(msg) {
+  const t = $('#toast');
+  t.textContent = msg;
+  t.hidden = false;
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.hidden = true; }, 3500);
+}
+async function copyLink(url, msg) {
+  try { await navigator.clipboard.writeText(url); showToast(msg); }
+  catch (e) {
+    const ta = document.createElement('textarea');
+    ta.value = url; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); showToast(msg); }
+    catch (e2) { showToast('Copy this link: ' + url); }
+    ta.remove();
+  }
+}
+/* The open MORE dropdown drops over the map's top-right icon row — hide the
+   row while the menu is open (it returns when the menu closes). */
+function setMenuOpen(open) {
+  $('#viewMenu').hidden = !open;
+  $('#menuBtn').setAttribute('aria-expanded', String(open));
+  document.body.classList.toggle('menu-open', open);
+}
+$('#menuBtn').addEventListener('click', (e) => {
+  e.stopPropagation();
+  setMenuOpen($('#viewMenu').hidden);
 });
+document.addEventListener('click', (e) => {
+  const m = $('#viewMenu');
+  if (!m.hidden && !e.target.closest('.menu-wrap')) setMenuOpen(false);
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') { setMenuOpen(false); closeFlyouts(); }
+});
+$('#navLayers').addEventListener('click', () => { switchTab('map'); toggleFlyout('layers'); });
+$('#navLegend').addEventListener('click', () => { switchTab('map'); toggleFlyout('legend'); });
+$('#navAction').addEventListener('click', () => switchTab('action'));
+$('#navData').addEventListener('click', () => switchTab('data'));
+$('#searchBtn').addEventListener('click', () => { switchTab('map'); openFlyout('layers'); $('#townSearch').focus(); });
+$('#shareBtn').addEventListener('click', () => copyLink(shareUrl(), 'Link copied — it opens this exact map view.'));
+$('#locateBtn').addEventListener('click', () => { switchTab('map'); openFlyout('layers'); $('#locateMe').click(); });
+$('#heroShare').addEventListener('click', () => copyLink(location.href, 'Page link copied.'));
+$('#layersClose').addEventListener('click', () => closeFlyouts());
+$('#legendClose').addEventListener('click', () => closeFlyouts());
 function updateHeaderCounts() {
   const rivers = activeRivers();
   let drains = 0, stps = 0, stpsTotal = 0, wq = 0, wqTotal = 0, towns = 0, courses = 0, ind = 0, newNote = '';
@@ -1690,12 +1906,21 @@ async function setRiverFilter(filter) {
   $('#mapLoading').hidden = true;
   applyRiverScope();
 }
+/* A shared view (?lat=&lng=&zoom=) wins over the default fit-to-data on load:
+   apply it last in the load flow, and only once — a later river-filter
+   change fits its own scope instead of snapping back to the shared view. */
+function applyShareView() {
+  if (!state._shareView) return false;
+  map.setView([state._shareView.lat, state._shareView.lng], state._shareView.zoom);
+  state._shareView = null; // consumed: later filter changes fit their own scope
+  return true;
+}
 function applyRiverScope() {
   buildLayers();
   updateHeaderCounts();
   renderDataTab();
   buildActionList();
-  fitScope();
+  if (!applyShareView()) fitScope();
 }
 function fitScope() {
   const bounds = L.latLngBounds();
@@ -1706,9 +1931,31 @@ function fitScope() {
 }
 $('#riverFilter').addEventListener('change', (e) => setRiverFilter(e.target.value));
 
+/* ---- share links: ?lat=&lng=&zoom=&river=&layers= — read on load ---- */
+function readShareParams() {
+  const q = new URLSearchParams(location.search);
+  const lat = parseFloat(q.get('lat')), lng = parseFloat(q.get('lng')), zoom = parseInt(q.get('zoom'), 10);
+  const river = q.get('river');
+  const layers = (q.get('layers') || '').split(',').filter((k) => allLayerKeys().indexOf(k) !== -1);
+  if (layers.length) state.activeLayers = layers;
+  if (!isNaN(lat) && !isNaN(lng) && lat >= -90 && lat <= 90 && lng >= -180 && lng <= 180) {
+    state._shareView = { lat, lng, zoom: (!isNaN(zoom) && zoom >= 0 && zoom <= 19) ? zoom : 6 };
+  }
+  return (river && RIVERS[river]) ? river : 'all';
+}
+
 /* ============================== init ============================== */
 (async function init() {
   try { state.religionRuling = await fetchJSON('data/religion_ruling.json'); } catch (e) { state.religionRuling = {}; }
   renderStandards();
-  await setRiverFilter('all');
+  const shareRiver = readShareParams();
+  await setRiverFilter(shareRiver);
+  // fallback: if the data failed to load, applyRiverScope never ran, so the
+  // shared view was not applied there — apply it here instead
+  if (state._shareView) map.setView([state._shareView.lat, state._shareView.lng], state._shareView.zoom);
+  // flyouts open only from the main nav — nothing open by default; make
+  // sure the top bar is never clipped by a restored scroll offset
+  window.scrollTo(0, 0);
+  // Layers "Start here" hint (bubble + pulse) — every fresh load until the × dismisses it
+  maybeShowLayersHint();
 })();

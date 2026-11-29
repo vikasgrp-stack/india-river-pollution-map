@@ -63,6 +63,26 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 ## Backlog
 
 ### P0 — do first
+- [ ] Bring back the Layers "Start here" cue (John, 2026-11-29): the
+  focus on Layers saying "start here" is missing from the live site.
+  Cause: PR #34's hint was once-per-visitor — the localStorage flag
+  `layersHintSeen` was set by opening any sheet, so anyone who had
+  ever opened Layers never saw it again. Fix: the bubble + pulse show
+  on every fresh page load until the user explicitly dismisses them
+  with the bubble's × (the only path that sets the flag); opening
+  Layers or any other sheet only hides the cue for that load. Reword
+  the bubble to "Start here — Layers: choose what the map shows".
+  — claimed by s.advitya, 2026-11-29. Branch
+  `s.advitya/layers-hint-back`.
+- [ ] FIRST — Remove every link to the git repo from the site (John,
+  2026-11-29): the site must not expose the repo. The only repo link
+  on the site is the Report/feedback correction-issue link
+  (`ISSUE_URL` in app.js, used by the bottom-bar Report item and the
+  top-right feedback icon button). Remove the constant, the
+  `reportIssueUrl()` helper, both buttons and their listeners. No
+  replacement reporting channel is named yet — the Report entry goes
+  away until John picks one. — claimed by s.advitya, 2026-11-29.
+  Branch `s.advitya/remove-repo-links`.
 - [x] Fix Ganga STP locations: satellite-verify the plants that were
   plotted at town centroids. Done 2026-11-27 by vikas.singh.76 —
   33 plants located on 24 sites (Prayagraj 8, Varanasi 6, Kanpur 6,
@@ -89,7 +109,44 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   icon size with the map zoom (on `zoomend`, keeping shape = type,
   size = magnitude, colour = status), with a cap so markers do not
   get absurd at very high zoom. Check on desktop and phone at street
-  zoom (z13–15). — unclaimed, next item
+  zoom (z13–15). — claimed by s.advitya, 2026-11-29. Branch `s.advitya/zoom-marker-icons`.
+- [ ] Make the bottom bar's Layers button discoverable and the sheet
+  close control obvious (John's live-site feedback 2026-11-29, after
+  PR #30 merged): first-time visitors do not notice the bottom bar,
+  and the chevron-down close icon is not intuitive. Fix: a first-visit
+  hint bubble above the Layers button ("Layers — choose what the map
+  shows") + a gentle lime pulse on the Layers button until first tap,
+  shown once per visitor (localStorage `layersHintSeen`, reduced-motion
+  disables the pulse); replace the chevron with a labeled "Close ×"
+  button on both sheets + a drag-handle bar at the top edge. Keep the
+  other close paths (same bottom-bar icon, Escape). Also in this branch
+  (John, same review): (C) the footer attribution block is deleted —
+  the "Built from government publications…" sourcing sentence moves to
+  the top of the Data view's Sources section, the Esri/OSM credits are
+  not duplicated (Leaflet's attribution control already carries them);
+  (D) both sheets get a frosted-glass treatment
+  (rgba(255,255,255,0.88) + backdrop-filter blur(8px), translucent
+  background as the fallback) so the map stays visible behind them.
+  — claimed by s.advitya, 2026-11-29. Branch
+  `s.advitya/layers-discoverability`.
+- [ ] Google Maps-style left panels on desktop (John, 2026-11-29 — he
+  clarified the navigation/panels belong on the LEFT, like Google
+  Maps (panels/directions on the left) and GNW desktop (left sidebar
+  + left drawers), not the right). Supersedes the smaller left-anchor
+  round (sheets docked bottom-left), which never started. On wide
+  screens (>760px): the bottom bar becomes a left sidebar (~72px,
+  icon + label, same four items (Report removed by the repo-links removal, main 39fcf7cd)); Layers and Legend open as left
+  drawers docked right of the sidebar (~300px, frosted, Close
+  top-right) instead of bottom sheets; the town detail panel docks
+  to the left too; a compact Streets/Satellite toggle moves to the
+  top-right icon row and is removed from the Layers sheet MAP
+  SETTINGS and the Legend basemap bar (exactly one basemap control);
+  sheet transparency 0.88 → ~0.80 with blur(8px), readable on both
+  basemaps. On phones (≤760px) everything stays as it is: bottom
+  bar + bottom sheets. The first-visit hint anchors to the Layers
+  button wherever it lives. Presentation only — index.html,
+  styles.css, app.js; no data files touched, no counts changed. —
+  claimed by s.advitya, 2026-11-29. Branch `s.advitya/left-panels`.
 - [ ] Verify the live Vercel site loads all 5 rivers, the Data tab,
   and the Action list, and note the result + date here. — unclaimed
 - [ ] Add a data-validation check (script or checklist): string
@@ -251,6 +308,18 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 
 ## In Progress
 
+- Zoom-relative marker icons (s.advitya, 2026-11-29): markers grow with map zoom so they stay visible and tappable after clicking a cluster bubble (John, live-site screenshot at Kasganj). Fix: scale marker icons with zoom on `zoomend` via a CSS scale variable, keeping shape = type, size = magnitude, colour = status, capped so the largest markers do not get absurd at very high zoom. Check on desktop and phone at street zoom (z13–15). Branch `s.advitya/zoom-marker-icons`.
+
+- Layers "Start here" cue back (s.advitya, 2026-11-29): the hint
+  bubble + pulse show on every fresh load until explicitly dismissed
+  with the ×; opening a sheet only hides them for that load. See P0.
+  Branch `s.advitya/layers-hint-back`.
+
+- Remove repo links from the site (s.advitya, 2026-11-29): the site
+  must not expose the git repo — remove the correction-issue link
+  (ISSUE_URL) behind the Report item and feedback button. Branch
+  `s.advitya/remove-repo-links`.
+
 - Multi-select layer chips (vikas.singh.76, 2026-11-27): layer
   chips toggle on/off so any combination of layers can be shown,
   on branch `vikas.singh.76/layer-multi-select`.
@@ -320,6 +389,60 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   genuine misses. Ship verified batches; do not rush
   unverified courses. Approved by John 2026-11-28. Branch
   `s.advitya/ganga-tributary-drains`.
+
+- GNW-style restyle (s.advitya, 2026-11-29): restyle the whole
+  site after Global Nature Watch, the direction John chose
+  2026-11-29 — white top bar with a green logo block, the top
+  tabs moved into a MORE ☰ hamburger menu top-right, a bottom
+  anchor nav bar (Layers / Legend / Action list / Data /
+  Report), top-right icon buttons (search, share, locate,
+  feedback), light pills instead of dark navy layer chips,
+  softer marker/cluster colours (same encoding: shape = type,
+  size = magnitude, colour = status), Libre Franklin sans,
+  dark charcoal hero bands on the Data / Action / Live views
+  with bold numbers inline, a bold dark outline on the 10 km
+  corridor, a collapsible filters panel at ALL screen widths,
+  a working share deep link (?lat=&lng=&zoom=&river=&layers=,
+  read on load) and a report-a-correction button (prefilled
+  GitHub issue, no backend). Presentation only — index.html,
+  styles.css, app.js; no data files touched, no counts
+  changed, marker-builder functions left intact. The
+  zoom-relative icon-size fix (P0, PR #28) waits for this
+  restyle to merge (app.js ordering). Overlaps
+  vikas.singh.76's open PR #13 (style polish) and PR #18
+  (deep links #7, report-a-correction #9) — noted here only,
+  his PRs not touched. DO NOT MERGE until John reviews the
+  Vercel preview. Branch `s.advitya/gnw-restyle`.
+
+- Layers discoverability + sheet close (s.advitya, 2026-11-29):
+  John's live-site feedback after PR #30 merged — first-time
+  visitors do not notice the bottom-bar Layers button, and the
+  chevron-down close icon is not intuitive. First-visit hint
+  bubble above the Layers button + a gentle lime pulse on the
+  button until first tap (once per visitor, localStorage flag,
+  reduced-motion disables the pulse); labeled "Close ×" button
+  on both sheets + a drag-handle bar at the top edge; same-icon
+  and Escape close paths kept. Also in this branch (John, same review):
+  the footer attribution block is deleted (sourcing sentence moved to
+  the Data view's Sources section; Esri/OSM credits not duplicated —
+  Leaflet's attribution control carries them) and both sheets get a
+  frosted-glass treatment so the map stays visible behind them.
+  Branch `s.advitya/layers-discoverability`.
+
+- Google Maps-style left panels on desktop (s.advitya, 2026-11-29):
+  John clarified the navigation/panels belong on the LEFT, like
+  Google Maps (panels/directions on the left) and GNW desktop (left
+  sidebar + left drawers). On wide screens the bottom bar becomes a
+  left sidebar, Layers/Legend open as left drawers, the town detail
+  panel docks left, and a Streets/Satellite toggle moves to the
+  top-right icon row (removed from both sheets, one basemap control).
+  Sheets go more transparent (0.88 → ~0.80, blur kept). Phones
+  unchanged: bottom bar + bottom sheets. Supersedes the smaller
+  left-anchor round, which never started (its fresh clone was flagged
+  by a security check and left untouched; this branch starts from
+  the verified layers-discoverability work dir, byte-identical to
+  main 7a729ee9). Branch `s.advitya/left-panels`.
+
 
 ## Open questions for the user
 
@@ -691,6 +814,30 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the repo (`research_notes/2026-11-28-new-themes.md`)
   so the other accounts can see the sources, not just
   the backlog line.
+- 2026-11-28 — vikas.singh.76: Data-validation check built (P0, first
+  recommended improvement from 2026-11-27). New
+  `scripts/validate_data.py` (stdlib only, no build step): every CSV
+  parses, every GeoJSON parses, GeoJSON <-> CSV parity per layer
+  (composite ids where the data needs them — drains/industries by
+  name+town, towns by town+state, WQ by station code falling back to
+  the station name), coordinates in range with geometry matching the
+  lat/lon properties (0.001 deg tolerance for rounded properties),
+  duplicate ids, numeric sanity (capacities, populations, BOD/DO/pH/FC
+  bounds, earliest year <= latest year), town references, and every
+  file app.js loads exists. New `.github/workflows/validate-data.yml`
+  runs it on every PR touching data/, the script or app.js, and on
+  push to main. Fixed the one error it found: Meerut was in
+  `data/ganga/people.geojson` but missing from `people.csv` — the row
+  was restored from the GeoJSON feature (pop. 1,305,429), Ganga towns
+  493 -> 494 in the CSV. Validator now exits 0 on main (0 errors).
+  What it surfaces as warnings (reported, not failing): 25 plants
+  running above installed capacity (overloaded — real CPCB data, not
+  a data error), 26 Yamuna WQ stations with no station code, shared
+  town-centre coordinates (by design), 237 Ganga drain towns and 51
+  Ganga / 51 Yamuna STP towns not matching people.csv town names
+  (naming variants — a normalisation job, not fixed here), and empty
+  drain-course layers for Sabarmati/Cauvery/Godavari. Branch
+  `vikas.singh.76/data-validation`.
 - 2026-11-29 — s.advitya: Ganga river line corrected at Fatua
   (John approved 2026-11-28). Repo vertices 1125–1146 replaced
   with OSM way 729102325 (1,335 → 1,454 main-line points; east
@@ -706,6 +853,37 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Chetawala marked "on unmapped channel" (closer satellite
   look: real but unmapped channel through the pin). No
   coordinates moved. Branch `s.advitya/ganga-river-line-fix`.
+- 2026-11-29 — vikas.singh.76: Sewage treatment gap per town (approved
+  theme, first pass by s.advitya in
+  research_notes/2026-11-28-treatment-gap.md; second pass
+  research_notes/2026-11-29-sewage-gap-second-pass.md). New
+  `data/treatment_gap.json` (228 town rows + Delhi/Kolkata metro
+  aggregates + national/Ganga-front/NMCG context), built by new
+  `scripts/build_treatment_gap.py` from new
+  `data/treatment_gap_sources.csv` (39 published generation figures)
+  joined to the live plant files — rerun the script after any plant-file
+  update. Headline: generation published for only 39 of 228 towns (83%
+  of plant towns have no published generation figure); 17 towns have a
+  computable gap — biggest Bengaluru 1,799.98 MLD, Ahmedabad 625,
+  Kanpur 441.44, Faridabad 334, Sambhajinagar 216. Delhi metro gap
+  1,115.81 (DPCC 2026 generation 3,637), Kolkata metro 3,331.75.
+  installed_mld excludes "proposed" plants (Godavari has 80);
+  treated_measured is false where no plant reports a flow or every
+  reporting plant's flow exactly equals its capacity (placeholder —
+  Nashik, Nagpur, Trimbakeshwar); Patna's treated flow (208.13 MLD)
+  comes from the Bihar MPR Nov 2025, not the repo. Delhi/Kolkata town
+  rows carry no generation figure or gap — those live on the metro
+  aggregates. Verified: every per-town sum in the research table
+  recomputed from live main and matched (0 mismatches); the JSON's
+  placeholder flags are computed from the live data — 2 of the research
+  table's 31 flags do not hold (Badrinath, Kirti Nagar: no plant's flow
+  equals its capacity). Follow-ups logged in the research note, not done
+  here: Bihar plant-file gaps (13 towns with completed plants missing
+  from the Ganga file), Haryana undercounts (Gurugram missing ~8 plants
+  / ~190 MLD, Faridabad, Karnal, Panipat, Sonepat, Yamuna Nagar),
+  Delhi ~623 MLD and Bengaluru ~24 plants missing; no UI yet — the gap
+  layer/display wording is still to be built. Branch
+  `vikas.singh.76/sewage-gap`.
 - 2026-11-29 — s.advitya: Ganga drains batch 2 done (John
   approved 2026-11-28). The 25 main-stem drains 1–2 km from
   the river: 17 on or near a mapped channel, 16 courses
@@ -719,6 +897,22 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   CPCB outfall data) plus Nehru Drain Prayagraj (545 m,
   needs a satellite look) and 7 no-channel drains. No
   coordinates moved. Branch `s.advitya/ganga-drains-batch2`.
+- 2026-11-28 — vikas.singh.76: Nabadwip STP locations corrected (first
+  batch of the all-towns programme, PR #26). Both plants were plotted
+  on the Nabadwip town centroid (23.4086684, 88.3657991); research
+  found one campus at 23.396371, 88.369147 — labelled place
+  "Nabadwip Sewage Treatment Plant" (pin <1 m away) — and Google
+  Maps satellite (2026-11-28) confirmed both the WSP pond complex
+  (3+ large rectangular ponds, largest ~150 x 60-80 m) and the ASP
+  structures (2x2 tank block, circular clarifier) on the same site,
+  no second campus within 500 m. Both STP-WB-136 (10.5 MLD WSP,
+  non-operational) and STP-WB-137 (9.5 MLD ASP, operational, 4.1
+  MLD) moved to 23.396371, 88.369147, `coord_accuracy`
+  satellite-verified, confidence HIGH, in GeoJSON + CSV in lockstep
+  (Ganga satellite-verified 33 -> 35). Flagged, not changed: CAG
+  audit says the old WSP was installed 1995, repo data says 1988;
+  CAG/NMCG say the 9.5 MLD plant was commissioned 2022, repo data
+  says 2021. Branch `vikas.singh.76/nabadwip-stp-locations`.
 - 2026-11-29 — s.advitya: Three new-theme research notes
   copied into the repo (John asked 2026-11-28 to keep research
   in the repo under s.advitya's name, data in the repo not
@@ -750,6 +944,29 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   GeoTIFFs (~345 MB) stay in the workspace and are
   referenced in the note, not in the repo. Branch
   `s.advitya/new-themes-notes`.
+- 2026-11-28 — vikas.singh.76: Jalangi River gets its first water-quality
+  station (Mayapur data pull). NWMP station 2514 "RIVER JALANGI, D/S OF
+  KRISHNANAGAR, NADIA" added to `data/ganga/water_quality.geojson` +
+  `.csv` in lockstep (Ganga WQ stations 115 -> 116). Coordinate
+  23.410706, 88.456898 read off OpenStreetMap 2026-11-28: a point on
+  the Jalangi ~3.5 km west-north-west of Krishnanagar town centre —
+  the river loops west around the town, so downstream is WNW, not
+  south; the channel is labelled Jalangi on both sides there
+  (high confidence). The confluence with the Bhagirathi is at
+  23.412005, 88.380906, between Hulor Ghat and Swarupganj Ghat
+  (medium-high, braided mouth +/-100-200 m). Values are CPCB NWMP
+  2021 Table 4.5 min-max ranges only (BOD 2.0-6.2, DO 1.4-10.3, pH
+  7.3-8.1, FC 1700-63000, TC 4900-94000, FS 130-1300), so the
+  single-value fields carry the worst-case values (BOD 6.2, DO 1.4,
+  FC 63000, FS 1300) with the full ranges in the source field and
+  `bod_trend` stable / change 0.0 per the single-year-station
+  convention; pH left blank (no representative single value). No
+  gyanganga.ai time series for 2514 was found. Mayapur town row still
+  blocked: Ballaldighi (pop. 4,613, 401.24 ha, Census 2011, code
+  321668) is confirmed from Census-linked sources but is in neither
+  Nominatim nor labelled on OpenStreetMap, so no coordinate can be
+  placed responsibly; no row added. Branch
+  `vikas.singh.76/jalangi-station-2514`.
 - 2026-11-29 — s.advitya: Nehru Drain + Allenganj Nala
   satellite look, Prayagraj (John approved 2026-11-28).
   Nehru Drain CLOSED: the pin sits exactly on a dark
@@ -774,6 +991,21 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   field unchanged. Full record:
   `data/ganga/drains_audit_NOTES.md`. Branch
   `s.advitya/drains-nehru-allenganj`.
+- 2026-11-28 — vikas.singh.76: Ballaldighi town row added (Mayapur data
+  pull; user chose the Ballaldighi-row-at-the-Mayapur-point option).
+  `data/ganga/people.geojson` + `people.csv` in lockstep: Ballaldighi,
+  West Bengal, at 23.4383, 88.3929 (Wikipedia Mayapur locality
+  coordinate — repo convention; the mouza contains Mayapur, and the
+  locality point is 1.73 km from the ISKCON campus), pop. 4,613
+  (Census 2011, village code 321668), area 4.01 sq km, literacy
+  79.4%, sex ratio 932, rural village, Nabadwip constituency.
+  `coord_source` and `notes` state plainly that the coordinate is
+  Mayapur's, not Ballaldighi's own (Ballaldighi has no published
+  coordinate of its own — not in Nominatim, not labelled on OSM).
+  Ganga towns 494 -> 495 (GeoJSON) / 493 -> 494 (CSV). Flagged, not
+  touched: Meerut is in people.geojson but not in people.csv — a
+  pre-existing one-row mismatch. Branch
+  `vikas.singh.76/ballaldighi-town-row-2`.
 - 2026-11-29 — s.advitya: 10 km corridor buffer re-checked
   and rebuilt (John approved 2026-11-28). The old buffer was
   never built from the repo river line — it came from OSM
@@ -799,6 +1031,26 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   geometry — no new totals invented here. Full record:
   `data/ganga/drains_audit_NOTES.md`. Branch
   `s.advitya/ganga-corridor-buffer`.
+- 2026-11-28 — vikas.singh.76: Sambhajinagar (Chhatrapati
+  Sambhajinagar, Godavari) STP locations — first town of the
+  Godavari remainder batch. MPCB publishes lat/long for every STP
+  in the Monthly Progress Report Annexure-II; the coordinates are
+  identical in the Aug 2023 and Mar 2026 editions. Satellite-
+  verified on Google Maps 2026-11-28: Kanchanwadi 161 MLD
+  (19.837306, 75.288389, HIGH — labelled "Sewage Treatment
+  Plant", 8-basin SBR complex) and Zalta 35 MLD (19.853028,
+  75.418389, HIGH — labelled "STP Plant Corporation,
+  Aurangabad", beside the Sukhna River) both land on their
+  plants; Padegaon 10 MLD (19.886056, 75.293000, MEDIUM —
+  small tank block ~50 m west of the point, unlabelled).
+  Salim Ali Lake 5 MLD NOT moved: the MPCB point is in the
+  lake water and no plant footprint is visible anywhere on
+  the lake perimeter — the plant is under upgradation with
+  sewage diverted to Kanchanwadi. Banewadi 10 MLD stays at
+  the centroid (proposed, no footprint). Kanchanwadi is also
+  known as Nakshatrawadi (same plant, not a second one).
+  Godavari satellite-verified 15 -> 18. Branch
+  `vikas.singh.76/sambhajinagar-stp-locations`.
 - 2026-11-29 — s.advitya: Tributary drains audit, batch A
   (John approved 2026-11-28). The 199 drains with river !=
   Ganga; 11 already had courses (347.76 tpd), 188 uncoursed
@@ -823,6 +1075,28 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   176 uncoursed tributary drains remain (49.12 tpd). Full
   record: `data/ganga/drains_audit_NOTES.md`. Branch
   `s.advitya/ganga-tributary-drains`.
+- 2026-11-28 — vikas.singh.76: Nanded (Godavari) STP locations —
+  fourth town of the Godavari remainder batch. MPCB Annexure-II
+  coordinates, identical Aug 2023 and Mar 2026. Satellite-verified
+  on Google Maps 2026-11-29: Bondar 87 MLD (19.154722, 77.345556,
+  HIGH — six very large lagoons/ponds, labelled "Municipal Sewage
+  Treatment Plant 1"; morphology mismatch flagged, not changed —
+  the records say ASP, the satellite shows ponds/lagoons, so the
+  technology field may be wrong); Elichpur 30 MLD (19.135735,
+  77.3569679, HIGH — the MPCB point is farmland, the real ASP plant
+  with two clarifiers and four basins is 1.13 km south at the
+  labelled "Nanded STP 2"; pin uses the footprint); Sangvi 15 MLD
+  (19.193333, 77.334167, HIGH — compact ASP complex labelled
+  "15 MLD STP" ~60 m away; Asna River ~0.4 km north, drainage via
+  the Asna to the Godavari). Dunkin 10 MLD not placed (no
+  coordinates published, no footprint found) but re-centroided:
+  the old "town centroid" (19.0942729, 77.4832628) was the
+  Nominatim admin-boundary point at Hajapur Tanda, Mudkhed, ~20 km
+  east of the city — Dunkin now sits on the repo's true Nanded
+  town coordinate (19.15, 77.3, people.csv). The same wrong point
+  is shared by 34 Nanded drains rows, not fixed in this batch.
+  Godavari satellite-verified 18 -> 21. Branch
+  `vikas.singh.76/nanded-stp-locations`.
 - 2026-11-29 — s.advitya: Queued (John's request): zoom-relative
   marker icons as the next P0 item. Evidence: live-site screenshot
   at Kasganj — after clicking a cluster bubble, the zoomed-in icons
@@ -831,3 +1105,276 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   stations 17 px, towns 10–34 px, industries 20 px) with no zoom
   handling. Not started yet — queued behind the design-references
   page in progress. Branch `s.advitya/zoom-marker-icons`.
+- 2026-11-28 — vikas.singh.76: Chandrapur (Godavari) STP locations —
+  fifth town of the Godavari remainder batch. MPCB Annexure-II
+  coordinates, identical Mar 2026 and Aug 2026. Satellite-verified
+  on Google Maps 2026-11-29: Pathanpura 45 MLD (19.933889, 79.298611,
+  HIGH — compact fenced MBBR compound at the exact point, rectangular
+  basins + one large circular clarifier) and Rehmat Nagar 25 MLD
+  (19.952222, 79.283889, HIGH — second distinct MBBR compound on the
+  east bank of the Erai, 2.55 km away). Label caveat on both: the
+  nearest Google places say "Water Treatment Plant" / "Water Filter
+  plant", not STP — the identification rests on the exact MPCB
+  coordinate match and the tank morphology. Azad Garden 0.5 MLD not
+  placed (no coordinates published, no footprint in the park) but
+  re-centroided: the old "town centroid" (20.0967555, 79.5045475)
+  was the Nominatim admin-area point at Peth, Zari, ~27 km NE of the
+  city — Azad Garden now sits on the repo's true Chandrapur town
+  coordinate (19.95, 79.297, people.csv). The same wrong point is
+  shared by 1 drains row and 5 Wardha water-quality stations, not
+  fixed in this batch. Godavari satellite-verified 21 -> 23. Branch
+  `vikas.singh.76/chandrapur-stp-locations`.
+- 2026-11-29 — s.advitya: GNW-style restyle started (John chose
+  Global Nature Watch as the design direction 2026-11-29 and
+  approved building it on a separate branch, iterating to that
+  quality; DO NOT MERGE until he reviews the Vercel preview).
+  Branch `s.advitya/gnw-restyle`. Presentation only:
+  index.html (green logo block, MORE ☰ menu with the 4 views,
+  bottom nav bar, top-right icon buttons, hero bands on the
+  Data / Action / Live views), styles.css (Libre Franklin,
+  lime-green accent, light layer pills, collapsible panel at
+  all widths), app.js (bold dark corridor outline, softer
+  marker/cluster colours with the encoding unchanged, share
+  deep link + read-back on load, report-a-correction via
+  prefilled GitHub issue). No data files touched, no counts
+  changed, marker builders intact. Icon-size fix stays queued
+  after this restyle. Overlaps vikas.singh.76's open PR #13
+  and PR #18 — noted only, his PRs untouched.
+- 2026-11-29 — vikas.singh.76: Siddipet (Godavari) STP locations —
+  sixth town of the Godavari remainder batch. Satellite-verified on
+  Google Maps 2026-11-29: Narsapur Cheruvu 11 MLD SBR found at the
+  labelled "11 MLD SIDDIPET" place (18.0981636, 78.8597415, HIGH —
+  fenced compound on the south-west shore of Narsapoor Cheruvu,
+  large rectangular tank block, circular tank, solar array).
+  Chintla Cheruvu 7.25 MLD and Yellamagutta 15 MLD were NOT FOUND
+  anywhere in town (MEDIUM) — the Yellamagutta miss strengthens
+  the case that the 15 MLD plant is Nizamabad's, misattributed by
+  the CPCB inventory; NOT removed in this batch, a data decision.
+  A separate labelled "2MLD STP Siddipet" at 18.1189908, 78.8866824
+  was found but is NOT a repo row — plant-addition decision. The
+  other two plants were re-centroided: the old "town centroid"
+  (18.0055851, 78.896113) was a Nominatim admin-boundary point
+  ~11.69 km south-east of the city; both now sit on the repo's true
+  Siddipet coordinate (18.10194, 78.85194), still town-centroid.
+  Godavari satellite-verified 23 -> 24.
+  Branch `vikas.singh.76/siddipet-stp-locations`.
+- 2026-11-29 — s.advitya: GNW restyle fix round on PR #30
+  (same branch, not merged — John reviews the new preview).
+  John's five changes, using his phone screenshots of GNW
+  mobile as the spec: (1) Layers and Legend now open ONLY
+  from the bottom bar as bottom sheets docked just above it
+  (max 58vh, bottom bar stays visible with the tapped icon
+  highlighted, title row + chevron-down to collapse, tap the
+  same icon again / chevron / Escape to close, tap the other
+  icon to swap, nothing open by default, desktop and phone).
+  Action list and Data stay full-page views and Report stays
+  a GitHub-issue link — they are not sheets. (2) The Layers
+  sheet holds search + Fit map + Near me, then MAP SETTINGS
+  as round buttons (Streets / Satellite basemap, 10 km
+  corridor, Shortcomings) and LAYERS as round icon buttons
+  with labels beneath (All layers + Drains, Treatment plants,
+  Water quality, Towns & people, Drain courses, Industries,
+  10 km corridor) — the GNW DATASETS pattern. No separate
+  labels toggle: our map has no labels layer to toggle
+  (labels are baked into the OSM tiles). (3) MORE ☰ is flush
+  right at all widths (margin-left: auto — on phones the
+  header counts hide, so without it the menu sat mid-bar).
+  (4) The Legend pill is removed from the map; Legend lives
+  in the bottom bar only. (5) Legend sheet restyled from the
+  GNW Legend: sections split by 1px dividers, 16px charcoal
+  headings in regular weight, 12px swatches, 14px labels,
+  info + hide-layer round buttons per section, dark charcoal
+  basemap bar pinned at the bottom. Also fixed in the same
+  round: detail panel starts below the top-right icon buttons
+  (top 64px) so search / share / Near me / Report stay
+  reachable, and opening a flyout closes the detail panel
+  (and vice versa); page bottom padding 100px so the lowest
+  Action / Data card clears the bottom bar; Action hero now
+  has bold numbers on the all-rivers view (30 worst, 781
+  drains, 962.89 t/day BOD, 25 of 507 plants meeting NGT
+  norms) and the stale "both rivers" text is fixed. Stray
+  dark sliders button: no such element exists in the repo —
+  it is the Vercel Preview Comments toolbar on preview
+  deployments only, and will not appear on the live site.
+  Share round-trip tested in node (7/7 pass, incl.
+  build-then-parse; invalid lat / zoom / river / layer
+  values fall back safely). Header clip: mitigated with
+  scrollTo(0,0) on load and on switching to the map view,
+  plus overscroll-behavior none; not reproduced visually.
+  Code checks: node --check OK, HTML parses, CSS braces
+  236/236, all 57 $(#id) refs resolve. NOT visually verified
+  — the preview is behind Vercel Authentication. Marker
+  builders intact; icon-size fix still queued after this.
+- 2026-11-29 — vikas.singh.76: Rajahmundry (Godavari) STP locations —
+  seventh town of the Godavari remainder batch. AP MPRs publish no
+  coordinates. Satellite-verified on Google Maps 2026-11-29: Hukumpet
+  30 MLD (16.991204, 81.790114, HIGH — the labelled "30 MLD Sewage
+  Treatment Plant" place; UASB campus with multi-cell tanks, a
+  circular clarifier and a four-strip polishing pond) and Hukumpet
+  New 50.6 MLD (same campus coordinate, MEDIUM — a second,
+  newer-looking dry pale-concrete complex ~150 m south/south-west on
+  the same campus, per the Lok Sabha answer placing it at the
+  existing 30 MLD site; active construction not visible at the
+  imagery date). Decentralised 4.25 MLD stays at the centroid (one
+  row, four sites — splitting is a data decision), though one site
+  was found: "1.5 MLD STP PHASE 1 BOMMURU" at 16.9536969, 81.8033503
+  (HIGH); the second Bommuru site was not found and Torredu showed
+  no plant. The Katheru labelled STP place (17.033295, 81.778968) is
+  a PHANTOM pin — vacant tree-covered plot, no plant. The town
+  centroid is a genuine town centre (Prakash Nagar) — no
+  re-centroiding needed. Godavari satellite-verified 24 -> 26.
+  Branch `vikas.singh.76/rajahmundry-stp-locations`.
+- 2026-11-29 — s.advitya: GNW restyle bug-fix round on PR #30
+  (branch s.advitya/gnw-restyle), from the live browser check of the
+  preview at ~1920x1000. (1) Share round-trip fixed: the shared view
+  (?lat=&lng=&zoom=) now wins over the default fit-to-data — it is
+  applied last in the load flow (applyRiverScope) and the default fit
+  is skipped when a shared view is present; the view is consumed
+  once, so a later river-filter change fits its own scope. Node test
+  of the apply path: 13/13 pass (full Kanpur link, minimal link,
+  no-params, out-of-range, hash-only, consume-once). Note: no
+  post-load reset exists in the shipped code — the last automatic
+  view write was already init's setView, so the reset the browser
+  saw may also involve the preview's Vercel auth redirect; the
+  apply path is now provably last-write-wins either way. The
+  #map= hash is not a share format (the generated link uses query
+  params). (2) Legend × now toggles the layer back on — it shares
+  the Layers sheet toggle, so both controls and the footer counts
+  stay in sync both ways; a hidden layer's Legend section is dimmed
+  and the × reads "Show this layer". (3) Every view switch scrolls
+  to the top (was map-only). (4) Sheets no longer slice text
+  mid-line at the bottom edge: bottom padding plus a fade that shows
+  only while more content sits below the fold. (5) The dark sliders
+  button is NOT a bug — Vercel Preview Comments toolbar, preview
+  deployments only; no code change. (6) The open MORE dropdown hid
+  the top-right icon row — the row now hides while the menu is open
+  and returns when it closes. Code checks: node --check OK, HTML
+  parses, CSS braces 239/239, all 56 distinct $(#id) refs resolve
+  (folderBody allowlisted as dynamically created). NOT visually
+  verified — the preview is behind Vercel Authentication;
+  phone-width rendering still unverified (cloud browser cannot
+  resize to 390px) and needs a real-phone check.
+
+- 2026-11-29 — vikas.singh.76: Hinganghat (Godavari) STP locations —
+  eighth town of the Godavari remainder batch. MPCB publishes the
+  same official coordinate for both plants, identical in the Aug
+  2023, Mar 2026 and Aug 2026 MPR Annexure-II tables: 20.560296,
+  78.837956, "Pili Mazid Bhimnagar Ward". Satellite-verified on
+  Google Maps 2026-11-29: an ASP tank complex in a walled compound
+  at the northern edge of town (long rectangular aeration basin,
+  one large circular clarifier, two smaller clarifiers, rectangular
+  basins), with a labelled place "Hinganghat STP (10MLD) Temporarily
+  closed" 20–30 m west of the point. One shared campus, single
+  contiguous tank complex with two adjacent sub-clusters — the
+  3.5 MLD plant (in operation since Mar 2024) has no distinctly
+  newer block visible and the imagery is undated, so it is MEDIUM;
+  the 10 MLD plant is HIGH. The Wena River is ~0.5–0.8 km
+  north-west, with a tree-lined channel along the south side of the
+  campus. Flag: the "Temporarily closed" label vs the MPR's
+  "operational" is a status question, not a location one. The town
+  centroid is a genuine town point — no re-centroiding needed.
+  Godavari satellite-verified 26 -> 28.
+  Branch `vikas.singh.76/hinganghat-stp-locations-2`.
+- 2026-11-29 — s.advitya: Layers discoverability + sheet close (John's
+  live-site feedback after PR #30 merged). (A) First-visit hint bubble
+  above the Layers button ("Layers — choose what the map shows") + a
+  gentle lime pulse on the button until first tap, shown once per
+  visitor (localStorage `layersHintSeen`; reduced-motion disables the
+  pulse, bubble alone shows; if localStorage is unavailable it shows
+  only on that one page load). Tapping Layers or the bubble's × ends
+  both; opening any bottom-bar sheet ends them too. (B) The chevron-down
+  close is replaced by a labeled "Close ×" button on both sheets, plus
+  a drag-handle bar at the top edge (visual only); same-icon and Escape
+  close paths kept. (C) The footer attribution block is deleted — the
+  "Built from government publications…" sourcing sentence moved to the
+  top of the Data view's Sources section; the Esri/OSM credits are not
+  duplicated anywhere (Leaflet's attribution control carries them).
+  Page bottom padding unchanged (.page-wrap 100px), so the lowest
+  content still clears the bottom bar. (D) Both sheets are now frosted
+  glass (rgba(255,255,255,0.88) + backdrop-filter blur(8px), with the
+  -webkit- prefix; the translucent background alone is the fallback)
+  so the map stays visible behind them. Code checks: node --check OK,
+  HTML parses, CSS braces 249/249, all 58 distinct $(#id) refs resolve
+  (folderBody allowlisted as dynamically created); hint logic node-tested
+  19/19 (fresh visitor shows bubble + pulse; tap/dismiss persists the
+  flag and hides both; returning visitor never sees it; localStorage
+  denied throws nothing). NOT visually verified — the preview is behind
+  Vercel Authentication; phone-width rendering still unverified (cloud
+  browser cannot resize to 390px) and needs a real-phone check.
+  Branch `s.advitya/layers-discoverability`.
+
+- 2026-11-29 — s.advitya: Remove repo links from the site (John: the
+  site must not expose the git repo — first change, deploy it). The
+  only repo link on the site was the correction-issue link (ISSUE_URL
+  in app.js) behind the bottom-bar Report item and the top-right
+  feedback icon button. Removed the constant, reportIssueUrl(), both
+  buttons and their listeners; no other github.com link exists in the
+  served files (index.html, styles.css, app.js) — the remaining
+  "GitHub" mentions are prose in MUSE_BACKLOG.md itself, which is not
+  served by the site. The bottom bar now has four items (flex
+  reflows, no CSS change needed). No replacement reporting channel
+  yet — the Report entry is gone until John picks one. Note: the repo
+  itself is still public on GitHub, so removing the links stops the
+  site advertising it but the repo stays findable there; making it
+  private is a separate decision. Code checks: node --check OK, HTML
+  parses, CSS braces 249/249, all 57 distinct $(#id) refs resolve
+  (folderBody allowlisted as dynamically created); no leftover
+  references to navReport/feedbackBtn/ISSUE_URL/github.com.
+  Branch `s.advitya/remove-repo-links`.
+
+- 2026-11-29 — s.advitya: Google Maps-style left panels on desktop
+  (John clarified: panels on the LEFT, like Google Maps and GNW
+  desktop — not the right). On wide screens (>760px) the bottom bar
+  becomes a left sidebar (~72px, icon + label, same five items);
+  Layers/Legend open as left drawers docked right of the sidebar
+  (~320px, frosted, Close top-right) instead of bottom sheets; the
+  town detail panel docks left too (top-right icon buttons clear by
+  construction); a compact Streets/Satellite pill moves to the
+  top-right icon row and is removed from the Layers sheet MAP
+  SETTINGS and the Legend basemap bar (exactly one basemap control,
+  label names the basemap a tap switches to); sheets go more
+  transparent (rgba 0.88 → 0.80, blur 8px kept). Phones (≤760px)
+  unchanged: bottom bar + bottom sheets. The first-visit hint
+  anchors to the Layers button wherever it lives (beside the
+  sidebar's Layers button on desktop, arrow pointing left; above
+  the bottom bar on phones as before). Supersedes the smaller
+  left-anchor round, which never started — its fresh clone was
+  flagged by a security check and left untouched; this branch
+  starts from the verified layers-discoverability work dir,
+  byte-identical to main 7a729ee9 (re-verified by hash against
+  raw.githubusercontent before editing). No transparency slider in
+  this round (fixed increase instead; a slider can follow if John
+  asks). Code checks: node --check OK, HTML parses, CSS braces
+  257/257, all 59 distinct $(#id)/getElementById refs resolve
+  (folderBody allowlisted as dynamically created); hint logic
+  re-tested 19/19 after the edits. NOT visually verified — the
+  preview is behind Vercel Authentication; phone-width rendering
+  still unverified (cloud browser cannot resize to 390px) and needs
+  a real-phone check. Branch `s.advitya/left-panels`.
+  Rebased 2026-11-29 onto main 39fcf7cd (repo-links removal merged): the Report sidebar item and the feedback icon button are removed from this branch too, so the sidebar/bottom bar now have four items and no github.com link remains in the served files (index.html, styles.css, app.js). No other change in the rebase.
+
+- 2026-11-29 — s.advitya: Bring back the Layers "Start here" cue (John:
+  the cue was missing from the live site). Cause: PR #34's hint was
+  once-per-visitor — the `layersHintSeen` flag was set by opening any
+  sheet, so anyone who had ever opened Layers never saw it again.
+  New semantics: the bubble + pulse show on EVERY fresh page load (map
+  view only) until the user explicitly dismisses them with the bubble's
+  ×, which is now the only path that sets the flag; opening the Layers
+  drawer or any other sheet only hides the cue for that load (new
+  `hideLayersHintForLoad()`, called from openFlyout instead of
+  `markLayersHintSeen()`). Bubble reworded to "Start here — Layers:
+  choose what the map shows". Pulse, reduced-motion, localStorage-
+  unavailable and once-per-load behaviour unchanged; bubble position
+  unchanged (beside the sidebar Layers button on desktop, above the
+  bottom-bar button on phones). Hint logic node-tested 25/25 (fresh
+  visitor shows; sheet open hides for the load without setting the
+  flag, cue returns next load; × sets the flag permanently; storage
+  denied throws nothing; wiring checks). Code checks: node --check OK,
+  HTML parses, CSS braces 257/257, all 57 distinct $(#id) refs
+  resolve (folderBody allowlisted as dynamically created). NOT
+  visually verified — the preview is behind Vercel Authentication;
+  phone-width rendering still unverified (cloud browser cannot resize
+  to 390px) and needs a real-phone check. Branch
+  `s.advitya/layers-hint-back`.
+
+- 2026-11-29 — s.advitya: Claimed the zoom-relative marker icons task (P0, John's Kasganj report) and started work on branch `s.advitya/zoom-marker-icons`.
