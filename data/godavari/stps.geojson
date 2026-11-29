@@ -1068,16 +1068,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Hinganghat, Nagpur Adilabad Road, Hinganghat, Wardha, Maharashtra, 442300, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 225), identical in Aug 2023 (Sr. 217) and Aug 2026 (Sr. 242); Google Maps satellite, verified 2026-11-29 by vikas.singh.76 — ASP tank complex in a walled compound (long rectangular aeration basin, large circular clarifier with diametral bridge, two smaller clarifiers, rectangular basins), labelled place \"Hinganghat STP (10MLD) Temporarily closed\" 20–30 m west of the point",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     78.8331636,
-     20.542611
+     78.837956,
+     20.560296
     ]
    }
   },
@@ -1096,16 +1098,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Hinganghat, Nagpur Adilabad Road, Hinganghat, Wardha, Maharashtra, 442300, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 225), identical in Aug 2026 (Sr. 243); Google Maps satellite, verified 2026-11-29 by vikas.singh.76 — one shared campus with the 10 MLD plant: a single contiguous tank complex with two adjacent sub-clusters, no visible age difference and no fence or gap dividing them. Imagery undated, so whether it postdates the March 2024 commissioning is unconfirmed; the specific 3.5 MLD block is not identified",
+    "coord_confidence": "MEDIUM"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     78.8331636,
-     20.542611
+     78.837956,
+     20.560296
     ]
    }
   },
