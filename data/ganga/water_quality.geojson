@@ -3651,6 +3651,38 @@
     "source": "Ganga Knowledge Portal gyanganga.ai",
     "as_of": "2025"
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.456898,
+     23.410706
+    ]
+   },
+   "properties": {
+    "station_code": "2514",
+    "station": "JALANGI, D/S OF KRISHNANAGAR",
+    "state": "West Bengal",
+    "bod_earliest": 6.2,
+    "bod_earliest_year": 2021,
+    "bod_latest": 6.2,
+    "bod_latest_year": 2021,
+    "bod_change_pct": 0.0,
+    "bod_trend": "stable",
+    "do_latest": 1.4,
+    "do_latest_year": 2021,
+    "ph_latest": null,
+    "ph_latest_year": null,
+    "fc_latest": 63000,
+    "fc_latest_year": 2021,
+    "fs_latest": 1300,
+    "coord_source": "geocoded",
+    "geocode_place": "Jalangi River downstream of Krishnanagar, Nadia, West Bengal, India (OSM map read 2026-11-28)",
+    "source": "CPCB NWMP 2021 Table 4.5 (2021 min-max: BOD 2.0-6.2, DO 1.4-10.3, pH 7.3-8.1, FC 1700-63000, FS 130-1300; worst-case values in single-value fields)",
+    "as_of": "2021"
+   }
   }
  ]
 }

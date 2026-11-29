@@ -942,6 +942,29 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   GeoTIFFs (~345 MB) stay in the workspace and are
   referenced in the note, not in the repo. Branch
   `s.advitya/new-themes-notes`.
+- 2026-11-28 — vikas.singh.76: Jalangi River gets its first water-quality
+  station (Mayapur data pull). NWMP station 2514 "RIVER JALANGI, D/S OF
+  KRISHNANAGAR, NADIA" added to `data/ganga/water_quality.geojson` +
+  `.csv` in lockstep (Ganga WQ stations 115 -> 116). Coordinate
+  23.410706, 88.456898 read off OpenStreetMap 2026-11-28: a point on
+  the Jalangi ~3.5 km west-north-west of Krishnanagar town centre —
+  the river loops west around the town, so downstream is WNW, not
+  south; the channel is labelled Jalangi on both sides there
+  (high confidence). The confluence with the Bhagirathi is at
+  23.412005, 88.380906, between Hulor Ghat and Swarupganj Ghat
+  (medium-high, braided mouth +/-100-200 m). Values are CPCB NWMP
+  2021 Table 4.5 min-max ranges only (BOD 2.0-6.2, DO 1.4-10.3, pH
+  7.3-8.1, FC 1700-63000, TC 4900-94000, FS 130-1300), so the
+  single-value fields carry the worst-case values (BOD 6.2, DO 1.4,
+  FC 63000, FS 1300) with the full ranges in the source field and
+  `bod_trend` stable / change 0.0 per the single-year-station
+  convention; pH left blank (no representative single value). No
+  gyanganga.ai time series for 2514 was found. Mayapur town row still
+  blocked: Ballaldighi (pop. 4,613, 401.24 ha, Census 2011, code
+  321668) is confirmed from Census-linked sources but is in neither
+  Nominatim nor labelled on OpenStreetMap, so no coordinate can be
+  placed responsibly; no row added. Branch
+  `vikas.singh.76/jalangi-station-2514`.
 - 2026-11-29 — s.advitya: Nehru Drain + Allenganj Nala
   satellite look, Prayagraj (John approved 2026-11-28).
   Nehru Drain CLOSED: the pin sits exactly on a dark
