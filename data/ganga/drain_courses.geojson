@@ -9120,6 +9120,470 @@
     "method": "OSM waterway ways (way-hopping chain, Dijkstra shortest path on the waterway graph); pin verified on channel, course end verified on the corrected Ganga line (Fatua splice draft) 2026-11-29",
     "notes": "Course runs from the channel's upstream end (81.05684, 26.0864) through the CPCB point (26.07065, 81.02847; 355 m from the nearest OSM waterway) to the Ganga confluence at (81.02509, 26.06136). Straight-line pin to Ganga 1.08 km; course 4.45 km. Shares its CPCB point (and this course) with Padwa Drain Muraibagh, Shankar Nagar - the two drains have identical coordinates in the CPCB file."
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "drain_name": "Sasurkhaderi River/Drain",
+    "town": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "bod_load_tpd": 20.5821,
+    "flow_mld": 82.3283,
+    "tapped_status": "Partially tapped",
+    "source_type": "Domestic",
+    "river": "Yamuna",
+    "course_status": "mapped",
+    "course_length_km": 1.32,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway way 'Sasur Khaderi River' (way 790910437), verified against Esri satellite imagery 2026-11-29",
+    "notes": "The CPCB pin lies on the Sasur Khaderi River itself, 0.33 km upstream of its Yamuna confluence; course is the river from 1.3 km upstream through the pin to its mouth on the Yamuna bank. The raw Dijkstra trace's final 307 m straight segment across open Yamuna water to the OSM Yamuna centreline was REMOVED: the OSM Yamuna way is the centreline of a ~600 m wide river, ~300 m from the bank, so the course ends at the water's edge (pin). The mapped Sasur Khaderi way continues ~1 km further north around a bend; the course covers the reach through the pin."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      81.80853,
+      25.41418
+     ],
+     [
+      81.80897,
+      25.41419
+     ],
+     [
+      81.80952,
+      25.41413
+     ],
+     [
+      81.80994,
+      25.41395
+     ],
+     [
+      81.81023,
+      25.41372
+     ],
+     [
+      81.81061,
+      25.41343
+     ],
+     [
+      81.8111,
+      25.41296
+     ],
+     [
+      81.81125,
+      25.4128
+     ],
+     [
+      81.81143,
+      25.41254
+     ],
+     [
+      81.81154,
+      25.41229
+     ],
+     [
+      81.8116,
+      25.41206
+     ],
+     [
+      81.81159,
+      25.41189
+     ],
+     [
+      81.81154,
+      25.41163
+     ],
+     [
+      81.81147,
+      25.41149
+     ],
+     [
+      81.81129,
+      25.41121
+     ],
+     [
+      81.81116,
+      25.41103
+     ],
+     [
+      81.81095,
+      25.41083
+     ],
+     [
+      81.81064,
+      25.41071
+     ],
+     [
+      81.81001,
+      25.41054
+     ],
+     [
+      81.80963,
+      25.41031
+     ],
+     [
+      81.80944,
+      25.41018
+     ],
+     [
+      81.80925,
+      25.40993
+     ],
+     [
+      81.80914,
+      25.40978
+     ],
+     [
+      81.80906,
+      25.40961
+     ],
+     [
+      81.80899,
+      25.40949
+     ],
+     [
+      81.80883,
+      25.40915
+     ],
+     [
+      81.80874,
+      25.40872
+     ],
+     [
+      81.80877,
+      25.40846
+     ],
+     [
+      81.80873,
+      25.40819
+     ],
+     [
+      81.80882,
+      25.4075
+     ],
+     [
+      81.80883,
+      25.40728
+     ],
+     [
+      81.80882,
+      25.40715
+     ],
+     [
+      81.80871,
+      25.40679
+     ],
+     [
+      81.8086,
+      25.40652
+     ],
+     [
+      81.80846,
+      25.40623
+     ],
+     [
+      81.80842,
+      25.40594
+     ],
+     [
+      81.80842,
+      25.40576
+     ],
+     [
+      81.80858,
+      25.40547
+     ],
+     [
+      81.80869,
+      25.40531
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "drain_name": "Nawabpura Drain-1",
+    "town": "Moradabad",
+    "state": "Uttar Pradesh",
+    "bod_load_tpd": 16.4256,
+    "flow_mld": 65.7025,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Ramganga",
+    "course_status": "mapped",
+    "course_length_km": 0.27,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM unnamed drain ways in Moradabad city centre (Dijkstra trace, gaps up to 200 m bridged), verified against Esri satellite imagery 2026-11-29",
+    "notes": "0.27 km from the city-centre fragments to the Ramganga; 0.10 km on mapped unnamed drain way 561041913, 0.17 km straight gap bridged across the built-up centre (same fragments as Nawabpura Drain-2). Pin 6 m from the course; no open channel visible in imagery through the built-up reach."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.78293,
+      28.84595
+     ],
+     [
+      78.78409,
+      28.8471
+     ],
+     [
+      78.78485,
+      28.84774
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "drain_name": "Bindal Rao",
+    "town": "Dehradun",
+    "state": "Uttarakhand",
+    "bod_load_tpd": 3.16,
+    "flow_mld": 789.94,
+    "tapped_status": "Untapped",
+    "source_type": "Domestic",
+    "river": "Bindal",
+    "course_status": "mapped",
+    "course_length_km": 1.21,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM waterway way 'Bindal Nala' (way 27287353), verified against Esri satellite imagery 2026-11-29",
+    "notes": "The CPCB pin lies on the Bindal Nala itself; course is the nala from 1.21 km upstream through the pin, ending at the pin (Devraniya pattern). The nala continues ~0.6 km south past the pin to its confluence with the Rispana River. OSM names the waterway 'Bindal Nala', not 'Bindal'."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.02027,
+      30.26867
+     ],
+     [
+      78.02043,
+      30.26872
+     ],
+     [
+      78.02055,
+      30.26871
+     ],
+     [
+      78.021,
+      30.26853
+     ],
+     [
+      78.02148,
+      30.26838
+     ],
+     [
+      78.02206,
+      30.26826
+     ],
+     [
+      78.02219,
+      30.26811
+     ],
+     [
+      78.02224,
+      30.26773
+     ],
+     [
+      78.02235,
+      30.26764
+     ],
+     [
+      78.02271,
+      30.2675
+     ],
+     [
+      78.02272,
+      30.26734
+     ],
+     [
+      78.02273,
+      30.26713
+     ],
+     [
+      78.02296,
+      30.26659
+     ],
+     [
+      78.02316,
+      30.26596
+     ],
+     [
+      78.02331,
+      30.26565
+     ],
+     [
+      78.02328,
+      30.26522
+     ],
+     [
+      78.02322,
+      30.2646
+     ],
+     [
+      78.02329,
+      30.26449
+     ],
+     [
+      78.0235,
+      30.26443
+     ],
+     [
+      78.02354,
+      30.26436
+     ],
+     [
+      78.02371,
+      30.26426
+     ],
+     [
+      78.0241,
+      30.26362
+     ],
+     [
+      78.02431,
+      30.26337
+     ],
+     [
+      78.02444,
+      30.26294
+     ],
+     [
+      78.02451,
+      30.26264
+     ],
+     [
+      78.02582,
+      30.26142
+     ],
+     [
+      78.02596,
+      30.26129
+     ],
+     [
+      78.02613,
+      30.26113
+     ],
+     [
+      78.0263,
+      30.26091
+     ],
+     [
+      78.02669,
+      30.26054
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "drain_name": "Abu Nalla-1",
+    "town": "Meerut",
+    "state": "Uttar Pradesh",
+    "bod_load_tpd": 2.86,
+    "flow_mld": 39.74,
+    "tapped_status": "Untapped",
+    "source_type": "Mixed",
+    "river": "Kali East",
+    "course_status": "mapped",
+    "course_length_km": 1.58,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "OSM canal way 44508431 (pin to Kali Nadi confluence only), verified against Esri satellite imagery 2026-11-29",
+    "notes": "Downstream reach only: pin south along the N-S canal to its Kali Nadi confluence (77.76536, 28.96194). The full Dijkstra trace ran 14.56 km because the canal way continues 13 km north of the pin; that upstream reach is EXCLUDED: the canal is dead straight (possible irrigation canal, cf. Kadrabad rejection of a straight Modinagar canal) and its identity as the Abu Nala north of the pin is unconfirmed. The pin-to-confluence reach is verified: pin on the canal, canal ends at the Kali Nadi."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.7602,
+      28.97503
+     ],
+     [
+      77.76337,
+      28.9663
+     ],
+     [
+      77.76442,
+      28.96328
+     ],
+     [
+      77.76455,
+      28.96307
+     ],
+     [
+      77.76462,
+      28.96264
+     ],
+     [
+      77.76463,
+      28.96244
+     ],
+     [
+      77.76476,
+      28.96208
+     ],
+     [
+      77.76489,
+      28.96189
+     ],
+     [
+      77.76536,
+      28.96194
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "drain_name": "Halwakhanda Drain",
+    "town": "Kanpur",
+    "state": "Uttar Pradesh",
+    "bod_load_tpd": 51.1589,
+    "flow_mld": 204.6358,
+    "tapped_status": "Partially tapped",
+    "source_type": "Domestic",
+    "river": "Pandu",
+    "course_status": "approximate",
+    "course_length_km": 0.55,
+    "source": "CPCB Pre-Monsoon 2023 (drain data); OpenStreetMap (course geometry, ODbL)",
+    "as_of": "2026-11-29",
+    "method": "Traced approximately from Esri satellite imagery (z17) 2026-11-29; channel not in OSM",
+    "notes": "A dark vegetated nala is visible in imagery running N-S from the town edge past the CPCB pin (pin ~10 m east of the channel) south to the Pandu; no OSM waterway for it exists. Course is approximate waypoints read off the imagery, not surveyed. The raw OSM trace (0.55 km of the Pandu itself) was REJECTED. Upstream reach through the built-up town is not traced."
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2898,
+      26.4105
+     ],
+     [
+      80.2897,
+      26.409
+     ],
+     [
+      80.2899,
+      26.4074
+     ],
+     [
+      80.29,
+      26.406
+     ],
+     [
+      80.2901,
+      26.4056
+     ]
+    ]
+   }
   }
  ]
 }
