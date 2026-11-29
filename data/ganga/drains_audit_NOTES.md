@@ -1,7 +1,9 @@
 # Ganga drains — location audit (s.advitya, 2026-11-28)
 
 Status: claimed and triaged; batch 1 (the 52 main-stem drains
->2 km from the Ganga) checked against OpenStreetMap waterways.
+>2 km from the Ganga) checked against OpenStreetMap waterways;
+river line corrected at Fatua, 4 Fatua courses shipped
+(41 → 45 courses), Chetawala and Lal Darwaja marked.
 No drain coordinates have been moved yet.
 
 ## What the data is
@@ -263,15 +265,104 @@ closer look (zoom 16–17) before deciding.
 string) in `drains.csv` and null in `drains.geojson`.
 Flagged for the data-validation check.
 
+## River line correction — Fatua fixed, Munger checked, Chetawala closed (2026-11-29)
+
+Approved by John 2026-11-28. The repo `ganga_river.geojson`
+line was wrong at Fatua and the Fatua discrepancy is now
+resolved — but the Munger half of the story changed on
+re-check (see below).
+
+**Fatua — line replaced.** Repo main-line vertices 1125–1146
+(22 vertices, 43.3 km, lon 85.245–85.596) cut straight across
+a southward bend; the line sat ~11 km north of the real
+river. Replaced with OSM way 729102325 ("Ganga", 141 points,
+45.3 km). West anchor matches the repo vertex exactly (0 m);
+east anchor is 298 m from repo vertex 1146 — the draft keeps
+the repo vertex, so the splice closes with a 298 m segment.
+Verification: 95 of 104 centreline points in the overlap
+range lie inside the OSM water polygon (way 44447507); the 9
+outside are where polygon coverage ends. Recomputed drain
+distances: Kalighat Samaspur 10,672 → 459 m; Mastana Ghat
+11,344 → 736 m; Devanti Ghat 11,505 → 796 m; Kataiya Ghat
+11,621 → 816 m; Makshudpur West 10,858 → 537 m; Makshudpur
+East 10,825 → 511 m. Makshudpur pins are 23–41 m from the
+water-polygon edge (the bank) — 511–537 m from the
+centreline is expected for a ~1 km-wide river. Punpun
+confluence (85.31757, 25.51702) is 0 m from the new line
+(it was 10,673 m from the old line). Patna drains
+unchanged. New line: 1,335 → 1,454 main-line points.
+
+Why this OSM way and not the other one: OSM carries two
+centrelines through the Fatua bend. Way 197526030
+("Ganges") tracks the OLD repo line within 126 m and has
+0 of 98 points inside the water polygon — it follows the
+old, now-dry course. Way 729102325 has 96 of 141 points
+inside the polygon. The splice follows the water. Any
+future re-check of this stretch should keep both ways in
+view.
+
+**Munger — no splice needed (premise checked and
+reversed).** Fresh OSM extracts (lon 86.35–86.62, Nov
+2026-11-29) show the repo line at Munger IS the OSM
+centreline: repo vertices 1300–1369 deviate at most 0.6 m
+from OSM ways 197526030 + 155336052 (66 of 70 under
+0.5 m). The line was never wrong here — the river is
+braided, ~4 km wide with sandbanks, and the pin sits on a
+side channel. Lal Darwaja Drain (86.49061, 25.39535) is
+3,473 m from the centreline but only 268 m from the
+southern-channel water polygon (way 911479842, 2.53 km²,
+shares 4 nodes with the main 60.18 km² polygon) — its
+southern edge at lon 86.494 is ~180 m north of the pin.
+Satellite confirms a dark water band immediately north of
+the pin. Marked `coord_accuracy` "on south bank of
+southern channel" in `drains.csv` + `drains.geojson`
+(pin NOT moved). ITC Drain, Munger stays town-centroid
+(4,100 m from the centreline, 1,568 m from the southern
+channel) — a different drain, do not conflate.
+
+Lesson for the audit: distance-to-centreline misleads at
+braided stretches (Munger, and anywhere the river splits
+around sandbanks). Where a water polygon exists, distance
+to the polygon edge is the honest check.
+
+**Chetawala — closed.** Closer satellite look (Esri,
+enlarged crop): a continuous dark vegetated channel runs
+SW–NE straight through the pin, a second branch joins from
+the west, continuing SE to a pale flooded area; no open
+water in the band. OSM Hastinapur file (±1.5 km, 226
+nodes) has 0 waterway ways — the channel is unmapped in
+OSM, not absent on the ground. Verdict: NOT a
+town-centroid miss. Marked `coord_accuracy` "on unmapped
+channel" in `drains.csv` + `drains.geojson` (pin NOT
+moved). A course trace needs the channel mapped or a CPCB
+outfall coordinate. Distance to the Ganga line 3,842 m;
+channel runs SE toward the river.
+
+**4 Fatua courses shipped (41 → 45 lines).** The held-back
+Fatua courses (Mastana Ghat, Kalighat Samaspur, Kataiya
+Ghat, Devanti Ghat) were re-validated against the
+corrected line, NOT re-traced — their ends already sat on
+the true river. Verified: pins 197–383 m from the course
+line (limit 500 m), ends 0 m from the corrected Ganga
+line (limit 75 m). All four share the 5.2 km Punpun
+channel (same geometry, like the Bhagalpur Champa Nala
+courses). `app.js` Data-tab label updated 41 → 45 lines.
+The corridor buffer (10 km, built off the old line) and
+any distance-based triage figures around Fatua should be
+re-checked after this fix — the buffer itself is unchanged
+here.
+
+**`coord_accuracy` markings now total 11** (9 from PR #16
++ Chetawala + Lal Darwaja). No coordinates moved.
+
 ## What is still open
 
-- Chetawala (Hastinapur): closer satellite look at the
-  possible unmapped channel, then decide.
-- Correct the repo Ganga river line at Fatua and Munger
-  (and check the rest of the line), then re-triage the
-  Fatua/Munger drains and re-trace the 4 Fatua courses.
-- Then the 25 main-stem drains at 1–2 km, then the 199
-  tributary drains (needs tributary lines).
+- The 25 main-stem drains at 1–2 km (batch 2) — OSM
+  check + course tracing, same method as batch 1. None
+  sits in the Fatua/Munger error zones, so the line fix
+  does not block it. In progress on branch
+  `s.advitya/ganga-drains-batch2`.
+- Then the 199 tributary drains (needs tributary lines).
 - The same audit is still unclaimed for water-quality
   stations (115 Ganga) and industries (25 Ganga), and for
   the other four rivers' drains.
