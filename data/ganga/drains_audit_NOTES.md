@@ -427,3 +427,52 @@ Math share identical CPCB coordinates (81.02847,
 - The same audit is still unclaimed for water-quality
   stations (115 Ganga) and industries (25 Ganga), and for
   the other four rivers' drains.
+
+## Nehru Drain + Allenganj Nala, Prayagraj — satellite look (2026-11-29)
+
+Esri World Imagery z13–z17, pin marked; OSM waterways checked; no pin
+moved. Full note + tiles in the audit working area
+(`NEHRU_ALLENGANJ_NOTE.md`).
+
+**Nehru Drain, Prayagraj (25.46991, 81.79313; BOD 0.05 tpd) — CLOSED.**
+The pin sits exactly on a dark vegetated channel running SW–NE through
+the town's northern edge. Its western ~849 m is mapped in OSM as
+unnamed river way 825988597; the eastern part through the pin is
+unmapped. Traced NE ~3.4 km to about (81.815, 25.493); the final
+stretch to the Ganga's southern bank near Phaphamau is a pale dry scar
+in these (dry-season) tiles — no visible confluence, so no outfall
+coordinate and no course shipped. The Ganga main channel is 1,903 m
+NW of the pin (repo line and OSM way agree). CPCB Pre-Monsoon 2022
+row 64 gives the same coordinate to ~1 m (25.469912, 81.793133), so
+CPCB's point is stable 2022 → 2023. Marked `coord_accuracy`
+"on unmapped channel" (same value as Chetawala). Markings total 11 → 12.
+Still open: course trace needs the last ~2 km to the Ganga mapped
+(monsoon imagery or field check east of lon 81.815).
+
+**Allenganj Nala / Buxi Bund Nala, Prayagraj (25.48433, 81.87996;
+BOD 1.60 tpd) — STILL OPEN, not town-centroid.** The pin is on a real
+channel system: the mapped 350 m E–W canal stub (OSM way 922814728,
+pin 22 m away) meets an open-water N–S channel ~30–50 m east of the
+pin. Traced south ~1.9 km: pin → stub meets N–S channel (81.8805,
+25.4844) → open water south → pool (81.883, 25.473; a second unmapped
+channel joins from the west) → visible channel ends in floodplain
+fields (81.885, 25.4687), ~100 m short of the Ganga's west bank, no
+visible confluence. No channel continues south (checked to the
+Ganga–Yamuna Sangam, 25.428): it does NOT reach the Yamuna — the
+batch-2 "Yamuna-side drainage" suggestion is refuted. The N–S channel
+is unmapped in OSM (the nearby mapped river way 947948879 is the
+Salori channel, ~500 m west — do not conflate). No `coord_accuracy`
+marking applied: the receiving-water question is open, and no existing
+value fits ("on unmapped channel" would be wrong — the stub the pin
+sits on IS mapped — and would close the item prematurely).
+`river` field (Ganga) unchanged but still questionable: CPCB 2022,
+the repo 2023 file and the UP 2025 NGT filing all say Ganga, yet no
+Ganga confluence is visible. New discrepancy: CPCB Pre-Monsoon 2022
+row 81 lists this drain at 25.458907, 81.879148 — 2,828 m south of
+the repo pin, on the bund of the Salori STPs (29 MLD STP-UP-073,
+189 m west; 14 MLD Salori (Bakshi Bandh) STP-UP-074, 202 m west;
+"Bakshi Bandh" = Buxi Bund), marked FCM (unapproachable site). Needs
+CPCB outfall data — RTI wording in the full note (asks for the
+sampling-point vs outfall coordinates, the 2022-vs-2023 difference,
+the tapping STP, and the Annexure IV row). Do not trace a course or
+change the river field until CPCB answers.
