@@ -84,6 +84,7 @@
       <button id="shareBtn" class="map-action-btn" type="button" title="Copy a link to this view" aria-label="Share this view"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg></button>
       <button id="locateBtn" class="map-action-btn" type="button" title="Near me" aria-label="Near me"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg></button>
       <button id="feedbackBtn" class="map-action-btn" type="button" title="Report a correction" aria-label="Report a correction"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button>
+      <button id="basemapBtn" class="map-action-btn basemap-btn" type="button" title="Switch to satellite imagery" aria-label="Switch to satellite imagery"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg><span id="basemapBtnLabel">Satellite</span></button>
     </div>
 
     <div id="legendPanel" class="legend-panel flyout" hidden>
@@ -93,13 +94,6 @@
         <button id="legendClose" class="flyout-close" type="button" aria-label="Close legend">Close <span aria-hidden="true">×</span></button>
       </div>
       <div id="legendBody"></div>
-      <div class="legend-basemap">
-        <span class="legend-basemap-label">Basemap</span>
-        <div class="basemap-toggle" role="group" aria-label="Basemap">
-          <button id="lgBmStreets" class="bm-btn active" type="button">Streets</button>
-          <button id="lgBmSatellite" class="bm-btn" type="button">Satellite</button>
-        </div>
-      </div>
     </div>
 
     <aside id="detailPanel" class="detail-panel" hidden aria-live="polite">
@@ -243,7 +237,7 @@
 
 </main>
 
-<nav class="bottombar" aria-label="Main sections">
+<nav class="mainnav" aria-label="Main sections">
   <button id="navLayers" class="nav-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span>Layers</span></button>
   <button id="navLegend" class="nav-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span>Legend</span></button>
   <button id="navAction" class="nav-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg><span>Action list</span></button>
@@ -251,8 +245,9 @@
   <button id="navReport" class="nav-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg><span>Report</span></button>
 </nav>
 
-<!-- First-visit hint: points at the Layers button in the bottom bar.
-     Shown once per visitor by app.js (localStorage flag); hidden by default. -->
+<!-- First-visit hint: points at the Layers button (bottom bar on phones,
+     left sidebar on desktop). Shown once per visitor by app.js
+     (localStorage flag); hidden by default. -->
 <div id="layersHint" class="layers-hint" hidden><span>Layers — choose what the map shows</span><button id="layersHintDismiss" class="layers-hint-dismiss" type="button" aria-label="Dismiss hint">×</button></div>
 
 <div id="toast" class="toast" role="status" hidden></div>
