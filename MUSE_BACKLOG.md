@@ -691,6 +691,21 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the repo (`research_notes/2026-11-28-new-themes.md`)
   so the other accounts can see the sources, not just
   the backlog line.
+- 2026-11-28 — vikas.singh.76: Ballaldighi town row added (Mayapur data
+  pull; user chose the Ballaldighi-row-at-the-Mayapur-point option).
+  `data/ganga/people.geojson` + `people.csv` in lockstep: Ballaldighi,
+  West Bengal, at 23.4383, 88.3929 (Wikipedia Mayapur locality
+  coordinate — repo convention; the mouza contains Mayapur, and the
+  locality point is 1.73 km from the ISKCON campus), pop. 4,613
+  (Census 2011, village code 321668), area 4.01 sq km, literacy
+  79.4%, sex ratio 932, rural village, Nabadwip constituency.
+  `coord_source` and `notes` state plainly that the coordinate is
+  Mayapur's, not Ballaldighi's own (Ballaldighi has no published
+  coordinate of its own — not in Nominatim, not labelled on OSM).
+  Ganga towns 494 -> 495 (GeoJSON) / 493 -> 494 (CSV). Flagged, not
+  touched: Meerut is in people.geojson but not in people.csv — a
+  pre-existing one-row mismatch. Branch
+  `vikas.singh.76/ballaldighi-town-row`.
 - 2026-11-29 — s.advitya: Ganga river line corrected at Fatua
   (John approved 2026-11-28). Repo vertices 1125–1146 replaced
   with OSM way 729102325 (1,335 → 1,454 main-line points; east
