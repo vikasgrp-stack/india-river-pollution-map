@@ -240,6 +240,10 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 
 ## In Progress
 
+- Multi-select layer chips (vikas.singh.76, 2026-11-27): layer
+  chips toggle on/off so any combination of layers can be shown,
+  on branch `vikas.singh.76/layer-multi-select`.
+
 - Ganga drains location audit (s.advitya, 2026-11-28): verify each
   of the 609 drains against its receiving watercourse and move pins
   to true outfalls where visible on satellite; worst first
@@ -262,6 +266,10 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Fatua/Munger error zones, so it is not blocked by the line fix.
   Approved by John 2026-11-28. Branch
   `s.advitya/ganga-drains-batch2`.
+
+- Log both s.advitya research entries in MUSE_BACKLOG.md (s.advitya,
+  2026-11-27): webcams / live panel + Varanasi people contacts.
+  Branch `s.advitya/backlog-2026-11-27`.
 
 - Log both s.advitya research entries in MUSE_BACKLOG.md (s.advitya,
   2026-11-27): webcams / live panel + Varanasi people contacts.
