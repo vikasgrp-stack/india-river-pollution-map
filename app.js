@@ -716,10 +716,11 @@ $('#legendBody').addEventListener('click', (e) => {
 
 /* ============================== bottom flyouts ============================== */
 /* Layers and Legend open ONLY from the bottom bar, as bottom sheets docked
-   just above it. Tapping the same icon again (or the chevron, or Escape)
+   just above it. Tapping the same icon again (or Close, or Escape)
    closes; tapping the other icon swaps the content. Nothing opens by default. */
 function openFlyout(which) {
   $('#detailPanel').hidden = true;
+  markLayersHintSeen();
   if (which === 'layers') { $('#controlPanel').classList.add('open'); $('#legendPanel').hidden = true; }
   else { $('#controlPanel').classList.remove('open'); $('#legendPanel').hidden = false; renderLegend(); }
   syncBottomNav();
@@ -738,6 +739,34 @@ function syncBottomNav() {
   $('#navLayers').classList.toggle('active', $('#controlPanel').classList.contains('open'));
   $('#navLegend').classList.toggle('active', !$('#legendPanel').hidden);
 }
+/* First-visit Layers hint: a bubble above the Layers button + a gentle
+   pulse on the button, until Layers is tapped or the hint is dismissed.
+   Shown once per new visitor (localStorage flag `layersHintSeen`); a
+   returning visitor never sees it again. If localStorage is unavailable
+   the flag cannot persist, so the hint shows only on that one page load
+   (maybeShowLayersHint runs once, at init). Reduced motion disables the
+   pulse in CSS; the bubble alone still shows. The hint never reappears
+   on view switches or after a sheet is closed — it is only ever shown
+   from init, and opening any bottom-bar sheet ends it (the user has
+   found the bar by then). */
+const LAYERS_HINT_KEY = 'layersHintSeen';
+function layersHintSeen() {
+  try { return localStorage.getItem(LAYERS_HINT_KEY) === '1'; } catch (e) { return false; }
+}
+function markLayersHintSeen() {
+  try { localStorage.setItem(LAYERS_HINT_KEY, '1'); } catch (e) { /* storage unavailable: this load only */ }
+  const hint = $('#layersHint');
+  if (hint) hint.hidden = true;
+  $('#navLayers').classList.remove('layers-pulse');
+}
+function maybeShowLayersHint() {
+  if (layersHintSeen()) return;
+  const hint = $('#layersHint');
+  if (!hint) return;
+  hint.hidden = false;
+  $('#navLayers').classList.add('layers-pulse');
+}
+$('#layersHintDismiss').addEventListener('click', markLayersHintSeen);
 /* Bottom sheets must never slice text mid-line at their bottom edge: a fade
    shows only while more content sits below the fold, and bottom padding lets
    the last line scroll fully into view. */
@@ -1902,4 +1931,6 @@ function readShareParams() {
   // flyouts open only from the bottom bar — nothing open by default; make
   // sure the top bar is never clipped by a restored scroll offset
   window.scrollTo(0, 0);
+  // first-visit Layers hint (bubble + pulse) — once per visitor, never again
+  maybeShowLayersHint();
 })();
