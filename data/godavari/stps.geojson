@@ -602,16 +602,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Nanded, Maharashtra, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 204) gives 19.145833, 77.357778, but that point is farmland; Google Maps satellite, verified 2026-11-29 by vikas.singh.76, found the labelled ASP plant (\"Municipal Sewage Tretment Plant\", \"Nanded STP 2\") 1.13 km south at this coordinate — pin uses the footprint",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3569679,
+     19.135735
     ]
    }
   },
@@ -630,16 +632,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Nanded, Maharashtra, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 205); Google Maps satellite, verified 2026-11-29 by vikas.singh.76",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.345556,
+     19.154722
     ]
    }
   },
@@ -658,16 +662,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Nanded, Maharashtra, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 206); Google Maps satellite, verified 2026-11-29 by vikas.singh.76 — labelled \"15 MLD STP\" ~60 m away; Asna River ~0.4 km north, drainage via the Asna to the Godavari",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.334167,
+     19.193333
     ]
    }
   },
@@ -689,13 +695,15 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Nanded, Maharashtra, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "Nanded town coordinate from data/godavari/people.csv (Wikipedia article coordinates); previous point was the Nominatim administrative-boundary centroid at Hajapur Tanda, Mudkhed, ~20 km east of the city",
+    "coord_confidence": ""
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },

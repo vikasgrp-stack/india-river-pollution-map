@@ -1073,6 +1073,28 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   176 uncoursed tributary drains remain (49.12 tpd). Full
   record: `data/ganga/drains_audit_NOTES.md`. Branch
   `s.advitya/ganga-tributary-drains`.
+- 2026-11-28 — vikas.singh.76: Nanded (Godavari) STP locations —
+  fourth town of the Godavari remainder batch. MPCB Annexure-II
+  coordinates, identical Aug 2023 and Mar 2026. Satellite-verified
+  on Google Maps 2026-11-29: Bondar 87 MLD (19.154722, 77.345556,
+  HIGH — six very large lagoons/ponds, labelled "Municipal Sewage
+  Treatment Plant 1"; morphology mismatch flagged, not changed —
+  the records say ASP, the satellite shows ponds/lagoons, so the
+  technology field may be wrong); Elichpur 30 MLD (19.135735,
+  77.3569679, HIGH — the MPCB point is farmland, the real ASP plant
+  with two clarifiers and four basins is 1.13 km south at the
+  labelled "Nanded STP 2"; pin uses the footprint); Sangvi 15 MLD
+  (19.193333, 77.334167, HIGH — compact ASP complex labelled
+  "15 MLD STP" ~60 m away; Asna River ~0.4 km north, drainage via
+  the Asna to the Godavari). Dunkin 10 MLD not placed (no
+  coordinates published, no footprint found) but re-centroided:
+  the old "town centroid" (19.0942729, 77.4832628) was the
+  Nominatim admin-boundary point at Hajapur Tanda, Mudkhed, ~20 km
+  east of the city — Dunkin now sits on the repo's true Nanded
+  town coordinate (19.15, 77.3, people.csv). The same wrong point
+  is shared by 34 Nanded drains rows, not fixed in this batch.
+  Godavari satellite-verified 18 -> 21. Branch
+  `vikas.singh.76/nanded-stp-locations`.
 - 2026-11-29 — s.advitya: Queued (John's request): zoom-relative
   marker icons as the next P0 item. Evidence: live-site screenshot
   at Kasganj — after clicking a cluster bubble, the zoomed-in icons
