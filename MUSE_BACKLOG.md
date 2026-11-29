@@ -63,6 +63,15 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 ## Backlog
 
 ### P0 — do first
+- [ ] FIRST — Remove every link to the git repo from the site (John,
+  2026-11-29): the site must not expose the repo. The only repo link
+  on the site is the Report/feedback correction-issue link
+  (`ISSUE_URL` in app.js, used by the bottom-bar Report item and the
+  top-right feedback icon button). Remove the constant, the
+  `reportIssueUrl()` helper, both buttons and their listeners. No
+  replacement reporting channel is named yet — the Report entry goes
+  away until John picks one. — claimed by s.advitya, 2026-11-29.
+  Branch `s.advitya/remove-repo-links`.
 - [x] Fix Ganga STP locations: satellite-verify the plants that were
   plotted at town centroids. Done 2026-11-27 by vikas.singh.76 —
   33 plants located on 24 sites (Prayagraj 8, Varanasi 6, Kanpur 6,
@@ -90,6 +99,25 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   size = magnitude, colour = status), with a cap so markers do not
   get absurd at very high zoom. Check on desktop and phone at street
   zoom (z13–15). — unclaimed, next item
+- [ ] Make the bottom bar's Layers button discoverable and the sheet
+  close control obvious (John's live-site feedback 2026-11-29, after
+  PR #30 merged): first-time visitors do not notice the bottom bar,
+  and the chevron-down close icon is not intuitive. Fix: a first-visit
+  hint bubble above the Layers button ("Layers — choose what the map
+  shows") + a gentle lime pulse on the Layers button until first tap,
+  shown once per visitor (localStorage `layersHintSeen`, reduced-motion
+  disables the pulse); replace the chevron with a labeled "Close ×"
+  button on both sheets + a drag-handle bar at the top edge. Keep the
+  other close paths (same bottom-bar icon, Escape). Also in this branch
+  (John, same review): (C) the footer attribution block is deleted —
+  the "Built from government publications…" sourcing sentence moves to
+  the top of the Data view's Sources section, the Esri/OSM credits are
+  not duplicated (Leaflet's attribution control already carries them);
+  (D) both sheets get a frosted-glass treatment
+  (rgba(255,255,255,0.88) + backdrop-filter blur(8px), translucent
+  background as the fallback) so the map stays visible behind them.
+  — claimed by s.advitya, 2026-11-29. Branch
+  `s.advitya/layers-discoverability`.
 - [ ] Verify the live Vercel site loads all 5 rivers, the Data tab,
   and the Action list, and note the result + date here. — unclaimed
 - [ ] Add a data-validation check (script or checklist): string
@@ -251,6 +279,11 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 
 ## In Progress
 
+- Remove repo links from the site (s.advitya, 2026-11-29): the site
+  must not expose the git repo — remove the correction-issue link
+  (ISSUE_URL) behind the Report item and feedback button. Branch
+  `s.advitya/remove-repo-links`.
+
 - Multi-select layer chips (vikas.singh.76, 2026-11-27): layer
   chips toggle on/off so any combination of layers can be shown,
   on branch `vikas.singh.76/layer-multi-select`.
@@ -344,6 +377,22 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   (deep links #7, report-a-correction #9) — noted here only,
   his PRs not touched. DO NOT MERGE until John reviews the
   Vercel preview. Branch `s.advitya/gnw-restyle`.
+
+- Layers discoverability + sheet close (s.advitya, 2026-11-29):
+  John's live-site feedback after PR #30 merged — first-time
+  visitors do not notice the bottom-bar Layers button, and the
+  chevron-down close icon is not intuitive. First-visit hint
+  bubble above the Layers button + a gentle lime pulse on the
+  button until first tap (once per visitor, localStorage flag,
+  reduced-motion disables the pulse); labeled "Close ×" button
+  on both sheets + a drag-handle bar at the top edge; same-icon
+  and Escape close paths kept. Also in this branch (John, same review):
+  the footer attribution block is deleted (sourcing sentence moved to
+  the Data view's Sources section; Esri/OSM credits not duplicated —
+  Leaflet's attribution control carries them) and both sheets get a
+  frosted-glass treatment so the map stays visible behind them.
+  Branch `s.advitya/layers-discoverability`.
+
 
 ## Open questions for the user
 
@@ -970,3 +1019,50 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   verified — the preview is behind Vercel Authentication;
   phone-width rendering still unverified (cloud browser cannot
   resize to 390px) and needs a real-phone check.
+
+- 2026-11-29 — s.advitya: Layers discoverability + sheet close (John's
+  live-site feedback after PR #30 merged). (A) First-visit hint bubble
+  above the Layers button ("Layers — choose what the map shows") + a
+  gentle lime pulse on the button until first tap, shown once per
+  visitor (localStorage `layersHintSeen`; reduced-motion disables the
+  pulse, bubble alone shows; if localStorage is unavailable it shows
+  only on that one page load). Tapping Layers or the bubble's × ends
+  both; opening any bottom-bar sheet ends them too. (B) The chevron-down
+  close is replaced by a labeled "Close ×" button on both sheets, plus
+  a drag-handle bar at the top edge (visual only); same-icon and Escape
+  close paths kept. (C) The footer attribution block is deleted — the
+  "Built from government publications…" sourcing sentence moved to the
+  top of the Data view's Sources section; the Esri/OSM credits are not
+  duplicated anywhere (Leaflet's attribution control carries them).
+  Page bottom padding unchanged (.page-wrap 100px), so the lowest
+  content still clears the bottom bar. (D) Both sheets are now frosted
+  glass (rgba(255,255,255,0.88) + backdrop-filter blur(8px), with the
+  -webkit- prefix; the translucent background alone is the fallback)
+  so the map stays visible behind them. Code checks: node --check OK,
+  HTML parses, CSS braces 249/249, all 58 distinct $(#id) refs resolve
+  (folderBody allowlisted as dynamically created); hint logic node-tested
+  19/19 (fresh visitor shows bubble + pulse; tap/dismiss persists the
+  flag and hides both; returning visitor never sees it; localStorage
+  denied throws nothing). NOT visually verified — the preview is behind
+  Vercel Authentication; phone-width rendering still unverified (cloud
+  browser cannot resize to 390px) and needs a real-phone check.
+  Branch `s.advitya/layers-discoverability`.
+
+- 2026-11-29 — s.advitya: Remove repo links from the site (John: the
+  site must not expose the git repo — first change, deploy it). The
+  only repo link on the site was the correction-issue link (ISSUE_URL
+  in app.js) behind the bottom-bar Report item and the top-right
+  feedback icon button. Removed the constant, reportIssueUrl(), both
+  buttons and their listeners; no other github.com link exists in the
+  served files (index.html, styles.css, app.js) — the remaining
+  "GitHub" mentions are prose in MUSE_BACKLOG.md itself, which is not
+  served by the site. The bottom bar now has four items (flex
+  reflows, no CSS change needed). No replacement reporting channel
+  yet — the Report entry is gone until John picks one. Note: the repo
+  itself is still public on GitHub, so removing the links stops the
+  site advertising it but the repo stays findable there; making it
+  private is a separate decision. Code checks: node --check OK, HTML
+  parses, CSS braces 249/249, all 57 distinct $(#id) refs resolve
+  (folderBody allowlisted as dynamically created); no leftover
+  references to navReport/feedbackBtn/ISSUE_URL/github.com.
+  Branch `s.advitya/remove-repo-links`.
