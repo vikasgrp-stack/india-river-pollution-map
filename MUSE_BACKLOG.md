@@ -895,6 +895,22 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   CPCB outfall data) plus Nehru Drain Prayagraj (545 m,
   needs a satellite look) and 7 no-channel drains. No
   coordinates moved. Branch `s.advitya/ganga-drains-batch2`.
+- 2026-11-28 — vikas.singh.76: Nabadwip STP locations corrected (first
+  batch of the all-towns programme, PR #26). Both plants were plotted
+  on the Nabadwip town centroid (23.4086684, 88.3657991); research
+  found one campus at 23.396371, 88.369147 — labelled place
+  "Nabadwip Sewage Treatment Plant" (pin <1 m away) — and Google
+  Maps satellite (2026-11-28) confirmed both the WSP pond complex
+  (3+ large rectangular ponds, largest ~150 x 60-80 m) and the ASP
+  structures (2x2 tank block, circular clarifier) on the same site,
+  no second campus within 500 m. Both STP-WB-136 (10.5 MLD WSP,
+  non-operational) and STP-WB-137 (9.5 MLD ASP, operational, 4.1
+  MLD) moved to 23.396371, 88.369147, `coord_accuracy`
+  satellite-verified, confidence HIGH, in GeoJSON + CSV in lockstep
+  (Ganga satellite-verified 33 -> 35). Flagged, not changed: CAG
+  audit says the old WSP was installed 1995, repo data says 1988;
+  CAG/NMCG say the 9.5 MLD plant was commissioned 2022, repo data
+  says 2021. Branch `vikas.singh.76/nabadwip-stp-locations`.
 - 2026-11-29 — s.advitya: Three new-theme research notes
   copied into the repo (John asked 2026-11-28 to keep research
   in the repo under s.advitya's name, data in the repo not
