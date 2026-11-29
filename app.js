@@ -621,6 +621,7 @@ function renderFlyoutControls() {
     if (k === 'all') { state.activeLayers = allLayerKeys(); applyLayers(); }
     else toggleLayer(k);
   }));
+  syncSheetFades();
 }
 function updateLayerLegends() {
   const el = $('#layerLegends');
@@ -656,41 +657,43 @@ const LEGEND_INFO = {
   industries: 'Industries near the river. Position approximate.',
 };
 function legendTools(key) {
+  const off = state.activeLayers.indexOf(key) === -1;
   return '<span class="lg-tools">' +
     '<button class="lg-tool" type="button" title="' + esc(LEGEND_INFO[key] || '') + '" aria-label="About this layer">i</button>' +
-    '<button class="lg-tool" type="button" data-hide-layer="' + key + '" aria-label="Hide this layer">×</button></span>';
+    '<button class="lg-tool" type="button" data-hide-layer="' + key + '" title="' + (off ? 'Show this layer' : 'Hide this layer') + '" aria-label="' + (off ? 'Show this layer' : 'Hide this layer') + '">×</button></span>';
 }
 function renderLegend() {
+  const secOff = (k) => state.activeLayers.indexOf(k) === -1 ? ' lg-off' : '';
   const maxLoad = Math.max.apply(null, activeRivers().map((r) => RIVERS[r].maxDrainLoad));
   const drop = (fill, size, op) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><path d="M12 2.2C12 2.2 5.4 10.1 5.4 14.7a6.6 6.6 0 0 0 13.2 0C18.6 10.1 12 2.2 12 2.2Z" fill="' + fill + '"' + (op ? ' fill-opacity="' + op + '"' : '') + '/></svg>';
   const tank = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="' + fill + '"/><circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.3"/><line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
   const dot = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="' + fill + '"/></svg>';
   $('#legendBody').innerHTML =
-    '<div class="lg-section"><div class="lg-head"><span class="lg-name">Drains</span>' + legendTools('drains') + '</div>' +
+    '<div class="lg-section' + secOff('drains') + '"><div class="lg-head"><span class="lg-name">Drains</span>' + legendTools('drains') + '</div>' +
     '<div class="lg-row"><span class="swatch">' + drop('#cf4444', 20) + '</span><span><span class="lg-minis">' +
     '<span class="lg-mini">' + drop('#f59e0b', 14) + '<i>low load</i></span>' +
     '<span class="lg-mini">' + drop('#cf4444', 22) + '<i>high load</i></span>' +
     '<span class="lg-mini">' + drop('#cf4444', 18, 0.35) + '<i>estimated</i></span>' +
     '<span class="lg-mini">' + drop('#16a34a', 18) + '<i>tapped</i></span></span>' +
     '<span class="lg-cap">Size = BOD load &middot; green = tapped, never &ldquo;clean&rdquo;</span></span></div></div>' +
-    '<div class="lg-section"><div class="lg-head"><span class="lg-name">Treatment plants</span>' + legendTools('stps') + '</div>' +
+    '<div class="lg-section' + secOff('stps') + '"><div class="lg-head"><span class="lg-name">Treatment plants</span>' + legendTools('stps') + '</div>' +
     '<div class="lg-row"><span class="swatch">' + tank('#9ca3af', 20) + '</span><span><span class="lg-minis">' +
     '<span class="lg-mini">' + tank('#16a34a', 20) + '<i>meets NGT</i></span>' +
     '<span class="lg-mini">' + tank('#cf4444', 20) + '<i>fails</i></span>' +
     '<span class="lg-mini">' + tank('#9ca3af', 20) + '<i>not assessed</i></span></span>' +
     '<span class="lg-cap">Size = capacity (MLD)</span></span></div></div>' +
-    '<div class="lg-section"><div class="lg-head"><span class="lg-name">Water quality</span>' + legendTools('wq') + '</div>' +
+    '<div class="lg-section' + secOff('wq') + '"><div class="lg-head"><span class="lg-name">Water quality</span>' + legendTools('wq') + '</div>' +
     '<div class="lg-row"><span class="swatch">' + dot('#16a34a', 18) + '</span><span><span class="lg-minis">' +
     '<span class="lg-mini">' + dot('#16a34a', 16) + '<i>within 3 mg/l</i></span>' +
     '<span class="lg-mini">' + dot('#cf4444', 16) + '<i>over limit</i></span>' +
     '<span class="lg-mini">' + dot('#9ca3af', 16) + '<i>no reading</i></span></span>' +
     '<span class="lg-cap">Latest BOD vs the 3 mg/l bathing limit</span></span></div></div>' +
-    '<div class="lg-section"><div class="lg-head"><span class="lg-name">Towns</span>' + legendTools('towns') + '</div>' +
+    '<div class="lg-section' + secOff('towns') + '"><div class="lg-head"><span class="lg-name">Towns</span>' + legendTools('towns') + '</div>' +
     '<div class="lg-row"><span class="swatch">' + dot('#2563eb', 18) + '</span><span><span class="lg-minis">' +
     '<span class="lg-mini">' + dot('#2563eb', 10) + '<i>small</i></span>' +
     '<span class="lg-mini">' + dot('#2563eb', 22) + '<i>large</i></span></span>' +
     '<span class="lg-cap">Size = population (2011) &middot; tap for people &amp; MLA</span></span></div></div>' +
-    '<div class="lg-section"><div class="lg-head"><span class="lg-name">Industries</span>' + legendTools('industries') + '</div>' +
+    '<div class="lg-section' + secOff('industries') + '"><div class="lg-head"><span class="lg-name">Industries</span>' + legendTools('industries') + '</div>' +
     '<div class="lg-row"><span class="swatch">◆</span><span>Diamond, position approximate</span></div></div>' +
     '<div class="lg-section">' +
     '<div class="legend-scale">' +
@@ -699,13 +702,16 @@ function renderLegend() {
       return '<span class="sc">' + drop('#cf4444', s) + '<br>' + v + ' t/day</span>';
     }).join('') + '</div>' +
     '<p class="lg-note">Drain load, tonnes per day. Zoom in: clusters split into single points. Plant locations: 33 of 151 Ganga plants and 15 of 149 Godavari plants are now plotted at their actual sites, verified on satellite imagery; the rest are town centroids.</p></div>';
+  syncSheetFades();
 }
+/* The Legend × toggles the layer — off, then back on again. It shares the
+   same toggle as the Layers sheet, so both controls (and the footer counts)
+   stay in sync in both directions. */
 $('#legendBody').addEventListener('click', (e) => {
   const btn = e.target.closest('[data-hide-layer]');
   if (!btn) return;
-  const key = btn.getAttribute('data-hide-layer');
-  const i = state.activeLayers.indexOf(key);
-  if (i !== -1) { state.activeLayers.splice(i, 1); applyLayers(); }
+  toggleLayer(btn.getAttribute('data-hide-layer'));
+  renderLegend();
 });
 
 /* ============================== bottom flyouts ============================== */
@@ -717,6 +723,7 @@ function openFlyout(which) {
   if (which === 'layers') { $('#controlPanel').classList.add('open'); $('#legendPanel').hidden = true; }
   else { $('#controlPanel').classList.remove('open'); $('#legendPanel').hidden = false; renderLegend(); }
   syncBottomNav();
+  requestAnimationFrame(syncSheetFades);
 }
 function closeFlyouts() {
   $('#controlPanel').classList.remove('open');
@@ -731,6 +738,20 @@ function syncBottomNav() {
   $('#navLayers').classList.toggle('active', $('#controlPanel').classList.contains('open'));
   $('#navLegend').classList.toggle('active', !$('#legendPanel').hidden);
 }
+/* Bottom sheets must never slice text mid-line at their bottom edge: a fade
+   shows only while more content sits below the fold, and bottom padding lets
+   the last line scroll fully into view. */
+function syncSheetFade(el) {
+  if (!el) return;
+  el.classList.toggle('has-more', el.scrollHeight - el.scrollTop - el.clientHeight > 2);
+}
+function syncSheetFades() {
+  syncSheetFade($('#controlPanel'));
+  syncSheetFade($('#legendBody'));
+}
+$('#controlPanel').addEventListener('scroll', () => syncSheetFade($('#controlPanel')));
+$('#legendBody').addEventListener('scroll', () => syncSheetFade($('#legendBody')));
+window.addEventListener('resize', syncSheetFades);
 
 /* ============================== detail panel ============================== */
 function openPanel(html) {
@@ -1712,12 +1733,14 @@ function switchTab(name) {
     $('#tab' + t[0].toUpperCase() + t.slice(1)).classList.toggle('active', t === name);
     $('#' + t + 'View').hidden = t !== name;
   });
-  $('#viewMenu').hidden = true;
-  $('#menuBtn').setAttribute('aria-expanded', 'false');
+  setMenuOpen(false);
   $('#navAction').classList.toggle('active', name === 'action');
   $('#navData').classList.toggle('active', name === 'data');
   if (name !== 'map') closeFlyouts();
-  if (name === 'map') { window.scrollTo(0, 0); setTimeout(() => map.invalidateSize(), 50); }
+  // every view switch starts at the top — otherwise a scrolled-down Action
+  // list carries its scroll position into the Data view (hero out of view)
+  window.scrollTo(0, 0);
+  if (name === 'map') { setTimeout(() => map.invalidateSize(), 50); }
   if (name === 'data') renderStandards();
   if (name === 'live') renderLivePanel();
 }
@@ -1763,22 +1786,23 @@ async function copyLink(url, msg) {
     ta.remove();
   }
 }
+/* The open MORE dropdown drops over the map's top-right icon row — hide the
+   row while the menu is open (it returns when the menu closes). */
+function setMenuOpen(open) {
+  $('#viewMenu').hidden = !open;
+  $('#menuBtn').setAttribute('aria-expanded', String(open));
+  document.body.classList.toggle('menu-open', open);
+}
 $('#menuBtn').addEventListener('click', (e) => {
   e.stopPropagation();
-  const m = $('#viewMenu');
-  const open = m.hidden;
-  m.hidden = !open;
-  $('#menuBtn').setAttribute('aria-expanded', String(open));
+  setMenuOpen($('#viewMenu').hidden);
 });
 document.addEventListener('click', (e) => {
   const m = $('#viewMenu');
-  if (!m.hidden && !e.target.closest('.menu-wrap')) {
-    m.hidden = true;
-    $('#menuBtn').setAttribute('aria-expanded', 'false');
-  }
+  if (!m.hidden && !e.target.closest('.menu-wrap')) setMenuOpen(false);
 });
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') { $('#viewMenu').hidden = true; $('#menuBtn').setAttribute('aria-expanded', 'false'); closeFlyouts(); }
+  if (e.key === 'Escape') { setMenuOpen(false); closeFlyouts(); }
 });
 $('#navLayers').addEventListener('click', () => { switchTab('map'); toggleFlyout('layers'); });
 $('#navLegend').addEventListener('click', () => { switchTab('map'); toggleFlyout('legend'); });
@@ -1828,12 +1852,21 @@ async function setRiverFilter(filter) {
   $('#mapLoading').hidden = true;
   applyRiverScope();
 }
+/* A shared view (?lat=&lng=&zoom=) wins over the default fit-to-data on load:
+   apply it last in the load flow, and only once — a later river-filter
+   change fits its own scope instead of snapping back to the shared view. */
+function applyShareView() {
+  if (!state._shareView) return false;
+  map.setView([state._shareView.lat, state._shareView.lng], state._shareView.zoom);
+  state._shareView = null; // consumed: later filter changes fit their own scope
+  return true;
+}
 function applyRiverScope() {
   buildLayers();
   updateHeaderCounts();
   renderDataTab();
   buildActionList();
-  fitScope();
+  if (!applyShareView()) fitScope();
 }
 function fitScope() {
   const bounds = L.latLngBounds();
@@ -1863,6 +1896,8 @@ function readShareParams() {
   renderStandards();
   const shareRiver = readShareParams();
   await setRiverFilter(shareRiver);
+  // fallback: if the data failed to load, applyRiverScope never ran, so the
+  // shared view was not applied there — apply it here instead
   if (state._shareView) map.setView([state._shareView.lat, state._shareView.lng], state._shareView.zoom);
   // flyouts open only from the bottom bar — nothing open by default; make
   // sure the top bar is never clipped by a restored scroll offset

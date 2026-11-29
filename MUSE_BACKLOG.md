@@ -918,3 +918,33 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   236/236, all 57 $(#id) refs resolve. NOT visually verified
   — the preview is behind Vercel Authentication. Marker
   builders intact; icon-size fix still queued after this.
+- 2026-11-29 — s.advitya: GNW restyle bug-fix round on PR #30
+  (branch s.advitya/gnw-restyle), from the live browser check of the
+  preview at ~1920x1000. (1) Share round-trip fixed: the shared view
+  (?lat=&lng=&zoom=) now wins over the default fit-to-data — it is
+  applied last in the load flow (applyRiverScope) and the default fit
+  is skipped when a shared view is present; the view is consumed
+  once, so a later river-filter change fits its own scope. Node test
+  of the apply path: 13/13 pass (full Kanpur link, minimal link,
+  no-params, out-of-range, hash-only, consume-once). Note: no
+  post-load reset exists in the shipped code — the last automatic
+  view write was already init's setView, so the reset the browser
+  saw may also involve the preview's Vercel auth redirect; the
+  apply path is now provably last-write-wins either way. The
+  #map= hash is not a share format (the generated link uses query
+  params). (2) Legend × now toggles the layer back on — it shares
+  the Layers sheet toggle, so both controls and the footer counts
+  stay in sync both ways; a hidden layer's Legend section is dimmed
+  and the × reads "Show this layer". (3) Every view switch scrolls
+  to the top (was map-only). (4) Sheets no longer slice text
+  mid-line at the bottom edge: bottom padding plus a fade that shows
+  only while more content sits below the fold. (5) The dark sliders
+  button is NOT a bug — Vercel Preview Comments toolbar, preview
+  deployments only; no code change. (6) The open MORE dropdown hid
+  the top-right icon row — the row now hides while the menu is open
+  and returns when it closes. Code checks: node --check OK, HTML
+  parses, CSS braces 239/239, all 56 distinct $(#id) refs resolve
+  (folderBody allowlisted as dynamically created). NOT visually
+  verified — the preview is behind Vercel Authentication;
+  phone-width rendering still unverified (cloud browser cannot
+  resize to 390px) and needs a real-phone check.
