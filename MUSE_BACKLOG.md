@@ -1353,6 +1353,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   a real-phone check. Branch `s.advitya/left-panels`.
   Rebased 2026-11-29 onto main 39fcf7cd (repo-links removal merged): the Report sidebar item and the feedback icon button are removed from this branch too, so the sidebar/bottom bar now have four items and no github.com link remains in the served files (index.html, styles.css, app.js). No other change in the rebase.
 
+- 2026-11-29 — vikas.singh.76: Sewage treatment gap shown on the site — Data view now has a 'Treatment gap' section (per-river table, worst first, plus Delhi/Kolkata metro aggregates) and town cards show the gap where a published generation figure exists. Branch vikas.singh.76/sewage-gap-display.
 - 2026-11-29 — s.advitya: Bring back the Layers "Start here" cue (John:
   the cue was missing from the live site). Cause: PR #34's hint was
   once-per-visitor — the `layersHintSeen` flag was set by opening any
