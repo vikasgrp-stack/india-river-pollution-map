@@ -456,16 +456,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Chhatrapati Sambhajinagar, Maharashtra, 431002, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 195); Google Maps satellite, verified 2026-11-28 by vikas.singh.76",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.3390241,
-     19.877263
+     75.288389,
+     19.837306
     ]
    }
   },
@@ -484,16 +486,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Chhatrapati Sambhajinagar, Maharashtra, 431002, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 196); Google Maps satellite, verified 2026-11-28 by vikas.singh.76 — tank block ~50 m west of the point",
+    "coord_confidence": "MEDIUM"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.3390241,
-     19.877263
+     75.293,
+     19.886056
     ]
    }
   },
@@ -540,16 +544,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Chhatrapati Sambhajinagar, Maharashtra, 431002, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 198); Google Maps satellite, verified 2026-11-28 by vikas.singh.76",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.3390241,
-     19.877263
+     75.418389,
+     19.853028
     ]
    }
   },
@@ -596,16 +602,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Nanded, Maharashtra, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 204) gives 19.145833, 77.357778, but that point is farmland; Google Maps satellite, verified 2026-11-29 by vikas.singh.76, found the labelled ASP plant (\"Municipal Sewage Tretment Plant\", \"Nanded STP 2\") 1.13 km south at this coordinate — pin uses the footprint",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3569679,
+     19.135735
     ]
    }
   },
@@ -624,16 +632,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Nanded, Maharashtra, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 205); Google Maps satellite, verified 2026-11-29 by vikas.singh.76",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.345556,
+     19.154722
     ]
    }
   },
@@ -652,16 +662,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Nanded, Maharashtra, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 206); Google Maps satellite, verified 2026-11-29 by vikas.singh.76 — labelled \"15 MLD STP\" ~60 m away; Asna River ~0.4 km north, drainage via the Asna to the Godavari",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.334167,
+     19.193333
     ]
    }
   },
@@ -683,13 +695,15 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Nanded, Maharashtra, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "Nanded town coordinate from data/godavari/people.csv (Wikipedia article coordinates); previous point was the Nominatim administrative-boundary centroid at Hajapur Tanda, Mudkhed, ~20 km east of the city",
+    "coord_confidence": ""
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1054,16 +1068,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Hinganghat, Nagpur Adilabad Road, Hinganghat, Wardha, Maharashtra, 442300, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 225), identical in Aug 2023 (Sr. 217) and Aug 2026 (Sr. 242); Google Maps satellite, verified 2026-11-29 by vikas.singh.76 — ASP tank complex in a walled compound (long rectangular aeration basin, large circular clarifier with diametral bridge, two smaller clarifiers, rectangular basins), labelled place \"Hinganghat STP (10MLD) Temporarily closed\" 20–30 m west of the point",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     78.8331636,
-     20.542611
+     78.837956,
+     20.560296
     ]
    }
   },
@@ -1082,16 +1098,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Hinganghat, Nagpur Adilabad Road, Hinganghat, Wardha, Maharashtra, 442300, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 225), identical in Aug 2026 (Sr. 243); Google Maps satellite, verified 2026-11-29 by vikas.singh.76 — one shared campus with the 10 MLD plant: a single contiguous tank complex with two adjacent sub-clusters, no visible age difference and no fence or gap dividing them. Imagery undated, so whether it postdates the March 2024 commissioning is unconfirmed; the specific 3.5 MLD block is not identified",
+    "coord_confidence": "MEDIUM"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     78.8331636,
-     20.542611
+     78.837956,
+     20.560296
     ]
    }
   },
@@ -1110,16 +1128,18 @@
     "moefcc_compliant": "True",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Chandrapur, Maharashtra, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 235); Google Maps satellite, verified 2026-11-29 by vikas.singh.76 — compact fenced MBBR tank compound at the exact point (rectangular basins, one large circular clarifier with radial arms). Nearest Google label says \"Water Treatment Plant Chandrapur\", not STP; identification rests on the MPCB coordinate match and the tank morphology",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.5045475,
-     20.0967555
+     79.298611,
+     19.933889
     ]
    }
   },
@@ -1138,16 +1158,18 @@
     "moefcc_compliant": "True",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Chandrapur, Maharashtra, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 236); Google Maps satellite, verified 2026-11-29 by vikas.singh.76 — second distinct compact MBBR compound on the east bank of the Erai River, 2.55 km from Pathanpura. Nearest Google label says \"Water Filter plant Rahemat Nagar\"; identification rests on the MPCB coordinate match and the tank morphology",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.5045475,
-     20.0967555
+     79.283889,
+     19.952222
     ]
    }
   },
@@ -1169,13 +1191,15 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Chandrapur, Maharashtra, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "Chandrapur town coordinate from data/godavari/people.csv (Wikipedia infobox); previous point was the Nominatim administrative-area geocode at Peth, Zari, ~27 km north-east of the city",
+    "coord_confidence": ""
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.5045475,
-     20.0967555
+     79.297,
+     19.95
     ]
    }
   },
@@ -2065,13 +2089,15 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Siddipet, Telangana, India",
     "source": "CPCB National Inventory of Sewage Treatment Plants, March 2021 (data as of 30.06.2020), Telangana annexure",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Siddipet town coordinate from data/godavari/people.csv (Wikipedia article coordinates); previous point was the Nominatim administrative-boundary centroid, ~11.69 km SSE of the city. No footprint found in Siddipet on Google Maps satellite 2026-11-29 — the 15 MLD plant may be Nizamabad's, misattributed by the CPCB inventory; removal is a data decision, not made here",
+    "coord_confidence": ""
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     78.896113,
-     18.0055851
+     78.85194,
+     18.10194
     ]
    }
   },
@@ -2093,13 +2119,15 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Siddipet, Telangana, India",
     "source": "CPCB National Inventory of Sewage Treatment Plants, March 2021 (data as of 30.06.2020), Telangana annexure",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Siddipet town coordinate from data/godavari/people.csv (Wikipedia article coordinates); previous point was the Nominatim administrative-boundary centroid, ~11.69 km SSE of the city. No MBBR footprint found on Google Maps satellite 2026-11-29 (Narsapoor Cheruvu perimeter, Komati Cheruvu, Lal Talab all checked)",
+    "coord_confidence": ""
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     78.896113,
-     18.0055851
+     78.85194,
+     18.10194
     ]
    }
   },
@@ -2118,16 +2146,18 @@
     "moefcc_compliant": "",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Siddipet, Telangana, India",
     "source": "CPCB National Inventory of Sewage Treatment Plants, March 2021 (data as of 30.06.2020), Telangana annexure",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "CPCB National Inventory Mar 2021 and Telangana MPRs locate the plant \"at Narsapur Cheruvu\"; Google Maps satellite, verified 2026-11-29 by vikas.singh.76, found the labelled \"11 MLD SIDDIPET\" place on the south-west shore of Narsapoor Cheruvu (lake centre 18.0995807, 78.8629143, 0.37 km ENE, not used) — fenced compound with a large dark-roofed rectangular tank block, a circular tank at its NW corner, and a solar-panel array between the plant and the lake",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     78.896113,
-     18.0055851
+     78.8597415,
+     18.0981636
     ]
    }
   },
@@ -4134,16 +4164,18 @@
     "moefcc_compliant": "True",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Rajamahendravaram, Rajamahendravaram Urban Mandal, East Godavari District, Andhra Pradesh, 533101, India",
     "source": "CPCB National Inventory of Sewage Treatment Plants, March 2021 (data as of 30.06.2020), Andhra Pradesh annexure",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Labelled place \"30 MLD Sewage Treatment Plant\" (place_id 3883063125285835); AP MPRs list the plant's location as \"Hukumpeta\" in every edition; Google Maps satellite, verified 2026-11-29 by vikas.singh.76 — clear plant campus (multi-cell rectangular tanks, circular green clarifier, sludge-drying-bed-like channels, large polishing pond divided into four strips)",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     81.7804732,
-     17.0050454
+     81.790114,
+     16.991204
     ]
    }
   },
@@ -4162,16 +4194,18 @@
     "moefcc_compliant": "",
     "inspection_date": "2026-08",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Rajamahendravaram, Rajamahendravaram Urban Mandal, East Godavari District, Andhra Pradesh, 533101, India",
     "source": "Lok Sabha Unstarred Question 3614, 03.04.2023; Water Digest, August 2026",
-    "as_of": "2026-08"
+    "as_of": "2026-08",
+    "coord_source": "Lok Sabha USQ 3614 (03.04.2023): new plant \"at Hukumpet existing 30.00 mld capacity STP site\"; Google Maps satellite, verified 2026-11-29 by vikas.singh.76 — a second, newer-looking pale-concrete rectangular complex of about four large cells, dry/empty, ~150 m south/south-west on the same campus (no crane or construction vehicles clearly visible, so active construction at the imagery date is unconfirmed). Pin uses the shared campus coordinate",
+    "coord_confidence": "MEDIUM"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     81.7804732,
-     17.0050454
+     81.790114,
+     16.991204
     ]
    }
   },

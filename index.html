@@ -9,6 +9,9 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.3.0/dist/MarkerCluster.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.3.0/dist/MarkerCluster.Default.css">
 <link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 <!-- Vercel Web Analytics — page views + unique visitors, cookieless. Enable Web Analytics in the Vercel dashboard (project > Analytics) or this script does nothing. -->
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -16,22 +19,31 @@
 <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 </head>
 <body>
-<nav class="topbar" role="tablist" aria-label="Views">
-  <button id="tabMap" class="top-tab active" role="tab" type="button">Map</button>
-  <button id="tabAction" class="top-tab" role="tab" type="button">Action list — top priorities</button>
-  <button id="tabData" class="top-tab" role="tab" type="button">Data, charts &amp; sources</button>
-  <button id="tabLive" class="top-tab" role="tab" type="button">Watch live (when on)</button>
+<header class="topbar">
+  <a class="brand" href="#" onclick="switchTab('map');return false;" aria-label="India River Pollution Map — home">
+    <span class="brand-block">India River<br>Pollution Map</span>
+  </a>
   <span class="header-counts" id="headerCounts"></span>
-</nav>
+  <div class="menu-wrap">
+    <button id="menuBtn" class="menu-btn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="viewMenu">More <span class="burger" aria-hidden="true">☰</span></button>
+    <div id="viewMenu" class="view-menu" role="tablist" aria-label="Views" hidden>
+      <button id="tabMap" class="top-tab active" role="tab" type="button">Map</button>
+      <button id="tabAction" class="top-tab" role="tab" type="button">Action list — top priorities</button>
+      <button id="tabData" class="top-tab" role="tab" type="button">Data, charts &amp; sources</button>
+      <button id="tabLive" class="top-tab" role="tab" type="button">Watch live (when on)</button>
+    </div>
+  </div>
+</header>
 
 <main>
   <!-- ============ MAP VIEW ============ -->
   <section id="mapView" class="view">
     <div id="map" aria-label="River pollution map"></div>
 
-    <div class="map-panel" id="controlPanel">
+    <div class="map-panel flyout" id="controlPanel">
+      <div class="flyout-grip" aria-hidden="true"></div>
       <div class="panel-title-row">
-        <h1 class="panel-title">India River Pollution Map</h1>
+        <h1 class="panel-title">Layers</h1>
         <label class="river-filter-label" for="riverFilter">River</label>
         <select id="riverFilter" aria-label="Filter by river">
           <option value="all" selected>All rivers</option>
@@ -41,7 +53,7 @@
           <option value="cauvery">Cauvery</option>
           <option value="godavari">Godavari</option>
         </select>
-        <button id="panelToggle" class="panel-toggle" type="button" aria-expanded="false" aria-controls="panelBody">Controls</button>
+        <button id="layersClose" class="flyout-close" type="button" aria-label="Close layers panel">Close <span aria-hidden="true">×</span></button>
       </div>
       <div id="panelBody">
       <div class="control-row">
@@ -53,28 +65,35 @@
         <button id="locateMe" class="btn" type="button">⌖ Near me</button>
       </div>
       <div id="locateStatus" class="locate-status" hidden></div>
-      <div class="control-row basemap-row">
-        <span class="control-label">Basemap</span>
-        <div class="basemap-toggle" role="group" aria-label="Basemap">
-          <button id="bmStreets" class="bm-btn active" type="button">Streets</button>
-          <button id="bmSatellite" class="bm-btn" type="button">Satellite</button>
-        </div>
-        <span class="basemap-attr" id="basemapAttr">© OpenStreetMap contributors</span>
+      <div class="flyout-section">
+        <h3 class="flyout-section-title">Map settings</h3>
+        <div class="round-btn-row" id="mapSettingsRow"></div>
+        <div class="flyout-attr" id="basemapAttr">© OpenStreetMap contributors</div>
       </div>
-      <div class="control-row layers-row">
-        <span class="control-label">Layers</span>
-        <div class="layer-chips" id="layerChips"></div>
-      </div>
-      <div class="control-row">
-        <label class="shortcomings"><input type="checkbox" id="shortcomingsOnly"> Shortcomings only</label>
+      <div class="flyout-section">
+        <h3 class="flyout-section-title">Layers</h3>
+        <div class="round-btn-grid" id="layerRoundBtns"></div>
         <span class="layer-note" id="layerNote"></span>
       </div>
       <div class="layer-legends" id="layerLegends"></div>
       </div>
     </div>
 
-    <button id="legendBtn" class="legend-btn" type="button" aria-expanded="false">ⓘ Legend</button>
-    <div id="legendPanel" class="legend-panel" hidden></div>
+    <div class="map-actions" role="group" aria-label="Map actions">
+      <button id="searchBtn" class="map-action-btn" type="button" title="Search a town" aria-label="Search a town"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></button>
+      <button id="shareBtn" class="map-action-btn" type="button" title="Copy a link to this view" aria-label="Share this view"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg></button>
+      <button id="locateBtn" class="map-action-btn" type="button" title="Near me" aria-label="Near me"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg></button>
+      <button id="basemapBtn" class="map-action-btn basemap-btn" type="button" title="Switch to satellite imagery" aria-label="Switch to satellite imagery"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg><span id="basemapBtnLabel">Satellite</span></button>
+    </div>
+
+    <div id="legendPanel" class="legend-panel flyout" hidden>
+      <div class="flyout-grip" aria-hidden="true"></div>
+      <div class="flyout-head">
+        <h3 class="flyout-title">Legend</h3>
+        <button id="legendClose" class="flyout-close" type="button" aria-label="Close legend">Close <span aria-hidden="true">×</span></button>
+      </div>
+      <div id="legendBody"></div>
+    </div>
 
     <aside id="detailPanel" class="detail-panel" hidden aria-live="polite">
       <button id="panelClose" class="panel-close" type="button" aria-label="Close panel">×</button>
@@ -86,17 +105,26 @@
 
   <!-- ============ ACTION LIST VIEW ============ -->
   <section id="actionView" class="view" hidden>
-    <div class="page-wrap">
+    <div class="hero-band"><div class="hero-inner">
       <h2>Action list — top 30 problems, worst first</h2>
-      <p class="page-intro" id="actionIntro"></p>
+      <p class="hero-lead" id="actionIntro"></p>
+    </div></div>
+    <div class="page-wrap">
       <ol class="action-list" id="actionList"></ol>
     </div>
   </section>
 
   <!-- ============ DATA VIEW ============ -->
   <section id="dataView" class="view" hidden>
-    <div class="page-wrap">
+    <div class="hero-band"><div class="hero-inner">
       <h2>Data, charts &amp; sources</h2>
+      <p class="hero-lead"><b>781</b> drains listed. <b>25 of 507</b> treatment plants meet NGT norms. <b>962.89 tonnes</b> of BOD a day measured flowing into the rivers. <b>137–147 million</b> people live within 10 km of them. Every number below has its source next to it.</p>
+      <div class="hero-actions">
+        <button id="heroShare" class="hero-pill" type="button">Share this page</button>
+        <a class="hero-pill" href="#downloadList">Download the data</a>
+      </div>
+    </div></div>
+    <div class="page-wrap">
 
       <div class="data-section" id="findingsSection">
         <h3>What the data says</h3>
@@ -151,6 +179,7 @@
 
       <div class="data-section">
         <h3>Sources</h3>
+        <p class="page-intro">Built from government publications — CPCB, NMCG, Ganga Knowledge Portal, Census of India 2011, Election Commission of India, state pollution control boards. Non-government sources (GHSL, WorldPop, OpenStreetMap) are used only where no government equivalent exists and are labelled as such.</p>
         <ul class="source-list" id="sourceList"></ul>
       </div>
 
@@ -169,9 +198,11 @@
 
   <!-- ============ WATCH LIVE VIEW ============ -->
   <section id="liveView" class="view" hidden>
-    <div class="page-wrap">
+    <div class="hero-band"><div class="hero-inner">
       <h2>Watch live (when on)</h2>
-      <p class="page-intro">There is no open, 24/7, embeddable riverfront webcam network for these rivers. What exists is scheduled aarti / darshan streams — link-outs only, on at aarti hours, offline in between. YouTube video IDs change with each broadcast, so check the channel&apos;s Live tab if a link is stale. This panel is checked weekly.</p>
+      <p class="hero-lead">There is no open, 24/7, embeddable riverfront webcam network for these rivers. What exists is scheduled aarti / darshan streams — link-outs only, on at aarti hours, offline in between. YouTube video IDs change with each broadcast, so check the channel&rsquo;s Live tab if a link is stale. This panel is checked weekly.</p>
+    </div></div>
+    <div class="page-wrap">
 
       <div class="data-section">
         <h3>Streams — link-outs only</h3>
@@ -205,9 +236,19 @@
 
 </main>
 
-<footer class="site-footer">
-  <p>Built from government publications — CPCB, NMCG, Ganga Knowledge Portal, Census of India 2011, Election Commission of India, state pollution control boards. Non-government sources (GHSL, WorldPop, OpenStreetMap) are used only where no government equivalent exists and are labelled as such. Satellite imagery © Esri, Maxar, Earthstar Geographics, and the GIS User Community. Street map © OpenStreetMap contributors.</p>
-</footer>
+<nav class="mainnav" aria-label="Main sections">
+  <button id="navLayers" class="nav-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span>Layers</span></button>
+  <button id="navLegend" class="nav-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span>Legend</span></button>
+  <button id="navAction" class="nav-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg><span>Action list</span></button>
+  <button id="navData" class="nav-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg><span>Data</span></button>
+</nav>
+
+<!-- Layers "Start here" hint: points at the Layers button (bottom bar on phones,
+     left sidebar on desktop). Shown on every fresh load by app.js until
+     dismissed with the × (localStorage flag); hidden by default. -->
+<div id="layersHint" class="layers-hint" hidden><span>Start here — Layers: choose what the map shows</span><button id="layersHintDismiss" class="layers-hint-dismiss" type="button" aria-label="Dismiss hint">×</button></div>
+
+<div id="toast" class="toast" role="status" hidden></div>
 
 <div id="chartTip" class="chart-tip" hidden></div>
 
