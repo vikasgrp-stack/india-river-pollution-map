@@ -836,6 +836,21 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   (naming variants — a normalisation job, not fixed here), and empty
   drain-course layers for Sabarmati/Cauvery/Godavari. Branch
   `vikas.singh.76/data-validation`.
+- 2026-11-29 — s.advitya: Ganga river line corrected at Fatua
+  (John approved 2026-11-28). Repo vertices 1125–1146 replaced
+  with OSM way 729102325 (1,335 → 1,454 main-line points; east
+  join 298 m, flagged in the PR). 6 Fatua drains go from ~11 km
+  to 459–816 m from the line; Punpun confluence now 0 m from
+  the line. The 4 held-back Fatua courses re-validated (pins
+  197–383 m from the course, ends 0 m from the corrected line)
+  and shipped — drain courses 41 → 45 lines. Munger checked
+  with a fresh OSM fetch: NO splice needed, the repo line there
+  is already the OSM centreline (max deviation 0.6 m); Lal
+  Darwaja is on the south bank of a side channel, marked
+  `coord_accuracy` "on south bank of southern channel".
+  Chetawala marked "on unmapped channel" (closer satellite
+  look: real but unmapped channel through the pin). No
+  coordinates moved. Branch `s.advitya/ganga-river-line-fix`.
 - 2026-11-29 — vikas.singh.76: Sewage treatment gap per town (approved
   theme, first pass by s.advitya in
   research_notes/2026-11-28-treatment-gap.md; second pass
@@ -867,21 +882,6 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Delhi ~623 MLD and Bengaluru ~24 plants missing; no UI yet — the gap
   layer/display wording is still to be built. Branch
   `vikas.singh.76/sewage-gap`.
-- 2026-11-29 — s.advitya: Ganga river line corrected at Fatua
-  (John approved 2026-11-28). Repo vertices 1125–1146 replaced
-  with OSM way 729102325 (1,335 → 1,454 main-line points; east
-  join 298 m, flagged in the PR). 6 Fatua drains go from ~11 km
-  to 459–816 m from the line; Punpun confluence now 0 m from
-  the line. The 4 held-back Fatua courses re-validated (pins
-  197–383 m from the course, ends 0 m from the corrected line)
-  and shipped — drain courses 41 → 45 lines. Munger checked
-  with a fresh OSM fetch: NO splice needed, the repo line there
-  is already the OSM centreline (max deviation 0.6 m); Lal
-  Darwaja is on the south bank of a side channel, marked
-  `coord_accuracy` "on south bank of southern channel".
-  Chetawala marked "on unmapped channel" (closer satellite
-  look: real but unmapped channel through the pin). No
-  coordinates moved. Branch `s.advitya/ganga-river-line-fix`.
 - 2026-11-29 — s.advitya: Ganga drains batch 2 done (John
   approved 2026-11-28). The 25 main-stem drains 1–2 km from
   the river: 17 on or near a mapped channel, 16 courses
