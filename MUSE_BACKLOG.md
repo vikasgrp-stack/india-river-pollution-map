@@ -79,6 +79,17 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   115 / 493; Yamuna 50 / 115 / 35 / 45; Sabarmati 11 / 24 / 10 / 12;
   Cauvery 14 / 68 / 22 / 41; Godavari 97 / 149 / 86 / 87). Branch
   `s.advitya/readme-5-rivers`.
+- [ ] NEXT — Make marker icons grow with zoom, so they stay visible
+  after clicking a cluster bubble. Queued 2026-11-29 by s.advitya
+  (John, from a live-site screenshot at Kasganj): clicking a bubble
+  zooms in, but the icons are fixed pixel sizes (drains 13–39 px by
+  BOD, STPs 15–40 px by capacity, water-quality 17 px, towns 10–34 px,
+  industries 20 px — `app.js` marker builders, no `zoomend` handler),
+  so at street zoom they are tiny and hard to see or tap. Fix: scale
+  icon size with the map zoom (on `zoomend`, keeping shape = type,
+  size = magnitude, colour = status), with a cap so markers do not
+  get absurd at very high zoom. Check on desktop and phone at street
+  zoom (z13–15). — unclaimed, next item
 - [ ] Verify the live Vercel site loads all 5 rivers, the Data tab,
   and the Action list, and note the result + date here. — unclaimed
 - [ ] Add a data-validation check (script or checklist): string
@@ -812,3 +823,11 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   176 uncoursed tributary drains remain (49.12 tpd). Full
   record: `data/ganga/drains_audit_NOTES.md`. Branch
   `s.advitya/ganga-tributary-drains`.
+- 2026-11-29 — s.advitya: Queued (John's request): zoom-relative
+  marker icons as the next P0 item. Evidence: live-site screenshot
+  at Kasganj — after clicking a cluster bubble, the zoomed-in icons
+  are tiny and barely visible. Cause checked in `app.js`: marker
+  sizes are fixed at creation (drains 13–39 px, STPs 15–40 px,
+  stations 17 px, towns 10–34 px, industries 20 px) with no zoom
+  handling. Not started yet — queued behind the design-references
+  page in progress. Branch `s.advitya/zoom-marker-icons`.
