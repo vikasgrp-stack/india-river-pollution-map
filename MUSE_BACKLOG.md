@@ -275,6 +275,41 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   2026-11-27): webcams / live panel + Varanasi people contacts.
   Branch `s.advitya/backlog-2026-11-27`.
 
+- Log the three new-theme research notes into the repo
+  (s.advitya, 2026-11-29): treatment gap, industries /
+  slaughterhouses, lakes Bengaluru pilot — copy the verified
+  research notes from `~/workspace/work/new-themes/` into
+  `research_notes/` with the lakes results CSV as supporting
+  data. Large raw JRC GeoTIFFs stay in the workspace, not the
+  repo. Approved by John 2026-11-28. Branch
+  `s.advitya/new-themes-notes`.
+
+- Nehru Drain satellite look + Allenganj Nala outfall check,
+  Prayagraj (s.advitya, 2026-11-29): Nehru Drain (batch 2,
+  1,893 m, BOD 0.05 tpd) needs a closer satellite look;
+  Allenganj Nala (1,585 m, 1.60 tpd) sits on a disconnected
+  canal stub with its `river` field questionable — trace its
+  channel south and check for a published CPCB outfall
+  coordinate (RTI only with John's say-so). Approved by John
+  2026-11-28. Branch `s.advitya/drains-nehru-allenganj`.
+
+- 10 km corridor buffer re-check (s.advitya, 2026-11-29):
+  `data/ganga/ganga_corridor_buffer.geojson` was built around
+  the old river line; the Fatua correction moved the line by
+  up to ~11 km. Recompute membership under the corrected
+  line and rebuild the buffer if materially wrong. 10 km
+  width unchanged — that is John's open question, not ours.
+  Approved by John 2026-11-28. Branch
+  `s.advitya/ganga-corridor-buffer`.
+
+- Tributary drains audit (s.advitya, 2026-11-29): the 199
+  drains whose `river` field names tributaries, not the
+  Ganga — check each against its own river/channel (the
+  batch-1 lesson), course-trace the on-channel ones, mark
+  genuine misses. Ship verified batches; do not rush
+  unverified courses. Approved by John 2026-11-28. Branch
+  `s.advitya/ganga-tributary-drains`.
+
 ## Open questions for the user
 
 - Which river next: Narmada, Krishna, Brahmaputra, Tapi, or Mahanadi?
@@ -641,3 +676,34 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   CPCB outfall data) plus Nehru Drain Prayagraj (545 m,
   needs a satellite look) and 7 no-channel drains. No
   coordinates moved. Branch `s.advitya/ganga-drains-batch2`.
+- 2026-11-29 — s.advitya: Three new-theme research notes
+  copied into the repo (John asked 2026-11-28 to keep research
+  in the repo under s.advitya's name, data in the repo not
+  only in the workspace).
+  `research_notes/2026-11-28-treatment-gap.md` — treatment
+  gap is buildable: nationally 72,368 MLD sewage generated,
+  31,841 MLD (44%) capacity installed, 20,235 MLD (28%)
+  actually treated (CPCB National Inventory, March 2021);
+  Ganga-front towns 77 towns 3,558.5 generated / 2,913.5
+  installed / 2,042.6 treated, gap 1,515.9 MLD (43%).
+  `research_notes/2026-11-28-industries-slaughterhouses.md`
+  — verdict PARTIAL, do not build all-India: CPCB inspects
+  3,703 grossly polluting industries/yr (Ganga 1,296,
+  Yamuna 2,407), compliance 39% to 70% since 2017, but the
+  public report gives only sector/state totals — no unit
+  list or addresses. Ganga+Yamuna pilot possible if the
+  list is obtained (portal, then RTI), starting with 95
+  slaughterhouse units, 65 running.
+  `research_notes/2026-11-28-lakes-bengaluru-pilot.md` +
+  `research_notes/lakes-bengaluru-pilot-results.csv` —
+  Bengaluru pilot (JRC Global Surface Water): whole-window
+  net loss ~2,018 ha (4,282 lost vs 2,265 gained,
+  1984–1999 vs 2000–2021); 14 large lakes show more open
+  water recently (survivorship bias — the loss was small
+  tanks that vanished); Bellandur the clear loser (103.6
+  to 65.0 ha yearly average, January water −65%). Caveats
+  in the note: thin late-1980s baseline, hyacinth cover
+  means JRC sees open water only. The large raw JRC
+  GeoTIFFs (~345 MB) stay in the workspace and are
+  referenced in the note, not in the repo. Branch
+  `s.advitya/new-themes-notes`.
