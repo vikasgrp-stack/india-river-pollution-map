@@ -516,3 +516,95 @@ population totals (GHSL 81.2M / WorldPop 74.2M, in the buffer properties,
 OLD buffer and are stale until re-summed over the new one; the rebuilt file keeps
 the old values pending that decision. Open: whether a future braid-inclusive
 buffer (from OSM ways) is wanted instead of the single-centreline buffer.
+
+## Tributary drains audit, batch A (s.advitya, 2026-11-29)
+
+Top 12 tributary drains by BOD (178.17 tpd of the 227.29 tpd uncoursed).
+199 drains have river != Ganga; 11 already had courses, leaving 188.
+Each drain checked against its OWN river (river field), never the Ganga line.
+OSM API map call only; Dijkstra tracer, gaps up to 200 m bridged; every traced
+course attributed segment-by-segment to its OSM way and checked against Esri
+satellite imagery. No pins moved, no coordinates invented.
+
+### Shipped (5 courses, 94.19 tpd; total courses 61 -> 66)
+
+- Halwakhanda Drain, Kanpur, Pandu, 51.16 tpd, 0.55 km, approximate. Raw OSM
+  trace was the Pandu itself (rejected). Esri z17 imagery shows a dark
+  vegetated nala N-S from the town edge past the pin to the Pandu; not in OSM.
+  Approximate waypoints read off imagery; pin 6 m from line, end 8 m from
+  the Pandu way.
+- Sasurkhaderi River/Drain, Prayagraj, Yamuna, 20.58 tpd, 1.32 km, mapped.
+  Pin lies on the Sasur Khaderi River, 0.33 km above its Yamuna confluence;
+  course follows OSM way 790910437 to its mouth on the Yamuna bank. Raw
+  trace's final 307 m straight segment across open Yamuna water to the OSM
+  centreline removed: the Yamuna is ~600 m wide here, its OSM way the
+  centreline ~293 m from the bank, so the course ends at the water's edge.
+- Nawabpura Drain-1, Moradabad, Ramganga, 16.43 tpd, 0.27 km, mapped. 0.10 km
+  on unnamed drain way 561041913 + 0.17 km gap bridged in the city centre
+  (same fragments as Nawabpura Drain-2). Pin 6 m, end on the Ramganga.
+- Bindal Rao, Dehradun, Bindal, 3.16 tpd, 1.21 km, mapped. Pin on the Bindal
+  Nala itself (OSM name 'Bindal Nala'); course follows it upstream through
+  the pin, ending at the pin. Nala continues ~0.6 km south to the Rispana.
+- Abu Nalla-1, Meerut, Kali East, 2.86 tpd, 1.58 km, mapped. Downstream reach
+  only: pin south along canal way 44508431 to the Kali Nadi confluence. The
+  13 km straight canal reach north of the pin is excluded (identity as the
+  Abu Nala unconfirmed; cf. Kadrabad straight-canal rejection).
+
+### Failed / review, no course (7 drains, 83.98 tpd)
+
+- Drainat Gate No.9, Prayagraj, Yamuna, 20.58: pin on the Yamuna's north bank
+  (the outfall); no drain channel in OSM within 600 m. Even a +/-0.015 deg
+  OSM box exceeds the 50,000-node limit in Prayagraj centre.
+- Chandausi Road left drain, Moradabad, Gangan, 16.43: traced line was the
+  Gangan itself (rejected). Pin in the built-up area 204 m from the Gangan,
+  no channel in OSM or imagery. Marked coord_accuracy town-centroid.
+- Sadar Bazar Drain, Varanasi, Varuna, 14.78: traced 4.53 km line was the
+  Varuna itself (rejected). Pin on the Varuna's south bank; no other waterway
+  within 600 m. Not a miss.
+- Pagal Baba Masjid Drain, Varanasi, Varuna, 14.78: traced 0.32 km line
+  follows the Varuna's bank channel, not the drain (rejected). The drain from
+  the town is the N-S stream way 486585813, whose mouth is 165 m west of the
+  pin. Open: ship that N-S stream as the course or leave unshipped.
+- Chhoiya drain, Hapur, Kali East, 9.73: pin on a short unnamed river
+  segment; Kali East 4.73 km away, no mapped or visible connection.
+- Durga/ Daniyal/ Lohtha Drain, Varanasi, Varuna, 3.94: pin 45 m from the
+  E-W stream way 1362612227; the stream never reaches the Varuna (stays
+  150-500 m south of it).
+- Shailee drain, Kasganj, Kali East, 3.75: drain chain ends ~1.5 km short of
+  the Kali Nadi, no mapped or visible connection.
+
+### Lessons
+
+- Pin-on-river trap: when the pin sits on the receiving river itself, the
+  tracer's upstream walk follows the RIVER, not the drain (caught 3x in this
+  batch by attributing every course segment to its OSM way). Always attribute
+  before shipping.
+- Wide rivers: the OSM way is the centreline; a course honestly ending at the
+  bank of a ~600 m wide river reads ~300 m from the OSM way. Judge the end
+  against the bank, and record the centreline distance.
+- Straight canals are suspect as drains (Kadrabad precedent): ship only the
+  verified reach (Abu Nalla-1: pin to confluence).
+
+### Still open
+
+176 uncoursed tributary drains remain (49.12 tpd). Next batch, ranks 13-24 by
+BOD: Laksar Drain (Haridwar, Banganga), Aadil / Nishal Ghat / Behind Shanidev
+Mandir / Devipura Drains (Bulandshahr, Kali East), Rispana (Dehradun),
+Drain @Ara (Gangi) (Arah), Chamrautha Drain (Varanasi, Varuna), Chaubari Drain
+(Bareilly, Ramganga), Central Jail Drain (Varanasi, Varuna), BasanBigha Drain
+(Biharsharif, Panchane), Lalbagh Drain (Moradabad, Ramganga). After the
+top-24, the remaining 164 are all <=1.39 tpd; untouched groups are Alaknanda
+(22), Sone (14), Mansahaita (12), Jargo (9), BudiGhandhak (6), Bhagirathi (5),
+Kiul (5).
+
+### Coordinator decisions (2026-11-29)
+
+- Sasurkhaderi: bank endpoint ACCEPTED. The course ends at the Yamuna's
+  water edge; the ~293 m is the distance to the OSM centreline of a ~600 m
+  wide river, not a missed confluence. The 0–75 m end rule is judged against
+  the bank for wide rivers, with the centreline distance recorded.
+- Pagal Baba Masjid Drain: LEFT UNSHIPPED. The N-S stream (way 486585813)
+  mouth is 165 m west of the pin, but the course would not run through the
+  pin and the drain's own channel from the town is not identified. Shipping
+  a neighbouring stream's course would misrepresent the drain. Open for a
+  future look (monsoon imagery / field check).

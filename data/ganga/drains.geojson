@@ -15434,7 +15434,7 @@
     "coords_corrected": false,
     "source": "CPCB Pre-Monsoon 2023",
     "as_of": "2023",
-    "coord_accuracy": ""
+    "coord_accuracy": "town-centroid"
    }
   },
   {

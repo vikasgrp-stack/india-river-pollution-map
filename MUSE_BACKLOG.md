@@ -756,3 +756,27 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   geometry — no new totals invented here. Full record:
   `data/ganga/drains_audit_NOTES.md`. Branch
   `s.advitya/ganga-corridor-buffer`.
+- 2026-11-29 — s.advitya: Tributary drains audit, batch A
+  (John approved 2026-11-28). The 199 drains with river !=
+  Ganga; 11 already had courses (347.76 tpd), 188 uncoursed
+  (227.29 tpd). Top 12 by BOD (178.17 tpd) audited against
+  their OWN rivers, never the Ganga line. 5 courses shipped
+  (94.19 tpd), total 61 → 66: Halwakhanda (Kanpur, Pandu,
+  51.16, approximate — channel read off satellite, not in
+  OSM), Sasurkhaderi (Prayagraj, Yamuna, 20.58 — ends at the
+  Yamuna bank; 293 m from the OSM centreline of a ~600 m
+  wide river), Nawabpura Drain-1 (Moradabad, Ramganga,
+  16.43), Bindal Rao (Dehradun, Bindal, 3.16), Abu Nalla-1
+  (Meerut, Kali East, 2.86). 1 marking: Chandausi Road left
+  drain (Moradabad) town-centroid (markings 12 → 13).
+  7 failed, no course: Gate No.9 (pin on the Yamuna bank,
+  the outfall), Sadar Bazar + Pagal Baba (Varuna bank;
+  Pagal Baba's N-S stream left unshipped by coordinator
+  decision — the course would not run through the pin),
+  Chhoiya, Durga/Daniyal/Lohtha, Shailee. Lesson:
+  pin-on-river trap — when the pin sits on the receiving
+  river, the tracer follows the river, not the drain;
+  always attribute segments to OSM ways before shipping.
+  176 uncoursed tributary drains remain (49.12 tpd). Full
+  record: `data/ganga/drains_audit_NOTES.md`. Branch
+  `s.advitya/ganga-tributary-drains`.
