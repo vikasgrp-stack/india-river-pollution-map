@@ -63,6 +63,15 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 ## Backlog
 
 ### P0 — do first
+- [ ] FIRST — Remove every link to the git repo from the site (John,
+  2026-11-29): the site must not expose the repo. The only repo link
+  on the site is the Report/feedback correction-issue link
+  (`ISSUE_URL` in app.js, used by the bottom-bar Report item and the
+  top-right feedback icon button). Remove the constant, the
+  `reportIssueUrl()` helper, both buttons and their listeners. No
+  replacement reporting channel is named yet — the Report entry goes
+  away until John picks one. — claimed by s.advitya, 2026-11-29.
+  Branch `s.advitya/remove-repo-links`.
 - [x] Fix Ganga STP locations: satellite-verify the plants that were
   plotted at town centroids. Done 2026-11-27 by vikas.singh.76 —
   33 plants located on 24 sites (Prayagraj 8, Varanasi 6, Kanpur 6,
@@ -115,7 +124,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   + left drawers), not the right). Supersedes the smaller left-anchor
   round (sheets docked bottom-left), which never started. On wide
   screens (>760px): the bottom bar becomes a left sidebar (~72px,
-  icon + label, same five items); Layers and Legend open as left
+  icon + label, same four items (Report removed by the repo-links removal, main 39fcf7cd)); Layers and Legend open as left
   drawers docked right of the sidebar (~300px, frosted, Close
   top-right) instead of bottom sheets; the town detail panel docks
   to the left too; a compact Streets/Satellite toggle moves to the
@@ -288,6 +297,11 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 
 ## In Progress
 
+- Remove repo links from the site (s.advitya, 2026-11-29): the site
+  must not expose the git repo — remove the correction-issue link
+  (ISSUE_URL) behind the Report item and feedback button. Branch
+  `s.advitya/remove-repo-links`.
+
 - Multi-select layer chips (vikas.singh.76, 2026-11-27): layer
   chips toggle on/off so any combination of layers can be shown,
   on branch `vikas.singh.76/layer-multi-select`.
@@ -410,6 +424,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   by a security check and left untouched; this branch starts from
   the verified layers-discoverability work dir, byte-identical to
   main 7a729ee9). Branch `s.advitya/left-panels`.
+
 
 ## Open questions for the user
 
@@ -1043,6 +1058,25 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   browser cannot resize to 390px) and needs a real-phone check.
   Branch `s.advitya/layers-discoverability`.
 
+- 2026-11-29 — s.advitya: Remove repo links from the site (John: the
+  site must not expose the git repo — first change, deploy it). The
+  only repo link on the site was the correction-issue link (ISSUE_URL
+  in app.js) behind the bottom-bar Report item and the top-right
+  feedback icon button. Removed the constant, reportIssueUrl(), both
+  buttons and their listeners; no other github.com link exists in the
+  served files (index.html, styles.css, app.js) — the remaining
+  "GitHub" mentions are prose in MUSE_BACKLOG.md itself, which is not
+  served by the site. The bottom bar now has four items (flex
+  reflows, no CSS change needed). No replacement reporting channel
+  yet — the Report entry is gone until John picks one. Note: the repo
+  itself is still public on GitHub, so removing the links stops the
+  site advertising it but the repo stays findable there; making it
+  private is a separate decision. Code checks: node --check OK, HTML
+  parses, CSS braces 249/249, all 57 distinct $(#id) refs resolve
+  (folderBody allowlisted as dynamically created); no leftover
+  references to navReport/feedbackBtn/ISSUE_URL/github.com.
+  Branch `s.advitya/remove-repo-links`.
+
 - 2026-11-29 — s.advitya: Google Maps-style left panels on desktop
   (John clarified: panels on the LEFT, like Google Maps and GNW
   desktop — not the right). On wide screens (>760px) the bottom bar
@@ -1072,3 +1106,4 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   preview is behind Vercel Authentication; phone-width rendering
   still unverified (cloud browser cannot resize to 390px) and needs
   a real-phone check. Branch `s.advitya/left-panels`.
+  Rebased 2026-11-29 onto main 39fcf7cd (repo-links removal merged): the Report sidebar item and the feedback icon button are removed from this branch too, so the sidebar/bottom bar now have four items and no github.com link remains in the served files (index.html, styles.css, app.js). No other change in the rebase.
