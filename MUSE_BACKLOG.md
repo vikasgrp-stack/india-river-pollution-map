@@ -73,6 +73,21 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Files: `data/ganga/stp_accountability.geojson` +
   `data/ganga/stp_accountability.csv`, `coord_accuracy` set to
   `satellite-verified` with `coord_source` + `coord_confidence`.
+- [ ] Fix STP locations for ALL towns, all five rivers (user asked
+  2026-11-28: most towns are still town-centroid). Audit 2026-11-28
+  by vikas.singh.76: 507 plants in 221 towns; 48 satellite-verified
+  (Ganga 33, Godavari 15), 455 town-centroid, 4 null geometry.
+  Towns with zero verified plants: 214 of 221 (Ganga 62 of 67,
+  Godavari 61 of 63, Yamuna 51 of 51, Cauvery 35 of 35, Sabarmati
+  5 of 5). Method: satellite-visible footprint or labelled place
+  only; unconfirmed plants stay at town-centroid, never invent a
+  coordinate; GeoJSON + CSV in lockstep, `coord_accuracy` set to
+  `satellite-verified` with `coord_source` + `coord_confidence`.
+  Order: Nabadwip first (2 plants, one campus — in progress),
+  then finish Godavari (Sambhajinagar / Mancherial / Ramagundam),
+  Sabarmati / Ahmedabad, Yamuna, Cauvery, then Ganga remainder
+  (next: Dehradun 7, Rudraprayag 6, Kolkata 5). Each batch its own
+  branch + PR. — claimed by vikas.singh.76, 2026-11-28.
 - [x] Update README.md to 5 rivers with counts for each. It still says
   Ganga + Yamuna only. — done 2026-11-27 by s.advitya: new heading
   "India River Pollution Map", 5 rivers with counts (Ganga 609 / 145 /
@@ -249,6 +264,13 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   to true outfalls where visible on satellite; worst first
   (main-stem drains >2 km from the river, 52). Branch
   `s.advitya/ganga-drains-audit`.
+
+- Fix STP locations for ALL towns, all five rivers (vikas.singh.76,
+  2026-11-28): 455 of 507 plants are still town-centroid, 214 of
+  221 towns have zero verified plants. First batch: Nabadwip (2
+  plants, one campus at 23.396371, 88.369147 — satellite check
+  running). Then Godavari remainder, Sabarmati, Yamuna, Cauvery,
+  Ganga remainder, each as its own branch + PR. PR to follow.
 
 - Ganga river line correction (s.advitya, 2026-11-29): the repo
   `ganga_river.geojson` line is wrong at Fatua (~11 km) and Munger
@@ -680,6 +702,21 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the repo (`research_notes/2026-11-28-new-themes.md`)
   so the other accounts can see the sources, not just
   the backlog line.
+- 2026-11-28 — vikas.singh.76: Audited STP locations across all five
+  rivers at the user's request (Nabadwip's two plants were found
+  stacked on one town-centroid point). 507 plants in 221 towns:
+  48 satellite-verified (Ganga 33, Godavari 15), 455 town-centroid,
+  4 null geometry; 214 of 221 towns have zero verified plants
+  (Ganga 62/67, Godavari 61/63, Yamuna 51/51, Cauvery 35/35,
+  Sabarmati 5/5). User asked for this to be fixed for all towns
+  and queued. New P0 backlog item + In Progress entry added
+  (branch `vikas.singh.76/stp-all-towns-queue`). First batch:
+  Nabadwip (2 plants, one campus at 23.396371, 88.369147;
+  satellite check running). Mayapur data pulled the same day:
+  Mayapur is a neighbourhood of Bamanpukur CT (already in the
+  repo), no Census population of its own, no municipal STP, no
+  CPCB drain; the Jalangi has one NWMP station (2514, d/s
+  Krishnanagar) to add.
 - 2026-11-29 — s.advitya: Ganga river line corrected at Fatua
   (John approved 2026-11-28). Repo vertices 1125–1146 replaced
   with OSM way 729102325 (1,335 → 1,454 main-line points; east
