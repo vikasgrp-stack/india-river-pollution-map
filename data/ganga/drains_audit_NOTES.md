@@ -476,3 +476,43 @@ CPCB outfall data — RTI wording in the full note (asks for the
 sampling-point vs outfall coordinates, the 2022-vs-2023 difference,
 the tapping STP, and the Annexure IV row). Do not trace a course or
 change the river field until CPCB answers.
+
+## Corridor buffer re-check after the Fatua line fix (2026-11-29)
+
+**By s.advitya. The 10 km corridor buffer
+(`data/ganga/ganga_corridor_buffer.geojson`) was rebuilt from the corrected river
+line — the old buffer was built off the old line and was materially wrong. Width
+unchanged at 10 km (that is John's open question). Rebuilt file ships in this PR as
+`data/ganga/ganga_corridor_buffer.geojson`.**
+
+Method (documented in `data/ganga/population.json`): 10 km buffer, Lambert
+Azimuthal Equal-Area centred 83E/26N, shapely, resolution 16, round caps/joins,
+around the union of the main + Hooghly features in `ganga_river.geojson`.
+Calibration: rebuilding from the OLD line with this method reproduces the old
+buffer's boundary to a median of 0–8 m in single-channel reaches (Varanasi,
+Kanpur, Patna), so the method matches the original.
+
+Findings: the old buffer was never built from the repo river file — it came from
+OSM relation ways as-is (all braid channels, Padma included, Bhagirathi upstream
+of Devprayag missing). Total change 6,827 km² (14.7% of the buffer): upstream
+Bhagirathi +3,208 km² added, Padma in Bangladesh −1,288 km² removed, Fatua
+window 231 km² removed (old northern edge 6–9 km too far north), braided reaches
+narrowed by 2,091 km² to exactly 10 km from the displayed centreline. Area
+46,308 → 46,392 km².
+
+Membership: 6 drains OUT → IN, all Uttarkashi (Bhagirathi upstream — Tambakhani,
+Post Office, Nagar palika nala, Valmiki Vasti, Tiloth Nalla, Kailash Ashram);
+5 towns IN → OUT — Soron, Shamsabad, Achalganj, Patra (all 66–403 m past 10 km,
+braid widening only) and Mahnar Bazar (48,293 people; 2,321 m from the OLD line,
+11,533 m from the corrected line — the line fix itself). All 7 Fatua drains stay
+in the corridor; their distances to the line fall from 10.6–11.6 km to 457–909 m.
+Munger confirmed unaffected: 0 membership changes, old/new boundary median 0 m
+apart in the window.
+
+Effect: in `app.js` the corridor is display-only (shaded polygon, "10 km
+corridor" layer) — no counts or lists depend on membership. But the corridor
+population totals (GHSL 81.2M / WorldPop 74.2M, in the buffer properties,
+`population.json`, and the "74–81M" KPI text in `app.js`) were summed over the
+OLD buffer and are stale until re-summed over the new one; the rebuilt file keeps
+the old values pending that decision. Open: whether a future braid-inclusive
+buffer (from OSM ways) is wanted instead of the single-centreline buffer.
