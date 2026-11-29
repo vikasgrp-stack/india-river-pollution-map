@@ -812,6 +812,25 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the repo (`research_notes/2026-11-28-new-themes.md`)
   so the other accounts can see the sources, not just
   the backlog line.
+- 2026-11-29 — vikas.singh.76: Rajahmundry (Godavari) STP locations —
+  seventh town of the Godavari remainder batch. AP MPRs publish no
+  coordinates. Satellite-verified on Google Maps 2026-11-29: Hukumpet
+  30 MLD (16.991204, 81.790114, HIGH — the labelled "30 MLD Sewage
+  Treatment Plant" place; UASB campus with multi-cell tanks, a
+  circular clarifier and a four-strip polishing pond) and Hukumpet
+  New 50.6 MLD (same campus coordinate, MEDIUM — a second,
+  newer-looking dry pale-concrete complex ~150 m south/south-west on
+  the same campus, per the Lok Sabha answer placing it at the
+  existing 30 MLD site; active construction not visible at the
+  imagery date). Decentralised 4.25 MLD stays at the centroid (one
+  row, four sites — splitting is a data decision), though one site
+  was found: "1.5 MLD STP PHASE 1 BOMMURU" at 16.9536969, 81.8033503
+  (HIGH); the second Bommuru site was not found and Torredu showed
+  no plant. The Katheru labelled STP place (17.033295, 81.778968) is
+  a PHANTOM pin — vacant tree-covered plot, no plant. The town
+  centroid is a genuine town centre (Prakash Nagar) — no
+  re-centroiding needed. Godavari satellite-verified 24 -> 26.
+  Branch `vikas.singh.76/rajahmundry-stp-locations`.
 - 2026-11-29 — s.advitya: Ganga river line corrected at Fatua
   (John approved 2026-11-28). Repo vertices 1125–1146 replaced
   with OSM way 729102325 (1,335 → 1,454 main-line points; east

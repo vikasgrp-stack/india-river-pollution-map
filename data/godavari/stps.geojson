@@ -4134,16 +4134,18 @@
     "moefcc_compliant": "True",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Rajamahendravaram, Rajamahendravaram Urban Mandal, East Godavari District, Andhra Pradesh, 533101, India",
     "source": "CPCB National Inventory of Sewage Treatment Plants, March 2021 (data as of 30.06.2020), Andhra Pradesh annexure",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Labelled place \"30 MLD Sewage Treatment Plant\" (place_id 3883063125285835); AP MPRs list the plant's location as \"Hukumpeta\" in every edition; Google Maps satellite, verified 2026-11-29 by vikas.singh.76 — clear plant campus (multi-cell rectangular tanks, circular green clarifier, sludge-drying-bed-like channels, large polishing pond divided into four strips)",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     81.7804732,
-     17.0050454
+     81.790114,
+     16.991204
     ]
    }
   },
@@ -4162,16 +4164,18 @@
     "moefcc_compliant": "",
     "inspection_date": "2026-08",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Rajamahendravaram, Rajamahendravaram Urban Mandal, East Godavari District, Andhra Pradesh, 533101, India",
     "source": "Lok Sabha Unstarred Question 3614, 03.04.2023; Water Digest, August 2026",
-    "as_of": "2026-08"
+    "as_of": "2026-08",
+    "coord_source": "Lok Sabha USQ 3614 (03.04.2023): new plant \"at Hukumpet existing 30.00 mld capacity STP site\"; Google Maps satellite, verified 2026-11-29 by vikas.singh.76 — a second, newer-looking pale-concrete rectangular complex of about four large cells, dry/empty, ~150 m south/south-west on the same campus (no crane or construction vehicles clearly visible, so active construction at the imagery date is unconfirmed). Pin uses the shared campus coordinate",
+    "coord_confidence": "MEDIUM"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     81.7804732,
-     17.0050454
+     81.790114,
+     16.991204
     ]
    }
   },
