@@ -1778,11 +1778,9 @@ $('#tabAction').addEventListener('click', () => switchTab('action'));
 $('#tabData').addEventListener('click', () => switchTab('data'));
 $('#tabLive').addEventListener('click', () => switchTab('live'));
 
-/* ============================== GNW chrome: menu, bottom bar, share, report ============================== */
+/* ============================== GNW chrome: menu, bottom bar, share ============================== */
 /* Share = a deep link to the exact map view (centre, zoom, river, layers),
-   read back on load by readShareParams() in init. Report = a prefilled
-   correction issue on the public repo — no backend, no account needed. */
-const ISSUE_URL = 'https://github.com/vikasgrp-stack/india-river-pollution-map/issues/new';
+   read back on load by readShareParams() in init. */
 function shareUrl() {
   const c = map.getCenter();
   const params = new URLSearchParams();
@@ -1792,10 +1790,6 @@ function shareUrl() {
   params.set('river', state.riverFilter);
   params.set('layers', state.activeLayers.join(','));
   return location.origin + location.pathname + '?' + params.toString();
-}
-function reportIssueUrl() {
-  const body = 'What is wrong?\n\nWhere (town / river / drain / plant)?\n\nWhat should it be?\n\nSource (link or publication):\n\nMap view: ' + shareUrl();
-  return ISSUE_URL + '?title=' + encodeURIComponent('Correction: ') + '&body=' + encodeURIComponent(body);
 }
 let toastTimer = null;
 function showToast(msg) {
@@ -1837,11 +1831,9 @@ $('#navLayers').addEventListener('click', () => { switchTab('map'); toggleFlyout
 $('#navLegend').addEventListener('click', () => { switchTab('map'); toggleFlyout('legend'); });
 $('#navAction').addEventListener('click', () => switchTab('action'));
 $('#navData').addEventListener('click', () => switchTab('data'));
-$('#navReport').addEventListener('click', () => window.open(reportIssueUrl(), '_blank', 'noopener'));
 $('#searchBtn').addEventListener('click', () => { switchTab('map'); openFlyout('layers'); $('#townSearch').focus(); });
 $('#shareBtn').addEventListener('click', () => copyLink(shareUrl(), 'Link copied — it opens this exact map view.'));
 $('#locateBtn').addEventListener('click', () => { switchTab('map'); openFlyout('layers'); $('#locateMe').click(); });
-$('#feedbackBtn').addEventListener('click', () => window.open(reportIssueUrl(), '_blank', 'noopener'));
 $('#heroShare').addEventListener('click', () => copyLink(location.href, 'Page link copied.'));
 $('#layersClose').addEventListener('click', () => closeFlyouts());
 $('#legendClose').addEventListener('click', () => closeFlyouts());
