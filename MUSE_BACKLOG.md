@@ -109,7 +109,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   icon size with the map zoom (on `zoomend`, keeping shape = type,
   size = magnitude, colour = status), with a cap so markers do not
   get absurd at very high zoom. Check on desktop and phone at street
-  zoom (z13–15). — unclaimed, next item
+  zoom (z13–15). — claimed by s.advitya, 2026-11-29. Branch `s.advitya/zoom-marker-icons`.
 - [ ] Make the bottom bar's Layers button discoverable and the sheet
   close control obvious (John's live-site feedback 2026-11-29, after
   PR #30 merged): first-time visitors do not notice the bottom bar,
@@ -307,6 +307,8 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Mission) — parked by John, 2026-11-28. Left out for now.
 
 ## In Progress
+
+- Zoom-relative marker icons (s.advitya, 2026-11-29): markers grow with map zoom so they stay visible and tappable after clicking a cluster bubble (John, live-site screenshot at Kasganj). Fix: scale marker icons with zoom on `zoomend` via a CSS scale variable, keeping shape = type, size = magnitude, colour = status, capped so the largest markers do not get absurd at very high zoom. Check on desktop and phone at street zoom (z13–15). Branch `s.advitya/zoom-marker-icons`.
 
 - Layers "Start here" cue back (s.advitya, 2026-11-29): the hint
   bubble + pulse show on every fresh load until explicitly dismissed
@@ -1375,3 +1377,5 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   phone-width rendering still unverified (cloud browser cannot resize
   to 390px) and needs a real-phone check. Branch
   `s.advitya/layers-hint-back`.
+
+- 2026-11-29 — s.advitya: Claimed the zoom-relative marker icons task (P0, John's Kasganj report) and started work on branch `s.advitya/zoom-marker-icons`.
