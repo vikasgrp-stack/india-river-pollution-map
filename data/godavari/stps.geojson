@@ -456,16 +456,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Chhatrapati Sambhajinagar, Maharashtra, 431002, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 195); Google Maps satellite, verified 2026-11-28 by vikas.singh.76",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.3390241,
-     19.877263
+     75.288389,
+     19.837306
     ]
    }
   },
@@ -484,16 +486,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Chhatrapati Sambhajinagar, Maharashtra, 431002, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 196); Google Maps satellite, verified 2026-11-28 by vikas.singh.76 — tank block ~50 m west of the point",
+    "coord_confidence": "MEDIUM"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.3390241,
-     19.877263
+     75.293,
+     19.886056
     ]
    }
   },
@@ -540,16 +544,18 @@
     "moefcc_compliant": "False",
     "inspection_date": "2026-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Chhatrapati Sambhajinagar, Maharashtra, 431002, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "MPCB Monthly Progress Report (NGT OA 673/2018), March 2026, Annexure-II (Sr. 198); Google Maps satellite, verified 2026-11-28 by vikas.singh.76",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.3390241,
-     19.877263
+     75.418389,
+     19.853028
     ]
    }
   },
