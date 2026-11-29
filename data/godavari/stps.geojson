@@ -2085,13 +2085,15 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Siddipet, Telangana, India",
     "source": "CPCB National Inventory of Sewage Treatment Plants, March 2021 (data as of 30.06.2020), Telangana annexure",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Siddipet town coordinate from data/godavari/people.csv (Wikipedia article coordinates); previous point was the Nominatim administrative-boundary centroid, ~11.69 km SSE of the city. No footprint found in Siddipet on Google Maps satellite 2026-11-29 — the 15 MLD plant may be Nizamabad's, misattributed by the CPCB inventory; removal is a data decision, not made here",
+    "coord_confidence": ""
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     78.896113,
-     18.0055851
+     78.85194,
+     18.10194
     ]
    }
   },
@@ -2113,13 +2115,15 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Siddipet, Telangana, India",
     "source": "CPCB National Inventory of Sewage Treatment Plants, March 2021 (data as of 30.06.2020), Telangana annexure",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Siddipet town coordinate from data/godavari/people.csv (Wikipedia article coordinates); previous point was the Nominatim administrative-boundary centroid, ~11.69 km SSE of the city. No MBBR footprint found on Google Maps satellite 2026-11-29 (Narsapoor Cheruvu perimeter, Komati Cheruvu, Lal Talab all checked)",
+    "coord_confidence": ""
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     78.896113,
-     18.0055851
+     78.85194,
+     18.10194
     ]
    }
   },
@@ -2138,16 +2142,18 @@
     "moefcc_compliant": "",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Siddipet, Telangana, India",
     "source": "CPCB National Inventory of Sewage Treatment Plants, March 2021 (data as of 30.06.2020), Telangana annexure",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "CPCB National Inventory Mar 2021 and Telangana MPRs locate the plant \"at Narsapur Cheruvu\"; Google Maps satellite, verified 2026-11-29 by vikas.singh.76, found the labelled \"11 MLD SIDDIPET\" place on the south-west shore of Narsapoor Cheruvu (lake centre 18.0995807, 78.8629143, 0.37 km ENE, not used) — fenced compound with a large dark-roofed rectangular tank block, a circular tank at its NW corner, and a solar-panel array between the plant and the lake",
+    "coord_confidence": "HIGH"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     78.896113,
-     18.0055851
+     78.8597415,
+     18.0981636
     ]
    }
   },

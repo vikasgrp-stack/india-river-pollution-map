@@ -1138,6 +1138,24 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   changed, marker builders intact. Icon-size fix stays queued
   after this restyle. Overlaps vikas.singh.76's open PR #13
   and PR #18 — noted only, his PRs untouched.
+- 2026-11-29 — vikas.singh.76: Siddipet (Godavari) STP locations —
+  sixth town of the Godavari remainder batch. Satellite-verified on
+  Google Maps 2026-11-29: Narsapur Cheruvu 11 MLD SBR found at the
+  labelled "11 MLD SIDDIPET" place (18.0981636, 78.8597415, HIGH —
+  fenced compound on the south-west shore of Narsapoor Cheruvu,
+  large rectangular tank block, circular tank, solar array).
+  Chintla Cheruvu 7.25 MLD and Yellamagutta 15 MLD were NOT FOUND
+  anywhere in town (MEDIUM) — the Yellamagutta miss strengthens
+  the case that the 15 MLD plant is Nizamabad's, misattributed by
+  the CPCB inventory; NOT removed in this batch, a data decision.
+  A separate labelled "2MLD STP Siddipet" at 18.1189908, 78.8866824
+  was found but is NOT a repo row — plant-addition decision. The
+  other two plants were re-centroided: the old "town centroid"
+  (18.0055851, 78.896113) was a Nominatim admin-boundary point
+  ~11.69 km south-east of the city; both now sit on the repo's true
+  Siddipet coordinate (18.10194, 78.85194), still town-centroid.
+  Godavari satellite-verified 23 -> 24.
+  Branch `vikas.singh.76/siddipet-stp-locations`.
 - 2026-11-29 — s.advitya: GNW restyle fix round on PR #30
   (same branch, not merged — John reviews the new preview).
   John's five changes, using his phone screenshots of GNW
