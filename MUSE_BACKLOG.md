@@ -812,25 +812,30 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the repo (`research_notes/2026-11-28-new-themes.md`)
   so the other accounts can see the sources, not just
   the backlog line.
-- 2026-11-29 — vikas.singh.76: Rajahmundry (Godavari) STP locations —
-  seventh town of the Godavari remainder batch. AP MPRs publish no
-  coordinates. Satellite-verified on Google Maps 2026-11-29: Hukumpet
-  30 MLD (16.991204, 81.790114, HIGH — the labelled "30 MLD Sewage
-  Treatment Plant" place; UASB campus with multi-cell tanks, a
-  circular clarifier and a four-strip polishing pond) and Hukumpet
-  New 50.6 MLD (same campus coordinate, MEDIUM — a second,
-  newer-looking dry pale-concrete complex ~150 m south/south-west on
-  the same campus, per the Lok Sabha answer placing it at the
-  existing 30 MLD site; active construction not visible at the
-  imagery date). Decentralised 4.25 MLD stays at the centroid (one
-  row, four sites — splitting is a data decision), though one site
-  was found: "1.5 MLD STP PHASE 1 BOMMURU" at 16.9536969, 81.8033503
-  (HIGH); the second Bommuru site was not found and Torredu showed
-  no plant. The Katheru labelled STP place (17.033295, 81.778968) is
-  a PHANTOM pin — vacant tree-covered plot, no plant. The town
-  centroid is a genuine town centre (Prakash Nagar) — no
-  re-centroiding needed. Godavari satellite-verified 24 -> 26.
-  Branch `vikas.singh.76/rajahmundry-stp-locations`.
+- 2026-11-28 — vikas.singh.76: Data-validation check built (P0, first
+  recommended improvement from 2026-11-27). New
+  `scripts/validate_data.py` (stdlib only, no build step): every CSV
+  parses, every GeoJSON parses, GeoJSON <-> CSV parity per layer
+  (composite ids where the data needs them — drains/industries by
+  name+town, towns by town+state, WQ by station code falling back to
+  the station name), coordinates in range with geometry matching the
+  lat/lon properties (0.001 deg tolerance for rounded properties),
+  duplicate ids, numeric sanity (capacities, populations, BOD/DO/pH/FC
+  bounds, earliest year <= latest year), town references, and every
+  file app.js loads exists. New `.github/workflows/validate-data.yml`
+  runs it on every PR touching data/, the script or app.js, and on
+  push to main. Fixed the one error it found: Meerut was in
+  `data/ganga/people.geojson` but missing from `people.csv` — the row
+  was restored from the GeoJSON feature (pop. 1,305,429), Ganga towns
+  493 -> 494 in the CSV. Validator now exits 0 on main (0 errors).
+  What it surfaces as warnings (reported, not failing): 25 plants
+  running above installed capacity (overloaded — real CPCB data, not
+  a data error), 26 Yamuna WQ stations with no station code, shared
+  town-centre coordinates (by design), 237 Ganga drain towns and 51
+  Ganga / 51 Yamuna STP towns not matching people.csv town names
+  (naming variants — a normalisation job, not fixed here), and empty
+  drain-course layers for Sabarmati/Cauvery/Godavari. Branch
+  `vikas.singh.76/data-validation`.
 - 2026-11-29 — s.advitya: Ganga river line corrected at Fatua
   (John approved 2026-11-28). Repo vertices 1125–1146 replaced
   with OSM way 729102325 (1,335 → 1,454 main-line points; east
@@ -846,6 +851,37 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Chetawala marked "on unmapped channel" (closer satellite
   look: real but unmapped channel through the pin). No
   coordinates moved. Branch `s.advitya/ganga-river-line-fix`.
+- 2026-11-29 — vikas.singh.76: Sewage treatment gap per town (approved
+  theme, first pass by s.advitya in
+  research_notes/2026-11-28-treatment-gap.md; second pass
+  research_notes/2026-11-29-sewage-gap-second-pass.md). New
+  `data/treatment_gap.json` (228 town rows + Delhi/Kolkata metro
+  aggregates + national/Ganga-front/NMCG context), built by new
+  `scripts/build_treatment_gap.py` from new
+  `data/treatment_gap_sources.csv` (39 published generation figures)
+  joined to the live plant files — rerun the script after any plant-file
+  update. Headline: generation published for only 39 of 228 towns (83%
+  of plant towns have no published generation figure); 17 towns have a
+  computable gap — biggest Bengaluru 1,799.98 MLD, Ahmedabad 625,
+  Kanpur 441.44, Faridabad 334, Sambhajinagar 216. Delhi metro gap
+  1,115.81 (DPCC 2026 generation 3,637), Kolkata metro 3,331.75.
+  installed_mld excludes "proposed" plants (Godavari has 80);
+  treated_measured is false where no plant reports a flow or every
+  reporting plant's flow exactly equals its capacity (placeholder —
+  Nashik, Nagpur, Trimbakeshwar); Patna's treated flow (208.13 MLD)
+  comes from the Bihar MPR Nov 2025, not the repo. Delhi/Kolkata town
+  rows carry no generation figure or gap — those live on the metro
+  aggregates. Verified: every per-town sum in the research table
+  recomputed from live main and matched (0 mismatches); the JSON's
+  placeholder flags are computed from the live data — 2 of the research
+  table's 31 flags do not hold (Badrinath, Kirti Nagar: no plant's flow
+  equals its capacity). Follow-ups logged in the research note, not done
+  here: Bihar plant-file gaps (13 towns with completed plants missing
+  from the Ganga file), Haryana undercounts (Gurugram missing ~8 plants
+  / ~190 MLD, Faridabad, Karnal, Panipat, Sonepat, Yamuna Nagar),
+  Delhi ~623 MLD and Bengaluru ~24 plants missing; no UI yet — the gap
+  layer/display wording is still to be built. Branch
+  `vikas.singh.76/sewage-gap`.
 - 2026-11-29 — s.advitya: Ganga drains batch 2 done (John
   approved 2026-11-28). The 25 main-stem drains 1–2 km from
   the river: 17 on or near a mapped channel, 16 courses
@@ -859,6 +895,22 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   CPCB outfall data) plus Nehru Drain Prayagraj (545 m,
   needs a satellite look) and 7 no-channel drains. No
   coordinates moved. Branch `s.advitya/ganga-drains-batch2`.
+- 2026-11-28 — vikas.singh.76: Nabadwip STP locations corrected (first
+  batch of the all-towns programme, PR #26). Both plants were plotted
+  on the Nabadwip town centroid (23.4086684, 88.3657991); research
+  found one campus at 23.396371, 88.369147 — labelled place
+  "Nabadwip Sewage Treatment Plant" (pin <1 m away) — and Google
+  Maps satellite (2026-11-28) confirmed both the WSP pond complex
+  (3+ large rectangular ponds, largest ~150 x 60-80 m) and the ASP
+  structures (2x2 tank block, circular clarifier) on the same site,
+  no second campus within 500 m. Both STP-WB-136 (10.5 MLD WSP,
+  non-operational) and STP-WB-137 (9.5 MLD ASP, operational, 4.1
+  MLD) moved to 23.396371, 88.369147, `coord_accuracy`
+  satellite-verified, confidence HIGH, in GeoJSON + CSV in lockstep
+  (Ganga satellite-verified 33 -> 35). Flagged, not changed: CAG
+  audit says the old WSP was installed 1995, repo data says 1988;
+  CAG/NMCG say the 9.5 MLD plant was commissioned 2022, repo data
+  says 2021. Branch `vikas.singh.76/nabadwip-stp-locations`.
 - 2026-11-29 — s.advitya: Three new-theme research notes
   copied into the repo (John asked 2026-11-28 to keep research
   in the repo under s.advitya's name, data in the repo not
@@ -890,6 +942,29 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   GeoTIFFs (~345 MB) stay in the workspace and are
   referenced in the note, not in the repo. Branch
   `s.advitya/new-themes-notes`.
+- 2026-11-28 — vikas.singh.76: Jalangi River gets its first water-quality
+  station (Mayapur data pull). NWMP station 2514 "RIVER JALANGI, D/S OF
+  KRISHNANAGAR, NADIA" added to `data/ganga/water_quality.geojson` +
+  `.csv` in lockstep (Ganga WQ stations 115 -> 116). Coordinate
+  23.410706, 88.456898 read off OpenStreetMap 2026-11-28: a point on
+  the Jalangi ~3.5 km west-north-west of Krishnanagar town centre —
+  the river loops west around the town, so downstream is WNW, not
+  south; the channel is labelled Jalangi on both sides there
+  (high confidence). The confluence with the Bhagirathi is at
+  23.412005, 88.380906, between Hulor Ghat and Swarupganj Ghat
+  (medium-high, braided mouth +/-100-200 m). Values are CPCB NWMP
+  2021 Table 4.5 min-max ranges only (BOD 2.0-6.2, DO 1.4-10.3, pH
+  7.3-8.1, FC 1700-63000, TC 4900-94000, FS 130-1300), so the
+  single-value fields carry the worst-case values (BOD 6.2, DO 1.4,
+  FC 63000, FS 1300) with the full ranges in the source field and
+  `bod_trend` stable / change 0.0 per the single-year-station
+  convention; pH left blank (no representative single value). No
+  gyanganga.ai time series for 2514 was found. Mayapur town row still
+  blocked: Ballaldighi (pop. 4,613, 401.24 ha, Census 2011, code
+  321668) is confirmed from Census-linked sources but is in neither
+  Nominatim nor labelled on OpenStreetMap, so no coordinate can be
+  placed responsibly; no row added. Branch
+  `vikas.singh.76/jalangi-station-2514`.
 - 2026-11-29 — s.advitya: Nehru Drain + Allenganj Nala
   satellite look, Prayagraj (John approved 2026-11-28).
   Nehru Drain CLOSED: the pin sits exactly on a dark
@@ -914,6 +989,21 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   field unchanged. Full record:
   `data/ganga/drains_audit_NOTES.md`. Branch
   `s.advitya/drains-nehru-allenganj`.
+- 2026-11-28 — vikas.singh.76: Ballaldighi town row added (Mayapur data
+  pull; user chose the Ballaldighi-row-at-the-Mayapur-point option).
+  `data/ganga/people.geojson` + `people.csv` in lockstep: Ballaldighi,
+  West Bengal, at 23.4383, 88.3929 (Wikipedia Mayapur locality
+  coordinate — repo convention; the mouza contains Mayapur, and the
+  locality point is 1.73 km from the ISKCON campus), pop. 4,613
+  (Census 2011, village code 321668), area 4.01 sq km, literacy
+  79.4%, sex ratio 932, rural village, Nabadwip constituency.
+  `coord_source` and `notes` state plainly that the coordinate is
+  Mayapur's, not Ballaldighi's own (Ballaldighi has no published
+  coordinate of its own — not in Nominatim, not labelled on OSM).
+  Ganga towns 494 -> 495 (GeoJSON) / 493 -> 494 (CSV). Flagged, not
+  touched: Meerut is in people.geojson but not in people.csv — a
+  pre-existing one-row mismatch. Branch
+  `vikas.singh.76/ballaldighi-town-row-2`.
 - 2026-11-29 — s.advitya: 10 km corridor buffer re-checked
   and rebuilt (John approved 2026-11-28). The old buffer was
   never built from the repo river line — it came from OSM
@@ -939,6 +1029,26 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   geometry — no new totals invented here. Full record:
   `data/ganga/drains_audit_NOTES.md`. Branch
   `s.advitya/ganga-corridor-buffer`.
+- 2026-11-28 — vikas.singh.76: Sambhajinagar (Chhatrapati
+  Sambhajinagar, Godavari) STP locations — first town of the
+  Godavari remainder batch. MPCB publishes lat/long for every STP
+  in the Monthly Progress Report Annexure-II; the coordinates are
+  identical in the Aug 2023 and Mar 2026 editions. Satellite-
+  verified on Google Maps 2026-11-28: Kanchanwadi 161 MLD
+  (19.837306, 75.288389, HIGH — labelled "Sewage Treatment
+  Plant", 8-basin SBR complex) and Zalta 35 MLD (19.853028,
+  75.418389, HIGH — labelled "STP Plant Corporation,
+  Aurangabad", beside the Sukhna River) both land on their
+  plants; Padegaon 10 MLD (19.886056, 75.293000, MEDIUM —
+  small tank block ~50 m west of the point, unlabelled).
+  Salim Ali Lake 5 MLD NOT moved: the MPCB point is in the
+  lake water and no plant footprint is visible anywhere on
+  the lake perimeter — the plant is under upgradation with
+  sewage diverted to Kanchanwadi. Banewadi 10 MLD stays at
+  the centroid (proposed, no footprint). Kanchanwadi is also
+  known as Nakshatrawadi (same plant, not a second one).
+  Godavari satellite-verified 15 -> 18. Branch
+  `vikas.singh.76/sambhajinagar-stp-locations`.
 - 2026-11-29 — s.advitya: Tributary drains audit, batch A
   (John approved 2026-11-28). The 199 drains with river !=
   Ganga; 11 already had courses (347.76 tpd), 188 uncoursed
@@ -963,6 +1073,28 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   176 uncoursed tributary drains remain (49.12 tpd). Full
   record: `data/ganga/drains_audit_NOTES.md`. Branch
   `s.advitya/ganga-tributary-drains`.
+- 2026-11-28 — vikas.singh.76: Nanded (Godavari) STP locations —
+  fourth town of the Godavari remainder batch. MPCB Annexure-II
+  coordinates, identical Aug 2023 and Mar 2026. Satellite-verified
+  on Google Maps 2026-11-29: Bondar 87 MLD (19.154722, 77.345556,
+  HIGH — six very large lagoons/ponds, labelled "Municipal Sewage
+  Treatment Plant 1"; morphology mismatch flagged, not changed —
+  the records say ASP, the satellite shows ponds/lagoons, so the
+  technology field may be wrong); Elichpur 30 MLD (19.135735,
+  77.3569679, HIGH — the MPCB point is farmland, the real ASP plant
+  with two clarifiers and four basins is 1.13 km south at the
+  labelled "Nanded STP 2"; pin uses the footprint); Sangvi 15 MLD
+  (19.193333, 77.334167, HIGH — compact ASP complex labelled
+  "15 MLD STP" ~60 m away; Asna River ~0.4 km north, drainage via
+  the Asna to the Godavari). Dunkin 10 MLD not placed (no
+  coordinates published, no footprint found) but re-centroided:
+  the old "town centroid" (19.0942729, 77.4832628) was the
+  Nominatim admin-boundary point at Hajapur Tanda, Mudkhed, ~20 km
+  east of the city — Dunkin now sits on the repo's true Nanded
+  town coordinate (19.15, 77.3, people.csv). The same wrong point
+  is shared by 34 Nanded drains rows, not fixed in this batch.
+  Godavari satellite-verified 18 -> 21. Branch
+  `vikas.singh.76/nanded-stp-locations`.
 - 2026-11-29 — s.advitya: Queued (John's request): zoom-relative
   marker icons as the next P0 item. Evidence: live-site screenshot
   at Kasganj — after clicking a cluster bubble, the zoomed-in icons
@@ -971,6 +1103,25 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   stations 17 px, towns 10–34 px, industries 20 px) with no zoom
   handling. Not started yet — queued behind the design-references
   page in progress. Branch `s.advitya/zoom-marker-icons`.
+- 2026-11-28 — vikas.singh.76: Chandrapur (Godavari) STP locations —
+  fifth town of the Godavari remainder batch. MPCB Annexure-II
+  coordinates, identical Mar 2026 and Aug 2026. Satellite-verified
+  on Google Maps 2026-11-29: Pathanpura 45 MLD (19.933889, 79.298611,
+  HIGH — compact fenced MBBR compound at the exact point, rectangular
+  basins + one large circular clarifier) and Rehmat Nagar 25 MLD
+  (19.952222, 79.283889, HIGH — second distinct MBBR compound on the
+  east bank of the Erai, 2.55 km away). Label caveat on both: the
+  nearest Google places say "Water Treatment Plant" / "Water Filter
+  plant", not STP — the identification rests on the exact MPCB
+  coordinate match and the tank morphology. Azad Garden 0.5 MLD not
+  placed (no coordinates published, no footprint in the park) but
+  re-centroided: the old "town centroid" (20.0967555, 79.5045475)
+  was the Nominatim admin-area point at Peth, Zari, ~27 km NE of the
+  city — Azad Garden now sits on the repo's true Chandrapur town
+  coordinate (19.95, 79.297, people.csv). The same wrong point is
+  shared by 1 drains row and 5 Wardha water-quality stations, not
+  fixed in this batch. Godavari satellite-verified 21 -> 23. Branch
+  `vikas.singh.76/chandrapur-stp-locations`.
 - 2026-11-29 — s.advitya: GNW-style restyle started (John chose
   Global Nature Watch as the design direction 2026-11-29 and
   approved building it on a separate branch, iterating to that
@@ -987,6 +1138,24 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   changed, marker builders intact. Icon-size fix stays queued
   after this restyle. Overlaps vikas.singh.76's open PR #13
   and PR #18 — noted only, his PRs untouched.
+- 2026-11-29 — vikas.singh.76: Siddipet (Godavari) STP locations —
+  sixth town of the Godavari remainder batch. Satellite-verified on
+  Google Maps 2026-11-29: Narsapur Cheruvu 11 MLD SBR found at the
+  labelled "11 MLD SIDDIPET" place (18.0981636, 78.8597415, HIGH —
+  fenced compound on the south-west shore of Narsapoor Cheruvu,
+  large rectangular tank block, circular tank, solar array).
+  Chintla Cheruvu 7.25 MLD and Yellamagutta 15 MLD were NOT FOUND
+  anywhere in town (MEDIUM) — the Yellamagutta miss strengthens
+  the case that the 15 MLD plant is Nizamabad's, misattributed by
+  the CPCB inventory; NOT removed in this batch, a data decision.
+  A separate labelled "2MLD STP Siddipet" at 18.1189908, 78.8866824
+  was found but is NOT a repo row — plant-addition decision. The
+  other two plants were re-centroided: the old "town centroid"
+  (18.0055851, 78.896113) was a Nominatim admin-boundary point
+  ~11.69 km south-east of the city; both now sit on the repo's true
+  Siddipet coordinate (18.10194, 78.85194), still town-centroid.
+  Godavari satellite-verified 23 -> 24.
+  Branch `vikas.singh.76/siddipet-stp-locations`.
 - 2026-11-29 — s.advitya: GNW restyle fix round on PR #30
   (same branch, not merged — John reviews the new preview).
   John's five changes, using his phone screenshots of GNW
@@ -1034,6 +1203,25 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   236/236, all 57 $(#id) refs resolve. NOT visually verified
   — the preview is behind Vercel Authentication. Marker
   builders intact; icon-size fix still queued after this.
+- 2026-11-29 — vikas.singh.76: Rajahmundry (Godavari) STP locations —
+  seventh town of the Godavari remainder batch. AP MPRs publish no
+  coordinates. Satellite-verified on Google Maps 2026-11-29: Hukumpet
+  30 MLD (16.991204, 81.790114, HIGH — the labelled "30 MLD Sewage
+  Treatment Plant" place; UASB campus with multi-cell tanks, a
+  circular clarifier and a four-strip polishing pond) and Hukumpet
+  New 50.6 MLD (same campus coordinate, MEDIUM — a second,
+  newer-looking dry pale-concrete complex ~150 m south/south-west on
+  the same campus, per the Lok Sabha answer placing it at the
+  existing 30 MLD site; active construction not visible at the
+  imagery date). Decentralised 4.25 MLD stays at the centroid (one
+  row, four sites — splitting is a data decision), though one site
+  was found: "1.5 MLD STP PHASE 1 BOMMURU" at 16.9536969, 81.8033503
+  (HIGH); the second Bommuru site was not found and Torredu showed
+  no plant. The Katheru labelled STP place (17.033295, 81.778968) is
+  a PHANTOM pin — vacant tree-covered plot, no plant. The town
+  centroid is a genuine town centre (Prakash Nagar) — no
+  re-centroiding needed. Godavari satellite-verified 24 -> 26.
+  Branch `vikas.singh.76/rajahmundry-stp-locations`.
 - 2026-11-29 — s.advitya: GNW restyle bug-fix round on PR #30
   (branch s.advitya/gnw-restyle), from the live browser check of the
   preview at ~1920x1000. (1) Share round-trip fixed: the shared view
