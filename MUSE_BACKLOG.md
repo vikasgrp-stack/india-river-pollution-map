@@ -321,6 +321,22 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   viability check (PARTIAL, 2026-11-30) — the habitation list is
   unverified and shrinking, and the sample points are already
   mapped by bharatlas. Not built.
+- Sakhi One Stop Centres — women's help, one per district — proposed by s.advitya,
+  2026-11-30; John asked for it in the backlog as a new project. The
+  question it answers: where do I go for help, near me? 926 centres
+  operational as of Mar 2026 (Rajya Sabha Q3827), one per district in
+  principle, giving medical aid, police facilitation, legal aid,
+  counselling and shelter under one roof. No national directory,
+  locator or map exists — Parliament gives state counts only;
+  addresses and phones exist only in fragmented state lists. Data to
+  collate first: state lists, cross-checked against the Mar 2026
+  operational count per state, geocoded to the district hospital /
+  collectorate anchor; official public contacts only. Present
+  carefully: helplines 181 / 112, a 'call before you travel' note,
+  and a visible last-checked date per state. Open questions: whether
+  every state publishes a district list, how many of the 926 have a
+  published phone. Viability check done 2026-11-30 (s.advitya).
+  Next step: state-list collation only — no repo changes yet.
 - Taps installed vs water actually flowing (Jal Jeevan
   Mission) — parked by John, 2026-11-28. Left out for now.
 
@@ -1376,6 +1392,8 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Rebased 2026-11-29 onto main 39fcf7cd (repo-links removal merged): the Report sidebar item and the feedback icon button are removed from this branch too, so the sidebar/bottom bar now have four items and no github.com link remains in the served files (index.html, styles.css, app.js). No other change in the rebase.
 
 - 2026-11-29 — s.advitya: Claimed the BOD/COD glossary fly-out task (John, 2026-11-29) and started work on branch `s.advitya/glossary-flyout`.
+- 2026-11-30 — s.advitya: John asked for Sakhi One Stop Centres in the backlog as a new project — logged under Ideas / parked; next step is state-list collation only, no repo changes yet. Jan Aushadhi and PMJAY were viability-checked the same day and found already served (not built).
+
 - 2026-11-30 — s.advitya: Merged PR #52 (glossary fly-out card, merge 10254b3c) after John's go-ahead; preview-verified on desktop.
 
 
