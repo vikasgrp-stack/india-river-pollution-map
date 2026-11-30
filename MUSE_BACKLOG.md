@@ -99,7 +99,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   115 / 493; Yamuna 50 / 115 / 35 / 45; Sabarmati 11 / 24 / 10 / 12;
   Cauvery 14 / 68 / 22 / 41; Godavari 97 / 149 / 86 / 87). Branch
   `s.advitya/readme-5-rivers`.
-- [ ] NEXT — Make marker icons grow with zoom, so they stay visible
+- [x] NEXT — Make marker icons grow with zoom, so they stay visible
   after clicking a cluster bubble. Queued 2026-11-29 by s.advitya
   (John, from a live-site screenshot at Kasganj): clicking a bubble
   zooms in, but the icons are fixed pixel sizes (drains 13–39 px by
@@ -109,8 +109,8 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   icon size with the map zoom (on `zoomend`, keeping shape = type,
   size = magnitude, colour = status), with a cap so markers do not
   get absurd at very high zoom. Check on desktop and phone at street
-  zoom (z13–15). — claimed by s.advitya, 2026-11-29. Branch `s.advitya/zoom-marker-icons`.
-- [ ] Glossary as a fly-out card (John, 2026-11-29): the BOD/COD glossary currently lives only in the Data view ('What do these terms mean?') — put it one tap away on the map instead. Add a Glossary button to the top-right icon row; it opens a fly-out card (right side on desktop, bottom sheet on phones) with the terms. COD is missing from the glossary — add it, plus pH and faecal coliform (the other parameters on every water-quality panel). Single source: one glossary list in app.js, rendered into both the card and the Data view. — claimed by s.advitya, 2026-11-29. Branch `s.advitya/glossary-flyout`.
+  zoom (z13–15). — claimed by s.advitya, 2026-11-29. Branch `s.advitya/zoom-marker-icons`. Merged 2026-11-30 (PR #48).
+- [x] Glossary as a fly-out card (John, 2026-11-29): the BOD/COD glossary currently lives only in the Data view ('What do these terms mean?') — put it one tap away on the map instead. Add a Glossary button to the top-right icon row; it opens a fly-out card (right side on desktop, bottom sheet on phones) with the terms. COD is missing from the glossary — add it, plus pH and faecal coliform (the other parameters on every water-quality panel). Single source: one glossary list in app.js, rendered into both the card and the Data view. — claimed by s.advitya, 2026-11-29. Branch `s.advitya/glossary-flyout`. Merged 2026-11-30 (PR #52).
 - [ ] Make the bottom bar's Layers button discoverable and the sheet
   close control obvious (John's live-site feedback 2026-11-29, after
   PR #30 merged): first-time visitors do not notice the bottom bar,
@@ -325,10 +325,6 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Mission) — parked by John, 2026-11-28. Left out for now.
 
 ## In Progress
-
-- Glossary fly-out card (s.advitya, 2026-11-29): Glossary button in the top-right icon row opens a right-side fly-out card (bottom sheet on phones) with BOD, COD, DO, pH, faecal coliform, STP, MLD, TPD and the rest — one list in app.js rendered into both the card and the Data view. Branch `s.advitya/glossary-flyout`.
-
-- Zoom-relative marker icons (s.advitya, 2026-11-29): markers grow with map zoom so they stay visible and tappable after clicking a cluster bubble (John, live-site screenshot at Kasganj). Fix: scale marker icons with zoom on `zoomend` via a CSS scale variable, keeping shape = type, size = magnitude, colour = status, capped so the largest markers do not get absurd at very high zoom. Check on desktop and phone at street zoom (z13–15). Branch `s.advitya/zoom-marker-icons`.
 
 - Layers "Start here" cue back (s.advitya, 2026-11-29): the hint
   bubble + pulse show on every fresh load until explicitly dismissed
@@ -1324,6 +1320,8 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   browser cannot resize to 390px) and needs a real-phone check.
   Branch `s.advitya/layers-discoverability`.
 
+- 2026-11-30 — s.advitya: Merged PR #48 (zoom-relative marker icons, merge a739ceed) after John's go-ahead; preview-verified at Kanpur/Kasganj street zoom.
+
 - 2026-11-29 — s.advitya: Remove repo links from the site (John: the
   site must not expose the git repo — first change, deploy it). The
   only repo link on the site was the correction-issue link (ISSUE_URL
@@ -1378,6 +1376,8 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Rebased 2026-11-29 onto main 39fcf7cd (repo-links removal merged): the Report sidebar item and the feedback icon button are removed from this branch too, so the sidebar/bottom bar now have four items and no github.com link remains in the served files (index.html, styles.css, app.js). No other change in the rebase.
 
 - 2026-11-29 — s.advitya: Claimed the BOD/COD glossary fly-out task (John, 2026-11-29) and started work on branch `s.advitya/glossary-flyout`.
+- 2026-11-30 — s.advitya: Merged PR #52 (glossary fly-out card, merge 10254b3c) after John's go-ahead; preview-verified on desktop.
+
 
 - 2026-11-29 — s.advitya: Bring back the Layers "Start here" cue (John:
   the cue was missing from the live site). Cause: PR #34's hint was
