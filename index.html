@@ -137,6 +137,13 @@
     </div></div>
     <div class="page-wrap">
 
+      <div class="data-section" id="scorecardSection">
+        <h3>River scorecards — how bad is each river, really?</h3>
+        <p class="page-intro">One card per river. Every number is computed live from the data files on this page — nothing is typed in by hand. Where a figure was never published, the card says so: unknown, not zero.</p>
+        <div class="scorecard-grid" id="scorecardGrid"></div>
+        <p class="fine-print">Sewage figures come from data/treatment_gap.json (built by scripts/build_treatment_gap.py from published generation figures and the repo plant files; installed capacity excludes proposed plants). Worst BOD, drains and plant counts come from each river&rsquo;s water-quality, drains and STP files. A gap is computed only where generation is published and treatment is measured.</p>
+      </div>
+
       <div class="data-section" id="findingsSection">
         <h3>What the data says</h3>
         <div class="kpi-grid" id="kpiGrid"></div>
