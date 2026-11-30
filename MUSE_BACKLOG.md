@@ -74,6 +74,13 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the bubble to "Start here — Layers: choose what the map shows".
   — claimed by s.advitya, 2026-11-29. Branch
   `s.advitya/layers-hint-back`.
+- [ ] Nashik UX fixes (John, 2026-11-30): from his Nashik screenshot —
+  (1) bolder drain icon: taller pipe body, thicker water streams, bigger
+  droplet, size floor 18→22px (max stays 48px), legend scale to match;
+  (2) corridor fill 0.04→0.08 so the 10 km corridor reads as shaded
+  land, not a stray black line. Positional research (real sites for the
+  29 Nashik features sharing one centroid coordinate) parked for later.
+  — claimed by s.advitya, 2026-11-30. Branch `s.advitya/nashik-ux-fixes`.
 - [ ] Onboarding walkthrough on first load (John, 2026-11-30): when
   the site loads, show a short guided walkthrough (search a town,
   Layers, town/drain panel, people & grievance, glossary) with a
@@ -360,6 +367,10 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   bubble + pulse show on every fresh load until explicitly dismissed
   with the ×; opening a sheet only hides them for that load. See P0.
   Branch `s.advitya/layers-hint-back`.
+
+- Nashik UX fixes (s.advitya, 2026-11-30): bolder drain pipe icon +
+  corridor fill. Positional research parked for later. See P0. Branch
+  `s.advitya/nashik-ux-fixes`.
 
 - Onboarding walkthrough (s.advitya, 2026-11-30): short guided tour
   on first load (search, Layers, detail panel, people & grievance,
@@ -1448,7 +1459,9 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 - 2026-11-29 — s.advitya: John picked drinking-water contamination (fluoride, arsenic, nitrate) as a new project — logged under Ideas / parked; next step is a viability check on the habitation data before any build.
 - 2026-11-30 — s.advitya: John reviewed the walkthrough preview (PR #63): the card stayed in one place instead of moving to each control — reworked it into a moving tour that highlights each control in turn (same branch). Note: my walkthrough claim was wiped from the backlog by vikas.singh.76's skyline-town push (based on a stale copy) and re-applied here.
 
-- 2026-11-30 — s.advitya: John approved the walkthrough (PR #63) with one change — the "?" button should animate on load so people know it can be clicked. Added a brief 3-pulse glow/scale on #tourBtn at load (respects prefers-reduced-motion); same branch.
+- 2026-11-30 — s.advitya: John approved the walkthrough (PR #63) with one change — the "?" button should animate on load so people know it can be clicked. Added a brief 3-pulse glow/scale on #tourBtn at load (respects prefers-reduced-motion); same branch.- 2026-11-30 — s.advitya: John picked the Nashik UX fixes over positional research for now — bolder drain icon (thicker pipe, bigger droplet, floor 18→22px) + visible corridor fill (0.04→0.08); positional research (real Nashik outfall/plant sites for the 29-feature centroid stack) parked for later. Claimed under P0 (branch s.advitya/nashik-ux-fixes).
+
+
 
 - 2026-11-30 — s.advitya: John dropped the drinking-water contamination project after the viability check (PARTIAL) — habitation list unverified and shrinking, sample points already mapped; not going that route.
 
