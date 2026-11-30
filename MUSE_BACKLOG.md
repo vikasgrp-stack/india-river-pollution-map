@@ -74,16 +74,6 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the bubble to "Start here — Layers: choose what the map shows".
   — claimed by s.advitya, 2026-11-29. Branch
   `s.advitya/layers-hint-back`.
-- [ ] Onboarding walkthrough on first load (John, 2026-11-30): when
-  the site loads, show a short guided walkthrough (search a town,
-  Layers, town/drain panel, people & grievance, glossary) with a
-  "Don't show this again" checkbox and Skip on every step, so
-  familiar visitors can turn it off. Storage is localStorage (same
-  pattern as the Layers cue's `layersHintSeen` flag), not cookies —
-  no server involvement, no consent banner; clearing site data
-  resets it. A "Take the tour" entry re-opens it for anyone who
-  dismissed it. — claimed by s.advitya, 2026-11-30. Branch
-  `s.advitya/onboarding-walkthrough`.
 - [ ] FIRST — Remove every link to the git repo from the site (John,
   2026-11-29): the site must not expose the repo. The only repo link
   on the site is the Report/feedback correction-issue link
@@ -356,12 +346,6 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   bubble + pulse show on every fresh load until explicitly dismissed
   with the ×; opening a sheet only hides them for that load. See P0.
   Branch `s.advitya/layers-hint-back`.
-
-- Onboarding walkthrough (s.advitya, 2026-11-30): short guided tour
-  on first load (search, Layers, detail panel, people & grievance,
-  glossary), "Don't show this again" checkbox + Skip, localStorage
-  flag (same pattern as `layersHintSeen`), re-openable via a "Take
-  the tour" entry. See P0. Branch `s.advitya/onboarding-walkthrough`.
 
 - Remove repo links from the site (s.advitya, 2026-11-29): the site
   must not expose the git repo — remove the correction-issue link
@@ -1027,6 +1011,24 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Nominatim nor labelled on OpenStreetMap, so no coordinate can be
   placed responsibly; no row added. Branch
   `vikas.singh.76/jalangi-station-2514`.
+- 2026-11-30 — vikas.singh.76: Skyline + tree town icon and bigger drain
+  pipes (user feedback): towns were a blue rounded square — now a
+  skyline of three buildings of different heights with white windows
+  plus a small green tree at the edge, so the icon reads as a
+  settlement; size still means population, blue unchanged. Drains are
+  bigger (drainSize 18 + 30*sqrt(load/maxLoad): 18px minimum instead
+  of 13, 48px maximum instead of 39; at 260 t/day max load, 1 t/day
+  is ~20px, 10 is ~24, 50 is ~31, 260 is 48). The pipe's water is now
+  three wavy streams flowing out of the open end (one line read as a
+  single drop, not a flow), plus the falling droplet; the three lines
+  stay legible at the 18px minimum and do not crowd the pipe body.
+  Legend towns use the skyline + tree, the town cluster bubble uses
+  it too, and the legend drain size scale matches the new sizes.
+  Smallest icons stay visible when zoomed in: the smallest town is
+  10px (17.5px at zoom 12 via --mk-scale) and the smallest drain is
+  18px (31.5px at zoom 12). Display only, app.js; no data files,
+  no styles.css change. Branch `vikas.singh.76/skyline-town-bigger-drains`.
+
 - 2026-11-29 — s.advitya: Nehru Drain + Allenganj Nala
   satellite look, Prayagraj (John approved 2026-11-28).
   Nehru Drain CLOSED: the pin sits exactly on a dark
@@ -1374,8 +1376,6 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Vercel Authentication; phone-width rendering still unverified (cloud
   browser cannot resize to 390px) and needs a real-phone check.
   Branch `s.advitya/layers-discoverability`.
-
-- 2026-11-30 — s.advitya: John asked for an onboarding walkthrough on first load with a "Don't show this again" checkbox — claimed under P0 (branch s.advitya/onboarding-walkthrough); storage is localStorage, not cookies.
 
 - 2026-11-30 — s.advitya: Merged PR #48 (zoom-relative marker icons, merge a739ceed) after John's go-ahead; preview-verified at Kanpur/Kasganj street zoom.
 

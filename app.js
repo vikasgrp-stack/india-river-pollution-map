@@ -283,8 +283,8 @@ function drainColor(p) {
 }
 function drainSize(p, maxLoad) {
   const load = +p.bod_load_tpd;
-  if (load == null || isNaN(load) || load <= 0) return 13;
-  return Math.round(13 + 26 * Math.sqrt(load / maxLoad));
+  if (load == null || isNaN(load) || load <= 0) return 18;
+  return Math.round(18 + 30 * Math.sqrt(load / maxLoad));
 }
 function pipeIcon(p, maxLoad) {
   const color = drainColor(p);
@@ -293,14 +293,18 @@ function pipeIcon(p, maxLoad) {
   // a horizontal pipe with the open end showing and water flowing out —
   // a drain is a pipe carrying wastewater into the river, not a drop of
   // water. The pipe body is neutral steel grey so the coloured water
-  // stands out: red for a high load, green for tapped. Size still means
-  // BOD load; estimated drains are faded with a dashed outline.
+  // stands out: red for a high load, green for tapped. Three wavy
+  // streams flow out of the open end (one line read as a single drop,
+  // not a flow), plus the falling droplet. Size still means BOD load;
+  // estimated drains are faded with a dashed outline.
   const svg = '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24">' +
     '<rect x="1" y="8.5" width="14" height="7" rx="2.5" fill="#8b95a7" ' +
     'fill-opacity="' + (faded ? 0.55 : 0.95) + '" stroke="#fff" stroke-width="1.2" ' + (faded ? 'stroke-dasharray="2.5 1.8"' : '') + '/>' +
     '<line x1="3" y1="10.2" x2="13" y2="10.2" stroke="#fff" stroke-width="1" stroke-linecap="round" opacity="0.45"/>' +
     '<ellipse cx="15" cy="12" rx="2.1" ry="3.5" fill="#2f3640" fill-opacity="' + (faded ? 0.55 : 0.95) + '" stroke="#e5e7eb" stroke-width="1.1"/>' +
-    '<path d="M17 11.6 Q18.8 10.2 20.4 11.8 Q22 13.4 23.2 12" stroke="' + color + '" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-opacity="' + (faded ? 0.55 : 0.95) + '"/>' +
+    '<path d="M17.2 9.5 Q18.6 8.7 20 9.5 Q21.4 10.3 22.8 9.5" stroke="' + color + '" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-opacity="' + (faded ? 0.55 : 0.95) + '"/>' +
+    '<path d="M17.2 12 Q18.6 11.2 20 12 Q21.4 12.8 22.8 12" stroke="' + color + '" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-opacity="' + (faded ? 0.55 : 0.95) + '"/>' +
+    '<path d="M17.2 14.5 Q18.6 13.7 20 14.5 Q21.4 15.3 22.8 14.5" stroke="' + color + '" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-opacity="' + (faded ? 0.55 : 0.95) + '"/>' +
     '<circle cx="20.8" cy="16.5" r="1.5" fill="' + color + '" fill-opacity="' + (faded ? 0.55 : 0.95) + '"/></svg>';
   return L.divIcon({ html: svg, className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
 }
@@ -345,11 +349,24 @@ function townIcon(p) {
   const pop = +p.population_2011;
   const r = (pop && !isNaN(pop)) ? Math.max(5, Math.min(17, 4 + 13 * Math.sqrt(pop / 4500000))) : 6;
   const s = Math.round(r * 2);
-  // a rounded square — reads as a settlement at a glance, unlike the old
-  // plain circle, which was indistinguishable from a water-quality
-  // station. Size still means population; blue is unchanged.
+  // a skyline with a tree — three buildings of different heights plus a
+  // small green tree at the edge, which reads as a town/settlement at a
+  // glance, unlike the old rounded square. Size still means population;
+  // blue is unchanged. The tree stays green at every size so the
+  // settlement reads even at the smallest towns.
   const svg = '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24">' +
-    '<rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="#2563eb" stroke="#fff" stroke-width="1.4"/></svg>';
+    '<rect x="1" y="13" width="4.5" height="8" fill="#2563eb" stroke="#fff" stroke-width="1.2"/>' +
+    '<rect x="6.5" y="7" width="5" height="14" fill="#2563eb" stroke="#fff" stroke-width="1.2"/>' +
+    '<rect x="12.5" y="10" width="4" height="11" fill="#2563eb" stroke="#fff" stroke-width="1.2"/>' +
+    '<rect x="2.2" y="15" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="2.2" y="17.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="8" y="10" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="8" y="13" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="8" y="16" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="13.8" y="12.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="13.8" y="15.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="19.4" y="15" width="1.2" height="6" fill="#92400e"/>' +
+    '<circle cx="20" cy="12" r="3" fill="#16a34a" stroke="#fff" stroke-width="0.9"/></svg>';
   return L.divIcon({ html: svg, className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
 }
 function industryIcon(p) {
@@ -366,7 +383,9 @@ function clusterShapeSVG(kind, color, size) {
   if (kind === 'pipe') return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' +
     '<rect x="1" y="8.5" width="14" height="7" rx="2.5" fill="' + color + '" stroke="#fff" stroke-width="1.2"/>' +
     '<ellipse cx="15" cy="12" rx="2.1" ry="3.5" fill="#374151" stroke="#fff" stroke-width="1.1"/>' +
-    '<path d="M17 11.6 Q18.8 10.2 20.4 11.8 Q22 13.4 23.2 12" stroke="#fff" stroke-width="1.9" fill="none" stroke-linecap="round"/></svg>';
+    '<path d="M17.2 9.5 Q18.6 8.7 20 9.5 Q21.4 10.3 22.8 9.5" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/>' +
+    '<path d="M17.2 12 Q18.6 11.2 20 12 Q21.4 12.8 22.8 12" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/>' +
+    '<path d="M17.2 14.5 Q18.6 13.7 20 14.5 Q21.4 15.3 22.8 14.5" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/></svg>';
   if (kind === 'tube') return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' +
     '<path d="M9 3.2 L15 3.2 L15 15 A3 3 0 0 1 9 15 Z" fill="' + color + '" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>' +
     '<rect x="7.6" y="2" width="8.8" height="2.4" rx="1.2" fill="#fff" opacity="0.95"/></svg>';
@@ -375,8 +394,20 @@ function clusterShapeSVG(kind, color, size) {
     '<circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.30"/>' +
     '<line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/>' +
     '<circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
+  // skyline + tree (towns) — the default shape
   return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' +
-    '<rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="' + color + '" stroke="#fff" stroke-width="1.2"/></svg>';
+    '<rect x="1" y="13" width="4.5" height="8" fill="' + color + '" stroke="#fff" stroke-width="1.2"/>' +
+    '<rect x="6.5" y="7" width="5" height="14" fill="' + color + '" stroke="#fff" stroke-width="1.2"/>' +
+    '<rect x="12.5" y="10" width="4" height="11" fill="' + color + '" stroke="#fff" stroke-width="1.2"/>' +
+    '<rect x="2.2" y="15" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="2.2" y="17.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="8" y="10" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="8" y="13" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="8" y="16" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="13.8" y="12.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="13.8" y="15.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="19.4" y="15" width="1.2" height="6" fill="#92400e"/>' +
+    '<circle cx="20" cy="12" r="3" fill="#16a34a" stroke="#fff" stroke-width="0.9"/></svg>';
 }
 function clusterIcon(color, kind) {
   return function (cluster) {
@@ -396,7 +427,7 @@ function clusterIcon(color, kind) {
    magnitude, colour = status are all preserved in relative terms, and the
    tap target grows with the visual (transforms affect hit-testing).
    Scale is 1 at the default zoom 6 and grows to a 1.75 cap by zoom 12,
-   so the largest markers (39-40 px) reach ~70 px and never get absurd
+   so the largest markers (48 px) reach ~84 px and never get absurd
    at very high zoom. Cluster bubbles are excluded: they are already
    34-52 px and dissolve at zoom 12 (towns 10). Markers created later
    (river switch, filter rebuild) inherit the current scale from #map,
@@ -563,7 +594,7 @@ function buildLayers() {
   });
   L_.wq = wc;
   // --- towns (clustered) ---
-  const tc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#2563eb', 'square'), disableClusteringAtZoom: 10, maxClusterRadius: 60 });
+  const tc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#2563eb', 'skyline'), disableClusteringAtZoom: 10, maxClusterRadius: 60 });
   activeRivers().forEach((river) => {
     const data = state.data[river];
     data.people.features.forEach((f) => {
@@ -731,10 +762,10 @@ function legendTools(key) {
 function renderLegend() {
   const secOff = (k) => state.activeLayers.indexOf(k) === -1 ? ' lg-off' : '';
   const maxLoad = Math.max.apply(null, activeRivers().map((r) => RIVERS[r].maxDrainLoad));
-  const pipe = (fill, size, op) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><rect x="1" y="8.5" width="14" height="7" rx="2.5" fill="#8b95a7"' + (op ? ' fill-opacity="' + op + '"' : '') + ' stroke="#fff" stroke-width="1.2"/><ellipse cx="15" cy="12" rx="2.1" ry="3.5" fill="#2f3640"' + (op ? ' fill-opacity="' + op + '"' : '') + ' stroke="#e5e7eb" stroke-width="1.1"/><path d="M17 11.6 Q18.8 10.2 20.4 11.8 Q22 13.4 23.2 12" stroke="' + fill + '" stroke-width="1.9" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><circle cx="20.8" cy="16.5" r="1.5" fill="' + fill + '"' + (op ? ' fill-opacity="' + op + '"' : '') + '/></svg>';
+  const pipe = (fill, size, op) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><rect x="1" y="8.5" width="14" height="7" rx="2.5" fill="#8b95a7"' + (op ? ' fill-opacity="' + op + '"' : '') + ' stroke="#fff" stroke-width="1.2"/><ellipse cx="15" cy="12" rx="2.1" ry="3.5" fill="#2f3640"' + (op ? ' fill-opacity="' + op + '"' : '') + ' stroke="#e5e7eb" stroke-width="1.1"/><path d="M17.2 9.5 Q18.6 8.7 20 9.5 Q21.4 10.3 22.8 9.5" stroke="' + fill + '" stroke-width="1.2" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><path d="M17.2 12 Q18.6 11.2 20 12 Q21.4 12.8 22.8 12" stroke="' + fill + '" stroke-width="1.2" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><path d="M17.2 14.5 Q18.6 13.7 20 14.5 Q21.4 15.3 22.8 14.5" stroke="' + fill + '" stroke-width="1.2" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><circle cx="20.8" cy="16.5" r="1.5" fill="' + fill + '"' + (op ? ' fill-opacity="' + op + '"' : '') + '/></svg>';
   const tank = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="' + fill + '"/><circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.3"/><line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
   const tube = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><path d="M9 3.2 L15 3.2 L15 15 A3 3 0 0 1 9 15 Z" fill="' + fill + '" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><rect x="7.6" y="2" width="8.8" height="2.4" rx="1.2" fill="#fff" opacity="0.95"/></svg>';
-  const sq = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="' + fill + '" stroke="#fff" stroke-width="1.4"/></svg>';
+  const skyline = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><rect x="1" y="13" width="4.5" height="8" fill="' + fill + '" stroke="#fff" stroke-width="1.2"/><rect x="6.5" y="7" width="5" height="14" fill="' + fill + '" stroke="#fff" stroke-width="1.2"/><rect x="12.5" y="10" width="4" height="11" fill="' + fill + '" stroke="#fff" stroke-width="1.2"/><rect x="2.2" y="15" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="2.2" y="17.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="8" y="10" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="8" y="13" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="8" y="16" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="13.8" y="12.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="13.8" y="15.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="19.4" y="15" width="1.2" height="6" fill="#92400e"/><circle cx="20" cy="12" r="3" fill="#16a34a" stroke="#fff" stroke-width="0.9"/></svg>';
   $('#legendBody').innerHTML =
     '<div class="lg-section' + secOff('drains') + '"><div class="lg-head"><span class="lg-name">Drains</span>' + legendTools('drains') + '</div>' +
     '<div class="lg-row"><span class="swatch">' + pipe('#cf4444', 20) + '</span><span><span class="lg-minis">' +
@@ -756,16 +787,16 @@ function renderLegend() {
     '<span class="lg-mini">' + tube('#9ca3af', 16) + '<i>no reading</i></span></span>' +
     '<span class="lg-cap">Latest BOD vs the 3 mg/l bathing limit</span></span></div></div>' +
     '<div class="lg-section' + secOff('towns') + '"><div class="lg-head"><span class="lg-name">Towns</span>' + legendTools('towns') + '</div>' +
-    '<div class="lg-row"><span class="swatch">' + sq('#2563eb', 18) + '</span><span><span class="lg-minis">' +
-    '<span class="lg-mini">' + sq('#2563eb', 10) + '<i>small</i></span>' +
-    '<span class="lg-mini">' + sq('#2563eb', 22) + '<i>large</i></span></span>' +
+    '<div class="lg-row"><span class="swatch">' + skyline('#2563eb', 18) + '</span><span><span class="lg-minis">' +
+    '<span class="lg-mini">' + skyline('#2563eb', 10) + '<i>small</i></span>' +
+    '<span class="lg-mini">' + skyline('#2563eb', 22) + '<i>large</i></span></span>' +
     '<span class="lg-cap">Size = population (2011) &middot; tap for people &amp; MLA</span></span></div></div>' +
     '<div class="lg-section' + secOff('industries') + '"><div class="lg-head"><span class="lg-name">Industries</span>' + legendTools('industries') + '</div>' +
     '<div class="lg-row"><span class="swatch">◆</span><span>Diamond, position approximate</span></div></div>' +
     '<div class="lg-section">' +
     '<div class="legend-scale">' +
     [1, 10, 50, 260].map((v) => {
-      const s = Math.round(13 + 26 * Math.sqrt(Math.min(v, maxLoad) / maxLoad));
+      const s = Math.round(18 + 30 * Math.sqrt(Math.min(v, maxLoad) / maxLoad));
       return '<span class="sc">' + pipe('#cf4444', s) + '<br>' + v + ' t/day</span>';
     }).join('') + '</div>' +
     '<p class="lg-note">Drain load, tonnes per day. Zoom in: clusters split into single points. Plant locations: 33 of 151 Ganga plants and 15 of 149 Godavari plants are now plotted at their actual sites, verified on satellite imagery; the rest are town centroids.</p></div>';
