@@ -940,11 +940,11 @@ function showWalkthroughStep(i) {
    the map section it sat behind the sidebar and header (z-1100), and a
    ring around the whole map sat off-screen under the header — so step 4
    rings one real marker near the map centre instead. */
-function walkthroughTargetEl(step) {
-  if (step.target === 'marker') return nearestMarkerToMapCenter();
+function walkthroughTargetEl(step, cardRect) {
+  if (step.target === 'marker') return nearestMarkerToMapCenter(cardRect);
   return step.target ? $(step.target) : null;
 }
-function nearestMarkerToMapCenter() {
+function nearestMarkerToMapCenter(excludeRect) {
   const mapEl = $('#map');
   if (!mapEl) return null;
   const mr = mapEl.getBoundingClientRect();
@@ -953,6 +953,10 @@ function nearestMarkerToMapCenter() {
   document.querySelectorAll('.leaflet-marker-icon').forEach((el) => {
     const r = el.getBoundingClientRect();
     if (r.width === 0) return;
+    // skip markers hidden under the card (the card sits over the map
+    // centre, so the nearest marker to the centre is usually covered)
+    if (excludeRect && r.left < excludeRect.right + 12 && r.right > excludeRect.left - 12
+        && r.top < excludeRect.bottom + 12 && r.bottom > excludeRect.top - 12) return;
     const dx = r.left + r.width / 2 - cx, dy = r.top + r.height / 2 - cy;
     const d = dx * dx + dy * dy;
     if (d < bestD) { bestD = d; best = el; }
@@ -963,50 +967,54 @@ function placeWalkthrough() {
   const panel = $('#walkthroughPanel');
   const hl = $('#walkthroughHighlight');
   const s = WALKTHROUGH_STEPS[walkthroughStep];
-  const ringEl = walkthroughTargetEl(s);
-  const ringRect = ringEl ? ringEl.getBoundingClientRect() : null;
-  const anchorEl = s.cardAnchor ? $(s.cardAnchor) : ringEl;
-  const r = anchorEl ? anchorEl.getBoundingClientRect() : null;
-  if (!ringRect || ringRect.width === 0 || ringRect.height === 0) {
-    hl.hidden = true;
-  } else {
-    hl.style.left = (ringRect.left - 6) + 'px';
-    hl.style.top = (ringRect.top - 6) + 'px';
-    hl.style.width = (ringRect.width + 12) + 'px';
-    hl.style.height = (ringRect.height + 12) + 'px';
-    hl.hidden = false;
-  }
-  if (!r || r.width === 0 || r.height === 0) {
-    panel.classList.remove('placed');
-    panel.style.left = ''; panel.style.top = '';
-    return;
-  }
-  // phones: the card stays a bottom sheet; only the ring moves
-  if (window.innerWidth <= 760) {
-    panel.classList.remove('placed');
-    panel.style.left = ''; panel.style.top = '';
-    return;
-  }
-  const cw = panel.offsetWidth, ch = panel.offsetHeight;
   const vw = window.innerWidth, vh = window.innerHeight;
-  const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
-  let left, top;
-  if (s.place === 'right') {
-    left = r.right + 14;
-    top = clamp(r.top + r.height / 2 - ch / 2, 64, vh - ch - 12);
-    if (left + cw > vw - 12) { left = clamp(r.left, 12, vw - cw - 12); top = r.bottom + 10; }
-  } else if (s.place === 'center') {
-    left = clamp(r.left + r.width / 2 - cw / 2, 12, vw - cw - 12);
-    top = clamp(r.top + r.height / 2 - ch / 2, 64, vh - ch - 12);
-  } else { // 'below' (and 'dock', which keeps the stylesheet position)
-    if (s.place === 'dock') { panel.classList.remove('placed'); panel.style.left = ''; panel.style.top = ''; return; }
-    left = s.align === 'right' ? Math.max(12, vw - cw - 12) : clamp(r.left, 12, vw - cw - 12);
-    top = r.bottom + 10;
-    if (top + ch > vh - 12) top = Math.max(64, r.top - ch - 10);
+  // PASS 1 — place the card. Its anchor is cardAnchor when given (step 4:
+  // the map), else the target control, else nothing (welcome step docks).
+  const anchorEl = s.cardAnchor ? $(s.cardAnchor) : (s.target && s.target !== 'marker' ? $(s.target) : null);
+  const r = anchorEl ? anchorEl.getBoundingClientRect() : null;
+  const dock = () => { panel.classList.remove('placed'); panel.style.left = ''; panel.style.top = ''; };
+  if (!r || r.width === 0 || r.height === 0) { dock(); hl.hidden = true; return; }
+  // phones: the card stays a bottom sheet; only the ring moves
+  if (vw <= 760) { dock(); }
+  else {
+    const cw = panel.offsetWidth, ch = panel.offsetHeight;
+    const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+    let left, top;
+    if (s.place === 'right') {
+      left = r.right + 14;
+      top = clamp(r.top + r.height / 2 - ch / 2, 64, vh - ch - 12);
+      if (left + cw > vw - 12) { left = clamp(r.left, 12, vw - cw - 12); top = r.bottom + 10; }
+    } else if (s.place === 'center') {
+      left = clamp(r.left + r.width / 2 - cw / 2, 12, vw - cw - 12);
+      top = clamp(r.top + r.height / 2 - ch / 2, 64, vh - ch - 12);
+    } else if (s.place === 'dock') { dock(); }
+    else { // 'below'
+      left = s.align === 'right' ? Math.max(12, vw - cw - 12) : clamp(r.left, 12, vw - cw - 12);
+      top = r.bottom + 10;
+      if (top + ch > vh - 12) top = Math.max(64, r.top - ch - 10);
+    }
+    if (s.place !== 'dock') {
+      panel.style.left = left + 'px';
+      panel.style.top = top + 'px';
+      panel.classList.add('placed');
+    }
   }
-  panel.style.left = left + 'px';
-  panel.style.top = top + 'px';
-  panel.classList.add('placed');
+  // PASS 2 — the ring, drawn around the target AFTER the card is placed,
+  // so a marker step can avoid the card. The ring is clamped to the
+  // viewport: sidebar buttons sit flush to the left edge, so an
+  // unclamped ring's left side fell off-screen.
+  const ringEl = walkthroughTargetEl(s, panel.getBoundingClientRect());
+  const ringRect = ringEl ? ringEl.getBoundingClientRect() : null;
+  if (!ringRect || ringRect.width === 0 || ringRect.height === 0) { hl.hidden = true; return; }
+  const rl = Math.max(2, ringRect.left - 6);
+  const rt = Math.max(2, ringRect.top - 6);
+  const rr = Math.min(vw - 2, ringRect.right + 6);
+  const rb = Math.min(vh - 2, ringRect.bottom + 6);
+  hl.style.left = rl + 'px';
+  hl.style.top = rt + 'px';
+  hl.style.width = (rr - rl) + 'px';
+  hl.style.height = (rb - rt) + 'px';
+  hl.hidden = false;
 }
 function openWalkthrough() {
   closeFlyouts();
