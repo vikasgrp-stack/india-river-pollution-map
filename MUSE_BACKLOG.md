@@ -917,6 +917,23 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Delhi ~623 MLD and Bengaluru ~24 plants missing; no UI yet — the gap
   layer/display wording is still to be built. Branch
   `vikas.singh.76/sewage-gap`.
+- 2026-11-30 — vikas.singh.76: Verified layer (collation-features
+  item 1, P0 — PR #53 holds the six backlog items). STP markers are
+  now colour-coded by verification status: a verified site gets a
+  solid ring + halo, a town-centroid plant a dashed ring (the
+  dashed-means-uncertain language of the estimated drains); the fill
+  still means NGT status. Legend explains the three states
+  (satellite-verified site / town centroid / no coordinates, never
+  plotted) with live per-river counts, and a "Verified only" toggle
+  in the Layers panel filters the map to verified plants. Counts
+  counted live from the plant files, reconciled 2026-11-30: Ganga
+  35 of 151 (26 HIGH), Godavari 28 of 149 (21 HIGH), Yamuna 0 of
+  115, Sabarmati 0 of 24, Cauvery 0 of 68 — 63 verified of 507
+  plants; 5 Ganga plants have no coordinates. Also fixed the stale
+  hardcoded strings saying "33 of 151 Ganga" / "15 of 149
+  Godavari" in app.js (legend note + Data view). Display code only
+  (app.js); no data files changed. Validator: 0 errors. Branch
+  `vikas.singh.76/verified-layer`.
 - 2026-11-29 — s.advitya: Ganga drains batch 2 done (John
   approved 2026-11-28). The 25 main-stem drains 1–2 km from
   the river: 17 on or near a mapped channel, 16 courses
