@@ -1084,6 +1084,18 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   known as Nakshatrawadi (same plant, not a second one).
   Godavari satellite-verified 15 -> 18. Branch
   `vikas.singh.76/sambhajinagar-stp-locations`.
+- 2026-11-30 — vikas.singh.76: Worst-gap map (collation-features
+  programme, P1): town markers are now shaded and sized by treatment-gap
+  size from data/treatment_gap.json — dark red over 500 MLD, red
+  100–500, orange 10–100, amber under 10, green where treated flow
+  meets the published generation figure, blue where no gap can be
+  computed (unknown, not zero). Worst gaps: Bengaluru 1,799.98 MLD,
+  Ahmedabad 625, Kanpur 441.44. Legend explains the scale; a "Worst
+  gaps" toggle in the Layers panel shows only the 17 towns with a
+  computable gap; tooltips carry the gap. Wording reused from PR #51's
+  sewage-gap display so the map and the Data-view table speak the same
+  language. Display code only (app.js). Branch
+  `vikas.singh.76/worst-gap-map`.
 - 2026-11-29 — s.advitya: Tributary drains audit, batch A
   (John approved 2026-11-28). The 199 drains with river !=
   Ganga; 11 already had courses (347.76 tpd), 188 uncoursed

@@ -73,6 +73,8 @@ const state = {
   townIndex: {},            // "Town · River" -> { river, props }
   stpBudgetById: {},        // yamuna + sabarmati + cauvery + godavari budgets
   religionRuling: null,
+  treatmentGap: null, // data/treatment_gap.json, fetched once at init (PR #33)
+  gapTownsOnly: false, // show only towns with a computable treatment gap (Layers panel toggle)
   standards: null,
   stdParam: 'BOD',
   userLoc: null,            // { lat, lng } once the user taps "Near me"
@@ -327,11 +329,62 @@ function wqIcon(p) {
   return L.divIcon({ html: '<div style="width:' + s + 'px;height:' + s + 'px;border-radius:50%;background:' + color + ';border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4)"></div>',
     className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
 }
-function townIcon(p) {
+/* ============================== treatment gap (worst-gap map) ============ */
+/* data/treatment_gap.json (PR #33): a gap can be computed only where a
+   generation figure is published AND a treated flow is measured. Where
+   either is missing the gap is unknown, not zero — #51's wording, reused
+   here so the map markers and the Data-view table speak the same
+   language. Bands are the same red family as the drain loads (amber ->
+   red = worse); blue is the existing town colour, kept for "unknown". */
+function gapRowFor(town, river) {
+  if (!state.treatmentGap) return null;
+  return state.treatmentGap.towns.find((g) => g.town === town && g.river === river) || null;
+}
+function hasComputableGap(town, river) {
+  const row = gapRowFor(town, river);
+  return !!(row && row.gap_mld != null);
+}
+function gapColor(gap) {
+  if (gap == null || isNaN(+gap)) return null; // unknown, not zero
+  if (+gap <= 0) return '#16a34a'; // treated flow meets or exceeds the published generation figure
+  if (+gap >= 500) return '#8f3535';
+  if (+gap >= 100) return '#cf4444';
+  if (+gap >= 10) return '#dd6b20';
+  return '#f59e0b';
+}
+let _maxGap = null; // largest computable gap in the JSON, for marker sizing (never hardcoded)
+function maxGapMld() {
+  if (_maxGap == null) {
+    _maxGap = 1;
+    if (state.treatmentGap) state.treatmentGap.towns.forEach((g) => { if (g.gap_mld != null && +g.gap_mld > _maxGap) _maxGap = +g.gap_mld; });
+  }
+  return _maxGap;
+}
+/* One line for a town marker's tooltip, in #51's words: a positive gap is
+   sewage with no treatment behind it; a zero/negative gap means treated
+   flow meets the published generation figure; anything else is unknown. */
+function townGapTip(town, river) {
+  const row = gapRowFor(town, river);
+  if (!row || row.gap_mld == null) return '<br>treatment gap unknown';
+  const gap = +row.gap_mld;
+  if (gap > 0) return '<br>gap ' + num(gap, 2) + ' MLD untreated';
+  return '<br>no untreated gap — treated flow meets published generation';
+}
+function townIcon(p, river) {
   const pop = +p.population_2011;
   const r = (pop && !isNaN(pop)) ? Math.max(5, Math.min(17, 4 + 13 * Math.sqrt(pop / 4500000))) : 6;
-  const s = Math.round(r * 2);
-  return L.divIcon({ html: '<div class="mk-town" style="width:' + s + 'px;height:' + s + 'px;background:#2563eb"></div>',
+  let s = Math.round(r * 2);
+  // Worst-gap map: shade by the treatment gap where one can be computed;
+  // enlarge the marker where the gap is large so the worst offenders jump
+  // out. The marker never shrinks below its population size. No computable
+  // gap keeps the existing blue: the gap is unknown, not zero.
+  let color = '#2563eb';
+  const row = gapRowFor(p.town, river);
+  if (row && row.gap_mld != null) {
+    color = gapColor(+row.gap_mld);
+    if (+row.gap_mld > 0) s = Math.max(s, Math.round(15 + 25 * Math.sqrt(+row.gap_mld / maxGapMld())));
+  }
+  return L.divIcon({ html: '<div class="mk-town" style="width:' + s + 'px;height:' + s + 'px;background:' + color + '"></div>',
     className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
 }
 function industryIcon(p) {
@@ -531,9 +584,10 @@ function buildLayers() {
       if (!f.geometry) return;
       state.townIndex[f.properties.town + ' · ' + riverLabel(river)] = { river, props: f.properties };
       if (!shortcomingFilter('town', f.properties)) return;
-      const m = L.marker([f.geometry.coordinates[1], f.geometry.coordinates[0]], { icon: townIcon(f.properties) });
+      if (state.gapTownsOnly && !hasComputableGap(f.properties.town, river)) return;
+      const m = L.marker([f.geometry.coordinates[1], f.geometry.coordinates[0]], { icon: townIcon(f.properties, river) });
       m.on('click', () => showTown(f.properties));
-      m.bindTooltip('<b>' + esc(f.properties.town) + '</b><br>pop. ' + num0(f.properties.population_2011) + ' (2011)');
+      m.bindTooltip('<b>' + esc(f.properties.town) + '</b><br>pop. ' + num0(f.properties.population_2011) + ' (2011)' + townGapTip(f.properties.town, river));
       tc.addLayer(m);
     });
   });
@@ -598,7 +652,7 @@ const LAYER_LEGENDS = {
   drains: '<b>Drains</b> · size = BOD load · amber → red = worse · faded = estimated · green = tapped',
   stps: '<b>Plants</b> · size = capacity (MLD) · green meets NGT norms · red fails · grey not assessed',
   wq: '<b>Water quality</b> · colour = latest BOD vs the 3 mg/l bathing limit · green within · red over · grey no reading',
-  towns: '<b>Towns</b> · size = population (2011) · tap for people &amp; MLA',
+  towns: '<b>Towns</b> · size = population (2011), larger where the treatment gap is large · colour = untreated gap (MLD): dark red over 500 · red 100–500 · orange 10–100 · amber under 10 · green no gap · blue = gap unknown, not zero · tap for people &amp; MLA',
   courses: '<b>Drain courses</b> · the drain&rsquo;s full stretch to the river · dashed = approximate',
   industries: '<b>Industries</b> · diamond · letters = type · position approximate',
   corridor: '<b>10 km corridor</b> · bold-outlined land within 10 km of the river',
@@ -614,6 +668,7 @@ function toggleLayer(key) {
    layers as round icon buttons with the label beneath. One render keeps
    every button's active state in sync with the map. */
 const RB_ICON = {
+  gaps: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>',
   corridor: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 2"><rect x="4" y="4" width="16" height="16" rx="2"/></svg>',
   shortcomings: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3Z"/><line x1="12" y1="10" x2="12" y2="14"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>',
   all: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>',
@@ -633,6 +688,7 @@ function roundBtn(key, label, icon, color, active) {
 function renderFlyoutControls() {
   const allOn = state.activeLayers.length === LAYER_DEFS.length;
   $('#mapSettingsRow').innerHTML =
+    roundBtn('gaps', 'Worst gaps', RB_ICON.gaps, '#8f3535', state.gapTownsOnly) +
     roundBtn('corridor', '10 km corridor', RB_ICON.corridor, '#3b82f6', state.activeLayers.indexOf('corridor') !== -1) +
     roundBtn('shortcomings', 'Shortcomings', RB_ICON.shortcomings, '#b45309', state.shortcomingsOnly);
   $('#layerRoundBtns').innerHTML =
@@ -640,7 +696,8 @@ function renderFlyoutControls() {
     LAYER_DEFS.map((d) => roundBtn(d.key, d.label, layerIcon(d.key), d.color, state.activeLayers.indexOf(d.key) !== -1)).join('');
   $('#mapSettingsRow').querySelectorAll('.round-btn').forEach((b) => b.addEventListener('click', () => {
     const k = b.getAttribute('data-rb');
-    if (k === 'corridor') toggleLayer('corridor');
+    if (k === 'gaps') { state.gapTownsOnly = !state.gapTownsOnly; buildLayers(); }
+    else if (k === 'corridor') toggleLayer('corridor');
     else if (k === 'shortcomings') { state.shortcomingsOnly = !state.shortcomingsOnly; buildLayers(); }
   }));
   $('#layerRoundBtns').querySelectorAll('.round-btn').forEach((b) => b.addEventListener('click', () => {
@@ -680,7 +737,7 @@ const LEGEND_INFO = {
   drains: 'Drains carry sewage and wastewater to the river. Size = BOD load.',
   stps: 'Treatment plants clean sewage before release. Size = capacity (MLD).',
   wq: 'Water-quality stations sample the river. Colour = latest BOD vs the 3 mg/l bathing limit.',
-  towns: 'Towns on the river corridor. Size = population (2011).',
+  towns: 'Towns on the river corridor. Size = population (2011), larger where the treatment gap is large. Colour = untreated sewage gap where it can be computed from published figures — blue means the gap is unknown, not zero.',
   industries: 'Industries near the river. Position approximate.',
 };
 function legendTools(key) {
@@ -716,10 +773,16 @@ function renderLegend() {
     '<span class="lg-mini">' + dot('#9ca3af', 16) + '<i>no reading</i></span></span>' +
     '<span class="lg-cap">Latest BOD vs the 3 mg/l bathing limit</span></span></div></div>' +
     '<div class="lg-section' + secOff('towns') + '"><div class="lg-head"><span class="lg-name">Towns</span>' + legendTools('towns') + '</div>' +
-    '<div class="lg-row"><span class="swatch">' + dot('#2563eb', 18) + '</span><span><span class="lg-minis">' +
+    '<div class="lg-row"><span class="swatch">' + dot('#8f3535', 18) + '</span><span><span class="lg-minis">' +
     '<span class="lg-mini">' + dot('#2563eb', 10) + '<i>small</i></span>' +
-    '<span class="lg-mini">' + dot('#2563eb', 22) + '<i>large</i></span></span>' +
-    '<span class="lg-cap">Size = population (2011) &middot; tap for people &amp; MLA</span></span></div></div>' +
+    '<span class="lg-mini">' + dot('#2563eb', 22) + '<i>large</i></span>' +
+    '<span class="lg-mini">' + dot('#8f3535', 20) + '<i>gap over 500 MLD</i></span>' +
+    '<span class="lg-mini">' + dot('#cf4444', 20) + '<i>gap 100–500 MLD</i></span>' +
+    '<span class="lg-mini">' + dot('#dd6b20', 20) + '<i>gap 10–100 MLD</i></span>' +
+    '<span class="lg-mini">' + dot('#f59e0b', 20) + '<i>gap under 10 MLD</i></span>' +
+    '<span class="lg-mini">' + dot('#16a34a', 20) + '<i>treated meets generation</i></span>' +
+    '<span class="lg-mini">' + dot('#2563eb', 20) + '<i>gap unknown</i></span></span>' +
+    '<span class="lg-cap">Colour = untreated sewage gap (MLD) &middot; size = population (2011), larger where the gap is large &middot; blue = no published generation figure, so the gap is unknown, not zero &middot; tap for people &amp; MLA</span></span></div></div>' +
     '<div class="lg-section' + secOff('industries') + '"><div class="lg-head"><span class="lg-name">Industries</span>' + legendTools('industries') + '</div>' +
     '<div class="lg-row"><span class="swatch">◆</span><span>Diamond, position approximate</span></div></div>' +
     '<div class="lg-section">' +
@@ -1993,6 +2056,7 @@ function readShareParams() {
 /* ============================== init ============================== */
 (async function init() {
   try { state.religionRuling = await fetchJSON('data/religion_ruling.json'); } catch (e) { state.religionRuling = {}; }
+  try { state.treatmentGap = await fetchJSON('data/treatment_gap.json'); } catch (e) { state.treatmentGap = null; }
   renderStandards();
   renderGlossary();
   const shareRiver = readShareParams();
