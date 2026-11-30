@@ -366,13 +366,24 @@ body.menu-open .map-actions { display: none; }
 .big-pct-label { font-size: 13px; color: var(--ink-soft); margin-bottom: 8px; }
 
 /* folder tabs (town flyout) */
-.folder-tabs { display: flex; gap: 2px; margin: 12px 0 0; border-bottom: 2px solid var(--accent); }
+.folder-tabs { display: flex; flex-wrap: wrap; gap: 2px; margin: 12px 0 0; border-bottom: 2px solid var(--accent); }
 .folder-tab {
   border: 1px solid var(--line); border-bottom: 0; background: #eef2f6; border-radius: 8px 8px 0 0;
   padding: 8px 12px; font-size: 13.5px; font-weight: 600; color: var(--ink-soft); cursor: pointer;
 }
 .folder-tab.active { background: #fff; color: var(--accent); border-color: var(--accent); margin-bottom: -2px; padding-bottom: 10px; }
 .folder-body { border: 1px solid var(--accent); border-top: 0; border-radius: 0 0 8px 8px; padding: 14px; }
+/* town report card — one compact row per plant / drain / station, same
+   card language as .kv/.note-box; rows open the item's own card */
+.report-list { list-style: none; margin: 0 0 14px; padding: 0; }
+.report-list li { border-top: 1px solid var(--line); padding: 9px 2px; font-size: 14px; cursor: pointer; }
+.report-list li:first-child { border-top: 0; }
+.report-list li:hover { background: #f8fafc; }
+.report-list .rl-name { font-weight: 700; }
+.report-list .rl-meta { font-size: 13px; color: var(--ink-soft); margin-top: 2px; }
+.report-list .badge { margin-left: 6px; }
+.report-sources { margin: 0 0 14px; padding-left: 18px; font-size: 13px; color: var(--ink-soft); }
+.report-sources li { margin: 3px 0; }
 .dot-row { display: flex; flex-wrap: wrap; gap: 3px; margin: 6px 0; }
 .dot-row .d { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
 .hbar-row { display: grid; grid-template-columns: 118px 1fr 52px; gap: 8px; align-items: center; margin: 5px 0; font-size: 13.5px; }

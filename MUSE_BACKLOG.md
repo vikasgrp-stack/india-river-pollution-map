@@ -1238,6 +1238,17 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   236/236, all 57 $(#id) refs resolve. NOT visually verified
   — the preview is behind Vercel Authentication. Marker
   builders intact; icon-size fix still queued after this.
+- 2026-11-30 — vikas.singh.76: Town report cards (collation feature 5,
+  P2) — per-town dossier in the town detail view: a new "Report card" tab
+  with the town's plants and their status, its drains, the nearest
+  water-quality stations, its treatment gap, and the sources, all computed
+  live from the data files (per-river GeoJSON + data/treatment_gap.json).
+  Share links gain a town parameter (?town= with river=<that town's
+  river>) that opens the town's dossier directly. Missing data reads
+  "unknown, not zero". Verified against the live files for Kanpur
+  (gap 441.44 MLD), Bannur (generation unpublished — unknown, not zero)
+  and Rishikesh (CT) (no plants, no gap row). Branch
+  vikas.singh.76/town-report-cards.
 - 2026-11-29 — vikas.singh.76: Rajahmundry (Godavari) STP locations —
   seventh town of the Godavari remainder batch. AP MPRs publish no
   coordinates. Satellite-verified on Google Maps 2026-11-29: Hukumpet
