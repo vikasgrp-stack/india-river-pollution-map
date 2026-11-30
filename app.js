@@ -839,6 +839,7 @@ function renderGlossary() {
    closeFlyouts). */
 function openGlossary() {
   $('#detailPanel').hidden = true;
+  $('#walkthroughPanel').hidden = true;
   closeFlyouts();
   $('#glossaryPanel').hidden = false;
 }
@@ -877,12 +878,68 @@ function markLayersHintSeen() {
 }
 function maybeShowLayersHint() {
   if (layersHintSeen()) return;
+  if (!$('#walkthroughPanel').hidden) return; // tour is showing: one onboarding element at a time
   const hint = $('#layersHint');
   if (!hint) return;
   hint.hidden = false;
   $('#navLayers').classList.add('layers-pulse');
 }
 $('#layersHintDismiss').addEventListener('click', markLayersHintSeen);
+/* Onboarding walkthrough: a 5-step card on first load, with a "Don't show
+   this again" checkbox. Storage is localStorage, NOT cookies — the flag
+   `walkthroughSeen` lives in the visitor's own browser, no server is
+   involved and no consent banner is needed; clearing site data resets
+   it. The checkbox is a live preference: checking it sets the flag at
+   once, unchecking clears it. Finish ("Start exploring"), Skip and
+   Escape also set the flag — dismissing means "I'm familiar, don't show
+   it again". Anyone can re-open the tour any time with the "?" button in
+   the top-right icon row. Opening the tour hides the Layers hint for
+   that load, so only one onboarding element shows at a time; the hint
+   returns on the next load unless it was dismissed. If localStorage is
+   unavailable the flag cannot persist, so the tour shows on that one
+   page load. */
+const WALKTHROUGH_KEY = 'walkthroughSeen';
+const WALKTHROUGH_STEPS = [
+  { title: 'Welcome', body: 'This map shows where India\u2019s rivers are polluted \u2014 and who is responsible. This quick tour takes 30 seconds.' },
+  { title: 'Search a town', body: 'Tap the magnifier at the top right and type a town name \u2014 Kanpur, Varanasi, Prayagraj \u2014 to jump straight to it.' },
+  { title: 'Layers', body: 'Layers chooses what the map shows: drains, treatment plants, water-quality stations, towns and industries. Find it in the bar at the bottom on phones, and the sidebar on desktop.' },
+  { title: 'Tap any marker', body: 'Every drain, plant and town opens a panel with the details: how much pollution, and what needs to happen about it.' },
+  { title: 'Worst first', body: 'The Action list shows the 30 worst problems first. The Data view shows every number with its source. That is the whole map \u2014 start exploring.' },
+];
+let walkthroughStep = 0;
+function walkthroughSeen() {
+  try { return localStorage.getItem(WALKTHROUGH_KEY) === '1'; } catch (e) { return false; }
+}
+function markWalkthroughSeen() {
+  try { localStorage.setItem(WALKTHROUGH_KEY, '1'); } catch (e) { /* storage unavailable: this load only */ }
+}
+function showWalkthroughStep(i) {
+  walkthroughStep = i;
+  const s = WALKTHROUGH_STEPS[i];
+  $('#walkthroughTitle').textContent = s.title;
+  $('#walkthroughBody').textContent = s.body;
+  $('#walkthroughBack').style.visibility = i === 0 ? 'hidden' : 'visible';
+  $('#walkthroughNext').textContent = i === WALKTHROUGH_STEPS.length - 1 ? 'Start exploring' : 'Next';
+  $('#walkthroughDots').innerHTML = WALKTHROUGH_STEPS.map((_, j) => '<span class="' + (j === i ? 'on' : '') + '"></span>').join('');
+}
+function openWalkthrough() {
+  closeFlyouts();
+  $('#detailPanel').hidden = true;
+  $('#glossaryPanel').hidden = true;
+  hideLayersHintForLoad();
+  $('#walkthroughNever').checked = walkthroughSeen();
+  showWalkthroughStep(0);
+  $('#walkthroughPanel').hidden = false;
+  $('#walkthroughNext').focus();
+}
+function closeWalkthrough() {
+  $('#walkthroughPanel').hidden = true;
+  markWalkthroughSeen();
+}
+function maybeShowWalkthrough() {
+  if (walkthroughSeen()) return;
+  openWalkthrough();
+}
 /* Bottom sheets must never slice text mid-line at their bottom edge: a fade
    shows only while more content sits below the fold, and bottom padding lets
    the last line scroll fully into view. */
@@ -1941,7 +1998,7 @@ document.addEventListener('click', (e) => {
   if (!m.hidden && !e.target.closest('.menu-wrap')) setMenuOpen(false);
 });
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') { setMenuOpen(false); closeFlyouts(); }
+  if (e.key === 'Escape') { setMenuOpen(false); closeFlyouts(); if (!$('#walkthroughPanel').hidden) closeWalkthrough(); }
 });
 $('#navLayers').addEventListener('click', () => { switchTab('map'); toggleFlyout('layers'); });
 $('#navLegend').addEventListener('click', () => { switchTab('map'); toggleFlyout('legend'); });
@@ -1950,6 +2007,16 @@ $('#navData').addEventListener('click', () => switchTab('data'));
 $('#searchBtn').addEventListener('click', () => { switchTab('map'); openFlyout('layers'); $('#townSearch').focus(); });
 $('#glossaryBtn').addEventListener('click', () => { switchTab('map'); toggleGlossary(); });
 $('#glossaryClose').addEventListener('click', closeGlossary);
+$('#tourBtn').addEventListener('click', () => { switchTab('map'); openWalkthrough(); });
+$('#walkthroughNext').addEventListener('click', () => {
+  if (walkthroughStep >= WALKTHROUGH_STEPS.length - 1) closeWalkthrough();
+  else showWalkthroughStep(walkthroughStep + 1);
+});
+$('#walkthroughBack').addEventListener('click', () => { if (walkthroughStep > 0) showWalkthroughStep(walkthroughStep - 1); });
+$('#walkthroughSkip').addEventListener('click', closeWalkthrough);
+$('#walkthroughNever').addEventListener('change', (e) => {
+  try { if (e.target.checked) localStorage.setItem(WALKTHROUGH_KEY, '1'); else localStorage.removeItem(WALKTHROUGH_KEY); } catch (err) { /* storage unavailable */ }
+});
 $('#shareBtn').addEventListener('click', () => copyLink(shareUrl(), 'Link copied — it opens this exact map view.'));
 $('#locateBtn').addEventListener('click', () => { switchTab('map'); openFlyout('layers'); $('#locateMe').click(); });
 $('#heroShare').addEventListener('click', () => copyLink(location.href, 'Page link copied.'));
@@ -2043,6 +2110,8 @@ function readShareParams() {
   // flyouts open only from the main nav — nothing open by default; make
   // sure the top bar is never clipped by a restored scroll offset
   window.scrollTo(0, 0);
+  // Onboarding walkthrough — first load only (localStorage flag); it hides the Layers hint for that load
+  maybeShowWalkthrough();
   // Layers "Start here" hint (bubble + pulse) — every fresh load until the × dismisses it
   maybeShowLayersHint();
 })();
