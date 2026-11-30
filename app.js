@@ -71,6 +71,8 @@ const state = {
   data: {},                 // per-river cache: { drains, stps, wq, people, courses, industries, river, corridor, population }
   layers: {},               // leaflet layer objects for the current scope
   townIndex: {},            // "Town · River" -> { river, props }
+  treatmentGap: null,     // data/treatment_gap.json — sewage generated / installed / treated / gap per town
+  openTown: null,           // { river, town } while a town dossier is open — the share link gains a town parameter then
   stpBudgetById: {},        // yamuna + sabarmati + cauvery + godavari budgets
   religionRuling: null,
   standards: null,
@@ -860,11 +862,12 @@ window.addEventListener('resize', syncSheetFades);
 
 /* ============================== detail panel ============================== */
 function openPanel(html) {
+  state.openTown = null; // a non-town card carries no town in the share link; showTown re-sets it
   $('#panelContent').innerHTML = html;
   $('#detailPanel').hidden = false;
   closeFlyouts();
 }
-$('#panelClose').addEventListener('click', () => { $('#detailPanel').hidden = true; });
+$('#panelClose').addEventListener('click', () => { state.openTown = null; $('#detailPanel').hidden = true; });
 function srcLine(source, asOf) {
   return '<p class="src">Source: ' + esc(source || '—') + (asOf ? ' · as of ' + esc(asOf) : '') + '. <a href="#" onclick="switchTab(\'data\');return false;">See methodology &amp; sources</a></p>';
 }
@@ -1088,8 +1091,203 @@ function showIndustry(p) {
   openPanel(html);
 }
 
+/* ============================== town report cards ==============================
+   A per-town dossier — everything about one town on a single view: its
+   plants and their status, its drains, the nearest water-quality readings,
+   its treatment gap, and the sources. Every number is computed live from
+   the loaded data files (per-river GeoJSON in state.data +
+   data/treatment_gap.json) — nothing is typed in by hand. Unpublished
+   figures read "unknown, not zero". Water-quality stations carry no town
+   field in the files, so the dossier lists the NEAREST stations by
+   distance from the town point and says so — they sample the river near
+   the town, not the town's own water. */
+function modalSource(features, key) {
+  // the most common source value, but only when it covers a majority of rows
+  const counts = {};
+  features.forEach((f) => {
+    const v = String(f.properties[key] || '').split(';')[0].trim();
+    if (v) counts[v] = (counts[v] || 0) + 1;
+  });
+  let best = null, bestN = 0;
+  Object.keys(counts).forEach((v) => { if (counts[v] > bestN) { best = v; bestN = counts[v]; } });
+  return (best && bestN > features.length / 2) ? best : null;
+}
+function computeTownReport(river, town) {
+  const d = state.data[river];
+  if (!d) return null;
+  const person = d.people.features.find((f) => f.properties.town === town);
+  if (!person) return null;
+  const plants = d.stps.features.filter((f) => f.properties.town === town)
+    .map((f) => f.properties)
+    .sort((a, b) => (+b.capacity_mld || 0) - (+a.capacity_mld || 0));
+  const drains = d.drains.features.filter((f) => f.properties.town === town)
+    .map((f) => f.properties)
+    .sort((a, b) => {
+      const la = +a.bod_load_tpd, lb = +b.bod_load_tpd;
+      if (isNaN(la) && isNaN(lb)) return String(a.name).localeCompare(String(b.name));
+      if (isNaN(la)) return 1;
+      if (isNaN(lb)) return -1;
+      return lb - la;
+    });
+  // nearest water-quality stations by distance from the town point
+  let wq = [];
+  if (person.geometry) {
+    const tLat = person.geometry.coordinates[1], tLng = person.geometry.coordinates[0];
+    wq = d.wq.features.filter((f) => f.geometry).map((f) => ({
+      station: f.properties.station, bod: +f.properties.bod_latest, do: +f.properties.do_latest,
+      ph: +f.properties.ph_latest, fc: +f.properties.fc_latest, year: f.properties.bod_latest_year,
+      source: f.properties.source,
+      distKm: haversineKm(tLat, tLng, f.geometry.coordinates[1], f.geometry.coordinates[0]),
+    })).sort((a, b) => a.distKm - b.distKm).slice(0, 3);
+  }
+  // treatment gap: the town's metro aggregate first (Delhi / Kolkata
+  // member towns carry no generation figure of their own — the metro does),
+  // else this town's own row
+  let gap = null, gapKind = null;
+  if (state.treatmentGap) {
+    const metro = state.treatmentGap.metro_aggregates.find((m) => m.river === river && (m.towns || []).indexOf(town) !== -1);
+    if (metro) { gap = metro; gapKind = 'metro'; }
+    else {
+      gap = state.treatmentGap.towns.find((t) => t.town === town && t.river === river) || null;
+      if (gap) gapKind = 'town';
+    }
+  }
+  return {
+    river, town, props: person.properties, plants, drains, wq, gap, gapKind,
+    hasGeometry: !!person.geometry,
+    stats: townStats(river, town),
+    industries: d.industries.features.filter((f) => f.properties.town === town).length,
+    courses: d.courses.features.filter((f) => f.properties.town === town).length,
+  };
+}
+function townTabReport(p, river) {
+  const r = computeTownReport(river, p.town);
+  if (!r) return '<p class="note-box">No report could be built for this town — its data did not load.</p>';
+  const unknown = '<span style="color:var(--warn);font-weight:700">unknown, not zero</span>';
+  const distText = (km) => km < 1 ? 'under 1 km away' : num(km, 0) + ' km away';
+  let h = '';
+  // one-line summary
+  const g = r.gap;
+  if (g && g.sewage_generated_mld != null && g.gap_mld != null) {
+    h += takeaway(esc(r.town) + ': ' + num(g.sewage_generated_mld, 2) + ' MLD of sewage generated, ' +
+      num(g.treated_mld, 2) + ' MLD treated (measured) — a <b>' + num(g.gap_mld, 2) + ' MLD gap</b>' +
+      (g.gap_pct != null ? ' (' + num(g.gap_pct, 1) + '% of what is generated)' : '') +
+      '. ' + r.plants.length + ' plant' + (r.plants.length === 1 ? '' : 's') + ', ' + r.drains.length +
+      ' drain' + (r.drains.length === 1 ? '' : 's') + ' listed.');
+  } else if (g && g.sewage_generated_mld == null) {
+    h += takeaway(esc(r.town) + ': no published sewage-generation figure, so the treatment gap is ' + unknown +
+      '. ' + r.plants.length + ' plant' + (r.plants.length === 1 ? '' : 's') + ' (' + num(r.stats.capacity, 0) +
+      ' MLD capacity), ' + r.drains.length + ' drain' + (r.drains.length === 1 ? '' : 's') + ' listed.');
+  } else if (g) {
+    // row exists and generation is published, but the treated figure is not
+    // a measurement — so no gap can be computed from it
+    h += takeaway(esc(r.town) + ': ' + num(g.sewage_generated_mld, 2) + ' MLD of sewage generated, but the treated figure is not a measurement, so no gap can be computed — the gap is ' + unknown +
+      '. ' + r.plants.length + ' plant' + (r.plants.length === 1 ? '' : 's') + ' (' + num(r.stats.capacity, 0) +
+      ' MLD capacity), ' + r.drains.length + ' drain' + (r.drains.length === 1 ? '' : 's') + ' listed.');
+  } else {
+    h += takeaway(esc(r.town) + ': ' + (r.plants.length ? r.plants.length + ' plant' + (r.plants.length === 1 ? '' : 's') + ' (' + num(r.stats.capacity, 0) + ' MLD capacity), ' : 'no treatment plant listed, ') +
+      r.drains.length + ' drain' + (r.drains.length === 1 ? '' : 's') + ' listed. No treatment-gap row exists for this town — its sewage generation was never published, so the gap is ' + unknown + '.');
+  }
+  // ---- treatment gap ----
+  h += '<div class="chart-title">Treatment gap</div>';
+  if (!state.treatmentGap) {
+    h += '<p class="note-box">Treatment-gap data (data/treatment_gap.json) could not be loaded — the gap is ' + unknown + '.</p>';
+  } else if (!g) {
+    h += '<p class="note-box">No treatment-gap row for this town in data/treatment_gap.json — the file covers towns with treatment plants. Sewage generated, treated and gap: ' + unknown + '.</p>';
+  } else {
+    if (r.gapKind === 'metro') {
+      h += '<p class="note-box">' + esc(r.town) + ' is counted at the <b>' + esc(g.metro) + ' metro</b> level — the town has no generation figure of its own. The figures below are the metro&rsquo;s, not this town&rsquo;s alone.</p>';
+    }
+    h += '<div class="kv">' +
+      '<div class="cell"><div class="k">Sewage generated' + (g.generation_year ? ' (' + esc(g.generation_year) + ')' : '') + '</div><div class="v">' + (g.sewage_generated_mld != null ? num(g.sewage_generated_mld, 2) + ' <small>MLD</small>' : unknown) + '</div></div>' +
+      '<div class="cell"><div class="k">Installed capacity</div><div class="v">' + num(g.installed_mld, 2) + ' <small>MLD</small></div></div>' +
+      '<div class="cell"><div class="k">Treated' + (g.treated_measured ? ' (measured)' : '') + '</div><div class="v">' + (g.treated_mld != null && g.treated_measured ? num(g.treated_mld, 2) + ' <small>MLD</small>' : unknown) + '</div></div>' +
+      '<div class="cell"><div class="k">Gap</div><div class="v">' + (g.gap_mld != null ? num(g.gap_mld, 2) + ' <small>MLD</small>' : unknown) + '</div></div></div>';
+    if (g.generation_alternate_mld != null) {
+      h += '<p class="chart-sub">Another published figure puts generation at ' + num(g.generation_alternate_mld) + ' MLD (' + esc(g.generation_alternate_source || '') + ') — conflicting figures are kept side by side, never averaged away.</p>';
+    }
+    if (g.sewage_generated_mld == null) {
+      h += '<p class="note-box">No published generation figure for this town — without it, no gap can be computed. The blank is the finding: the town&rsquo;s sewage is ' + unknown + '.</p>';
+    } else if (!g.treated_measured) {
+      h += '<p class="note-box">The treated figure is not a measurement — ' + (g.treated_mld != null ? 'every reporting plant&rsquo;s flow exactly equals its capacity (a copied capacity, not a reading)' : 'no plant here reports a flow') + ' — so no gap is computed from it.</p>';
+    }
+    if (g.notes) h += '<p class="chart-sub">' + esc(g.notes) + '</p>';
+    h += '<p class="chart-sub">Source: ' + esc(g.generation_source || 'no published generation source') + ' · treated from the repo plant files (utilised_mld) · data/treatment_gap.json (built by scripts/build_treatment_gap.py, as of ' + esc(g.as_of || '') + ').</p>';
+  }
+  // ---- plants ----
+  h += '<div class="chart-title">Treatment plants (' + r.plants.length + ')</div>';
+  if (!r.plants.length) {
+    h += '<p class="note-box">No treatment plant is listed for this town in the CPCB inventory — all of its drain flow is untreated unless a neighbouring town&rsquo;s plant serves it.</p>';
+  } else {
+    const t = r.stats;
+    h += '<p class="chart-sub">' + num(t.capacity, 0) + ' MLD installed capacity · ' + num(t.utilised, 0) + ' MLD actually treated · ' + t.compliant + ' of ' + t.assessed + ' assessed plants meet NGT norms. Tap a plant to open its card.</p>';
+    h += '<ul class="report-list">' + r.plants.map((pl) => {
+      const util = pl.capacity_mld && pl.utilised_mld != null ? Math.round((+pl.utilised_mld / +pl.capacity_mld) * 100) + '% utilised' : 'flow not published';
+      return '<li data-open="stp|' + river + '|' + esc(pl.plant_name) + '|' + esc(p.town) + '">' +
+        '<span class="rl-name">' + esc(pl.plant_name) + '</span> ' + complianceBadge(pl) +
+        '<div class="rl-meta">' + num(pl.capacity_mld, 0) + ' MLD capacity · ' + num(pl.utilised_mld, 0) + ' MLD treated · ' + util + ' · ' + esc(pl.operational_status || 'status not published') + (pl.technology ? ' · ' + esc(pl.technology) : '') + '</div></li>';
+    }).join('') + '</ul>';
+  }
+  // ---- drains ----
+  h += '<div class="chart-title">Drains (' + r.drains.length + ')</div>';
+  if (!r.drains.length) {
+    h += '<p class="note-box">No drain is listed for this town in the CPCB drain inventory.</p>';
+  } else {
+    const measured = r.drains.filter((x) => x.data_status === 'measured').length;
+    const estimated = r.drains.filter((x) => x.data_status === 'estimated').length;
+    const unmeasured = r.drains.filter((x) => x.data_status === 'unmeasured').length;
+    h += '<p class="chart-sub">' + measured + ' measured · ' + estimated + ' estimated · ' + unmeasured + ' never measured · ' + num(r.stats.untapped) + ' MLD untapped flow. Tap a drain to open its card.</p>';
+    h += '<ul class="report-list">' + r.drains.map((dr) => {
+      const load = +dr.bod_load_tpd;
+      const badge = dr.tapped === true ? '<span class="badge green">Tapped</span>'
+        : dr.tapped_status === 'Partially tapped' ? '<span class="badge amber">Partially tapped</span>'
+        : '<span class="badge red">Untapped</span>';
+      const status = dr.data_status === 'measured' ? 'measured' : dr.data_status === 'estimated' ? 'estimated' : 'never measured';
+      return '<li data-open="drain|' + river + '|' + esc(dr.name) + '|' + esc(p.town) + '">' +
+        '<span class="rl-name">' + esc(dr.name) + '</span> ' + badge +
+        '<div class="rl-meta">' + (isNaN(load) ? 'load unknown' : num(load) + ' t/day BOD') + ' · ' + (dr.flow_mld != null && dr.flow_mld !== '' ? num(dr.flow_mld) + ' MLD flow · ' : '') + status + '</div></li>';
+    }).join('') + '</ul>';
+  }
+  // ---- water quality: nearest stations ----
+  h += '<div class="chart-title">Water quality — nearest monitoring stations</div>';
+  if (!r.hasGeometry) {
+    h += '<p class="note-box">This town has no plotted location, so nearby stations cannot be found by distance.</p>';
+  } else if (!r.wq.length) {
+    h += '<p class="note-box">No water-quality station with a published location on this river.</p>';
+  } else {
+    h += '<p class="chart-sub">Stations carry no town field in the files, so these are the nearest by distance — they sample the river near the town, not the town&rsquo;s own water. Tap a station to open its card.</p>';
+    h += '<ul class="report-list">' + r.wq.map((s) => {
+      const over = !isNaN(s.bod) && s.bod > 3;
+      const badge = isNaN(s.bod) ? '<span class="badge grey">No reading</span>'
+        : over ? '<span class="badge red">BOD over the limit</span>' : '<span class="badge green">BOD within the limit</span>';
+      return '<li data-open="wq|' + river + '|' + esc(s.station) + '">' +
+        '<span class="rl-name">' + esc(s.station) + '</span> ' + badge +
+        '<div class="rl-meta">' + distText(s.distKm) + ' · BOD ' + (isNaN(s.bod) ? 'not published' : num(s.bod) + ' mg/l (limit 3)') + (s.year ? ' · latest ' + esc(s.year) : '') + (isNaN(s.do) ? '' : ' · DO ' + num(s.do) + ' mg/l') + '</div></li>';
+    }).join('') + '</ul>';
+  }
+  if (r.industries || r.courses) {
+    h += '<p class="chart-sub">Also listed for this town: ' + r.industries + ' industr' + (r.industries === 1 ? 'y' : 'ies') + ' · ' + r.courses + ' drain course' + (r.courses === 1 ? '' : 's') + ' — tap their markers on the map.</p>';
+  }
+  // ---- sources ----
+  const d = state.data[river];
+  const sources = [];
+  const drainSrc = modalSource(d.drains.features.filter((f) => f.properties.town === p.town), 'source');
+  if (drainSrc) sources.push('Drains: ' + drainSrc + ' (data/' + river + '/drains.geojson)');
+  const plantKey = river === 'ganga' ? 'cpcb_source' : 'source';
+  const plantSrc = modalSource(d.stps.features.filter((f) => f.properties.town === p.town), plantKey);
+  if (plantSrc) sources.push('Plants: ' + plantSrc + ' (data/' + river + '/' + RIVERS[river].files.stps + ')');
+  const wqSrc = modalSource(d.wq.features, 'source');
+  if (wqSrc) sources.push('Water quality: ' + wqSrc + ' (data/' + river + '/water_quality.geojson)');
+  sources.push('Treatment gap: data/treatment_gap.json (built by scripts/build_treatment_gap.py from published generation figures and the repo plant files)');
+  sources.push('Town: Census of India 2011 (data/' + river + '/people.geojson)');
+  h += '<div class="chart-title">Sources</div><ul class="report-sources">' + sources.map((s) => '<li>' + esc(s) + '</li>').join('') + '</ul>';
+  h += '<p><button class="btn" id="reportShareBtn" type="button">Copy link to this report</button></p>';
+  h += '<p class="chart-sub">The link opens this town&rsquo;s report card directly — share it with anyone who needs the dossier, not just the map.</p>';
+  return h;
+}
+
 /* ============================== town flyout ============================== */
-function showTown(p) {
+function showTown(p, initialTab) {
   const river = p._river;
   const t = townStats(river, p.town);
   const anchor = river === 'ganga' && ANCHOR_TOWNS.includes(p.town);
@@ -1104,21 +1302,28 @@ function showTown(p) {
   }
   html += '<div class="folder-tabs" role="tablist">' +
     '<button class="folder-tab active" data-ftab="treat" type="button">Treatment &amp; MLD</button>' +
+    '<button class="folder-tab" data-ftab="report" type="button">Report card</button>' +
     '<button class="folder-tab" data-ftab="earn" type="button">Earnings</button>' +
     '<button class="folder-tab" data-ftab="people" type="button">People</button>' +
     '<button class="folder-tab" data-ftab="rules" type="button">Who rules</button></div>';
   html += '<div class="folder-body" id="folderBody"></div>';
   openPanel(html);
+  state.openTown = { river, town: p.town }; // the share link gains a town parameter while a dossier is open
   const body = $('#folderBody');
   function renderTab(which) {
     document.querySelectorAll('.folder-tab').forEach((b) => b.classList.toggle('active', b.getAttribute('data-ftab') === which));
     if (which === 'treat') body.innerHTML = townTabTreat(p, t, river);
+    else if (which === 'report') {
+      body.innerHTML = townTabReport(p, river);
+      const shareBtn = body.querySelector('#reportShareBtn');
+      if (shareBtn) shareBtn.addEventListener('click', () => copyLink(shareUrl(), 'Link copied — it opens this town\u2019s report card.'));
+    }
     else if (which === 'earn') body.innerHTML = townTabEarn(p, anchor, river);
     else if (which === 'people') body.innerHTML = townTabPeople(p, anchor, rr);
     else body.innerHTML = townTabRules(p, anchor, rr);
   }
   document.querySelectorAll('.folder-tab').forEach((b) => b.addEventListener('click', () => renderTab(b.getAttribute('data-ftab'))));
-  renderTab('treat');
+  renderTab(initialTab || 'treat');
 }
 function townTabTreat(p, t, river) {
   const shortfall = Math.max(0, t.untapped - t.capacity);
@@ -1856,14 +2061,21 @@ $('#tabLive').addEventListener('click', () => switchTab('live'));
 
 /* ============================== GNW chrome: menu, main nav, share ============================== */
 /* Share = a deep link to the exact map view (centre, zoom, river, layers),
-   read back on load by readShareParams() in init. */
+   read back on load by readShareParams() in init. While a town dossier is
+   open it gains a town parameter (?town=<name>, with river=<that town's
+   river>), so the link opens that town's report card directly. */
 function shareUrl() {
   const c = map.getCenter();
   const params = new URLSearchParams();
   params.set('lat', c.lat.toFixed(4));
   params.set('lng', c.lng.toFixed(4));
   params.set('zoom', String(map.getZoom()));
-  params.set('river', state.riverFilter);
+  if (state.openTown) {
+    params.set('river', state.openTown.river);
+    params.set('town', state.openTown.town);
+  } else {
+    params.set('river', state.riverFilter);
+  }
   params.set('layers', state.activeLayers.join(','));
   return location.origin + location.pathname + '?' + params.toString();
 }
@@ -1910,7 +2122,9 @@ $('#navData').addEventListener('click', () => switchTab('data'));
 $('#searchBtn').addEventListener('click', () => { switchTab('map'); openFlyout('layers'); $('#townSearch').focus(); });
 $('#glossaryBtn').addEventListener('click', () => { switchTab('map'); toggleGlossary(); });
 $('#glossaryClose').addEventListener('click', closeGlossary);
-$('#shareBtn').addEventListener('click', () => copyLink(shareUrl(), 'Link copied — it opens this exact map view.'));
+$('#shareBtn').addEventListener('click', () => copyLink(shareUrl(), state.openTown
+  ? 'Link copied — it opens this town\u2019s report card.'
+  : 'Link copied — it opens this exact map view.'));
 $('#locateBtn').addEventListener('click', () => { switchTab('map'); openFlyout('layers'); $('#locateMe').click(); });
 $('#heroShare').addEventListener('click', () => copyLink(location.href, 'Page link copied.'));
 $('#layersClose').addEventListener('click', () => closeFlyouts());
@@ -1937,6 +2151,7 @@ function updateHeaderCounts() {
 }
 async function setRiverFilter(filter) {
   state.riverFilter = filter;
+  state.openTown = null;
   const sel = $('#riverFilter');
   if (sel) sel.value = filter;
   $('#detailPanel').hidden = true;
@@ -1977,7 +2192,7 @@ function fitScope() {
 }
 $('#riverFilter').addEventListener('change', (e) => setRiverFilter(e.target.value));
 
-/* ---- share links: ?lat=&lng=&zoom=&river=&layers= — read on load ---- */
+/* ---- share links: ?lat=&lng=&zoom=&river=&layers=&town= — read on load ---- */
 function readShareParams() {
   const q = new URLSearchParams(location.search);
   const lat = parseFloat(q.get('lat')), lng = parseFloat(q.get('lng')), zoom = parseInt(q.get('zoom'), 10);
@@ -1987,12 +2202,36 @@ function readShareParams() {
   if (!isNaN(lat) && !isNaN(lng) && lat >= -90 && lat <= 90 && lng >= -180 && lng <= 180) {
     state._shareView = { lat, lng, zoom: (!isNaN(zoom) && zoom >= 0 && zoom <= 19) ? zoom : 6 };
   }
+  const town = (q.get('town') || '').trim();
+  if (town) state._shareTown = { town, river: (river && RIVERS[river]) ? river : 'all' };
   return (river && RIVERS[river]) ? river : 'all';
+}
+/* A shared town (?town=) opens that town's report card once the data is
+   loaded: fly to the town and open the dossier on its Report card tab.
+   The river parameter names the town's river when the link was built; a
+   bare ?town= with no (or an invalid) river searches every loaded river,
+   and a name shared by two rivers resolves to the larger town. */
+function openShareTown() {
+  if (!state._shareTown) return;
+  const { town, river } = state._shareTown;
+  state._shareTown = null; // consumed: opening another town must not re-trigger this
+  const rivers = (river && river !== 'all') ? [river] : activeRivers();
+  let best = null;
+  rivers.forEach((r) => {
+    if (!state.data[r]) return;
+    const f = state.data[r].people.features.find((x) => x.properties.town === town);
+    if (f && (!best || (f.properties.population_2011 || 0) > (best.props.population_2011 || 0))) best = { river: r, props: f.properties };
+  });
+  if (!best) return;
+  const feat = state.data[best.river].people.features.find((f) => f.properties.town === town);
+  if (feat && feat.geometry) map.flyTo([feat.geometry.coordinates[1], feat.geometry.coordinates[0]], 11, { duration: 1.2 });
+  showTown(best.props, 'report');
 }
 
 /* ============================== init ============================== */
 (async function init() {
   try { state.religionRuling = await fetchJSON('data/religion_ruling.json'); } catch (e) { state.religionRuling = {}; }
+  try { state.treatmentGap = await fetchJSON('data/treatment_gap.json'); } catch (e) { state.treatmentGap = null; }
   renderStandards();
   renderGlossary();
   const shareRiver = readShareParams();
@@ -2000,6 +2239,8 @@ function readShareParams() {
   // fallback: if the data failed to load, applyRiverScope never ran, so the
   // shared view was not applied there — apply it here instead
   if (state._shareView) map.setView([state._shareView.lat, state._shareView.lng], state._shareView.zoom);
+  // a shared town link opens that town's report card
+  openShareTown();
   // flyouts open only from the main nav — nothing open by default; make
   // sure the top bar is never clipped by a restored scroll offset
   window.scrollTo(0, 0);
