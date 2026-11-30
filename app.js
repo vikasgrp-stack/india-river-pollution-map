@@ -749,6 +749,7 @@ $('#legendBody').addEventListener('click', (e) => {
    content. Nothing opens by default. */
 function openFlyout(which) {
   $('#detailPanel').hidden = true;
+  $('#glossaryPanel').hidden = true;
   hideLayersHintForLoad();
   if (which === 'layers') { $('#controlPanel').classList.add('open'); $('#legendPanel').hidden = true; }
   else { $('#controlPanel').classList.remove('open'); $('#legendPanel').hidden = false; renderLegend(); }
@@ -758,12 +759,54 @@ function openFlyout(which) {
 function closeFlyouts() {
   $('#controlPanel').classList.remove('open');
   $('#legendPanel').hidden = true;
+  $('#glossaryPanel').hidden = true;
   syncMainNav();
 }
 function toggleFlyout(which) {
   const isOpen = which === 'layers' ? $('#controlPanel').classList.contains('open') : !$('#legendPanel').hidden;
   if (isOpen) closeFlyouts(); else openFlyout(which);
 }
+/* ============================== glossary: one list, two places ============================== */
+/* The glossary lives in one array and is rendered into BOTH the fly-out
+   card (#glossaryBody) and the Data view (#dataGlossary), so the two can
+   never drift apart. COD, pH and faecal coliform are here because they
+   appear on every water-quality panel; COD was missing from the old
+   static Data-view list. */
+const GLOSSARY = [
+  ['BOD — Biochemical Oxygen Demand', 'The oxygen that microbes need to break down the organic pollution in water. Higher BOD means more polluted water. The bathing standard is 3 mg/l or less.'],
+  ['COD — Chemical Oxygen Demand', 'The oxygen needed to chemically break down all the pollution in water — not just what microbes can eat, so COD is always higher than BOD. It is a discharge standard, not a bathing standard: the NGT metro-tier limit for treated sewage is 50 mg/l.'],
+  ['DO — Dissolved Oxygen', 'The oxygen dissolved in the water — the oxygen fish breathe. Higher is better; below about 5 mg/l, fish struggle. The bathing standard is 5 mg/l or more.'],
+  ['pH', 'How acidic or alkaline the water is, on a scale of 0 to 14 — 7 is neutral. The bathing standard is 6.5 to 8.5.'],
+  ['Faecal coliform', 'Bacteria from human and animal waste. Finding them in river water means sewage is reaching the river. The bathing standard is 500 MPN/100 ml or less.'],
+  ['STP — Sewage Treatment Plant', 'A plant that treats sewage before it is released into the river. Its size is given in MLD (million litres per day). Its outlet water is judged against NGT (2019) and MoEFCC (2017) norms.'],
+  ['Water-quality station', 'A monitoring point, usually run by the CPCB, where river water is sampled regularly for BOD, DO, pH and faecal coliform.'],
+  ['MLD — million litres per day', 'The unit for flows: how much water a drain carries, or how much sewage a plant can treat, each day.'],
+  ['TPD — tonnes per day', 'The unit for pollution load: how many tonnes of BOD a drain adds to the river each day.'],
+  ['Tapped / untapped drain', 'A tapped drain is intercepted — its sewage is diverted into the sewer network and (in theory) to a treatment plant. An untapped drain flows straight into the river.'],
+  ['NGT norms', 'The discharge limits set by the National Green Tribunal in 2019 (metro tier: BOD 10 mg/l). The binding notified rule is the looser MoEFCC 2017 standard.'],
+];
+function renderGlossary() {
+  const html = GLOSSARY.map(([term, def]) => '<dt>' + esc(term) + '</dt><dd>' + esc(def) + '</dd>').join('');
+  const card = $('#glossaryBody'), data = $('#dataGlossary');
+  if (card) card.innerHTML = html;
+  if (data) data.innerHTML = html;
+}
+/* Glossary fly-out card: opens from the top-right icon row. Unlike the
+   Layers/Legend drawers it docks RIGHT, below the icon buttons (see
+   .glossary-panel in styles.css); on phones it is a bottom sheet like
+   the detail panel. Opening it closes the flyouts and the detail panel;
+   opening any of those closes it; Escape closes it too (via
+   closeFlyouts). */
+function openGlossary() {
+  $('#detailPanel').hidden = true;
+  closeFlyouts();
+  $('#glossaryPanel').hidden = false;
+}
+function closeGlossary() { $('#glossaryPanel').hidden = true; }
+function toggleGlossary() {
+  if ($('#glossaryPanel').hidden) openGlossary(); else closeGlossary();
+}
+
 function syncMainNav() {
   $('#navLayers').classList.toggle('active', $('#controlPanel').classList.contains('open'));
   $('#navLegend').classList.toggle('active', !$('#legendPanel').hidden);
@@ -1865,6 +1908,8 @@ $('#navLegend').addEventListener('click', () => { switchTab('map'); toggleFlyout
 $('#navAction').addEventListener('click', () => switchTab('action'));
 $('#navData').addEventListener('click', () => switchTab('data'));
 $('#searchBtn').addEventListener('click', () => { switchTab('map'); openFlyout('layers'); $('#townSearch').focus(); });
+$('#glossaryBtn').addEventListener('click', () => { switchTab('map'); toggleGlossary(); });
+$('#glossaryClose').addEventListener('click', closeGlossary);
 $('#shareBtn').addEventListener('click', () => copyLink(shareUrl(), 'Link copied — it opens this exact map view.'));
 $('#locateBtn').addEventListener('click', () => { switchTab('map'); openFlyout('layers'); $('#locateMe').click(); });
 $('#heroShare').addEventListener('click', () => copyLink(location.href, 'Page link copied.'));
@@ -1895,6 +1940,7 @@ async function setRiverFilter(filter) {
   const sel = $('#riverFilter');
   if (sel) sel.value = filter;
   $('#detailPanel').hidden = true;
+  $('#glossaryPanel').hidden = true;
   $('#mapLoading').hidden = false;
   $('#mapLoading').textContent = 'Loading ' + (filter === 'all' ? 'all rivers' : RIVERS[filter].label) + ' data…';
   try {
@@ -1948,6 +1994,7 @@ function readShareParams() {
 (async function init() {
   try { state.religionRuling = await fetchJSON('data/religion_ruling.json'); } catch (e) { state.religionRuling = {}; }
   renderStandards();
+  renderGlossary();
   const shareRiver = readShareParams();
   await setRiverFilter(shareRiver);
   // fallback: if the data failed to load, applyRiverScope never ran, so the

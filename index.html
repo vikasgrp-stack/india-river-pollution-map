@@ -84,6 +84,7 @@
       <button id="shareBtn" class="map-action-btn" type="button" title="Copy a link to this view" aria-label="Share this view"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg></button>
       <button id="locateBtn" class="map-action-btn" type="button" title="Near me" aria-label="Near me"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg></button>
       <button id="basemapBtn" class="map-action-btn basemap-btn" type="button" title="Switch to satellite imagery" aria-label="Switch to satellite imagery"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg><span id="basemapBtnLabel">Satellite</span></button>
+      <button id="glossaryBtn" class="map-action-btn" type="button" title="What do these terms mean? — Glossary" aria-label="What do these terms mean? — Glossary"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></button>
     </div>
 
     <div id="legendPanel" class="legend-panel flyout" hidden>
@@ -94,6 +95,16 @@
       </div>
       <div id="legendBody"></div>
     </div>
+
+    <aside id="glossaryPanel" class="glossary-panel" hidden aria-label="Glossary">
+      <div class="flyout-grip" aria-hidden="true"></div>
+      <div class="flyout-head">
+        <h3 class="flyout-title">Glossary</h3>
+        <button id="glossaryClose" class="flyout-close" type="button" aria-label="Close glossary">Close <span aria-hidden="true">×</span></button>
+      </div>
+      <p class="glossary-intro">Plain-English meanings for the terms on this map.</p>
+      <dl class="glossary" id="glossaryBody"></dl>
+    </aside>
 
     <aside id="detailPanel" class="detail-panel" hidden aria-live="polite">
       <button id="panelClose" class="panel-close" type="button" aria-label="Close panel">×</button>
@@ -134,24 +145,7 @@
 
       <div class="data-section">
         <h3>What do these terms mean?</h3>
-        <dl class="glossary">
-          <dt>BOD — Biochemical Oxygen Demand</dt>
-          <dd>The oxygen that microbes need to break down the organic pollution in water. Higher BOD means more polluted water. The bathing standard is 3 mg/l or less.</dd>
-          <dt>DO — Dissolved Oxygen</dt>
-          <dd>The oxygen dissolved in the water — the oxygen fish breathe. Higher is better; below about 5 mg/l, fish struggle. The bathing standard is 5 mg/l or more.</dd>
-          <dt>STP — Sewage Treatment Plant</dt>
-          <dd>A plant that treats sewage before it is released into the river. Its size is given in MLD (million litres per day). Its outlet water is judged against NGT (2019) and MoEFCC (2017) norms.</dd>
-          <dt>Water-quality station</dt>
-          <dd>A monitoring point, usually run by the CPCB, where river water is sampled regularly for BOD, DO, pH and faecal coliform.</dd>
-          <dt>MLD — million litres per day</dt>
-          <dd>The unit for flows: how much water a drain carries, or how much sewage a plant can treat, each day.</dd>
-          <dt>TPD — tonnes per day</dt>
-          <dd>The unit for pollution load: how many tonnes of BOD a drain adds to the river each day.</dd>
-          <dt>Tapped / untapped drain</dt>
-          <dd>A tapped drain is intercepted — its sewage is diverted into the sewer network and (in theory) to a treatment plant. An untapped drain flows straight into the river.</dd>
-          <dt>NGT norms</dt>
-          <dd>The discharge limits set by the National Green Tribunal in 2019 (metro tier: BOD 10 mg/l). The binding notified rule is the looser MoEFCC 2017 standard.</dd>
-        </dl>
+        <dl class="glossary" id="dataGlossary"></dl>
       </div>
 
       <div class="data-section">
