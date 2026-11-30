@@ -418,6 +418,13 @@ body.menu-open .map-actions { display: none; }
 .mk-icon { background: transparent; border: 0; }
 .mk-icon svg { display: block; filter: drop-shadow(0 1px 2px rgba(0,0,0,0.4)); }
 .mk-town { border-radius: 50%; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.35); }
+/* Zoom-relative marker size (see app.js updateMarkerScale): the --mk-scale
+   variable on #map grows with zoom, and each icon's inner graphic scales
+   with it. The outer .mk-icon element is positioned by Leaflet, so the
+   scale applies to the inner svg/div — the tap target grows with the
+   visual, since transforms affect hit-testing. Cluster bubbles are
+   excluded: they are already 34-52 px and dissolve at zoom 12 (towns 10). */
+#map .mk-icon > svg, #map .mk-icon > div:not(.mk-cluster) { transform: scale(var(--mk-scale, 1)); transform-origin: center; }
 
 @media (max-width: 760px) {
   h1 { font-size: 21px; }

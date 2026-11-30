@@ -336,7 +336,7 @@ function townIcon(p) {
 }
 function industryIcon(p) {
   const s = 20;
-  return L.divIcon({ html: '<div style="width:' + (s - 6) + 'px;height:' + (s - 6) + 'px;background:#b45309;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4);transform:rotate(45deg);margin:3px"></div>',
+  return L.divIcon({ html: '<div style="width:' + (s - 6) + 'px;height:' + (s - 6) + 'px;background:#b45309;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4);transform:rotate(45deg) scale(var(--mk-scale,1));margin:3px"></div>',
     className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
 }
 function clusterIcon(color) {
@@ -347,6 +347,29 @@ function clusterIcon(color) {
       className: 'mk-icon', iconSize: [size, size] });
   };
 }
+
+/* ============================== zoom-relative marker size ============================== */
+/* Markers are fixed pixel sizes at creation, so after clicking a cluster
+   bubble the zoomed-in icons look tiny and are hard to tap (Kasganj).
+   Instead of rebuilding ~2,000 icons on every zoom, scale them with a CSS
+   variable: --mk-scale on the #map element, updated on zoomend. The CSS in
+   styles.css scales each icon's inner graphic; shape = type, size =
+   magnitude, colour = status are all preserved in relative terms, and the
+   tap target grows with the visual (transforms affect hit-testing).
+   Scale is 1 at the default zoom 6 and grows to a 1.75 cap by zoom 12,
+   so the largest markers (39-40 px) reach ~70 px and never get absurd
+   at very high zoom. Cluster bubbles are excluded: they are already
+   34-52 px and dissolve at zoom 12 (towns 10). Markers created later
+   (river switch, filter rebuild) inherit the current scale from #map,
+   so no per-marker bookkeeping is needed. */
+function markerScale() {
+  return Math.min(1.75, Math.max(1, 1 + 0.125 * (map.getZoom() - 6)));
+}
+function updateMarkerScale() {
+  map.getContainer().style.setProperty('--mk-scale', markerScale());
+}
+map.on('zoomend', updateMarkerScale);
+updateMarkerScale();
 
 /* ============================== data loading ============================== */
 async function loadRiverData(river) {
