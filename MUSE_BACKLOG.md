@@ -1459,7 +1459,9 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 - 2026-11-29 — s.advitya: John picked drinking-water contamination (fluoride, arsenic, nitrate) as a new project — logged under Ideas / parked; next step is a viability check on the habitation data before any build.
 - 2026-11-30 — s.advitya: John reviewed the walkthrough preview (PR #63): the card stayed in one place instead of moving to each control — reworked it into a moving tour that highlights each control in turn (same branch). Note: my walkthrough claim was wiped from the backlog by vikas.singh.76's skyline-town push (based on a stale copy) and re-applied here.
 
-- 2026-11-30 — s.advitya: John approved the walkthrough (PR #63) with one change — the "?" button should animate on load so people know it can be clicked. Added a brief 3-pulse glow/scale on #tourBtn at load (respects prefers-reduced-motion); same branch.- 2026-11-30 — s.advitya: John picked the Nashik UX fixes over positional research for now — bolder drain icon (thicker pipe, bigger droplet, floor 18→22px) + visible corridor fill (0.04→0.08); positional research (real Nashik outfall/plant sites for the 29-feature centroid stack) parked for later. Claimed under P0 (branch s.advitya/nashik-ux-fixes).
+- 2026-11-30 — s.advitya: John approved the walkthrough (PR #63) with one change — the "?" button should animate on load so people know it can be clicked. Added a brief 3-pulse glow/scale on #tourBtn at load (respects prefers-reduced-motion); same branch.
+
+- 2026-11-30 — s.advitya: John picked the Nashik UX fixes over positional research for now — bolder drain icon (thicker pipe, bigger droplet, floor 18→22px) + visible corridor fill (0.04→0.08); positional research (real Nashik outfall/plant sites for the 29-feature centroid stack) parked for later. Claimed under P0 (branch s.advitya/nashik-ux-fixes).
 
 
 
