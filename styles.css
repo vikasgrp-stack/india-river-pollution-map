@@ -334,6 +334,23 @@ body.menu-open .map-actions { display: none; }
   padding: 14px 16px 20px;
 }
 .walkthrough-panel[hidden] { display: none; }
+/* the moving highlight: a ring drawn around whichever control the current
+   step describes. Fixed, so it tracks the control on screen; it never
+   blocks clicks (pointer-events: none). It glides between controls. */
+.walkthrough-highlight {
+  position: fixed; z-index: 600; pointer-events: none;
+  border: 3px solid var(--accent); border-radius: 12px;
+  box-shadow: 0 0 0 4px rgba(168,194,86,0.25), 0 0 18px rgba(168,194,86,0.45);
+  transition: left 0.35s ease, top 0.35s ease, width 0.35s ease, height 0.35s ease;
+}
+.walkthrough-highlight[hidden] { display: none; }
+/* when a step places the card next to its control, the card becomes fixed
+   and takes inline left/top from app.js (placeWalkthrough). On phones the
+   class is removed and the card is a bottom sheet again (see below). */
+.walkthrough-panel.placed { position: fixed; top: auto; bottom: auto; right: auto; }
+@media (prefers-reduced-motion: reduce) {
+  .walkthrough-highlight { transition: none; }
+}
 .walkthrough-body { font-size: 15px; line-height: 1.55; color: var(--ink-soft); margin: 4px 0 12px; }
 .walkthrough-dots { display: flex; gap: 6px; margin: 0 0 12px; }
 .walkthrough-dots span { width: 8px; height: 8px; border-radius: 50%; background: #d7dee5; }

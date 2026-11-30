@@ -840,6 +840,7 @@ function renderGlossary() {
 function openGlossary() {
   $('#detailPanel').hidden = true;
   $('#walkthroughPanel').hidden = true;
+  $('#walkthroughHighlight').hidden = true;
   closeFlyouts();
   $('#glossaryPanel').hidden = false;
 }
@@ -885,8 +886,10 @@ function maybeShowLayersHint() {
   $('#navLayers').classList.add('layers-pulse');
 }
 $('#layersHintDismiss').addEventListener('click', markLayersHintSeen);
-/* Onboarding walkthrough: a 5-step card on first load, with a "Don't show
-   this again" checkbox. Storage is localStorage, NOT cookies — the flag
+/* Onboarding walkthrough: a 5-step tour on first load, with a "Don't show
+   this again" checkbox. The card MOVES to the control each step describes
+   and draws a highlight ring around it (John's feedback on v1, which was
+   a static card in one place). Storage is localStorage, NOT cookies — the flag
    `walkthroughSeen` lives in the visitor's own browser, no server is
    involved and no consent banner is needed; clearing site data resets
    it. The checkbox is a live preference: checking it sets the flag at
@@ -900,11 +903,16 @@ $('#layersHintDismiss').addEventListener('click', markLayersHintSeen);
    page load. */
 const WALKTHROUGH_KEY = 'walkthroughSeen';
 const WALKTHROUGH_STEPS = [
-  { title: 'Welcome', body: 'This map shows where India\u2019s rivers are polluted \u2014 and who is responsible. This quick tour takes 30 seconds.' },
-  { title: 'Search a town', body: 'Tap the magnifier at the top right and type a town name \u2014 Kanpur, Varanasi, Prayagraj \u2014 to jump straight to it.' },
-  { title: 'Layers', body: 'Layers chooses what the map shows: drains, treatment plants, water-quality stations, towns and industries. Find it in the bar at the bottom on phones, and the sidebar on desktop.' },
-  { title: 'Tap any marker', body: 'Every drain, plant and town opens a panel with the details: how much pollution, and what needs to happen about it.' },
-  { title: 'Worst first', body: 'The Action list shows the 30 worst problems first. The Data view shows every number with its source. That is the whole map \u2014 start exploring.' },
+  // target: the control this step describes (null = welcome card, docked
+  // right). place: where the card goes on desktop — 'dock' (default
+  // right-dock), 'below' (under the control), 'right' (beside it),
+  // 'center' (centred on the control). On phones the card is always a
+  // bottom sheet and only the highlight ring moves.
+  { title: 'Welcome', body: 'This map shows where India\u2019s rivers are polluted \u2014 and who is responsible. This quick tour takes 30 seconds.', target: null, place: 'dock' },
+  { title: 'Search a town', body: 'Tap the magnifier at the top right and type a town name \u2014 Kanpur, Varanasi, Prayagraj \u2014 to jump straight to it.', target: '#searchBtn', place: 'below', align: 'right' },
+  { title: 'Layers', body: 'Layers chooses what the map shows: drains, treatment plants, water-quality stations, towns and industries. Find it in the bar at the bottom on phones, and the sidebar on desktop.', target: '#navLayers', place: 'right' },
+  { title: 'Tap any marker', body: 'Every drain, plant and town on this map opens a panel with the details: how much pollution, and what needs to happen about it.', target: '#map', place: 'center' },
+  { title: 'Worst first', body: 'The Action list shows the 30 worst problems first. The Data view shows every number with its source. That is the whole map \u2014 start exploring.', target: '#navAction', place: 'right' },
 ];
 let walkthroughStep = 0;
 function walkthroughSeen() {
@@ -921,6 +929,56 @@ function showWalkthroughStep(i) {
   $('#walkthroughBack').style.visibility = i === 0 ? 'hidden' : 'visible';
   $('#walkthroughNext').textContent = i === WALKTHROUGH_STEPS.length - 1 ? 'Start exploring' : 'Next';
   $('#walkthroughDots').innerHTML = WALKTHROUGH_STEPS.map((_, j) => '<span class="' + (j === i ? 'on' : '') + '"></span>').join('');
+  placeWalkthrough();
+}
+/* Moves the card to the current step's control and draws the highlight ring
+   around it. The card is measured live (it must be visible first — see
+   openWalkthrough), so positions track the real layout on desktop and
+   phone. If the target is hidden (e.g. the visitor switched views
+   mid-tour), the ring hides and the card falls back to its docked spot. */
+function placeWalkthrough() {
+  const panel = $('#walkthroughPanel');
+  const hl = $('#walkthroughHighlight');
+  const s = WALKTHROUGH_STEPS[walkthroughStep];
+  const el = s.target ? $(s.target) : null;
+  const r = el ? el.getBoundingClientRect() : null;
+  if (!r || r.width === 0 || r.height === 0) {
+    hl.hidden = true;
+    panel.classList.remove('placed');
+    panel.style.left = ''; panel.style.top = '';
+    return;
+  }
+  hl.style.left = (r.left - 6) + 'px';
+  hl.style.top = (r.top - 6) + 'px';
+  hl.style.width = (r.width + 12) + 'px';
+  hl.style.height = (r.height + 12) + 'px';
+  hl.hidden = false;
+  // phones: the card stays a bottom sheet; only the ring moves
+  if (window.innerWidth <= 760) {
+    panel.classList.remove('placed');
+    panel.style.left = ''; panel.style.top = '';
+    return;
+  }
+  const cw = panel.offsetWidth, ch = panel.offsetHeight;
+  const vw = window.innerWidth, vh = window.innerHeight;
+  const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+  let left, top;
+  if (s.place === 'right') {
+    left = r.right + 14;
+    top = clamp(r.top + r.height / 2 - ch / 2, 64, vh - ch - 12);
+    if (left + cw > vw - 12) { left = clamp(r.left, 12, vw - cw - 12); top = r.bottom + 10; }
+  } else if (s.place === 'center') {
+    left = clamp(r.left + r.width / 2 - cw / 2, 12, vw - cw - 12);
+    top = clamp(r.top + r.height / 2 - ch / 2, 64, vh - ch - 12);
+  } else { // 'below' (and 'dock', which keeps the stylesheet position)
+    if (s.place === 'dock') { panel.classList.remove('placed'); panel.style.left = ''; panel.style.top = ''; return; }
+    left = s.align === 'right' ? Math.max(12, vw - cw - 12) : clamp(r.left, 12, vw - cw - 12);
+    top = r.bottom + 10;
+    if (top + ch > vh - 12) top = Math.max(64, r.top - ch - 10);
+  }
+  panel.style.left = left + 'px';
+  panel.style.top = top + 'px';
+  panel.classList.add('placed');
 }
 function openWalkthrough() {
   closeFlyouts();
@@ -928,12 +986,13 @@ function openWalkthrough() {
   $('#glossaryPanel').hidden = true;
   hideLayersHintForLoad();
   $('#walkthroughNever').checked = walkthroughSeen();
-  showWalkthroughStep(0);
   $('#walkthroughPanel').hidden = false;
+  showWalkthroughStep(0);
   $('#walkthroughNext').focus();
 }
 function closeWalkthrough() {
   $('#walkthroughPanel').hidden = true;
+  $('#walkthroughHighlight').hidden = true;
   markWalkthroughSeen();
 }
 function maybeShowWalkthrough() {
@@ -2017,6 +2076,7 @@ $('#walkthroughSkip').addEventListener('click', closeWalkthrough);
 $('#walkthroughNever').addEventListener('change', (e) => {
   try { if (e.target.checked) localStorage.setItem(WALKTHROUGH_KEY, '1'); else localStorage.removeItem(WALKTHROUGH_KEY); } catch (err) { /* storage unavailable */ }
 });
+window.addEventListener('resize', () => { if (!$('#walkthroughPanel').hidden) placeWalkthrough(); });
 $('#shareBtn').addEventListener('click', () => copyLink(shareUrl(), 'Link copied — it opens this exact map view.'));
 $('#locateBtn').addEventListener('click', () => { switchTab('map'); openFlyout('layers'); $('#locateMe').click(); });
 $('#heroShare').addEventListener('click', () => copyLink(location.href, 'Page link copied.'));
