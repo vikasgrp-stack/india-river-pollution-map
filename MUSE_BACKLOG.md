@@ -317,6 +317,10 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   state-patchy? Next step: a viability check on data
   availability, coverage and the collation gap before any
   build. No habitation counts quoted until checked.
+  Decided against, 2026-11-30: John dropped the project after the
+  viability check (PARTIAL, 2026-11-30) — the habitation list is
+  unverified and shrinking, and the sample points are already
+  mapped by bharatlas. Not built.
 - Taps installed vs water actually flowing (Jal Jeevan
   Mission) — parked by John, 2026-11-28. Left out for now.
 
@@ -1340,6 +1344,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Branch `s.advitya/remove-repo-links`.
 
 - 2026-11-29 — s.advitya: John picked drinking-water contamination (fluoride, arsenic, nitrate) as a new project — logged under Ideas / parked; next step is a viability check on the habitation data before any build.
+- 2026-11-30 — s.advitya: John dropped the drinking-water contamination project after the viability check (PARTIAL) — habitation list unverified and shrinking, sample points already mapped; not going that route.
 
 - 2026-11-29 — s.advitya: Google Maps-style left panels on desktop
   (John clarified: panels on the LEFT, like Google Maps and GNW
