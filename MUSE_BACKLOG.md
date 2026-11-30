@@ -828,6 +828,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   `s.advitya/ganga-drains-audit`.
 
 - 2026-11-28 — vikas.singh.76: STP location evidence notes added to the repo (research_notes/stp-location-corrections.md) — the satellite-verification record behind PR #1 (Ganga, 33 plants) and PR #3 (Godavari, 15 plants), plus the all-layers location audit. Branch vikas.singh.76/stp-location-notes.
+- 2026-11-30 — vikas.singh.76: "What changed" feed (collation item 6, P2): a compact "Recent updates" section in the Data view, showing the latest 5 entries from the shared backlog log with dates — so returning visitors see the map improving, not just a snapshot. Fetches MUSE_BACKLOG.md once when the Data tab opens (same approach as the /backlog/ dashboard) and parses the Log section in the page; no new data file. Complements PR #18, which renders the whole backlog verbatim at /backlog/ — the feed is just the latest entries. Branch `vikas.singh.76/what-changed-feed`.
 - 2026-11-28 — s.advitya: John asked for three new themes
   to be logged in the backlog so all three Muse accounts
   can see them: (1) sewage treatment gap per town —
