@@ -1369,6 +1369,14 @@ function renderDataTabSingle(river) {
     $('#accountabilityText').innerHTML =
       '<p><b>Operator named</b> for 132 of 151 plants (54 of them state-pattern / HAM-scope, per-plant unconfirmed); 19 undisclosed. <b>Build cost disclosed</b> for 113 (₹7,466.16 crore verified across 60 distinct projects — each shared project counted once, never summed down the column); 38 not publicly disclosed. <b>Annual O&amp;M figure</b> for only 27 plants, all in Uttar Pradesh; 124 undisclosed. <b>Funds released vs utilised: disclosed for 0 of 151 plants.</b> Contractor named for only 5 plants; award date for 4; cost-overrun figure for 2.</p>' +
       '<p>HAM concessions cover 18 plants / 918 MLD (34.8% of capacity), all with 15-year O&amp;M. The largest operator is KMDA (29 plants / 470 MLD). Kanpur&rsquo;s six plants sit with Kanpur River Management Pvt Ltd (Shapoorji Pallonji + SSG); Prayagraj&rsquo;s nine with Prayagraj Water Pvt Ltd.</p>';
+    $('#unknownsText').innerHTML =
+      '<ul class="gaps-list">' +
+      '<li><b>Budgets undisclosed for 38 of 151 plants</b> — 32 marked &ldquo;not publicly disclosed&rdquo;, and the 6 plants commissioned 2024–2026 carry no budget status at all. A sanctioned cost is published for 113 plants (₹7,466.16 crore across 60 distinct projects). Source: data/ganga/stp_accountability.csv (budget_status).</li>' +
+      '<li><b>28 of 151 plants never assessed for NGT norms</b> — no effluent value exists for them, so compliance cannot be judged; 19 meet the norms, 104 fail. Source: data/ganga/stp_accountability.csv (ngt_compliant).</li>' +
+      '<li><b>171 of 609 drains never measured</b> — no published flow or BOD; a further 64 carry estimated loads, labelled as estimates. Source: data/ganga/drains.csv (data_status).</li>' +
+      '<li><b>Sewage generation unpublished for 61 of 68 towns</b> — only 7 towns have a published figure, so no treatment gap can be computed for the other 61. Kolkata&rsquo;s figure exists only as a metro aggregate (3,461 MLD, 2019). Source: data/treatment_gap.json.</li>' +
+      '<li><b>Funds released vs utilised: disclosed for 0 of 151 plants</b> — even where a build cost is published, the money trail cannot be checked from public sources. Source: data/ganga/stp_accountability.csv.</li>' +
+      '</ul>';
     $('#methodText').innerHTML =
       '<p><b>Drains (609):</b> extracted from the CPCB report &ldquo;Status of drains, Pre-Monsoon 2023&rdquo; (437 main stem + 172 tributaries). Measured totals match the published CPCB figures (14,097.51 MLD flow; 585.17 TPD BOD). 63 drains were unmeasured in the report; their loads were estimated by apportioning each town&rsquo;s estimated sewage (population × 185 litres per person per day × 0.8) equally across that town&rsquo;s unmeasured drains — 1,861.68 MLD / 465.42 TPD across 64 drains — and every estimated value is labelled as estimated with the method. Note: the CPCB PDF itself could not be downloaded (its host returned errors), so extraction used a search-engine full-text copy of the PDF; re-check against the original when the host recovers.</p>' +
       '<p><b>Treatment plants (145 + 6 new):</b> CPCB National Inventory of STPs (Mar 2021) plus NGRBA state reports 2022–23, joined to budgets, operators, O&amp;M and effluent measurements. 33 of the 151 plants are now plotted at their actual sites, verified on satellite imagery (Prayagraj, Varanasi, Kanpur, Patna, Haridwar); the rest remain town centroids. Four of the six plants commissioned or expanded in 2024–2026 (Assi-BHU, Shuklaganj, North Barrackpore, Chakdah) are listed with no coordinates and are never plotted; the other two (Kankarbagh, Digha) now have satellite-verified sites.</p>' +
@@ -1407,6 +1415,14 @@ function renderDataTabSingle(river) {
       '<p><b>Only 3 of 115 treatment plants meet NGT norms</b> (Coronation Pillar New, Nilothi Phase II, Behrampur II) under the strict all-parameters test including faecal coliform. Delhi&rsquo;s 13 common effluent treatment plants run at 34% of capacity; a CPCB 2024 inspection found 49 of 189 grossly polluting industries non-compliant.</p>';
     $('#accountabilityText').innerHTML =
       '<p><b>Budgets:</b> only 2 of 115 plants fully disclose their budget, 36 partially, 77 not at all. Where undisclosed, the card says so plainly — never guessed. <b>No party attribution</b> (who built each plant / who manages it now) has been compiled for Yamuna plants; those lines appear only on Ganga plant cards.</p>';
+    $('#unknownsText').innerHTML =
+      '<ul class="gaps-list">' +
+      '<li><b>Budgets undisclosed for 77 of 115 plants</b> — only 2 fully disclose, 36 partially. Source: data/yamuna/stp_budgets.csv (budget_status).</li>' +
+      '<li><b>7 of 115 plants never assessed for NGT norms</b> — 3 meet them, 105 fail. Source: data/yamuna/stps.csv (ngt_compliant).</li>' +
+      '<li><b>10 of 50 drains never measured</b> — a further 2 carry estimated loads. Source: data/yamuna/drains.csv (data_status).</li>' +
+      '<li><b>Sewage generation unpublished for 48 of 51 towns</b> — only Agra, Faridabad and Ghaziabad have a published figure. Delhi&rsquo;s figure exists only as a metro aggregate (3,637 MLD, DPCC Aug 2026). Source: data/treatment_gap.json.</li>' +
+      '<li><b>Funds released vs utilised: disclosed for 0 of 115 plants.</b> Source: data/yamuna/stp_budgets.csv.</li>' +
+      '</ul>';
     $('#methodText').innerHTML =
       '<p><b>Drains (50):</b> CPCB drain data for the Yamuna. Measured and estimated totals are always shown separately and never summed: measured 4,664.41 MLD / 358.42 TPD (38 drains); estimated 164.66 MLD / 41.16 TPD (2 drains, apportioned from town population the same way as the Ganga estimates); 10 drains unmeasured.</p>' +
       '<p><b>Treatment plants (115):</b> CPCB inventory, 5,226.56 MLD designed capacity, 113 operational. Utilisation known for 110 plants (3,979.67 MLD). All points are town centroids — no public source gives plant-site coordinates. Budgets from state/NMCG publications, joined by plant ID.</p>' +
@@ -1444,6 +1460,14 @@ function renderDataTabSingle(river) {
       '<p><b>Three plants fail both NGT and MoEFCC norms</b> (Pirana 180, Vasna 126, Vasna 240). Vasna 126&rsquo;s outlet BOD is 44.8 mg/l — the only per-plant effluent value published for the whole river. Nine plants meet MoEFCC 2017; none can be shown meeting NGT norms because no other outlet values are published.</p>';
     $('#accountabilityText').innerHTML =
       '<p><b>Budgets:</b> 0 of 24 plants disclose any budget figure — no sanctioned cost, funds released/utilised, contractor or award date is published for any Sabarmati plant. <b>No operator names</b> are published per plant either. <b>No party attribution</b> (who built each plant / who manages it now) has been compiled for Sabarmati plants; those lines appear only on Ganga plant cards.</p>';
+    $('#unknownsText').innerHTML =
+      '<ul class="gaps-list">' +
+      '<li><b>Budgets undisclosed for 24 of 24 plants</b> — no sanctioned cost, funds, contractor or award date is published for any Sabarmati plant. Source: data/sabarmati/stp_budgets.csv (budget_status).</li>' +
+      '<li><b>21 of 24 plants never assessed for NGT norms</b> — only Vasna 126 has a published outlet value; 3 plants fail. Source: data/sabarmati/stps.csv (ngt_compliant).</li>' +
+      '<li><b>2 of 11 drains never measured</b> — a further 8 carry estimated loads; no per-drain BOD is published for any Sabarmati drain. Source: data/sabarmati/drains.csv (data_status).</li>' +
+      '<li><b>Sewage generation unpublished for 4 of 5 towns</b> — only Ahmedabad has a published figure (1,599 MLD). Source: data/treatment_gap.json.</li>' +
+      '<li><b>Funds released vs utilised: disclosed for 0 of 24 plants.</b> Source: data/sabarmati/stp_budgets.csv.</li>' +
+      '</ul>';
     $('#methodText').innerHTML =
       '<p><b>Drains (11):</b> Gujarat Monthly Progress Reports, April 2020 (PRS action plan) and April 2021 — no CPCB drain inventory exists for the Sabarmati. One drain is measured (Danilimda storm drain, 30 MLD / 10.8 TPD, BOD 360 mg/l from a February 2023 drone survey); 8 are estimated as published flow × 250 mg/l raw-sewage BOD, the same method as the Ganga estimates; 2 are unmeasured (the Vasna Barrage outfalls, no published flow). Measured and estimated totals are always shown separately and never summed.</p>' +
       '<p><b>Treatment plants (24):</b> CPCB National Inventory of STPs, March 2021 — primary where it disagrees with the MPR — plus Gujarat MPR April 2021 Annexure-I(A). Capacity 1,324.61 MLD (Ahmedabad 1,263); utilisation known for 22 plants (991.0 MLD). All points are town centroids — no public source gives plant-site coordinates. Budgets from state/NMCG publications, joined by plant ID — every row is undisclosed.</p>' +
@@ -1484,6 +1508,14 @@ function renderDataTabSingle(river) {
     $('#accountabilityText').innerHTML =
       '<p><b>Budgets:</b> 0 of 68 plants disclose any budget figure — no sanctioned cost, funds released/utilised, contractor or award date is published for any Cauvery plant. <b>No party attribution</b> (who built each plant / who manages it now) has been compiled for Cauvery plants; those lines appear only on Ganga plant cards.</p>' +
       '<p><b>Operators:</b> no operator is named per plant in the Tamil Nadu MPR; Karnataka plants list only the implementing agency — BWSSB in Bengaluru, KUWS&amp;DB / concerned ULB elsewhere.</p>';
+    $('#unknownsText').innerHTML =
+      '<ul class="gaps-list">' +
+      '<li><b>Budgets undisclosed for 68 of 68 plants</b> — no sanctioned cost, funds, contractor or award date is published for any Cauvery plant. Source: data/cauvery/stp_budgets.csv (budget_status).</li>' +
+      '<li><b>68 of 68 plants never assessed for NGT norms</b> — no per-plant effluent value is published for any Cauvery plant, so NGT compliance cannot be judged at all. 65 meet the looser MoEFCC 2017 consent standard; 3 are unassessed even for that. Source: data/cauvery/stps.csv (ngt_compliant, moefcc_compliant).</li>' +
+      '<li><b>2 of 14 drains never measured</b> — the other 12 carry estimated loads; not one Cauvery drain has ever been measured. Source: data/cauvery/drains.csv (data_status).</li>' +
+      '<li><b>Sewage generation unpublished for 32 of 35 towns</b> — only Bengaluru, Coimbatore and Mysuru have a published figure. Source: data/treatment_gap.json.</li>' +
+      '<li><b>Funds released vs utilised: disclosed for 0 of 68 plants.</b> Source: data/cauvery/stp_budgets.csv.</li>' +
+      '</ul>';
     $('#methodText').innerHTML =
       '<p><b>Drains (14):</b> Karnataka and Tamil Nadu Monthly Progress Reports — no CPCB drain inventory exists for the Cauvery, and no drain has a published measured flow with a measured BOD. 12 are estimated as published untreated flow × 250 mg/l raw-sewage BOD, the same method as the Ganga estimates; 2 are unmeasured (Srirangapatna, T Narasipura — no flow published). Measured and estimated totals are always shown separately and never summed.</p>' +
       '<p><b>Treatment plants (68):</b> Karnataka MPR November 2025 Annexure-1 and Tamil Nadu MPR August 2026, cross-checked against the CPCB National Inventory of STPs, March 2021. Capacity 1,464.19 MLD (Karnataka 830.19, Tamil Nadu 634.00); utilisation known for 65 plants (907.87 MLD). Compliance is mapped from the MPRs&rsquo; single &ldquo;Complied&rdquo; flag, which means the plant meets the consent standard (BOD 20 mg/l, MoEFCC 2017) — NGT compliance (BOD 10 mg/l) cannot be inferred from it and is left unassessed. All points are town centroids — no public source gives plant-site coordinates.</p>' +
@@ -1524,6 +1556,14 @@ function renderDataTabSingle(river) {
     $('#accountabilityText').innerHTML =
       '<p><b>Budgets:</b> only 6 of 149 plants disclose a budget figure (₹516.26 crore across the six); 13 partially, 130 not at all. <b>Funds released vs utilised are disclosed for 0 of 149 plants,</b> and no annual O&amp;M figure is published anywhere. Contractor named for 1 scheme only. <b>No party attribution</b> (who built each plant / who manages it now) has been compiled for Godavari plants; those lines appear only on Ganga plant cards.</p>' +
       '<p><b>Operators:</b> no operator is named except SCCL Rudrampur and AMC O&amp;M (Aurangabad).</p>';
+    $('#unknownsText').innerHTML =
+      '<ul class="gaps-list">' +
+      '<li><b>Budgets undisclosed for 130 of 149 plants</b> — 13 partially disclose, 6 fully (₹516.26 crore across the six). Source: data/godavari/stp_budgets.csv (budget_status).</li>' +
+      '<li><b>123 of 149 plants never assessed for NGT norms</b> — no effluent value exists for them, so compliance cannot be judged; 3 meet the norms, 23 fail. Source: data/godavari/stps.csv (ngt_compliant).</li>' +
+      '<li><b>95 of 97 drains never measured</b> — named in state reports with no published flow or BOD; their load counts as 0, not a guess. Source: data/godavari/drains.csv (data_status).</li>' +
+      '<li><b>Sewage generation unpublished for 46 of 69 towns</b> — only 23 towns have a published figure, so no treatment gap can be computed for the other 46. Source: data/treatment_gap.json.</li>' +
+      '<li><b>Funds released vs utilised: disclosed for 0 of 149 plants</b> — and no annual O&amp;M figure is published anywhere. Source: data/godavari/stp_budgets.csv.</li>' +
+      '</ul>';
     $('#methodText').innerHTML =
       '<p><b>Drains (97):</b> Maharashtra, Telangana and Andhra Pradesh Monthly Progress Reports plus the NEERI Nashik study (2013–14) — no CPCB drain inventory exists for the Godavari. One drain is measured (Nashik city nallas aggregate, 68 MLD × 125 mg/l BOD, NEERI 2014 = 8.5 TPD); one is estimated (Rajahmundry Nalla Channel, 55 MLD × 250 mg/l raw-sewage BOD, the same method as the Ganga estimates); 95 are unmeasured (named in an MPR, no published flow or BOD). Measured and estimated totals are always shown separately and never summed. Telangana MPRs count 83 more drains but never name or locate them, so they are not in this file.</p>' +
       '<p><b>Treatment plants (149):</b> CPCB National Inventory of STPs, March 2021, Maharashtra MPR March 2026, Telangana MPRs (June 2020, June–August 2022) and AP MPR January 2025. Capacity 2,648.0 MLD (Maharashtra 70 plants, Telangana 76, Andhra Pradesh 3); operational 44, under construction 18, not in operation 7, proposed 80 (510.5 MLD). Utilisation known for 46 plants (1,053.95 MLD). NGT compliance is graded from per-plant effluent values in the Maharashtra MPR March 2026 annexure where published — but those values were not carried into the plant rows, so outlet-quality bars cannot be shown. 15 of the 149 plants are now plotted at their actual sites, verified on satellite imagery (Nashik 10, Nagpur 5); the rest remain town centroids.</p>' +
@@ -1568,7 +1608,7 @@ function renderDataTab() {
   } else {
     // combined view: render each river's sections, capture them, compose with headings
     const grab = {};
-    ['kpiGrid', 'findingsText', 'accountabilityText', 'methodText', 'sourceList', 'gapsList', 'downloadList'].forEach((id) => { grab[id] = {}; });
+    ['kpiGrid', 'findingsText', 'unknownsText', 'accountabilityText', 'methodText', 'sourceList', 'gapsList', 'downloadList'].forEach((id) => { grab[id] = {}; });
     ['ganga', 'yamuna', 'sabarmati', 'cauvery', 'godavari'].forEach((river) => {
       renderDataTabSingle(river);
       Object.keys(grab).forEach((id) => { grab[id][river] = document.getElementById(id).innerHTML; });
@@ -1581,6 +1621,7 @@ function renderDataTab() {
       '<div class="kpi"><div class="n">₹7,466 cr</div><div class="l">verified sanctioned build cost — Ganga</div><div class="s">across 60 distinct projects · funds released/utilised disclosed for 0 of 151 plants</div></div>' +
       '<div class="kpi"><div class="n">77 of 115</div><div class="l">Yamuna plants disclose no budget at all</div><div class="s">only 2 fully disclosed · 36 partially</div></div>';
     $('#findingsText').innerHTML = '<h4>Ganga</h4>' + grab.findingsText.ganga + '<h4>Yamuna</h4>' + grab.findingsText.yamuna + '<h4>Sabarmati</h4>' + grab.findingsText.sabarmati + '<h4>Cauvery</h4>' + grab.findingsText.cauvery + '<h4>Godavari</h4>' + grab.findingsText.godavari;
+    $('#unknownsText').innerHTML = '<h4>Ganga</h4>' + grab.unknownsText.ganga + '<h4>Yamuna</h4>' + grab.unknownsText.yamuna + '<h4>Sabarmati</h4>' + grab.unknownsText.sabarmati + '<h4>Cauvery</h4>' + grab.unknownsText.cauvery + '<h4>Godavari</h4>' + grab.unknownsText.godavari;
     $('#accountabilityText').innerHTML = '<h4>Ganga</h4>' + grab.accountabilityText.ganga + '<h4>Yamuna</h4>' + grab.accountabilityText.yamuna + '<h4>Sabarmati</h4>' + grab.accountabilityText.sabarmati + '<h4>Cauvery</h4>' + grab.accountabilityText.cauvery + '<h4>Godavari</h4>' + grab.accountabilityText.godavari;
     $('#methodText').innerHTML = '<h4>Ganga</h4>' + grab.methodText.ganga + '<h4>Yamuna</h4>' + grab.methodText.yamuna + '<h4>Sabarmati</h4>' + grab.methodText.sabarmati + '<h4>Cauvery</h4>' + grab.methodText.cauvery + '<h4>Godavari</h4>' + grab.methodText.godavari;
     $('#sourceList').innerHTML = '<li><b>Ganga</b></li>' + grab.sourceList.ganga + '<li><b>Yamuna</b></li>' + grab.sourceList.yamuna + '<li><b>Sabarmati</b></li>' + grab.sourceList.sabarmati + '<li><b>Cauvery</b></li>' + grab.sourceList.cauvery + '<li><b>Godavari</b></li>' + grab.sourceList.godavari;
