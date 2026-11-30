@@ -911,7 +911,7 @@ const WALKTHROUGH_STEPS = [
   { title: 'Welcome', body: 'This map shows where India\u2019s rivers are polluted \u2014 and who is responsible. This quick tour takes 30 seconds.', target: null, place: 'dock' },
   { title: 'Search a town', body: 'Tap the magnifier at the top right and type a town name \u2014 Kanpur, Varanasi, Prayagraj \u2014 to jump straight to it.', target: '#searchBtn', place: 'below', align: 'right' },
   { title: 'Layers', body: 'Layers chooses what the map shows: drains, treatment plants, water-quality stations, towns and industries. Find it in the bar at the bottom on phones, and the sidebar on desktop.', target: '#navLayers', place: 'right' },
-  { title: 'Tap any marker', body: 'Every drain, plant and town on this map opens a panel with the details: how much pollution, and what needs to happen about it.', target: '#map', place: 'center' },
+  { title: 'Tap any marker', body: 'Every drain, plant and town on this map opens a panel with the details: how much pollution, and what needs to happen about it. Try this one.', target: 'marker', cardAnchor: '#map', place: 'center' },
   { title: 'Worst first', body: 'The Action list shows the 30 worst problems first. The Data view shows every number with its source. That is the whole map \u2014 start exploring.', target: '#navAction', place: 'right' },
 ];
 let walkthroughStep = 0;
@@ -935,24 +935,52 @@ function showWalkthroughStep(i) {
    around it. The card is measured live (it must be visible first — see
    openWalkthrough), so positions track the real layout on desktop and
    phone. If the target is hidden (e.g. the visitor switched views
-   mid-tour), the ring hides and the card falls back to its docked spot. */
+   mid-tour), the ring hides and the card falls back to its docked spot.
+   The ring div lives at body level at z-1500 (see styles.css): inside
+   the map section it sat behind the sidebar and header (z-1100), and a
+   ring around the whole map sat off-screen under the header — so step 4
+   rings one real marker near the map centre instead. */
+function walkthroughTargetEl(step) {
+  if (step.target === 'marker') return nearestMarkerToMapCenter();
+  return step.target ? $(step.target) : null;
+}
+function nearestMarkerToMapCenter() {
+  const mapEl = $('#map');
+  if (!mapEl) return null;
+  const mr = mapEl.getBoundingClientRect();
+  const cx = mr.left + mr.width / 2, cy = mr.top + mr.height / 2;
+  let best = null, bestD = Infinity;
+  document.querySelectorAll('.leaflet-marker-icon').forEach((el) => {
+    const r = el.getBoundingClientRect();
+    if (r.width === 0) return;
+    const dx = r.left + r.width / 2 - cx, dy = r.top + r.height / 2 - cy;
+    const d = dx * dx + dy * dy;
+    if (d < bestD) { bestD = d; best = el; }
+  });
+  return best;
+}
 function placeWalkthrough() {
   const panel = $('#walkthroughPanel');
   const hl = $('#walkthroughHighlight');
   const s = WALKTHROUGH_STEPS[walkthroughStep];
-  const el = s.target ? $(s.target) : null;
-  const r = el ? el.getBoundingClientRect() : null;
-  if (!r || r.width === 0 || r.height === 0) {
+  const ringEl = walkthroughTargetEl(s);
+  const ringRect = ringEl ? ringEl.getBoundingClientRect() : null;
+  const anchorEl = s.cardAnchor ? $(s.cardAnchor) : ringEl;
+  const r = anchorEl ? anchorEl.getBoundingClientRect() : null;
+  if (!ringRect || ringRect.width === 0 || ringRect.height === 0) {
     hl.hidden = true;
+  } else {
+    hl.style.left = (ringRect.left - 6) + 'px';
+    hl.style.top = (ringRect.top - 6) + 'px';
+    hl.style.width = (ringRect.width + 12) + 'px';
+    hl.style.height = (ringRect.height + 12) + 'px';
+    hl.hidden = false;
+  }
+  if (!r || r.width === 0 || r.height === 0) {
     panel.classList.remove('placed');
     panel.style.left = ''; panel.style.top = '';
     return;
   }
-  hl.style.left = (r.left - 6) + 'px';
-  hl.style.top = (r.top - 6) + 'px';
-  hl.style.width = (r.width + 12) + 'px';
-  hl.style.height = (r.height + 12) + 'px';
-  hl.hidden = false;
   // phones: the card stays a bottom sheet; only the ring moves
   if (window.innerWidth <= 760) {
     panel.classList.remove('placed');
