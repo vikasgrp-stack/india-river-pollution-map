@@ -290,10 +290,13 @@ function dropletIcon(p, maxLoad) {
   const color = drainColor(p);
   const s = drainSize(p, maxLoad);
   const faded = p.data_status === 'estimated';
+  // a longer, sharper tip and an elongated shine (not a round dot) so the
+  // teardrop reads as a droplet even at small sizes, where it used to
+  // look like a plain coloured blob.
   const svg = '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24">' +
-    '<path d="M12 2.2C12 2.2 5.4 10.1 5.4 14.7a6.6 6.6 0 0 0 13.2 0C18.6 10.1 12 2.2 12 2.2Z" fill="' + color + '" ' +
+    '<path d="M12 1.6C12 1.6 5.2 10.4 5.2 15.2a6.8 6.8 0 0 0 13.6 0C18.8 10.4 12 1.6 12 1.6Z" fill="' + color + '" ' +
     'fill-opacity="' + (faded ? 0.55 : 0.95) + '" stroke="#fff" stroke-width="1.4" ' + (faded ? 'stroke-dasharray="2.5 1.8"' : '') + '/>' +
-    '<circle cx="12" cy="15" r="2.1" fill="#fff" opacity="0.85"/></svg>';
+    '<path d="M10.0 11.2 Q8.5 13.6 9.7 16.4" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/></svg>';
   return L.divIcon({ html: svg, className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
 }
 function stpColor(p) {
@@ -324,15 +327,25 @@ function wqIcon(p) {
   const bod = +p.bod_latest;
   const color = (bod == null || isNaN(bod)) ? '#9ca3af' : (bod <= 3 ? '#16a34a' : '#cf4444');
   const s = 17;
-  return L.divIcon({ html: '<div style="width:' + s + 'px;height:' + s + 'px;border-radius:50%;background:' + color + ';border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4)"></div>',
-    className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
+  // a test tube — the tool used to check water quality — reads as a
+  // water station at a glance, unlike the old plain circle, which was
+  // indistinguishable from a town. Colour still means BOD vs the
+  // 3 mg/l limit.
+  const svg = '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24">' +
+    '<path d="M9 3.2 L15 3.2 L15 15 A3 3 0 0 1 9 15 Z" fill="' + color + '" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/>' +
+    '<rect x="7.6" y="2" width="8.8" height="2.4" rx="1.2" fill="#fff" opacity="0.95"/></svg>';
+  return L.divIcon({ html: svg, className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
 }
 function townIcon(p) {
   const pop = +p.population_2011;
   const r = (pop && !isNaN(pop)) ? Math.max(5, Math.min(17, 4 + 13 * Math.sqrt(pop / 4500000))) : 6;
   const s = Math.round(r * 2);
-  return L.divIcon({ html: '<div class="mk-town" style="width:' + s + 'px;height:' + s + 'px;background:#2563eb"></div>',
-    className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
+  // a rounded square — reads as a settlement at a glance, unlike the old
+  // plain circle, which was indistinguishable from a water-quality
+  // station. Size still means population; blue is unchanged.
+  const svg = '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24">' +
+    '<rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="#2563eb" stroke="#fff" stroke-width="1.4"/></svg>';
+  return L.divIcon({ html: svg, className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
 }
 function industryIcon(p) {
   const s = 20;
@@ -692,9 +705,10 @@ function legendTools(key) {
 function renderLegend() {
   const secOff = (k) => state.activeLayers.indexOf(k) === -1 ? ' lg-off' : '';
   const maxLoad = Math.max.apply(null, activeRivers().map((r) => RIVERS[r].maxDrainLoad));
-  const drop = (fill, size, op) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><path d="M12 2.2C12 2.2 5.4 10.1 5.4 14.7a6.6 6.6 0 0 0 13.2 0C18.6 10.1 12 2.2 12 2.2Z" fill="' + fill + '"' + (op ? ' fill-opacity="' + op + '"' : '') + '/></svg>';
+  const drop = (fill, size, op) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><path d="M12 1.6C12 1.6 5.2 10.4 5.2 15.2a6.8 6.8 0 0 0 13.6 0C18.8 10.4 12 1.6 12 1.6Z" fill="' + fill + '"' + (op ? ' fill-opacity="' + op + '"' : '') + '/><path d="M10.0 11.2 Q8.5 13.6 9.7 16.4" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/></svg>';
   const tank = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="' + fill + '"/><circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.3"/><line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
-  const dot = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="' + fill + '"/></svg>';
+  const tube = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><path d="M9 3.2 L15 3.2 L15 15 A3 3 0 0 1 9 15 Z" fill="' + fill + '" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><rect x="7.6" y="2" width="8.8" height="2.4" rx="1.2" fill="#fff" opacity="0.95"/></svg>';
+  const sq = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="' + fill + '" stroke="#fff" stroke-width="1.4"/></svg>';
   $('#legendBody').innerHTML =
     '<div class="lg-section' + secOff('drains') + '"><div class="lg-head"><span class="lg-name">Drains</span>' + legendTools('drains') + '</div>' +
     '<div class="lg-row"><span class="swatch">' + drop('#cf4444', 20) + '</span><span><span class="lg-minis">' +
@@ -710,15 +724,15 @@ function renderLegend() {
     '<span class="lg-mini">' + tank('#9ca3af', 20) + '<i>not assessed</i></span></span>' +
     '<span class="lg-cap">Size = capacity (MLD)</span></span></div></div>' +
     '<div class="lg-section' + secOff('wq') + '"><div class="lg-head"><span class="lg-name">Water quality</span>' + legendTools('wq') + '</div>' +
-    '<div class="lg-row"><span class="swatch">' + dot('#16a34a', 18) + '</span><span><span class="lg-minis">' +
-    '<span class="lg-mini">' + dot('#16a34a', 16) + '<i>within 3 mg/l</i></span>' +
-    '<span class="lg-mini">' + dot('#cf4444', 16) + '<i>over limit</i></span>' +
-    '<span class="lg-mini">' + dot('#9ca3af', 16) + '<i>no reading</i></span></span>' +
+    '<div class="lg-row"><span class="swatch">' + tube('#16a34a', 18) + '</span><span><span class="lg-minis">' +
+    '<span class="lg-mini">' + tube('#16a34a', 16) + '<i>within 3 mg/l</i></span>' +
+    '<span class="lg-mini">' + tube('#cf4444', 16) + '<i>over limit</i></span>' +
+    '<span class="lg-mini">' + tube('#9ca3af', 16) + '<i>no reading</i></span></span>' +
     '<span class="lg-cap">Latest BOD vs the 3 mg/l bathing limit</span></span></div></div>' +
     '<div class="lg-section' + secOff('towns') + '"><div class="lg-head"><span class="lg-name">Towns</span>' + legendTools('towns') + '</div>' +
-    '<div class="lg-row"><span class="swatch">' + dot('#2563eb', 18) + '</span><span><span class="lg-minis">' +
-    '<span class="lg-mini">' + dot('#2563eb', 10) + '<i>small</i></span>' +
-    '<span class="lg-mini">' + dot('#2563eb', 22) + '<i>large</i></span></span>' +
+    '<div class="lg-row"><span class="swatch">' + sq('#2563eb', 18) + '</span><span><span class="lg-minis">' +
+    '<span class="lg-mini">' + sq('#2563eb', 10) + '<i>small</i></span>' +
+    '<span class="lg-mini">' + sq('#2563eb', 22) + '<i>large</i></span></span>' +
     '<span class="lg-cap">Size = population (2011) &middot; tap for people &amp; MLA</span></span></div></div>' +
     '<div class="lg-section' + secOff('industries') + '"><div class="lg-head"><span class="lg-name">Industries</span>' + legendTools('industries') + '</div>' +
     '<div class="lg-row"><span class="swatch">◆</span><span>Diamond, position approximate</span></div></div>' +
