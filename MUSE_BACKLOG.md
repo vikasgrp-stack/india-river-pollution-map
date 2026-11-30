@@ -74,6 +74,16 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the bubble to "Start here — Layers: choose what the map shows".
   — claimed by s.advitya, 2026-11-29. Branch
   `s.advitya/layers-hint-back`.
+- [ ] Onboarding walkthrough on first load (John, 2026-11-30): when
+  the site loads, show a short guided walkthrough (search a town,
+  Layers, town/drain panel, people & grievance, glossary) with a
+  "Don't show this again" checkbox and Skip on every step, so
+  familiar visitors can turn it off. Storage is localStorage (same
+  pattern as the Layers cue's `layersHintSeen` flag), not cookies —
+  no server involvement, no consent banner; clearing site data
+  resets it. A "Take the tour" entry re-opens it for anyone who
+  dismissed it. — claimed by s.advitya, 2026-11-30. Branch
+  `s.advitya/onboarding-walkthrough`.
 - [ ] FIRST — Remove every link to the git repo from the site (John,
   2026-11-29): the site must not expose the repo. The only repo link
   on the site is the Report/feedback correction-issue link
@@ -346,6 +356,12 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   bubble + pulse show on every fresh load until explicitly dismissed
   with the ×; opening a sheet only hides them for that load. See P0.
   Branch `s.advitya/layers-hint-back`.
+
+- Onboarding walkthrough (s.advitya, 2026-11-30): short guided tour
+  on first load (search, Layers, detail panel, people & grievance,
+  glossary), "Don't show this again" checkbox + Skip, localStorage
+  flag (same pattern as `layersHintSeen`), re-openable via a "Take
+  the tour" entry. See P0. Branch `s.advitya/onboarding-walkthrough`.
 
 - Remove repo links from the site (s.advitya, 2026-11-29): the site
   must not expose the git repo — remove the correction-issue link
@@ -1358,6 +1374,8 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Vercel Authentication; phone-width rendering still unverified (cloud
   browser cannot resize to 390px) and needs a real-phone check.
   Branch `s.advitya/layers-discoverability`.
+
+- 2026-11-30 — s.advitya: John asked for an onboarding walkthrough on first load with a "Don't show this again" checkbox — claimed under P0 (branch s.advitya/onboarding-walkthrough); storage is localStorage, not cookies.
 
 - 2026-11-30 — s.advitya: Merged PR #48 (zoom-relative marker icons, merge a739ceed) after John's go-ahead; preview-verified at Kanpur/Kasganj street zoom.
 
