@@ -68,6 +68,7 @@ const state = {
   basemap: 'streets',
   activeLayers: ['drains', 'stps', 'wq', 'towns', 'courses', 'industries', 'corridor'], // selected layers; every key = all layers shown
   shortcomingsOnly: false,
+  verifiedOnly: false,   // show only satellite-verified plants (Layers panel toggle)
   data: {},                 // per-river cache: { drains, stps, wq, people, courses, industries, river, corridor, population }
   layers: {},               // leaflet layer objects for the current scope
   townIndex: {},            // "Town · River" -> { river, props }
@@ -306,6 +307,16 @@ function stpSize(p, maxCap) {
   if (cap == null || isNaN(cap) || cap <= 0) return 16;
   return Math.round(15 + 25 * Math.sqrt(cap / maxCap));
 }
+/* Verification status of a plant: coord_accuracy 'satellite-verified'
+   and/or coord_confidence HIGH/MEDIUM. GeoJSON properties are sparse by
+   convention — coord_source/coord_confidence exist ONLY on verified
+   plants — so absence means unverified, never a guess. Plants with no
+   geometry at all are unlocated and are never plotted. */
+function stpVerified(p) {
+  if (p.coord_accuracy === 'satellite-verified') return true;
+  const c = String(p.coord_confidence || '').toUpperCase();
+  return c === 'HIGH' || c === 'MEDIUM';
+}
 function stpIcon(p, maxCap) {
   const color = stpColor(p);
   const s = stpSize(p, maxCap);
@@ -313,8 +324,18 @@ function stpIcon(p, maxCap) {
   // which is what a treatment plant actually looks like (and what it looks
   // like on the satellite view). Not a factory: a plant cleans water, it
   // does not manufacture anything.
-  const svg = '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24">' +
-    '<circle cx="12" cy="12" r="9.4" fill="' + color + '" fill-opacity="0.95" stroke="#fff" stroke-width="1.4"/>' +
+  // Verification is drawn as the RING, so the fill keeps meaning NGT
+  // status (green meets / red fails / grey not assessed): a verified site
+  // gets a solid ring plus a thin outer halo, a town-centroid plant gets
+  // a dashed ring — the same dashed-means-uncertain language as the
+  // estimated drains. Plants with no coordinates are never plotted.
+  const verified = stpVerified(p);
+  const halo = verified
+    ? '<circle cx="12" cy="12" r="11.2" fill="none" stroke="#fff" stroke-width="1"/>'
+    : '';
+  const dash = verified ? '' : ' stroke-dasharray="3 2"';
+  const svg = '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24">' + halo +
+    '<circle cx="12" cy="12" r="9.4" fill="' + color + '" fill-opacity="0.95" stroke="#fff" stroke-width="1.4"' + dash + '/>' +
     '<circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.30"/>' +
     '<line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/>' +
     '<circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
@@ -495,6 +516,7 @@ function buildLayers() {
     Object.values(byCoord).forEach((group) => {
       group.forEach((f, i) => {
         if (!shortcomingFilter('stp', f.properties)) return;
+        if (state.verifiedOnly && !stpVerified(f.properties)) return;
         let lat = f.geometry.coordinates[1], lng = f.geometry.coordinates[0];
         if (group.length > 1) {
           const a = i * 2.399, r = 0.00018 * (1 + Math.floor(i / 2) * 0.6);
@@ -596,7 +618,7 @@ const LAYER_DEFS = [
 ];
 const LAYER_LEGENDS = {
   drains: '<b>Drains</b> · size = BOD load · amber → red = worse · faded = estimated · green = tapped',
-  stps: '<b>Plants</b> · size = capacity (MLD) · green meets NGT norms · red fails · grey not assessed',
+  stps: '<b>Plants</b> · size = capacity (MLD) · green meets NGT norms · red fails · grey not assessed · solid ring + halo = satellite-verified site · dashed ring = town centroid',
   wq: '<b>Water quality</b> · colour = latest BOD vs the 3 mg/l bathing limit · green within · red over · grey no reading',
   towns: '<b>Towns</b> · size = population (2011) · tap for people &amp; MLA',
   courses: '<b>Drain courses</b> · the drain&rsquo;s full stretch to the river · dashed = approximate',
@@ -616,6 +638,7 @@ function toggleLayer(key) {
 const RB_ICON = {
   corridor: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 2"><rect x="4" y="4" width="16" height="16" rx="2"/></svg>',
   shortcomings: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3Z"/><line x1="12" y1="10" x2="12" y2="14"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>',
+  verified: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8"/></svg>',
   all: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>',
 };
 function layerIcon(key) {
@@ -634,7 +657,8 @@ function renderFlyoutControls() {
   const allOn = state.activeLayers.length === LAYER_DEFS.length;
   $('#mapSettingsRow').innerHTML =
     roundBtn('corridor', '10 km corridor', RB_ICON.corridor, '#3b82f6', state.activeLayers.indexOf('corridor') !== -1) +
-    roundBtn('shortcomings', 'Shortcomings', RB_ICON.shortcomings, '#b45309', state.shortcomingsOnly);
+    roundBtn('shortcomings', 'Shortcomings', RB_ICON.shortcomings, '#b45309', state.shortcomingsOnly) +
+    roundBtn('verified', 'Verified only', RB_ICON.verified, '#16a34a', state.verifiedOnly);
   $('#layerRoundBtns').innerHTML =
     roundBtn('all', 'All layers', RB_ICON.all, '#5f7d1a', allOn) +
     LAYER_DEFS.map((d) => roundBtn(d.key, d.label, layerIcon(d.key), d.color, state.activeLayers.indexOf(d.key) !== -1)).join('');
@@ -642,6 +666,7 @@ function renderFlyoutControls() {
     const k = b.getAttribute('data-rb');
     if (k === 'corridor') toggleLayer('corridor');
     else if (k === 'shortcomings') { state.shortcomingsOnly = !state.shortcomingsOnly; buildLayers(); }
+    else if (k === 'verified') { state.verifiedOnly = !state.verifiedOnly; buildLayers(); }
   }));
   $('#layerRoundBtns').querySelectorAll('.round-btn').forEach((b) => b.addEventListener('click', () => {
     const k = b.getAttribute('data-rb');
@@ -655,6 +680,22 @@ function updateLayerLegends() {
   if (state.activeLayers.length === LAYER_DEFS.length) { el.innerHTML = ''; return; }
   el.innerHTML = state.activeLayers.map((k) => '<div class="ll">' + (LAYER_LEGENDS[k] || '') + '</div>').join('');
 }
+/* Per-river satellite-verification counts, counted live from the loaded
+   plant files (never hardcoded — the numbers move as plants are
+   verified): [{ river, label, verified, total, plotted, unlocated }].
+   Only rivers with data loaded are included. */
+function verifiedCounts() {
+  return activeRivers().filter((r) => state.data[r]).map((river) => {
+    const feats = state.data[river].stps.features;
+    return {
+      river, label: riverLabel(river),
+      verified: feats.filter((f) => f.geometry && stpVerified(f.properties)).length,
+      total: feats.length,
+      plotted: plottedCount(state.data[river].stps),
+      unlocated: feats.filter((f) => !f.geometry).length,
+    };
+  });
+}
 function updateLayerNote() {
   const rivers = activeRivers().filter((r) => state.data[r]);
   if (!rivers.length) { $('#layerNote').textContent = ''; return; }
@@ -664,12 +705,18 @@ function updateLayerNote() {
     counts.drains += plottedCount(R.drains); counts.stps += plottedCount(R.stps); counts.wq += plottedCount(R.wq);
     counts.towns += plottedCount(R.people); counts.courses += R.courses.features.length; counts.industries += R.industries.features.length;
   });
+  // with the Verified-only filter on, the plants figure is the verified
+  // figure — the note must never claim unfiltered plants are showing
+  const vc = verifiedCounts();
+  const verifiedTotal = vc.reduce((n, c) => n + c.verified, 0);
+  if (state.verifiedOnly) counts.stps = verifiedTotal;
   if (state.activeLayers.length === LAYER_DEFS.length) {
-    $('#layerNote').textContent = counts.drains + ' drains · ' + counts.stps + ' plants · ' + counts.wq + ' stations · ' + counts.towns + ' towns on the map';
+    $('#layerNote').textContent = counts.drains + ' drains · ' + counts.stps + ' plants · ' + counts.wq + ' stations · ' + counts.towns + ' towns on the map' +
+      (state.verifiedOnly ? ' (verified sites only)' : ' · ' + verifiedTotal + ' of ' + vc.reduce((n, c) => n + c.total, 0) + ' plants satellite-verified');
     return;
   }
   if (!state.activeLayers.length) { $('#layerNote').textContent = 'No layers selected — tap a layer above to show it'; return; }
-  const labels = { drains: 'drains', stps: 'plants', wq: 'stations', towns: 'towns', courses: 'courses', industries: 'industries', corridor: '10 km corridor' };
+  const labels = { drains: 'drains', stps: state.verifiedOnly ? 'verified plants' : 'plants', wq: 'stations', towns: 'towns', courses: 'courses', industries: 'industries', corridor: '10 km corridor' };
   $('#layerNote').textContent = state.activeLayers.map((k) => (counts[k] == null ? labels[k] : counts[k] + ' ' + (labels[k] || k))).join(' · ') + ' shown';
 }
 /* Legend flyout (GNW Legend styling): sections split by 1px dividers, 16px
@@ -693,7 +740,19 @@ function renderLegend() {
   const secOff = (k) => state.activeLayers.indexOf(k) === -1 ? ' lg-off' : '';
   const maxLoad = Math.max.apply(null, activeRivers().map((r) => RIVERS[r].maxDrainLoad));
   const drop = (fill, size, op) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><path d="M12 2.2C12 2.2 5.4 10.1 5.4 14.7a6.6 6.6 0 0 0 13.2 0C18.6 10.1 12 2.2 12 2.2Z" fill="' + fill + '"' + (op ? ' fill-opacity="' + op + '"' : '') + '/></svg>';
-  const tank = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="' + fill + '"/><circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.3"/><line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
+  const tank = (fill, size, ring) => {
+    // Legend schematic of the plant marker. The ring carries verification
+    // status, as on the map (solid + halo = satellite-verified site,
+    // dashed = town centroid); drawn in dark here because the legend sits
+    // on a white panel, where the map's white ring would be invisible.
+    const halo = ring === 'verified' ? '<circle cx="12" cy="12" r="11.2" fill="none" stroke="#333" stroke-width="1"/>' : '';
+    const dash = ring === 'centroid' ? ' stroke-dasharray="3 2"' : '';
+    return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' + halo + '<circle cx="12" cy="12" r="9.4" fill="' + fill + '" stroke="#333" stroke-width="1.2"' + dash + '/><circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.3"/><line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
+  };
+  const vc = verifiedCounts();
+  const verifiedLine = vc.length
+    ? '<span class="lg-cap">Satellite-verified: ' + vc.map((c) => c.label + ' ' + c.verified + ' of ' + c.total).join(' · ') + ' — counted from the plant files.</span>'
+    : '';
   const dot = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="' + fill + '"/></svg>';
   $('#legendBody').innerHTML =
     '<div class="lg-section' + secOff('drains') + '"><div class="lg-head"><span class="lg-name">Drains</span>' + legendTools('drains') + '</div>' +
@@ -708,7 +767,11 @@ function renderLegend() {
     '<span class="lg-mini">' + tank('#16a34a', 20) + '<i>meets NGT</i></span>' +
     '<span class="lg-mini">' + tank('#cf4444', 20) + '<i>fails</i></span>' +
     '<span class="lg-mini">' + tank('#9ca3af', 20) + '<i>not assessed</i></span></span>' +
-    '<span class="lg-cap">Size = capacity (MLD)</span></span></div></div>' +
+    '<span class="lg-minis">' +
+    '<span class="lg-mini">' + tank('#9ca3af', 20, 'verified') + '<i>satellite-verified site</i></span>' +
+    '<span class="lg-mini">' + tank('#9ca3af', 20, 'centroid') + '<i>town centroid</i></span></span>' +
+    '<span class="lg-cap">Size = capacity (MLD) &middot; fill = NGT status &middot; ring = location: solid ring + halo = plotted at its actual site, verified on satellite imagery; dashed ring = town centre, no site verified yet. Plants with no coordinates are not plotted.</span>' +
+    verifiedLine + '</span></div></div>' +
     '<div class="lg-section' + secOff('wq') + '"><div class="lg-head"><span class="lg-name">Water quality</span>' + legendTools('wq') + '</div>' +
     '<div class="lg-row"><span class="swatch">' + dot('#16a34a', 18) + '</span><span><span class="lg-minis">' +
     '<span class="lg-mini">' + dot('#16a34a', 16) + '<i>within 3 mg/l</i></span>' +
@@ -728,7 +791,7 @@ function renderLegend() {
       const s = Math.round(13 + 26 * Math.sqrt(Math.min(v, maxLoad) / maxLoad));
       return '<span class="sc">' + drop('#cf4444', s) + '<br>' + v + ' t/day</span>';
     }).join('') + '</div>' +
-    '<p class="lg-note">Drain load, tonnes per day. Zoom in: clusters split into single points. Plant locations: 33 of 151 Ganga plants and 15 of 149 Godavari plants are now plotted at their actual sites, verified on satellite imagery; the rest are town centroids.</p></div>';
+    '<p class="lg-note">Drain load, tonnes per day. Zoom in: clusters split into single points. Plant locations: 35 of 151 Ganga plants and 28 of 149 Godavari plants are now plotted at their actual sites, verified on satellite imagery; the rest are town centroids (5 Ganga plants have no coordinates and are never plotted).</p></div>';
   syncSheetFades();
 }
 /* The Legend × toggles the layer — off, then back on again. It shares the
@@ -1371,7 +1434,7 @@ function renderDataTabSingle(river) {
       '<p>HAM concessions cover 18 plants / 918 MLD (34.8% of capacity), all with 15-year O&amp;M. The largest operator is KMDA (29 plants / 470 MLD). Kanpur&rsquo;s six plants sit with Kanpur River Management Pvt Ltd (Shapoorji Pallonji + SSG); Prayagraj&rsquo;s nine with Prayagraj Water Pvt Ltd.</p>';
     $('#methodText').innerHTML =
       '<p><b>Drains (609):</b> extracted from the CPCB report &ldquo;Status of drains, Pre-Monsoon 2023&rdquo; (437 main stem + 172 tributaries). Measured totals match the published CPCB figures (14,097.51 MLD flow; 585.17 TPD BOD). 63 drains were unmeasured in the report; their loads were estimated by apportioning each town&rsquo;s estimated sewage (population × 185 litres per person per day × 0.8) equally across that town&rsquo;s unmeasured drains — 1,861.68 MLD / 465.42 TPD across 64 drains — and every estimated value is labelled as estimated with the method. Note: the CPCB PDF itself could not be downloaded (its host returned errors), so extraction used a search-engine full-text copy of the PDF; re-check against the original when the host recovers.</p>' +
-      '<p><b>Treatment plants (145 + 6 new):</b> CPCB National Inventory of STPs (Mar 2021) plus NGRBA state reports 2022–23, joined to budgets, operators, O&amp;M and effluent measurements. 33 of the 151 plants are now plotted at their actual sites, verified on satellite imagery (Prayagraj, Varanasi, Kanpur, Patna, Haridwar); the rest remain town centroids. Four of the six plants commissioned or expanded in 2024–2026 (Assi-BHU, Shuklaganj, North Barrackpore, Chakdah) are listed with no coordinates and are never plotted; the other two (Kankarbagh, Digha) now have satellite-verified sites.</p>' +
+      '<p><b>Treatment plants (145 + 6 new):</b> CPCB National Inventory of STPs (Mar 2021) plus NGRBA state reports 2022–23, joined to budgets, operators, O&amp;M and effluent measurements. 35 of the 151 plants are now plotted at their actual sites, verified on satellite imagery (Prayagraj, Varanasi, Kanpur, Patna, Haridwar, Nabadwip); the rest remain town centroids. Four of the six plants commissioned or expanded in 2024–2026 (Assi-BHU, Shuklaganj, North Barrackpore, Chakdah) are listed with no coordinates and are never plotted; the other two (Kankarbagh, Digha) now have satellite-verified sites.</p>' +
       '<p><b>Water quality (115 stations):</b> Ganga Knowledge Portal (gyanganga.ai), BOD/DO/pH series 2014–2025; 112 stations current to 2025. Five stations have no coordinates and are never plotted.</p>' +
       '<p><b>Population:</b> a 10 km buffer around the river centreline, summed from GHSL GHS-POP R2023A (2020) with a WorldPop 2020 cross-check — presented as a range (74–81 million). The &gt;500 million figure sometimes quoted is the whole Ganga basin, not the corridor, and is never used as the corridor figure. Town populations are Census of India 2011.</p>';
     $('#sourceList').innerHTML =
@@ -1386,7 +1449,7 @@ function renderDataTabSingle(river) {
       '<li>OpenStreetMap (river centrelines) — non-government, labelled as such</li>';
     $('#gapsList').innerHTML =
       '<li><b>63 drains unmeasured</b> in the CPCB report — their loads are estimated, not measured, and labelled so.</li>' +
-      '<li><b>Most plant points are still town centroids</b> — 33 of 151 plants are now plotted at their actual sites, verified on satellite imagery; 5 plants (incl. 4 commissioned 2024–2026) have no coordinates at all and are never plotted, and 2 more (Phaphamau, Jhunsi) could not be confirmed on satellite and stay at the town centroid.</li>' +
+      '<li><b>Most plant points are still town centroids</b> — 35 of 151 plants are now plotted at their actual sites, verified on satellite imagery; 5 plants (incl. 4 commissioned 2024–2026) have no coordinates at all and are never plotted, and 2 more (Phaphamau, Jhunsi) could not be confirmed on satellite and stay at the town centroid.</li>' +
       '<li><b>5 water-quality stations</b> have no coordinates and are never plotted.</li>' +
       '<li><b>Funds released vs utilised: disclosed for 0 of 151 plants.</b> The money trail cannot be checked from public sources.</li>' +
       '<li><b>Annual O&amp;M disclosed for only 27 plants</b> (all in Uttar Pradesh); Bihar and Jharkhand publish no O&amp;M figure at all.</li>' +
@@ -1526,7 +1589,7 @@ function renderDataTabSingle(river) {
       '<p><b>Operators:</b> no operator is named except SCCL Rudrampur and AMC O&amp;M (Aurangabad).</p>';
     $('#methodText').innerHTML =
       '<p><b>Drains (97):</b> Maharashtra, Telangana and Andhra Pradesh Monthly Progress Reports plus the NEERI Nashik study (2013–14) — no CPCB drain inventory exists for the Godavari. One drain is measured (Nashik city nallas aggregate, 68 MLD × 125 mg/l BOD, NEERI 2014 = 8.5 TPD); one is estimated (Rajahmundry Nalla Channel, 55 MLD × 250 mg/l raw-sewage BOD, the same method as the Ganga estimates); 95 are unmeasured (named in an MPR, no published flow or BOD). Measured and estimated totals are always shown separately and never summed. Telangana MPRs count 83 more drains but never name or locate them, so they are not in this file.</p>' +
-      '<p><b>Treatment plants (149):</b> CPCB National Inventory of STPs, March 2021, Maharashtra MPR March 2026, Telangana MPRs (June 2020, June–August 2022) and AP MPR January 2025. Capacity 2,648.0 MLD (Maharashtra 70 plants, Telangana 76, Andhra Pradesh 3); operational 44, under construction 18, not in operation 7, proposed 80 (510.5 MLD). Utilisation known for 46 plants (1,053.95 MLD). NGT compliance is graded from per-plant effluent values in the Maharashtra MPR March 2026 annexure where published — but those values were not carried into the plant rows, so outlet-quality bars cannot be shown. 15 of the 149 plants are now plotted at their actual sites, verified on satellite imagery (Nashik 10, Nagpur 5); the rest remain town centroids.</p>' +
+      '<p><b>Treatment plants (149):</b> CPCB National Inventory of STPs, March 2021, Maharashtra MPR March 2026, Telangana MPRs (June 2020, June–August 2022) and AP MPR January 2025. Capacity 2,648.0 MLD (Maharashtra 70 plants, Telangana 76, Andhra Pradesh 3); operational 44, under construction 18, not in operation 7, proposed 80 (510.5 MLD). Utilisation known for 46 plants (1,053.95 MLD). NGT compliance is graded from per-plant effluent values in the Maharashtra MPR March 2026 annexure where published — but those values were not carried into the plant rows, so outlet-quality bars cannot be shown. 28 of the 149 plants are now plotted at their actual sites, verified on satellite imagery (Nashik 10, Nagpur 5, Chhatrapati Sambhajinagar 3, Nanded 3, Hinganghat 2, Chandrapur 2, Rajahmundry 2, Siddipet 1); the rest remain town centroids.</p>' +
       '<p><b>Water quality (86 stations):</b> snapshots, not a continuous series — 70 stations carry CPCB Polluted River Stretches 2022 maxima (2019–21, stored as 2021 values); Telangana stations have June–July 2021 monthly samples (the only two comparable points); Andhra Pradesh stations are single January 2025 values. No station has a continuous annual series. No Indravati/Sabari stations; no Chhattisgarh/Odisha MPR was obtained.</p>' +
       '<p><b>Population:</b> a 10 km buffer around the Godavari centreline (OSM relation 2826093, 1,511.3 km), summed from GHSL GHS-POP R2023A (2020) — 10.63 million — with a WorldPop 2020 cross-check of 10.56 million, only 0.6% apart. Town populations are Census of India 2011; all 87 towns have a verified figure.</p>';
     $('#sourceList').innerHTML =
@@ -1547,7 +1610,7 @@ function renderDataTabSingle(river) {
       '<li><b>Telangana STP status after 2022 is unknown</b> — the newest Telangana MPR is June–August 2022.</li>' +
       '<li><b>No drain courses;</b> no tributary centrelines drawn (main stem only); delta distributaries (Gautami/Vasishta) not drawn as separate lines.</li>' +
       '<li><b>Godavari towns have no religion shares, no 20-year ruling history and no urban/rural split</b> compiled — the flyout says so plainly; literacy is blank for 55 towns.</li>' +
-      '<li><b>Most plant points are still town centroids</b> — 15 of 149 plants are now plotted at their actual sites, verified on satellite imagery; drain points are all town centroids, no public source gives drain-site coordinates. River length is 1,511.3 km on the OSM centreline vs 1,465 km published — the OSM line follows meanders.</li>' +
+      '<li><b>Most plant points are still town centroids</b> — 28 of 149 plants are now plotted at their actual sites, verified on satellite imagery; drain points are all town centroids, no public source gives drain-site coordinates. River length is 1,511.3 km on the OSM centreline vs 1,465 km published — the OSM line follows meanders.</li>' +
       '<li><b>One conflict is unresolved:</b> the Nashik new-STP plan (MPR March 2026) vs the September 2026 Kumbh plan — only the Kumbh plan is recorded, to avoid double-counting ~210 MLD.</li>';
   }
   const dl = $('#downloadList');
