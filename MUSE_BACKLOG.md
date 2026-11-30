@@ -1089,6 +1089,30 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   touched: Meerut is in people.geojson but not in people.csv — a
   pre-existing one-row mismatch. Branch
   `vikas.singh.76/ballaldighi-town-row-2`.
+- 2026-11-30 — vikas.singh.76: Red drain pipes + layer icons in the detail cards
+  (user feedback): the steel-grey pipe body did not read on the satellite
+  basemap, so the pipe body is now red (#cf4444) in pipeIcon and in the
+  legend pipe, while the water keeps the drain's status colour (red for a
+  high load, green for tapped) so the tapped signal survives; estimated
+  drains stay faded with a dashed outline, and the bigger drainSize and
+  three-line water from PR #62 are unchanged. The drain cluster bubble
+  was already red and is untouched. Every detail card now carries its
+  layer's icon inside the typeChip at the top (pipe for Drain and Drain
+  course, clarifier for STP, test tube for water quality, skyline + tree
+  for Town, diamond for Industry), reusing the map icon builders at
+  ~17px; the town card's "Plants vs NGT norms" heading carries the
+  clarifier too. The action list was checked and left alone: its headings
+  name a specific item, not a layer. Also fixed in this branch (user
+  feedback on the Layers panel): layerIcon() still showed the old droplet
+  for drains and a plain circle for water quality, towns and the corridor.
+  The Layers toggles now use the same shapes as the map markers via
+  clusterShapeSVG in currentColor — pipe for drains, clarifier for STPs,
+  test tube for water quality, skyline + tree for towns, dashed-rect
+  outline (RB_ICON.corridor) for the corridor; the diamond and wavy line
+  were already right and are untouched, and the button colours and
+  active/inactive states are unchanged. Display only, app.js + styles.css;
+  no data files. Branch `vikas.singh.76/red-drains-card-icons`.
+
 - 2026-11-29 — s.advitya: 10 km corridor buffer re-checked
   and rebuilt (John approved 2026-11-28). The old buffer was
   never built from the repo river line — it came from OSM

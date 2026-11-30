@@ -292,13 +292,13 @@ function pipeIcon(p, maxLoad) {
   const faded = p.data_status === 'estimated';
   // a horizontal pipe with the open end showing and water flowing out —
   // a drain is a pipe carrying wastewater into the river, not a drop of
-  // water. The pipe body is neutral steel grey so the coloured water
-  // stands out: red for a high load, green for tapped. Three wavy
-  // streams flow out of the open end (one line read as a single drop,
-  // not a flow), plus the falling droplet. Size still means BOD load;
-  // estimated drains are faded with a dashed outline.
+  // water. The pipe body is red so it reads on the satellite basemap;
+  // the water still signals the status: red for a high load, green for
+  // tapped. Three wavy streams flow out of the open end (one line read
+  // as a single drop, not a flow), plus the falling droplet. Size still
+  // means BOD load; estimated drains are faded with a dashed outline.
   const svg = '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24">' +
-    '<rect x="1" y="8.5" width="14" height="7" rx="2.5" fill="#8b95a7" ' +
+    '<rect x="1" y="8.5" width="14" height="7" rx="2.5" fill="#cf4444" ' +
     'fill-opacity="' + (faded ? 0.55 : 0.95) + '" stroke="#fff" stroke-width="1.2" ' + (faded ? 'stroke-dasharray="2.5 1.8"' : '') + '/>' +
     '<line x1="3" y1="10.2" x2="13" y2="10.2" stroke="#fff" stroke-width="1" stroke-linecap="round" opacity="0.45"/>' +
     '<ellipse cx="15" cy="12" rx="2.1" ry="3.5" fill="#2f3640" fill-opacity="' + (faded ? 0.55 : 0.95) + '" stroke="#e5e7eb" stroke-width="1.1"/>' +
@@ -688,12 +688,22 @@ const RB_ICON = {
   shortcomings: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3Z"/><line x1="12" y1="10" x2="12" y2="14"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>',
   all: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>',
 };
+/* The Layers-panel toggle buttons use the same icon shapes as the map
+   markers, in the button's own colour (currentColor): the layer colour
+   when the layer is on, grey when it is off. clusterShapeSVG gives each
+   layer's shape in a single colour with white details — the same shapes
+   the cluster bubbles use — so the panel and the map always agree. The
+   droplet for drains and the plain-circle fallback are gone: every layer
+   now has its own shape here too. */
 function layerIcon(key) {
-  if (key === 'drains') return '<svg viewBox="0 0 24 24"><path d="M12 2.2C12 2.2 5.4 10.1 5.4 14.7a6.6 6.6 0 0 0 13.2 0C18.6 10.1 12 2.2 12 2.2Z" fill="currentColor"/></svg>';
-  if (key === 'stps') return '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="currentColor"/><circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.3"/><line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
+  if (key === 'drains') return clusterShapeSVG('pipe', 'currentColor', 24);
+  if (key === 'stps') return clusterShapeSVG('tank', 'currentColor', 24);
+  if (key === 'wq') return clusterShapeSVG('tube', 'currentColor', 24);
+  if (key === 'towns') return clusterShapeSVG('skyline', 'currentColor', 24);
   if (key === 'courses') return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 16c3-6 6 6 9 0s6 6 9 0"/></svg>';
   if (key === 'industries') return '<svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" fill="currentColor" transform="rotate(45 12 12)"/></svg>';
-  return '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/></svg>';
+  if (key === 'corridor') return RB_ICON.corridor;
+  return '';
 }
 function roundBtn(key, label, icon, color, active) {
   return '<button class="round-btn' + (active ? ' active' : '') + '" data-rb="' + key + '" type="button">' +
@@ -762,7 +772,7 @@ function legendTools(key) {
 function renderLegend() {
   const secOff = (k) => state.activeLayers.indexOf(k) === -1 ? ' lg-off' : '';
   const maxLoad = Math.max.apply(null, activeRivers().map((r) => RIVERS[r].maxDrainLoad));
-  const pipe = (fill, size, op) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><rect x="1" y="8.5" width="14" height="7" rx="2.5" fill="#8b95a7"' + (op ? ' fill-opacity="' + op + '"' : '') + ' stroke="#fff" stroke-width="1.2"/><ellipse cx="15" cy="12" rx="2.1" ry="3.5" fill="#2f3640"' + (op ? ' fill-opacity="' + op + '"' : '') + ' stroke="#e5e7eb" stroke-width="1.1"/><path d="M17.2 9.5 Q18.6 8.7 20 9.5 Q21.4 10.3 22.8 9.5" stroke="' + fill + '" stroke-width="1.2" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><path d="M17.2 12 Q18.6 11.2 20 12 Q21.4 12.8 22.8 12" stroke="' + fill + '" stroke-width="1.2" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><path d="M17.2 14.5 Q18.6 13.7 20 14.5 Q21.4 15.3 22.8 14.5" stroke="' + fill + '" stroke-width="1.2" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><circle cx="20.8" cy="16.5" r="1.5" fill="' + fill + '"' + (op ? ' fill-opacity="' + op + '"' : '') + '/></svg>';
+  const pipe = (fill, size, op) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><rect x="1" y="8.5" width="14" height="7" rx="2.5" fill="#cf4444"' + (op ? ' fill-opacity="' + op + '"' : '') + ' stroke="#fff" stroke-width="1.2"/><ellipse cx="15" cy="12" rx="2.1" ry="3.5" fill="#2f3640"' + (op ? ' fill-opacity="' + op + '"' : '') + ' stroke="#e5e7eb" stroke-width="1.1"/><path d="M17.2 9.5 Q18.6 8.7 20 9.5 Q21.4 10.3 22.8 9.5" stroke="' + fill + '" stroke-width="1.2" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><path d="M17.2 12 Q18.6 11.2 20 12 Q21.4 12.8 22.8 12" stroke="' + fill + '" stroke-width="1.2" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><path d="M17.2 14.5 Q18.6 13.7 20 14.5 Q21.4 15.3 22.8 14.5" stroke="' + fill + '" stroke-width="1.2" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><circle cx="20.8" cy="16.5" r="1.5" fill="' + fill + '"' + (op ? ' fill-opacity="' + op + '"' : '') + '/></svg>';
   const tank = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="' + fill + '"/><circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.3"/><line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
   const tube = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><path d="M9 3.2 L15 3.2 L15 15 A3 3 0 0 1 9 15 Z" fill="' + fill + '" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><rect x="7.6" y="2" width="8.8" height="2.4" rx="1.2" fill="#fff" opacity="0.95"/></svg>';
   const skyline = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><rect x="1" y="13" width="4.5" height="8" fill="' + fill + '" stroke="#fff" stroke-width="1.2"/><rect x="6.5" y="7" width="5" height="14" fill="' + fill + '" stroke="#fff" stroke-width="1.2"/><rect x="12.5" y="10" width="4" height="11" fill="' + fill + '" stroke="#fff" stroke-width="1.2"/><rect x="2.2" y="15" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="2.2" y="17.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="8" y="10" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="8" y="13" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="8" y="16" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="13.8" y="12.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="13.8" y="15.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="19.4" y="15" width="1.2" height="6" fill="#92400e"/><circle cx="20" cy="12" r="3" fill="#16a34a" stroke="#fff" stroke-width="0.9"/></svg>';
@@ -948,9 +958,18 @@ function explainerBOD() {
   return '<p class="note-box"><b>BOD</b> — Biochemical Oxygen Demand: the oxygen microbes need to break down the organic pollution in water. Higher BOD = more polluted. Bathing standard: 3 mg/l or less.</p>';
 }
 /* Prominent type label at the top of every detail card, so the card always
-   says what kind of thing it is about (drain, STP, monitoring station...). */
-function typeChip(label, desc, color) {
-  return '<div class="type-chip" style="--chip:' + color + '"><span class="type-chip-label">' + esc(label) + '</span><span class="type-chip-desc">' + esc(desc) + '</span></div>';
+   says what kind of thing it is about (drain, STP, monitoring station...).
+   The layer's map icon sits inside the chip, next to the label, so the
+   card carries the same shape as the map marker. */
+/* Small inline copy of a layer icon for cards and headings. Reuses the map
+   icon builders (or the cluster shape for a bare layer shape) so the card
+   icon is always the same shape as the map marker; only the size is forced
+   to chip size. */
+function chipIcon(html, size) {
+  return html.replace(/width="\d+(\.\d+)?"/, 'width="' + size + '"').replace(/height="\d+(\.\d+)?"/, 'height="' + size + '"');
+}
+function typeChip(label, desc, color, icon) {
+  return '<div class="type-chip" style="--chip:' + color + '">' + (icon ? '<span class="type-chip-icon">' + icon + '</span>' : '') + '<span class="type-chip-label">' + esc(label) + '</span><span class="type-chip-desc">' + esc(desc) + '</span></div>';
 }
 /* Location line for an STP card, driven by coord_accuracy. Coordinates come
    from latitude/longitude where the file carries them (Ganga) or from _lat/_lon
@@ -982,7 +1001,7 @@ function showDrain(p) {
     : load >= 50 ? 'One of the worst drains on this river — ' + num(load) + ' tonnes of BOD a day, ' + (p.tapped === true ? 'partly intercepted' : 'entirely untapped') + '.'
     : load >= 10 ? 'A large drain — ' + num(load) + ' tonnes of BOD a day into the river.'
     : 'A small drain by load — ' + num(load) + ' tonnes of BOD a day. Small, but still raw sewage: a drain is never green.';
-  let html = typeChip('Drain', 'Carries sewage and wastewater into the river.', '#cf4444') + '<h2>' + esc(p.name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.source_type || '') + ' · ' + esc(p.river || '') + '</p>';
+  let html = typeChip('Drain', 'Carries sewage and wastewater into the river.', '#cf4444', chipIcon(pipeIcon(p, R.maxDrainLoad).options.html, 17)) + '<h2>' + esc(p.name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.source_type || '') + ' · ' + esc(p.river || '') + '</p>';
   html += takeaway(take);
   html += '<p>' + statusBadge + ' <span class="badge ' + (measured ? 'green' : p.data_status === 'estimated' ? 'amber' : 'grey') + '">' + esc(p.data_status || 'unknown') + '</span></p>';
   html += '<div class="kv">' +
@@ -1023,7 +1042,7 @@ function showStp(p) {
   const R = RIVERS[p._river];
   const isNew = p.is_new_plant === true;
   const util = p.utilisation_pct != null ? +p.utilisation_pct : (p.capacity_mld && p.utilised_mld != null ? (+p.utilised_mld / +p.capacity_mld) * 100 : null);
-  let html = typeChip('Sewage treatment plant', 'Treats sewage before it reaches the river.', '#7c53d6') + '<h2>' + esc(p.plant_name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.technology || '') + (isNew ? ' · <b>commissioned 2024–2026</b>' : '') + '</p>';
+  let html = typeChip('Sewage treatment plant', 'Treats sewage before it reaches the river.', '#7c53d6', chipIcon(stpIcon(p, R.maxStpCap).options.html, 17)) + '<h2>' + esc(p.plant_name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.technology || '') + (isNew ? ' · <b>commissioned 2024–2026</b>' : '') + '</p>';
   const take = p.ngt_compliant === true ? 'One of the few plants that meets NGT norms — ' + (p._river === 'ganga' ? 'only 19 of 151 plants on the Ganga do.' : p._river === 'yamuna' ? 'only 3 of 115 plants on the Yamuna do.' : p._river === 'sabarmati' ? 'the first on the Sabarmati to do so.' : p._river === 'cauvery' ? 'the first on the Cauvery to do so.' : 'one of only 3 plants on the Godavari that do — Shirdi (16 MLD), Pathanpura (45 MLD) and Rehmat Nagar (25 MLD).')
     : p.ngt_compliant === false ? 'Fails NGT norms' + (p.noncompliance_reason ? ' — ' + esc(p.noncompliance_reason) : '.') + ' Treated sewage that is still too dirty to meet the standard.'
     : 'Never assessed against NGT norms — its outlet quality is not publicly graded.';
@@ -1098,7 +1117,7 @@ function showStp(p) {
 function showWq(p) {
   const bod = +p.bod_latest, doV = +p.do_latest;
   const over = !isNaN(bod) && bod > 3;
-  let html = typeChip('Water-quality monitoring station', 'Where river water is sampled and tested.', '#2f7ea8') + '<h2>' + esc(p.station) + '</h2><p class="sub">' + esc(p.state) + ' · water-quality station · ' + esc(p.source || 'Ganga Knowledge Portal') + '</p>';
+  let html = typeChip('Water-quality monitoring station', 'Where river water is sampled and tested.', '#2f7ea8', chipIcon(wqIcon(p).options.html, 17)) + '<h2>' + esc(p.station) + '</h2><p class="sub">' + esc(p.state) + ' · water-quality station · ' + esc(p.source || 'Ganga Knowledge Portal') + '</p>';
   html += takeaway(isNaN(bod) ? 'No recent BOD reading published for this station.'
     : over ? 'Latest BOD ' + num(bod) + ' mg/l — ' + Math.round(bod / 3 * 10) / 10 + '× the 3 mg/l bathing standard. This stretch is not safe for bathing.'
     : 'Latest BOD ' + num(bod) + ' mg/l — within the 3 mg/l bathing standard.');
@@ -1134,7 +1153,8 @@ function showWq(p) {
   openPanel(html);
 }
 function showCourse(p) {
-  let html = typeChip('Drain course', 'The path this drain takes to the river.', '#b45309') + '<h2>' + esc(p.drain_name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · drain course to the river</p>';
+  const R = RIVERS[p._river];
+  let html = typeChip('Drain course', 'The path this drain takes to the river.', '#b45309', chipIcon(pipeIcon(p, R.maxDrainLoad).options.html, 17)) + '<h2>' + esc(p.drain_name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · drain course to the river</p>';
   html += takeaway('This drain runs ' + num(p.course_length_km) + ' km to the river, adding ' + num(p.bod_load_tpd) + ' tonnes of BOD a day — ' + (p.tapped_status === 'Tapped' ? 'intercepted' : 'untapped') + '.');
   html += '<div class="kv">' +
     '<div class="cell"><div class="k">Length</div><div class="v">' + num(p.course_length_km) + ' <small>km</small></div></div>' +
@@ -1148,7 +1168,7 @@ function showCourse(p) {
   openPanel(html);
 }
 function showIndustry(p) {
-  let html = typeChip('Industry', 'Industrial unit in the river catchment.', '#475569') + '<h2>' + esc(p.name) + '</h2><p class="sub">' + esc(p.industry_type || '') + ' · ' + esc(p.town) + ' · ' + esc(p.state) + '</p>';
+  let html = typeChip('Industry', 'Industrial unit in the river catchment.', '#475569', industryIcon(p).options.html.replace('margin:3px', 'margin:0')) + '<h2>' + esc(p.name) + '</h2><p class="sub">' + esc(p.industry_type || '') + ' · ' + esc(p.town) + ' · ' + esc(p.state) + '</p>';
   html += takeaway('Industry on the ' + esc(p.drain_name || 'river') + ' catchment. ' + (p.effluent_mld ? 'Consented/design effluent: ' + num(p.effluent_mld) + ' MLD.' : 'No effluent figure published for this unit.'));
   if (p.effluent_mld) html += '<div class="kv"><div class="cell"><div class="k">Effluent (consented/design)</div><div class="v">' + num(p.effluent_mld) + ' <small>MLD</small></div></div>' +
     '<div class="cell"><div class="k">Linked drain</div><div class="v" style="font-size:13px">' + esc(p.drain_name || 'catchment only') + '</div></div></div>';
@@ -1165,7 +1185,7 @@ function showTown(p) {
   const t = townStats(river, p.town);
   const anchor = river === 'ganga' && ANCHOR_TOWNS.includes(p.town);
   const rr = anchor && state.religionRuling ? state.religionRuling[p.town] : null;
-  let html = typeChip('Town', 'Town on the river corridor.', '#2563eb') + '<h2>' + esc(p.town) + '</h2><p class="sub">' + esc(p.state) + ' · Census 2011 town · ' + esc(p.population_basis || '') + '</p>';
+  let html = typeChip('Town', 'Town on the river corridor.', '#2563eb', chipIcon(townIcon(p).options.html, 17)) + '<h2>' + esc(p.town) + '</h2><p class="sub">' + esc(p.state) + ' · Census 2011 town · ' + esc(p.population_basis || '') + '</p>';
   if (state.userLoc) {
     const feat = state.data[river].people.features.find((f) => f.properties.town === p.town);
     if (feat && feat.geometry) {
@@ -1205,7 +1225,7 @@ function townTabTreat(p, t, river) {
   h += hbarRow('Treatment capacity', t.capacity, Math.max(t.untapped, t.capacity, 1), '#2563eb', num(t.capacity, 0) + ' MLD',
     'Treatment capacity: ' + num(t.capacity, 0) + ' MLD across ' + t.stps + ' plant' + (t.stps === 1 ? '' : 's'));
   h += '<div class="big-pct">' + shortfallPct + '%</div><div class="big-pct-label">shortfall — the share of the town&rsquo;s sewage flow with no treatment capacity behind it</div>';
-  h += '<div class="chart-title">Plants vs NGT norms — one dot per plant</div><div class="dot-row">' +
+  h += '<div class="chart-title"><span class="h-ico">' + clusterShapeSVG('tank', '#7c53d6', 16) + '</span>Plants vs NGT norms — one dot per plant</div><div class="dot-row">' +
     Array.from({ length: t.stps }, (_, i) => {
       const st = state.data[river].stps.features.filter((f) => f.properties.town === p.town)[i];
       const c = !st ? '#9ca3af' : st.properties.ngt_compliant === true ? '#16a34a' : st.properties.ngt_compliant === false ? '#cf4444' : '#9ca3af';
