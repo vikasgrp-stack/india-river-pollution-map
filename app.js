@@ -74,6 +74,7 @@ const state = {
   stpBudgetById: {},        // yamuna + sabarmati + cauvery + godavari budgets
   religionRuling: null,
   standards: null,
+  treatmentGap: null,     // data/treatment_gap.json — sewage generated / installed / treated / gap per town
   stdParam: 'BOD',
   userLoc: null,            // { lat, lng } once the user taps "Near me"
 };
@@ -1349,6 +1350,138 @@ $('#actionList').addEventListener('keydown', (e) => {
   locateActionItem(state.actionItems[+li.getAttribute('data-act')]);
 });
 
+/* ============================== river scorecards ==============================
+   One card per river, every number computed live from the loaded data files
+   (per-river GeoJSON in state.data + data/treatment_gap.json) — nothing is
+   typed in by hand. Unpublished figures read "unknown, not zero": a gap is
+   summed only over areas with a published generation figure and a measured
+   treated figure, and the card says how many areas that covers. Metro
+   aggregates (Delhi, Kolkata) replace their member towns' rows, which carry
+   no generation figure of their own — the metro installed/treated sums equal
+   the sum of those rows, so adding both would double-count. */
+function scorecardModalSource(features, key) {
+  // the most common source value, but only when it covers a majority of rows
+  const counts = {};
+  features.forEach((f) => {
+    const v = String(f.properties[key] || '').split(';')[0].trim();
+    if (v) counts[v] = (counts[v] || 0) + 1;
+  });
+  let best = null, bestN = 0;
+  Object.keys(counts).forEach((v) => { if (counts[v] > bestN) { best = v; bestN = counts[v]; } });
+  return (best && bestN > features.length / 2) ? best : null;
+}
+function scorecardStatusBreakdown(features, key) {
+  const counts = {};
+  features.forEach((f) => {
+    const v = f.properties[key];
+    const label = (v === null || v === undefined || v === '') ? 'status not published' : String(v);
+    counts[label] = (counts[label] || 0) + 1;
+  });
+  return Object.keys(counts).sort((a, b) => counts[b] - counts[a])
+    .map((k) => counts[k] + ' ' + k).join(' · ');
+}
+function computeScorecard(river) {
+  const d = state.data[river];
+  if (!d) return null;
+  const R = RIVERS[river];
+  // worst BOD: max latest BOD across the river's water-quality stations
+  let worst = null;
+  d.wq.features.forEach((f) => {
+    const b = +f.properties.bod_latest;
+    if (!isNaN(b) && (worst === null || b > worst.bod)) {
+      worst = { bod: b, station: f.properties.station, year: f.properties.bod_latest_year, source: f.properties.source };
+    }
+  });
+  // drains discharging untreated: tapped !== true (loadRiverData normalises
+  // the string booleans in the files to real booleans first)
+  const drains = d.drains.features;
+  const untreated = drains.filter((f) => f.properties.tapped !== true);
+  // plants: working (operational) vs proposed vs everything else
+  const stps = d.stps.features;
+  const working = stps.filter((f) => f.properties.operational_status === 'operational').length;
+  const proposed = stps.filter((f) => f.properties.operational_status === 'proposed').length;
+  const other = stps.length - working - proposed;
+  // sewage figures from treatment_gap.json (built, never hand-edited)
+  let gap = null;
+  if (state.treatmentGap) {
+    const metros = state.treatmentGap.metro_aggregates.filter((m) => m.river === river);
+    const metroTowns = {};
+    metros.forEach((m) => m.towns.forEach((t) => { metroTowns[t] = true; }));
+    const rows = state.treatmentGap.towns.filter((t) => t.river === river && !metroTowns[t.town]);
+    const areas = rows.concat(metros.map((m) => ({ town: m.metro, sewage_generated_mld: m.sewage_generated_mld, installed_mld: m.installed_mld, treated_mld: m.treated_mld, treated_measured: true, gap_mld: m.gap_mld })));
+    const sum = (key, pred) => areas.reduce((s, t) => ((pred ? pred(t) : true) && t[key] != null ? s + (+t[key]) : s), 0);
+    gap = {
+      generated: sum('sewage_generated_mld'),
+      genAreas: areas.filter((t) => t.sewage_generated_mld != null).length,
+      totalAreas: areas.length,
+      installed: sum('installed_mld'),
+      treated: sum('treated_mld', (t) => t.treated_measured),
+      treatedAreas: areas.filter((t) => t.treated_measured && t.treated_mld != null).length,
+      gapSum: sum('gap_mld'),
+      gapAreas: areas.filter((t) => t.gap_mld != null).length,
+      negGapAreas: areas.filter((t) => t.gap_mld != null && t.gap_mld < 0).length,
+      metroNotes: metros.map((m) => m.metro + ': ' + m.notes),
+    };
+  }
+  return { river, label: R.label, worst, wqCount: d.wq.features.length,
+    drainsTotal: drains.length, untreated: untreated.length,
+    drainBreakdown: scorecardStatusBreakdown(drains, 'tapped_status'),
+    drainSource: scorecardModalSource(drains, 'source'),
+    stpsTotal: stps.length, working, proposed, other,
+    plantBreakdown: scorecardStatusBreakdown(stps, 'operational_status'),
+    plantFile: R.files.stps, gap };
+}
+function renderScorecards() {
+  const grid = $('#scorecardGrid');
+  if (!grid) return;
+  grid.innerHTML = activeRivers().map((river) => {
+    const c = computeScorecard(river);
+    if (!c) return '';
+    const unknown = '<span class="sc-unknown">unknown, not zero</span>';
+    const bod = c.worst
+      ? '<div class="sc-row"><div class="sc-label">Worst BOD</div>' +
+        '<div class="sc-value">' + num(c.worst.bod, 1) + ' <span class="unit">mg/l</span></div>' +
+        '<div class="sc-sub">at ' + esc(c.worst.station) + ' — latest reading' + (c.worst.year ? ', ' + esc(c.worst.year) : '') + '</div>' +
+        '<div class="sc-src">Source: ' + esc(c.worst.source || ('data/' + river + '/water_quality.geojson')) + '</div></div>'
+      : '<div class="sc-row"><div class="sc-label">Worst BOD</div><div class="sc-value">' + unknown + '</div></div>';
+    const drains = '<div class="sc-row"><div class="sc-label">Drains discharging untreated</div>' +
+      '<div class="sc-value">' + num0(c.untreated) + ' of ' + num0(c.drainsTotal) + ' <span class="unit">· ' + pct(c.drainsTotal ? (100 * c.untreated / c.drainsTotal) : null) + '</span></div>' +
+      '<div class="sc-sub">' + esc(c.drainBreakdown) + '</div>' +
+      '<div class="sc-src">Source: data/' + river + '/drains.geojson' + (c.drainSource ? ' — ' + esc(c.drainSource) : '') + '</div></div>';
+    let sewage;
+    if (!c.gap) {
+      sewage = '<div class="sc-row"><div class="sc-label">Sewage — generated vs installed vs treated vs gap</div>' +
+        '<div class="sc-value">' + unknown + '</div>' +
+        '<div class="sc-sub">Treatment-gap data (data/treatment_gap.json) could not be loaded.</div></div>';
+    } else {
+      const g = c.gap;
+      const mld = (v) => num(v, 2) + ' <span class="unit">MLD</span>';
+      sewage = '<div class="sc-row"><div class="sc-label">Sewage — generated vs installed vs treated vs gap</div>' +
+        '<div class="sc-grid2">' +
+        '<div><div class="sc-label">Generated</div><div class="sc-value">' + (g.genAreas ? mld(g.generated) : unknown) + '</div></div>' +
+        '<div><div class="sc-label">Installed</div><div class="sc-value">' + mld(g.installed) + '</div></div>' +
+        '<div><div class="sc-label">Treated (measured)</div><div class="sc-value">' + (g.treatedAreas ? mld(g.treated) : unknown) + '</div></div>' +
+        '<div><div class="sc-label">Gap</div><div class="sc-value">' + (g.gapAreas ? mld(g.gapSum) : unknown) + '</div></div>' +
+        '</div>' +
+        '<div class="sc-sub">Generation published for ' + g.genAreas + ' of ' + g.totalAreas + ' areas — the rest is unknown, not zero. ' +
+        'Gap = generated − treated, summed only where both exist (' + g.gapAreas + ' area' + (g.gapAreas === 1 ? '' : 's') + ').' +
+        (g.negGapAreas ? ' Includes ' + g.negGapAreas + ' area' + (g.negGapAreas === 1 ? '' : 's') + ' where measured treatment exceeds the published generation figure.' : '') + '</div>' +
+        '<div class="sc-src">Source: data/treatment_gap.json (built by scripts/build_treatment_gap.py)</div>' +
+        (g.metroNotes.length ? '<div class="sc-sub">' + g.metroNotes.map((n) => esc(n)).join('<br>') + '</div>' : '') +
+        '</div>';
+    }
+    const plants = '<div class="sc-row"><div class="sc-label">Treatment plants</div>' +
+      '<div class="sc-value">' + num0(c.working) + ' working <span class="unit">· ' + num0(c.proposed) + ' proposed · ' + num0(c.other) + ' other</span></div>' +
+      '<div class="sc-sub">' + esc(c.plantBreakdown) + ' — ' + num0(c.stpsTotal) + ' plants in total</div>' +
+      '<div class="sc-src">Source: data/' + river + '/' + esc(c.plantFile) + '</div></div>';
+    const wq = '<div class="sc-row"><div class="sc-label">Water-quality stations</div>' +
+      '<div class="sc-value">' + num0(c.wqCount) + ' <span class="unit">stations</span></div>' +
+      '<div class="sc-sub">Latest BOD at every station; the worst is shown above.</div>' +
+      '<div class="sc-src">Source: data/' + river + '/water_quality.geojson</div></div>';
+    return '<article class="scorecard"><h4>' + esc(c.label) + '</h4>' + bod + drains + sewage + plants + wq + '</article>';
+  }).join('');
+}
+
 /* ============================== data tab ============================== */
 function renderDataTabSingle(river) {
   const data = state.data[river];
@@ -1592,6 +1725,7 @@ function renderDataTab() {
     const l = el.querySelector('.l'), s = el.querySelector('.s'), n = el.querySelector('.n');
     if (l) el.setAttribute('data-tip', (n ? n.textContent.trim() + ' — ' : '') + l.textContent.trim() + (s ? ' · ' + s.textContent.trim() : ''));
   });
+  renderScorecards();
   animateCountUps($('#dataView'));
 }
 /* Standards chart data — transcribed from data/ganga/standards_comparison.csv
@@ -1993,6 +2127,7 @@ function readShareParams() {
 /* ============================== init ============================== */
 (async function init() {
   try { state.religionRuling = await fetchJSON('data/religion_ruling.json'); } catch (e) { state.religionRuling = {}; }
+  try { state.treatmentGap = await fetchJSON('data/treatment_gap.json'); } catch (e) { state.treatmentGap = null; }
   renderStandards();
   renderGlossary();
   const shareRiver = readShareParams();

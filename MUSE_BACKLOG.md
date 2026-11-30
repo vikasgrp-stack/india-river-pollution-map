@@ -977,6 +977,17 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   GeoTIFFs (~345 MB) stay in the workspace and are
   referenced in the note, not in the repo. Branch
   `s.advitya/new-themes-notes`.
+- 2026-11-30 — vikas.singh.76: River scorecards (collation-features
+  programme, P0 item 2). New "River scorecards" section in the Data
+  view: one card per river, every number computed live from the data
+  files — worst BOD with station, drains discharging untreated (count
+  + %), sewage generated vs installed vs treated vs gap (from
+  data/treatment_gap.json, metro aggregates replacing their member
+  towns' rows so nothing is double-counted), plants working vs
+  proposed vs other, water-quality station count. Anything
+  unpublished reads "unknown, not zero". Display code only
+  (index.html / app.js / styles.css); no data-file changes.
+  Validator: 0 errors. Branch `vikas.singh.76/river-scorecards`.
 - 2026-11-28 — vikas.singh.76: Jalangi River gets its first water-quality
   station (Mayapur data pull). NWMP station 2514 "RIVER JALANGI, D/S OF
   KRISHNANAGAR, NADIA" added to `data/ganga/water_quality.geojson` +
