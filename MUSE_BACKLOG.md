@@ -110,6 +110,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   size = magnitude, colour = status), with a cap so markers do not
   get absurd at very high zoom. Check on desktop and phone at street
   zoom (z13–15). — claimed by s.advitya, 2026-11-29. Branch `s.advitya/zoom-marker-icons`.
+- [ ] Glossary as a fly-out card (John, 2026-11-29): the BOD/COD glossary currently lives only in the Data view ('What do these terms mean?') — put it one tap away on the map instead. Add a Glossary button to the top-right icon row; it opens a fly-out card (right side on desktop, bottom sheet on phones) with the terms. COD is missing from the glossary — add it, plus pH and faecal coliform (the other parameters on every water-quality panel). Single source: one glossary list in app.js, rendered into both the card and the Data view. — claimed by s.advitya, 2026-11-29. Branch `s.advitya/glossary-flyout`.
 - [ ] Make the bottom bar's Layers button discoverable and the sheet
   close control obvious (John's live-site feedback 2026-11-29, after
   PR #30 merged): first-time visitors do not notice the bottom bar,
@@ -303,10 +304,25 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   seasonal care. Next step: a pilot on one city
   (Bengaluru) before any national claim. Research note:
   `research_notes/2026-11-28-new-themes.md`.
+- Drinking-water contamination — fluoride, arsenic, nitrate (and
+  other contaminants) by habitation — proposed by s.advitya,
+  2026-11-29; John liked it and asked for it as a new project. The
+  question it answers: is my village's water safe to drink?
+  Fluoride belts in Rajasthan and Gujarat, arsenic across the
+  Ganga-Brahmaputra plains (West Bengal, Bihar, UP), nitrate in
+  many states — the government lists affected habitations, but
+  nobody has put them on one public map. Data to check first:
+  Jal Jeevan Mission / CGWB habitation lists — is the data
+  public, habitation-level, and genuinely all-India, or
+  state-patchy? Next step: a viability check on data
+  availability, coverage and the collation gap before any
+  build. No habitation counts quoted until checked.
 - Taps installed vs water actually flowing (Jal Jeevan
   Mission) — parked by John, 2026-11-28. Left out for now.
 
 ## In Progress
+
+- Glossary fly-out card (s.advitya, 2026-11-29): Glossary button in the top-right icon row opens a right-side fly-out card (bottom sheet on phones) with BOD, COD, DO, pH, faecal coliform, STP, MLD, TPD and the rest — one list in app.js rendered into both the card and the Data view. Branch `s.advitya/glossary-flyout`.
 
 - Zoom-relative marker icons (s.advitya, 2026-11-29): markers grow with map zoom so they stay visible and tappable after clicking a cluster bubble (John, live-site screenshot at Kasganj). Fix: scale marker icons with zoom on `zoomend` via a CSS scale variable, keeping shape = type, size = magnitude, colour = status, capped so the largest markers do not get absurd at very high zoom. Check on desktop and phone at street zoom (z13–15). Branch `s.advitya/zoom-marker-icons`.
 
@@ -1323,6 +1339,8 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   references to navReport/feedbackBtn/ISSUE_URL/github.com.
   Branch `s.advitya/remove-repo-links`.
 
+- 2026-11-29 — s.advitya: John picked drinking-water contamination (fluoride, arsenic, nitrate) as a new project — logged under Ideas / parked; next step is a viability check on the habitation data before any build.
+
 - 2026-11-29 — s.advitya: Google Maps-style left panels on desktop
   (John clarified: panels on the LEFT, like Google Maps and GNW
   desktop — not the right). On wide screens (>760px) the bottom bar
@@ -1353,6 +1371,8 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   still unverified (cloud browser cannot resize to 390px) and needs
   a real-phone check. Branch `s.advitya/left-panels`.
   Rebased 2026-11-29 onto main 39fcf7cd (repo-links removal merged): the Report sidebar item and the feedback icon button are removed from this branch too, so the sidebar/bottom bar now have four items and no github.com link remains in the served files (index.html, styles.css, app.js). No other change in the rebase.
+
+- 2026-11-29 — s.advitya: Claimed the BOD/COD glossary fly-out task (John, 2026-11-29) and started work on branch `s.advitya/glossary-flyout`.
 
 - 2026-11-29 — s.advitya: Bring back the Layers "Start here" cue (John:
   the cue was missing from the live site). Cause: PR #34's hint was
