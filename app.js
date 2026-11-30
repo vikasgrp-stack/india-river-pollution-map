@@ -286,17 +286,22 @@ function drainSize(p, maxLoad) {
   if (load == null || isNaN(load) || load <= 0) return 13;
   return Math.round(13 + 26 * Math.sqrt(load / maxLoad));
 }
-function dropletIcon(p, maxLoad) {
+function pipeIcon(p, maxLoad) {
   const color = drainColor(p);
   const s = drainSize(p, maxLoad);
   const faded = p.data_status === 'estimated';
-  // a longer, sharper tip and an elongated shine (not a round dot) so the
-  // teardrop reads as a droplet even at small sizes, where it used to
-  // look like a plain coloured blob.
+  // a horizontal pipe with the open end showing and water flowing out —
+  // a drain is a pipe carrying wastewater into the river, not a drop of
+  // water. The pipe body is neutral steel grey so the coloured water
+  // stands out: red for a high load, green for tapped. Size still means
+  // BOD load; estimated drains are faded with a dashed outline.
   const svg = '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24">' +
-    '<path d="M12 1.6C12 1.6 5.2 10.4 5.2 15.2a6.8 6.8 0 0 0 13.6 0C18.8 10.4 12 1.6 12 1.6Z" fill="' + color + '" ' +
-    'fill-opacity="' + (faded ? 0.55 : 0.95) + '" stroke="#fff" stroke-width="1.4" ' + (faded ? 'stroke-dasharray="2.5 1.8"' : '') + '/>' +
-    '<path d="M10.0 11.2 Q8.5 13.6 9.7 16.4" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/></svg>';
+    '<rect x="1" y="8.5" width="14" height="7" rx="2.5" fill="#8b95a7" ' +
+    'fill-opacity="' + (faded ? 0.55 : 0.95) + '" stroke="#fff" stroke-width="1.2" ' + (faded ? 'stroke-dasharray="2.5 1.8"' : '') + '/>' +
+    '<line x1="3" y1="10.2" x2="13" y2="10.2" stroke="#fff" stroke-width="1" stroke-linecap="round" opacity="0.45"/>' +
+    '<ellipse cx="15" cy="12" rx="2.1" ry="3.5" fill="#2f3640" fill-opacity="' + (faded ? 0.55 : 0.95) + '" stroke="#e5e7eb" stroke-width="1.1"/>' +
+    '<path d="M17 11.6 Q18.8 10.2 20.4 11.8 Q22 13.4 23.2 12" stroke="' + color + '" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-opacity="' + (faded ? 0.55 : 0.95) + '"/>' +
+    '<circle cx="20.8" cy="16.5" r="1.5" fill="' + color + '" fill-opacity="' + (faded ? 0.55 : 0.95) + '"/></svg>';
   return L.divIcon({ html: svg, className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
 }
 function stpColor(p) {
@@ -352,11 +357,32 @@ function industryIcon(p) {
   return L.divIcon({ html: '<div style="width:' + (s - 6) + 'px;height:' + (s - 6) + 'px;background:#b45309;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4);transform:rotate(45deg) scale(var(--mk-scale,1));margin:3px"></div>',
     className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
 }
-function clusterIcon(color) {
+/* Cluster bubbles use the layer's icon shape (with the count inside), so
+   the shape reads from page load instead of a plain circle. The shape is
+   filled with the layer's cluster colour; details and the count are white.
+   Industries are not clustered (48 points, added directly), so they need
+   no cluster variant — the diamond marker already shows directly. */
+function clusterShapeSVG(kind, color, size) {
+  if (kind === 'pipe') return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' +
+    '<rect x="1" y="8.5" width="14" height="7" rx="2.5" fill="' + color + '" stroke="#fff" stroke-width="1.2"/>' +
+    '<ellipse cx="15" cy="12" rx="2.1" ry="3.5" fill="#374151" stroke="#fff" stroke-width="1.1"/>' +
+    '<path d="M17 11.6 Q18.8 10.2 20.4 11.8 Q22 13.4 23.2 12" stroke="#fff" stroke-width="1.9" fill="none" stroke-linecap="round"/></svg>';
+  if (kind === 'tube') return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' +
+    '<path d="M9 3.2 L15 3.2 L15 15 A3 3 0 0 1 9 15 Z" fill="' + color + '" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>' +
+    '<rect x="7.6" y="2" width="8.8" height="2.4" rx="1.2" fill="#fff" opacity="0.95"/></svg>';
+  if (kind === 'tank') return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' +
+    '<circle cx="12" cy="12" r="9.4" fill="' + color + '" stroke="#fff" stroke-width="1.2"/>' +
+    '<circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.30"/>' +
+    '<line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/>' +
+    '<circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
+  return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' +
+    '<rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="' + color + '" stroke="#fff" stroke-width="1.2"/></svg>';
+}
+function clusterIcon(color, kind) {
   return function (cluster) {
     const n = cluster.getChildCount();
     const size = n < 10 ? 34 : n < 100 ? 42 : 52;
-    return L.divIcon({ html: '<div class="mk-cluster" style="width:' + size + 'px;height:' + size + 'px;background:' + color + '"><span>' + n + '</span></div>',
+    return L.divIcon({ html: '<div class="mk-cluster-shape" style="width:' + size + 'px;height:' + size + 'px">' + clusterShapeSVG(kind, color, size) + '<span>' + n + '</span></div>',
       className: 'mk-icon', iconSize: [size, size] });
   };
 }
@@ -480,12 +506,12 @@ function buildLayers() {
   L_.river = L.layerGroup(riverLines).addTo(map);
   L_.corridor = L.layerGroup(corridors);
   // --- drains (clustered) ---
-  const dc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#c04545'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
+  const dc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#c04545', 'pipe'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
   activeRivers().forEach((river) => {
     const R = RIVERS[river], data = state.data[river];
     data.drains.features.forEach((f) => {
       if (!f.geometry || !shortcomingFilter('drain', f.properties)) return;
-      const m = L.marker([f.geometry.coordinates[1], f.geometry.coordinates[0]], { icon: dropletIcon(f.properties, R.maxDrainLoad) });
+      const m = L.marker([f.geometry.coordinates[1], f.geometry.coordinates[0]], { icon: pipeIcon(f.properties, R.maxDrainLoad) });
       m.on('click', () => showDrain(f.properties));
       m.bindTooltip('<b>' + esc(f.properties.name) + '</b><br>' + esc(f.properties.town) + ' · ' + num(f.properties.bod_load_tpd) + ' t/day BOD');
       dc.addLayer(m);
@@ -493,7 +519,7 @@ function buildLayers() {
   });
   L_.drains = dc;
   // --- STPs (clustered) ---
-  const sc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#7c53d6'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
+  const sc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#7c53d6', 'tank'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
   activeRivers().forEach((river) => {
     const R = RIVERS[river], data = state.data[river];
     // plants at one town share a centroid — spread duplicates on a tiny
@@ -524,7 +550,7 @@ function buildLayers() {
   });
   L_.stps = sc;
   // --- water quality (clustered) ---
-  const wc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#2f7ea8'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
+  const wc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#2f7ea8', 'tube'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
   activeRivers().forEach((river) => {
     const data = state.data[river];
     data.wq.features.forEach((f) => {
@@ -537,7 +563,7 @@ function buildLayers() {
   });
   L_.wq = wc;
   // --- towns (clustered) ---
-  const tc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#2563eb'), disableClusteringAtZoom: 10, maxClusterRadius: 60 });
+  const tc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#2563eb', 'square'), disableClusteringAtZoom: 10, maxClusterRadius: 60 });
   activeRivers().forEach((river) => {
     const data = state.data[river];
     data.people.features.forEach((f) => {
@@ -705,17 +731,17 @@ function legendTools(key) {
 function renderLegend() {
   const secOff = (k) => state.activeLayers.indexOf(k) === -1 ? ' lg-off' : '';
   const maxLoad = Math.max.apply(null, activeRivers().map((r) => RIVERS[r].maxDrainLoad));
-  const drop = (fill, size, op) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><path d="M12 1.6C12 1.6 5.2 10.4 5.2 15.2a6.8 6.8 0 0 0 13.6 0C18.8 10.4 12 1.6 12 1.6Z" fill="' + fill + '"' + (op ? ' fill-opacity="' + op + '"' : '') + '/><path d="M10.0 11.2 Q8.5 13.6 9.7 16.4" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/></svg>';
+  const pipe = (fill, size, op) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><rect x="1" y="8.5" width="14" height="7" rx="2.5" fill="#8b95a7"' + (op ? ' fill-opacity="' + op + '"' : '') + ' stroke="#fff" stroke-width="1.2"/><ellipse cx="15" cy="12" rx="2.1" ry="3.5" fill="#2f3640"' + (op ? ' fill-opacity="' + op + '"' : '') + ' stroke="#e5e7eb" stroke-width="1.1"/><path d="M17 11.6 Q18.8 10.2 20.4 11.8 Q22 13.4 23.2 12" stroke="' + fill + '" stroke-width="1.9" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><circle cx="20.8" cy="16.5" r="1.5" fill="' + fill + '"' + (op ? ' fill-opacity="' + op + '"' : '') + '/></svg>';
   const tank = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="' + fill + '"/><circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.3"/><line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
   const tube = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><path d="M9 3.2 L15 3.2 L15 15 A3 3 0 0 1 9 15 Z" fill="' + fill + '" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><rect x="7.6" y="2" width="8.8" height="2.4" rx="1.2" fill="#fff" opacity="0.95"/></svg>';
   const sq = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="' + fill + '" stroke="#fff" stroke-width="1.4"/></svg>';
   $('#legendBody').innerHTML =
     '<div class="lg-section' + secOff('drains') + '"><div class="lg-head"><span class="lg-name">Drains</span>' + legendTools('drains') + '</div>' +
-    '<div class="lg-row"><span class="swatch">' + drop('#cf4444', 20) + '</span><span><span class="lg-minis">' +
-    '<span class="lg-mini">' + drop('#f59e0b', 14) + '<i>low load</i></span>' +
-    '<span class="lg-mini">' + drop('#cf4444', 22) + '<i>high load</i></span>' +
-    '<span class="lg-mini">' + drop('#cf4444', 18, 0.35) + '<i>estimated</i></span>' +
-    '<span class="lg-mini">' + drop('#16a34a', 18) + '<i>tapped</i></span></span>' +
+    '<div class="lg-row"><span class="swatch">' + pipe('#cf4444', 20) + '</span><span><span class="lg-minis">' +
+    '<span class="lg-mini">' + pipe('#f59e0b', 14) + '<i>low load</i></span>' +
+    '<span class="lg-mini">' + pipe('#cf4444', 22) + '<i>high load</i></span>' +
+    '<span class="lg-mini">' + pipe('#cf4444', 18, 0.35) + '<i>estimated</i></span>' +
+    '<span class="lg-mini">' + pipe('#16a34a', 18) + '<i>tapped</i></span></span>' +
     '<span class="lg-cap">Size = BOD load &middot; green = tapped, never &ldquo;clean&rdquo;</span></span></div></div>' +
     '<div class="lg-section' + secOff('stps') + '"><div class="lg-head"><span class="lg-name">Treatment plants</span>' + legendTools('stps') + '</div>' +
     '<div class="lg-row"><span class="swatch">' + tank('#9ca3af', 20) + '</span><span><span class="lg-minis">' +
@@ -740,7 +766,7 @@ function renderLegend() {
     '<div class="legend-scale">' +
     [1, 10, 50, 260].map((v) => {
       const s = Math.round(13 + 26 * Math.sqrt(Math.min(v, maxLoad) / maxLoad));
-      return '<span class="sc">' + drop('#cf4444', s) + '<br>' + v + ' t/day</span>';
+      return '<span class="sc">' + pipe('#cf4444', s) + '<br>' + v + ' t/day</span>';
     }).join('') + '</div>' +
     '<p class="lg-note">Drain load, tonnes per day. Zoom in: clusters split into single points. Plant locations: 33 of 151 Ganga plants and 15 of 149 Godavari plants are now plotted at their actual sites, verified on satellite imagery; the rest are town centroids.</p></div>';
   syncSheetFades();

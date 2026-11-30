@@ -562,6 +562,17 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   2026-11-27 (merge commit `a3c972dc`). Known follow-up, not
   fixed here: the "146 of 145 plants" header-count inconsistency
   noted in the live test.
+- 2026-11-30 — vikas.singh.76: Pipe drain icon + shaped cluster bubbles
+  (user feedback): drains were a droplet — now a horizontal pipe with the
+  open end showing and water flowing out in the drain’s status colour
+  (red for a high load, green for tapped; pipe body neutral steel grey;
+  size still BOD load, estimated fade kept). Cluster bubbles now use each
+  layer’s icon shape with the count inside (pipe / test tube / clarifier /
+  rounded square), so the shape reads from page load instead of a plain
+  circle; industries are not clustered, so the diamond needs no cluster
+  variant. Legend drains use the pipe. Display only, app.js + styles.css;
+  no data files. Branch `vikas.singh.76/pipe-drain-clusters`.
+
 - 2026-11-27 — vikas.singh.76: Layer multi-select merged as PR #7
   (merge commit `994d6553`). The merge first failed with a
   conflict: PRs #8–#10 by s.advitya (backlog entries, README to 5
