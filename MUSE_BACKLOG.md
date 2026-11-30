@@ -1288,6 +1288,18 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   phone-width rendering still unverified (cloud browser cannot
   resize to 390px) and needs a real-phone check.
 
+- 2026-11-30 — vikas.singh.76: Distinct marker shapes per layer
+  (collation item 7, P1, user feedback): every layer now has its own
+  marker shape on the map and in the legend. Water quality was a plain
+  circle — now a point-up triangle with a small wave inside (colour
+  still BOD vs the 3 mg/l limit). Towns were a plain blue circle —
+  now a rounded square (size still population, blue unchanged).
+  Drains keep the droplet but it is now unmistakably a droplet:
+  longer, sharper tip and an elongated shine instead of a round dot.
+  STP (clarifier circle) and industry (diamond) unchanged. Legend
+  updated to match (tri()/sq() helpers replace dot()). Display only,
+  app.js + styles.css; no data files. Branch
+  `vikas.singh.76/marker-shapes`.
 - 2026-11-29 — vikas.singh.76: Hinganghat (Godavari) STP locations —
   eighth town of the Godavari remainder batch. MPCB publishes the
   same official coordinate for both plants, identical in the Aug
