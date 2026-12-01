@@ -85,6 +85,7 @@
       <button id="locateBtn" class="map-action-btn" type="button" title="Near me" aria-label="Near me"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg></button>
       <button id="basemapBtn" class="map-action-btn basemap-btn" type="button" title="Switch to satellite imagery" aria-label="Switch to satellite imagery"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg><span id="basemapBtnLabel">Satellite</span></button>
       <button id="glossaryBtn" class="map-action-btn" type="button" title="What do these terms mean? — Glossary" aria-label="What do these terms mean? — Glossary"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></button>
+      <button id="tourBtn" class="map-action-btn" type="button" title="Take the tour — a quick walkthrough" aria-label="Take the tour — a quick walkthrough"><span aria-hidden="true" style="font-size:19px;font-weight:700;line-height:1">?</span></button>
     </div>
 
     <div id="legendPanel" class="legend-panel flyout" hidden>
@@ -104,6 +105,21 @@
       </div>
       <p class="glossary-intro">Plain-English meanings for the terms on this map.</p>
       <dl class="glossary" id="glossaryBody"></dl>
+    </aside>
+
+    <aside id="walkthroughPanel" class="walkthrough-panel" hidden role="dialog" aria-label="A quick tour of the map">
+      <div class="flyout-grip" aria-hidden="true"></div>
+      <div class="flyout-head">
+        <h3 class="flyout-title" id="walkthroughTitle">Welcome</h3>
+        <button id="walkthroughSkip" class="flyout-close" type="button" aria-label="Skip the tour">Skip <span aria-hidden="true">×</span></button>
+      </div>
+      <p class="walkthrough-body" id="walkthroughBody"></p>
+      <div class="walkthrough-dots" id="walkthroughDots" aria-hidden="true"></div>
+      <label class="walkthrough-never"><input type="checkbox" id="walkthroughNever"> Don&rsquo;t show this again</label>
+      <div class="walkthrough-foot">
+        <button id="walkthroughBack" class="walkthrough-btn" type="button">Back</button>
+        <button id="walkthroughNext" class="walkthrough-btn walkthrough-btn-primary" type="button">Next</button>
+      </div>
     </aside>
 
     <aside id="detailPanel" class="detail-panel" hidden aria-live="polite">
@@ -249,5 +265,6 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.3.0/dist/leaflet.markercluster.js"></script>
 <script src="app.js"></script>
+    <div id="walkthroughHighlight" class="walkthrough-highlight" hidden aria-hidden="true"></div>
 </body>
 </html>

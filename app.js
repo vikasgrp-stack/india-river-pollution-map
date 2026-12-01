@@ -883,6 +883,8 @@ function renderGlossary() {
    closeFlyouts). */
 function openGlossary() {
   $('#detailPanel').hidden = true;
+  $('#walkthroughPanel').hidden = true;
+  $('#walkthroughHighlight').hidden = true;
   closeFlyouts();
   $('#glossaryPanel').hidden = false;
 }
@@ -921,12 +923,162 @@ function markLayersHintSeen() {
 }
 function maybeShowLayersHint() {
   if (layersHintSeen()) return;
+  if (!$('#walkthroughPanel').hidden) return; // tour is showing: one onboarding element at a time
   const hint = $('#layersHint');
   if (!hint) return;
   hint.hidden = false;
   $('#navLayers').classList.add('layers-pulse');
 }
 $('#layersHintDismiss').addEventListener('click', markLayersHintSeen);
+/* Onboarding walkthrough: a 5-step tour on first load, with a "Don't show
+   this again" checkbox. The card MOVES to the control each step describes
+   and draws a highlight ring around it (John's feedback on v1, which was
+   a static card in one place). Storage is localStorage, NOT cookies — the flag
+   `walkthroughSeen` lives in the visitor's own browser, no server is
+   involved and no consent banner is needed; clearing site data resets
+   it. The checkbox is a live preference: checking it sets the flag at
+   once, unchecking clears it. Finish ("Start exploring"), Skip and
+   Escape also set the flag — dismissing means "I'm familiar, don't show
+   it again". Anyone can re-open the tour any time with the "?" button in
+   the top-right icon row. Opening the tour hides the Layers hint for
+   that load, so only one onboarding element shows at a time; the hint
+   returns on the next load unless it was dismissed. If localStorage is
+   unavailable the flag cannot persist, so the tour shows on that one
+   page load. */
+const WALKTHROUGH_KEY = 'walkthroughSeen';
+const WALKTHROUGH_STEPS = [
+  // target: the control this step describes (null = welcome card, docked
+  // right). place: where the card goes on desktop — 'dock' (default
+  // right-dock), 'below' (under the control), 'right' (beside it),
+  // 'center' (centred on the control). On phones the card is always a
+  // bottom sheet and only the highlight ring moves.
+  { title: 'Welcome', body: 'This map shows where India\u2019s rivers are polluted \u2014 and who is responsible. This quick tour takes 30 seconds.', target: null, place: 'dock' },
+  { title: 'Search a town', body: 'Tap the magnifier at the top right and type a town name \u2014 Kanpur, Varanasi, Prayagraj \u2014 to jump straight to it.', target: '#searchBtn', place: 'below', align: 'right' },
+  { title: 'Layers', body: 'Layers chooses what the map shows: drains, treatment plants, water-quality stations, towns and industries. Find it in the bar at the bottom on phones, and the sidebar on desktop.', target: '#navLayers', place: 'right' },
+  { title: 'Tap any marker', body: 'Every drain, plant and town on this map opens a panel with the details: how much pollution, and what needs to happen about it. Try this one.', target: 'marker', cardAnchor: '#map', place: 'center' },
+  { title: 'Worst first', body: 'The Action list shows the 30 worst problems first. The Data view shows every number with its source. That is the whole map \u2014 start exploring.', target: '#navAction', place: 'right' },
+];
+let walkthroughStep = 0;
+function walkthroughSeen() {
+  try { return localStorage.getItem(WALKTHROUGH_KEY) === '1'; } catch (e) { return false; }
+}
+function markWalkthroughSeen() {
+  try { localStorage.setItem(WALKTHROUGH_KEY, '1'); } catch (e) { /* storage unavailable: this load only */ }
+}
+function showWalkthroughStep(i) {
+  walkthroughStep = i;
+  const s = WALKTHROUGH_STEPS[i];
+  $('#walkthroughTitle').textContent = s.title;
+  $('#walkthroughBody').textContent = s.body;
+  $('#walkthroughBack').style.visibility = i === 0 ? 'hidden' : 'visible';
+  $('#walkthroughNext').textContent = i === WALKTHROUGH_STEPS.length - 1 ? 'Start exploring' : 'Next';
+  $('#walkthroughDots').innerHTML = WALKTHROUGH_STEPS.map((_, j) => '<span class="' + (j === i ? 'on' : '') + '"></span>').join('');
+  placeWalkthrough();
+}
+/* Moves the card to the current step's control and draws the highlight ring
+   around it. The card is measured live (it must be visible first — see
+   openWalkthrough), so positions track the real layout on desktop and
+   phone. If the target is hidden (e.g. the visitor switched views
+   mid-tour), the ring hides and the card falls back to its docked spot.
+   The ring div lives at body level at z-1500 (see styles.css): inside
+   the map section it sat behind the sidebar and header (z-1100), and a
+   ring around the whole map sat off-screen under the header — so step 4
+   rings one real marker near the map centre instead. */
+function walkthroughTargetEl(step, cardRect) {
+  if (step.target === 'marker') return nearestMarkerToMapCenter(cardRect);
+  return step.target ? $(step.target) : null;
+}
+function nearestMarkerToMapCenter(excludeRect) {
+  const mapEl = $('#map');
+  if (!mapEl) return null;
+  const mr = mapEl.getBoundingClientRect();
+  const cx = mr.left + mr.width / 2, cy = mr.top + mr.height / 2;
+  let best = null, bestD = Infinity;
+  document.querySelectorAll('.leaflet-marker-icon').forEach((el) => {
+    const r = el.getBoundingClientRect();
+    if (r.width === 0) return;
+    // skip markers hidden under the card (the card sits over the map
+    // centre, so the nearest marker to the centre is usually covered)
+    if (excludeRect && r.left < excludeRect.right + 12 && r.right > excludeRect.left - 12
+        && r.top < excludeRect.bottom + 12 && r.bottom > excludeRect.top - 12) return;
+    const dx = r.left + r.width / 2 - cx, dy = r.top + r.height / 2 - cy;
+    const d = dx * dx + dy * dy;
+    if (d < bestD) { bestD = d; best = el; }
+  });
+  return best;
+}
+function placeWalkthrough() {
+  const panel = $('#walkthroughPanel');
+  const hl = $('#walkthroughHighlight');
+  const s = WALKTHROUGH_STEPS[walkthroughStep];
+  const vw = window.innerWidth, vh = window.innerHeight;
+  // PASS 1 — place the card. Its anchor is cardAnchor when given (step 4:
+  // the map), else the target control, else nothing (welcome step docks).
+  const anchorEl = s.cardAnchor ? $(s.cardAnchor) : (s.target && s.target !== 'marker' ? $(s.target) : null);
+  const r = anchorEl ? anchorEl.getBoundingClientRect() : null;
+  const dock = () => { panel.classList.remove('placed'); panel.style.left = ''; panel.style.top = ''; };
+  if (!r || r.width === 0 || r.height === 0) { dock(); hl.hidden = true; return; }
+  // phones: the card stays a bottom sheet; only the ring moves
+  if (vw <= 760) { dock(); }
+  else {
+    const cw = panel.offsetWidth, ch = panel.offsetHeight;
+    const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+    let left, top;
+    if (s.place === 'right') {
+      left = r.right + 14;
+      top = clamp(r.top + r.height / 2 - ch / 2, 64, vh - ch - 12);
+      if (left + cw > vw - 12) { left = clamp(r.left, 12, vw - cw - 12); top = r.bottom + 10; }
+    } else if (s.place === 'center') {
+      left = clamp(r.left + r.width / 2 - cw / 2, 12, vw - cw - 12);
+      top = clamp(r.top + r.height / 2 - ch / 2, 64, vh - ch - 12);
+    } else if (s.place === 'dock') { dock(); }
+    else { // 'below'
+      left = s.align === 'right' ? Math.max(12, vw - cw - 12) : clamp(r.left, 12, vw - cw - 12);
+      top = r.bottom + 10;
+      if (top + ch > vh - 12) top = Math.max(64, r.top - ch - 10);
+    }
+    if (s.place !== 'dock') {
+      panel.style.left = left + 'px';
+      panel.style.top = top + 'px';
+      panel.classList.add('placed');
+    }
+  }
+  // PASS 2 — the ring, drawn around the target AFTER the card is placed,
+  // so a marker step can avoid the card. The ring is clamped to the
+  // viewport: sidebar buttons sit flush to the left edge, so an
+  // unclamped ring's left side fell off-screen.
+  const ringEl = walkthroughTargetEl(s, panel.getBoundingClientRect());
+  const ringRect = ringEl ? ringEl.getBoundingClientRect() : null;
+  if (!ringRect || ringRect.width === 0 || ringRect.height === 0) { hl.hidden = true; return; }
+  const rl = Math.max(2, ringRect.left - 6);
+  const rt = Math.max(2, ringRect.top - 6);
+  const rr = Math.min(vw - 2, ringRect.right + 6);
+  const rb = Math.min(vh - 2, ringRect.bottom + 6);
+  hl.style.left = rl + 'px';
+  hl.style.top = rt + 'px';
+  hl.style.width = (rr - rl) + 'px';
+  hl.style.height = (rb - rt) + 'px';
+  hl.hidden = false;
+}
+function openWalkthrough() {
+  closeFlyouts();
+  $('#detailPanel').hidden = true;
+  $('#glossaryPanel').hidden = true;
+  hideLayersHintForLoad();
+  $('#walkthroughNever').checked = walkthroughSeen();
+  $('#walkthroughPanel').hidden = false;
+  showWalkthroughStep(0);
+  $('#walkthroughNext').focus();
+}
+function closeWalkthrough() {
+  $('#walkthroughPanel').hidden = true;
+  $('#walkthroughHighlight').hidden = true;
+  markWalkthroughSeen();
+}
+function maybeShowWalkthrough() {
+  if (walkthroughSeen()) return;
+  openWalkthrough();
+}
 /* Bottom sheets must never slice text mid-line at their bottom edge: a fade
    shows only while more content sits below the fold, and bottom padding lets
    the last line scroll fully into view. */
@@ -1996,7 +2148,7 @@ document.addEventListener('click', (e) => {
   if (!m.hidden && !e.target.closest('.menu-wrap')) setMenuOpen(false);
 });
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') { setMenuOpen(false); closeFlyouts(); }
+  if (e.key === 'Escape') { setMenuOpen(false); closeFlyouts(); if (!$('#walkthroughPanel').hidden) closeWalkthrough(); }
 });
 $('#navLayers').addEventListener('click', () => { switchTab('map'); toggleFlyout('layers'); });
 $('#navLegend').addEventListener('click', () => { switchTab('map'); toggleFlyout('legend'); });
@@ -2005,6 +2157,17 @@ $('#navData').addEventListener('click', () => switchTab('data'));
 $('#searchBtn').addEventListener('click', () => { switchTab('map'); openFlyout('layers'); $('#townSearch').focus(); });
 $('#glossaryBtn').addEventListener('click', () => { switchTab('map'); toggleGlossary(); });
 $('#glossaryClose').addEventListener('click', closeGlossary);
+$('#tourBtn').addEventListener('click', () => { switchTab('map'); openWalkthrough(); });
+$('#walkthroughNext').addEventListener('click', () => {
+  if (walkthroughStep >= WALKTHROUGH_STEPS.length - 1) closeWalkthrough();
+  else showWalkthroughStep(walkthroughStep + 1);
+});
+$('#walkthroughBack').addEventListener('click', () => { if (walkthroughStep > 0) showWalkthroughStep(walkthroughStep - 1); });
+$('#walkthroughSkip').addEventListener('click', closeWalkthrough);
+$('#walkthroughNever').addEventListener('change', (e) => {
+  try { if (e.target.checked) localStorage.setItem(WALKTHROUGH_KEY, '1'); else localStorage.removeItem(WALKTHROUGH_KEY); } catch (err) { /* storage unavailable */ }
+});
+window.addEventListener('resize', () => { if (!$('#walkthroughPanel').hidden) placeWalkthrough(); });
 $('#shareBtn').addEventListener('click', () => copyLink(shareUrl(), 'Link copied — it opens this exact map view.'));
 $('#locateBtn').addEventListener('click', () => { switchTab('map'); openFlyout('layers'); $('#locateMe').click(); });
 $('#heroShare').addEventListener('click', () => copyLink(location.href, 'Page link copied.'));
@@ -2098,6 +2261,8 @@ function readShareParams() {
   // flyouts open only from the main nav — nothing open by default; make
   // sure the top bar is never clipped by a restored scroll offset
   window.scrollTo(0, 0);
+  // Onboarding walkthrough — first load only (localStorage flag); it hides the Layers hint for that load
+  maybeShowWalkthrough();
   // Layers "Start here" hint (bubble + pulse) — every fresh load until the × dismisses it
   maybeShowLayersHint();
 })();
