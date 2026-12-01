@@ -74,6 +74,7 @@ const state = {
   stpBudgetById: {},        // yamuna + sabarmati + cauvery + godavari budgets
   religionRuling: null,
   standards: null,
+  treatmentGap: null, // data/treatment_gap.json, fetched once at init (PR #33)
   stdParam: 'BOD',
   userLoc: null,            // { lat, lng } once the user taps "Near me"
 };
@@ -1392,6 +1393,31 @@ function townTabTreat(p, t, river) {
     }).join('') + '</div>';
   h += '<p class="chart-sub">Green = meets NGT norms · red = fails · grey = not assessed. Tap a dot to open that plant&rsquo;s card.</p>';
   if (t.stps === 0) h += '<p class="note-box">No treatment plant is listed for this town in the CPCB inventory — all of its drain flow is untreated unless a neighbouring town&rsquo;s plant serves it.</p>';
+  // Treatment gap from published sewage generation (data/treatment_gap.json) —
+  // a different measure from the shortfall % above (untapped drain flow vs
+  // capacity). A gap can be computed only where a generation figure is
+  // published; where it is not, the gap is unknown, not zero.
+  const gapRow = state.treatmentGap && state.treatmentGap.towns.find((g) => g.town === p.town && g.river === river);
+  if (gapRow) {
+    h += '<div class="chart-title">Treatment gap — published sewage generation</div>';
+    if (gapRow.sewage_generated_mld != null && gapRow.treated_measured) {
+      const gap = gapRow.gap_mld;
+      const gapLine = gap >= 0
+        ? '<b>' + num(gap, 2) + ' MLD</b> of the sewage this town generates has no treatment behind it'
+        : 'treated flow exceeds the published generation figure by <b>' + num(-gap, 2) + ' MLD</b> — the generation figure may be out of date';
+      h += '<div class="kv">' +
+        '<div class="cell"><div class="k">Sewage generated</div><div class="v">' + num(gapRow.sewage_generated_mld, 2) + ' <small>MLD</small></div></div>' +
+        '<div class="cell"><div class="k">Installed capacity</div><div class="v">' + num(gapRow.installed_mld, 2) + ' <small>MLD</small></div></div>' +
+        '<div class="cell"><div class="k">Actually treated</div><div class="v">' + num(gapRow.treated_mld, 2) + ' <small>MLD</small></div></div>' +
+        '<div class="cell"><div class="k">Gap</div><div class="v">' + num(gapRow.gap_mld, 2) + ' <small>MLD</small></div></div></div>' +
+        '<p>' + gapLine + '.</p>' +
+        '<p class="chart-sub">Generation: ' + esc(gapRow.generation_source || '') + (gapRow.generation_year ? ' (' + gapRow.generation_year + ')' : '') + '. Treated flow is the sum of reported plant flows in the repo.</p>';
+    } else if (gapRow.sewage_generated_mld != null) {
+      h += '<p class="note-box">Sewage generation is published for this town (' + num(gapRow.sewage_generated_mld, 2) + ' MLD, ' + esc(gapRow.generation_source || '') + (gapRow.generation_year ? ' ' + gapRow.generation_year : '') + '), but no plant here reports a measured treated flow, so the gap cannot be computed.</p>';
+    } else {
+      h += '<p class="note-box">No sewage generation figure is published for this town, so the treatment gap cannot be computed from public figures — the gap is unknown, not zero. Installed capacity is ' + num(gapRow.installed_mld, 2) + ' MLD across ' + gapRow.plants_total + ' plant' + (gapRow.plants_total === 1 ? '' : 's') + '.</p>';
+    }
+  }
   return h;
 }
 function townTabEarn(p, anchor, river) {
@@ -1597,6 +1623,27 @@ $('#actionList').addEventListener('keydown', (e) => {
 });
 
 /* ============================== data tab ============================== */
+function treatmentGapHTML(river) {
+  const G = state.treatmentGap;
+  if (!G) return '<p class="note-box">Treatment-gap data could not be loaded.</p>';
+  const towns = G.towns.filter((g) => g.river === river);
+  const withGen = towns.filter((g) => g.sewage_generated_mld != null);
+  const withGap = towns.filter((g) => g.gap_mld != null).sort((a, b) => b.gap_mld - a.gap_mld);
+  const metro = G.metro_aggregates.find((m) => m.river === river);
+  let h = '<p>Sewage generation is published for only <b>' + withGen.length + ' of ' + towns.length + '</b> towns on this river. A gap can be computed only where a generation figure is published — for the other towns the gap is unknown, not zero.</p>';
+  if (withGap.length) {
+    h += '<div class="table-scroll"><table class="std-table"><thead><tr><th>Town</th><th>Generated (MLD)</th><th>Installed (MLD)</th><th>Treated (MLD)</th><th>Gap (MLD)</th></tr></thead><tbody>' +
+      withGap.map((g) => '<tr><td>' + esc(g.town) + '</td><td>' + num(g.sewage_generated_mld, 2) + '</td><td>' + num(g.installed_mld, 2) + '</td><td>' + num(g.treated_mld, 2) + '</td><td><b>' + num(g.gap_mld, 2) + '</b></td></tr>').join('') +
+      '</tbody></table></div>';
+    h += '<p class="chart-sub">Generation figures are published sources (see the table notes in data/treatment_gap.json); treated flow is the sum of reported plant flows. A negative gap means treated flow exceeds the published generation figure — the generation figure may be out of date.</p>';
+  } else {
+    h += '<p>No town on this river has both a published generation figure and a measured treated flow, so no gap can be computed here yet.</p>';
+  }
+  if (metro) {
+    h += '<p><b>' + esc(metro.metro) + ' metro:</b> ' + num(metro.sewage_generated_mld, 2) + ' MLD generated, ' + num(metro.installed_mld, 2) + ' MLD installed, ' + num(metro.treated_mld, 2) + ' MLD treated — a gap of <b>' + num(metro.gap_mld, 2) + ' MLD</b> (' + esc(metro.generation_source || '') + (metro.generation_year ? ', ' + metro.generation_year : '') + '). The metro figure is separate from the town rows above, which cover only the locality plants.</p>';
+  }
+  return h;
+}
 function renderDataTabSingle(river) {
   const data = state.data[river];
   const kpi = $('#kpiGrid'), R = RIVERS[river];
@@ -1812,12 +1859,14 @@ function renderDataTabSingle(river) {
 function renderDataTab() {
   if (state.riverFilter !== 'all') {
     renderDataTabSingle(state.riverFilter);
+    document.getElementById('treatmentGapText').innerHTML = treatmentGapHTML(state.riverFilter);
   } else {
     // combined view: render each river's sections, capture them, compose with headings
     const grab = {};
-    ['kpiGrid', 'findingsText', 'accountabilityText', 'methodText', 'sourceList', 'gapsList', 'downloadList'].forEach((id) => { grab[id] = {}; });
+    ['kpiGrid', 'findingsText', 'accountabilityText', 'methodText', 'sourceList', 'gapsList', 'downloadList', 'treatmentGapText'].forEach((id) => { grab[id] = {}; });
     ['ganga', 'yamuna', 'sabarmati', 'cauvery', 'godavari'].forEach((river) => {
       renderDataTabSingle(river);
+      document.getElementById('treatmentGapText').innerHTML = treatmentGapHTML(river);
       Object.keys(grab).forEach((id) => { grab[id][river] = document.getElementById(id).innerHTML; });
     });
     $('#kpiGrid').innerHTML =
@@ -1833,6 +1882,7 @@ function renderDataTab() {
     $('#sourceList').innerHTML = '<li><b>Ganga</b></li>' + grab.sourceList.ganga + '<li><b>Yamuna</b></li>' + grab.sourceList.yamuna + '<li><b>Sabarmati</b></li>' + grab.sourceList.sabarmati + '<li><b>Cauvery</b></li>' + grab.sourceList.cauvery + '<li><b>Godavari</b></li>' + grab.sourceList.godavari;
     $('#gapsList').innerHTML = '<li><b>Ganga</b></li>' + grab.gapsList.ganga + '<li><b>Yamuna</b></li>' + grab.gapsList.yamuna + '<li><b>Sabarmati</b></li>' + grab.gapsList.sabarmati + '<li><b>Cauvery</b></li>' + grab.gapsList.cauvery + '<li><b>Godavari</b></li>' + grab.gapsList.godavari;
     $('#downloadList').innerHTML = '<li><b>Ganga</b></li>' + grab.downloadList.ganga + '<li><b>Yamuna</b></li>' + grab.downloadList.yamuna + '<li><b>Sabarmati</b></li>' + grab.downloadList.sabarmati + '<li><b>Cauvery</b></li>' + grab.downloadList.cauvery + '<li><b>Godavari</b></li>' + grab.downloadList.godavari;
+    $('#treatmentGapText').innerHTML = '<h4>Ganga</h4>' + grab.treatmentGapText.ganga + '<h4>Yamuna</h4>' + grab.treatmentGapText.yamuna + '<h4>Sabarmati</h4>' + grab.treatmentGapText.sabarmati + '<h4>Cauvery</h4>' + grab.treatmentGapText.cauvery + '<h4>Godavari</h4>' + grab.treatmentGapText.godavari;
   }
   // every KPI gets a hover tooltip with its full figure and source line
   document.querySelectorAll('#kpiGrid .kpi').forEach((el) => {
@@ -2251,6 +2301,7 @@ function readShareParams() {
 /* ============================== init ============================== */
 (async function init() {
   try { state.religionRuling = await fetchJSON('data/religion_ruling.json'); } catch (e) { state.religionRuling = {}; }
+  try { state.treatmentGap = await fetchJSON('data/treatment_gap.json'); } catch (e) { state.treatmentGap = null; }
   renderStandards();
   renderGlossary();
   const shareRiver = readShareParams();

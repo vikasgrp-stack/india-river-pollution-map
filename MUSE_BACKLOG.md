@@ -1206,6 +1206,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   176 uncoursed tributary drains remain (49.12 tpd). Full
   record: `data/ganga/drains_audit_NOTES.md`. Branch
   `s.advitya/ganga-tributary-drains`.
+- 2026-12-01 — vikas.singh.76: Sewage treatment gap shown on the site — REBASE of PR #51 onto current main: Data view now has a 'Treatment gap' section (per-river table, worst first, plus Delhi/Kolkata metro aggregates) and town cards show the gap where a published generation figure exists. Branch vikas.singh.76/sewage-gap-display-v2 (supersedes #51).
 - 2026-11-28 — vikas.singh.76: Nanded (Godavari) STP locations —
   fourth town of the Godavari remainder batch. MPCB Annexure-II
   coordinates, identical Aug 2023 and Mar 2026. Satellite-verified
