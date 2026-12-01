@@ -74,6 +74,15 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the bubble to "Start here — Layers: choose what the map shows".
   — claimed by s.advitya, 2026-11-29. Branch
   `s.advitya/layers-hint-back`.
+- [ ] DM/CM guidance content (John, 2026-12-01): per-district DM cards +
+  state-wide UP CM section, from the DM/CM reachability research
+  (2026-11-30). Build first: Varanasi + Prayagraj. Content: verified
+  office contacts with checked dates, Janta Darshan / Samadhan Diwas
+  as published by that district, Jansunwai / 1076 steps in order,
+  "disposed ≠ solved" warning, honest note that no river/drain case
+  was found resolved via Jansunwai / Janta Darshan — press → NGT/NHRC
+  is the documented pollution route. Office contacts only, no personal
+  mobiles. — claimed by s.advitya, 2026-12-01.
 - [ ] Nashik UX fixes (John, 2026-11-30): from his Nashik screenshot —
   (1) bolder drain icon: taller pipe body, thicker water streams, bigger
   droplet, size floor 18→22px (max stays 48px), legend scale to match;
@@ -371,6 +380,9 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 - Nashik UX fixes (s.advitya, 2026-11-30): bolder drain pipe icon +
   corridor fill. Positional research parked for later. See P0. Branch
   `s.advitya/nashik-ux-fixes`.
+
+- DM/CM guidance content (s.advitya, 2026-12-01): Varanasi + Prayagraj
+  DM cards + UP CM section, from the reachability research. See P0.
 
 - Onboarding walkthrough (s.advitya, 2026-11-30): short guided tour
   on first load (search, Layers, detail panel, people & grievance,
@@ -1461,7 +1473,9 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 
 - 2026-11-30 — s.advitya: John approved the walkthrough (PR #63) with one change — the "?" button should animate on load so people know it can be clicked. Added a brief 3-pulse glow/scale on #tourBtn at load (respects prefers-reduced-motion); same branch.
 
-- 2026-11-30 — s.advitya: John picked the Nashik UX fixes over positional research for now — bolder drain icon (thicker pipe, bigger droplet, floor 18→22px) + visible corridor fill (0.04→0.08); positional research (real Nashik outfall/plant sites for the 29-feature centroid stack) parked for later. Claimed under P0 (branch s.advitya/nashik-ux-fixes).
+- 2026-11-30 — s.advitya: John picked the Nashik UX fixes over positional research for now — bolder drain icon (thicker pipe, bigger droplet, floor 18→22px) + visible corridor fill (0.04→0.08); positional research (real Nashik outfall/plant sites for the 29-feature centroid stack) parked for later. Claimed under P0 (branch s.advitya/nashik-ux-fixes).- 2026-12-01 — s.advitya: John picked 'Build it — Varanasi + Prayagraj first' for the DM/CM guidance content. Claimed under P0; building the guidance page with Varanasi + Prayagraj DM cards and the UP CM section from research_notes/dm-cm-reachability-20261130/report.md.
+
+
 
 
 
