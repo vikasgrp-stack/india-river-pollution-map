@@ -1336,6 +1336,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   236/236, all 57 $(#id) refs resolve. NOT visually verified
   — the preview is behind Vercel Authentication. Marker
   builders intact; icon-size fix still queued after this.
+- 2026-12-01 — vikas.singh.76: Fixed wrong drain / water-quality points (Godavari) — REBASE of PR #50 onto current main: 34 Nanded drains rows and 1 Chandrapur (Amal nalla) drains row re-centroided from wrong town points to the true town coordinates, and 5 Wardha water-quality stations moved to OSM river-centreline points. Branch vikas.singh.76/wardha-drain-wq-fixes-v2 (supersedes #50).
 - 2026-11-29 — vikas.singh.76: Rajahmundry (Godavari) STP locations —
   seventh town of the Godavari remainder batch. AP MPRs publish no
   coordinates. Satellite-verified on Google Maps 2026-11-29: Hukumpet

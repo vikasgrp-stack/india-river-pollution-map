@@ -1243,15 +1243,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1276,15 +1276,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1309,15 +1309,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1342,15 +1342,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1375,15 +1375,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1408,15 +1408,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1441,15 +1441,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1474,15 +1474,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1507,15 +1507,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1540,15 +1540,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1573,15 +1573,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1606,15 +1606,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1639,15 +1639,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1672,15 +1672,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1705,15 +1705,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1738,15 +1738,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1771,15 +1771,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1804,15 +1804,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1837,15 +1837,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1870,15 +1870,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1903,15 +1903,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1936,15 +1936,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -1969,15 +1969,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -2002,15 +2002,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -2035,15 +2035,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -2068,15 +2068,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -2101,15 +2101,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -2134,15 +2134,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -2167,15 +2167,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -2200,15 +2200,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -2233,15 +2233,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -2266,15 +2266,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -2299,15 +2299,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -2332,15 +2332,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4832628,
-     19.0942729
+     77.3,
+     19.15
     ]
    }
   },
@@ -2761,15 +2761,15 @@
     "population_2011": "",
     "population_source": "",
     "bod_below_detection": "False",
-    "coords_corrected": "False",
+    "coords_corrected": "True",
     "source": "Maharashtra Monthly Progress Report, Aug 2020 (NGT OA 673/2018), Annexure-I",
     "as_of": "2020-08"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.5045475,
-     20.0967555
+     79.297,
+     19.95
     ]
    }
   },

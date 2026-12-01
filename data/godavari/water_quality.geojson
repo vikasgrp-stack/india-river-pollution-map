@@ -5555,8 +5555,8 @@
     "station_code": "2156",
     "station": "Wardha, Jugad (confluence with Penganga)",
     "state": "Maharashtra",
-    "coord_source": "Nominatim geocode of the station place, snapped to the river centreline",
-    "geocode_place": "Chandrapur, Maharashtra, India",
+    "coord_source": "OpenStreetMap river centreline, read 2026-11-29 by vikas.singh.76: intersection of the Penganga and Wardha centrelines, ~0.5 km NE of Jugad hamlet (OSM node 9914458077)",
+    "geocode_place": "Jugad, Maharashtra, India",
     "bod_earliest": "7.8",
     "bod_earliest_year": "2021",
     "bod_latest": "7.8",
@@ -5620,8 +5620,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.5045475,
-     20.0967555
+     79.14847,
+     19.89718
     ]
    }
   },
@@ -5631,8 +5631,8 @@
     "station_code": "2174",
     "station": "Wardha, D/s ACC Ghuggus",
     "state": "Maharashtra",
-    "coord_source": "Nominatim geocode of the station place, snapped to the river centreline",
-    "geocode_place": "Chandrapur, Maharashtra, India",
+    "coord_source": "OpenStreetMap river centreline, read 2026-11-29 by vikas.singh.76: Wardha centreline just east of the MDR23 bridge, ~0.8 km south of the ACC plant footprint (OSM node 9961291891); no outfall point is shown on OSM, so downstream is relative to the plant footprint, not a pipe",
+    "geocode_place": "Ghuggus, Maharashtra, India",
     "bod_earliest": "9.2",
     "bod_earliest_year": "2021",
     "bod_latest": "9.2",
@@ -5696,8 +5696,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.5045475,
-     20.0967555
+     79.11808,
+     19.90485
     ]
    }
   },
@@ -5707,8 +5707,8 @@
     "station_code": "2719",
     "station": "Wardha, D/s Erai, Hadasti",
     "state": "Maharashtra",
-    "coord_source": "Nominatim geocode of the station place, snapped to the river centreline",
-    "geocode_place": "Chandrapur, Maharashtra, India",
+    "coord_source": "OpenStreetMap river centreline, read 2026-11-29 by vikas.singh.76: Wardha centreline ~1.1 km south-east of the verified Erai-Wardha confluence (19.87559, 79.30324); 'Hadasti' could not be found on OSM, so the point is anchored to the confluence, not a Hadasti village",
+    "geocode_place": "Erai-Wardha confluence near Ballarpur, Maharashtra, India",
     "bod_earliest": "11.4",
     "bod_earliest_year": "2021",
     "bod_latest": "11.4",
@@ -5772,8 +5772,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.5045475,
-     20.0967555
+     79.31131,
+     19.86863
     ]
    }
   },
@@ -5783,8 +5783,8 @@
     "station_code": "2720",
     "station": "Wardha, U/s Erai, Hadasti",
     "state": "Maharashtra",
-    "coord_source": "Nominatim geocode of the station place, snapped to the river centreline",
-    "geocode_place": "Chandrapur, Maharashtra, India",
+    "coord_source": "OpenStreetMap river centreline, read 2026-11-29 by vikas.singh.76: Wardha centreline ~0.7 km west of the verified Erai-Wardha confluence (19.87559, 79.30324), upstream; 'Hadasti' could not be found on OSM",
+    "geocode_place": "Erai-Wardha confluence near Ballarpur, Maharashtra, India",
     "bod_earliest": "9.4",
     "bod_earliest_year": "2021",
     "bod_latest": "9.4",
@@ -5848,8 +5848,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.5045475,
-     20.0967555
+     79.29631,
+     19.87664
     ]
    }
   },
@@ -5859,8 +5859,8 @@
     "station_code": "2721",
     "station": "Wardha, U/s ACC Ghuggus",
     "state": "Maharashtra",
-    "coord_source": "Nominatim geocode of the station place, snapped to the river centreline",
-    "geocode_place": "Chandrapur, Maharashtra, India",
+    "coord_source": "OpenStreetMap river centreline, read 2026-11-29 by vikas.singh.76: Wardha centreline ~0.95 km north of the ACC plant node (OSM node 9961291891), upstream before the river passes the plant",
+    "geocode_place": "Ghuggus, Maharashtra, India",
     "bod_earliest": "8.0",
     "bod_earliest_year": "2021",
     "bod_latest": "8.0",
@@ -5924,8 +5924,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.5045475,
-     20.0967555
+     79.08967,
+     19.92744
     ]
    }
   },
