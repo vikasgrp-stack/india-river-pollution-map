@@ -74,6 +74,22 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   the bubble to "Start here — Layers: choose what the map shows".
   — claimed by s.advitya, 2026-11-29. Branch
   `s.advitya/layers-hint-back`.
+- [ ] DM/CM guidance content (John, 2026-12-01): per-district DM cards +
+  state-wide UP CM section, from the DM/CM reachability research
+  (2026-11-30). Build first: Varanasi + Prayagraj. Content: verified
+  office contacts with checked dates, Janta Darshan / Samadhan Diwas
+  as published by that district, Jansunwai / 1076 steps in order,
+  "disposed ≠ solved" warning, honest note that no river/drain case
+  was found resolved via Jansunwai / Janta Darshan — press → NGT/NHRC
+  is the documented pollution route. Office contacts only, no personal
+  mobiles. — claimed by s.advitya, 2026-12-01.
+- [ ] Nashik UX fixes (John, 2026-11-30): from his Nashik screenshot —
+  (1) bolder drain icon: taller pipe body, thicker water streams, bigger
+  droplet, size floor 18→22px (max stays 48px), legend scale to match;
+  (2) corridor fill 0.04→0.08 so the 10 km corridor reads as shaded
+  land, not a stray black line. Positional research (real sites for the
+  29 Nashik features sharing one centroid coordinate) parked for later.
+  — claimed by s.advitya, 2026-11-30. Branch `s.advitya/nashik-ux-fixes`.
 - [ ] Onboarding walkthrough on first load (John, 2026-11-30): when
   the site loads, show a short guided walkthrough (search a town,
   Layers, town/drain panel, people & grievance, glossary) with a
@@ -82,8 +98,12 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   pattern as the Layers cue's `layersHintSeen` flag), not cookies —
   no server involvement, no consent banner; clearing site data
   resets it. A "Take the tour" entry re-opens it for anyone who
-  dismissed it. — claimed by s.advitya, 2026-11-30. Branch
-  `s.advitya/onboarding-walkthrough`.
+  dismissed it. Reworked 2026-11-30 after John's preview feedback
+  (v1 was a static card in one place): v2 moves the card to the
+  control each step describes and draws a highlight ring around it
+  (search button, Layers, the map itself, Action list); on phones
+  the card stays a bottom sheet and only the ring moves. — claimed
+  by s.advitya, 2026-11-30. Branch `s.advitya/onboarding-walkthrough`.
 - [ ] FIRST — Remove every link to the git repo from the site (John,
   2026-11-29): the site must not expose the repo. The only repo link
   on the site is the Report/feedback correction-issue link
@@ -357,11 +377,19 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   with the ×; opening a sheet only hides them for that load. See P0.
   Branch `s.advitya/layers-hint-back`.
 
+- Nashik UX fixes (s.advitya, 2026-11-30): bolder drain pipe icon +
+  corridor fill. Positional research parked for later. See P0. Branch
+  `s.advitya/nashik-ux-fixes`.
+
+- DM/CM guidance content (s.advitya, 2026-12-01): Varanasi + Prayagraj
+  DM cards + UP CM section, from the reachability research. See P0.
+
 - Onboarding walkthrough (s.advitya, 2026-11-30): short guided tour
   on first load (search, Layers, detail panel, people & grievance,
   glossary), "Don't show this again" checkbox + Skip, localStorage
   flag (same pattern as `layersHintSeen`), re-openable via a "Take
-  the tour" entry. See P0. Branch `s.advitya/onboarding-walkthrough`.
+  the tour" entry. V2 (2026-11-30): the card moves to each control
+  and highlights it. See P0. Branch `s.advitya/onboarding-walkthrough`.
 
 - Remove repo links from the site (s.advitya, 2026-11-29): the site
   must not expose the git repo — remove the correction-issue link
@@ -1027,6 +1055,24 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Nominatim nor labelled on OpenStreetMap, so no coordinate can be
   placed responsibly; no row added. Branch
   `vikas.singh.76/jalangi-station-2514`.
+- 2026-11-30 — vikas.singh.76: Skyline + tree town icon and bigger drain
+  pipes (user feedback): towns were a blue rounded square — now a
+  skyline of three buildings of different heights with white windows
+  plus a small green tree at the edge, so the icon reads as a
+  settlement; size still means population, blue unchanged. Drains are
+  bigger (drainSize 18 + 30*sqrt(load/maxLoad): 18px minimum instead
+  of 13, 48px maximum instead of 39; at 260 t/day max load, 1 t/day
+  is ~20px, 10 is ~24, 50 is ~31, 260 is 48). The pipe's water is now
+  three wavy streams flowing out of the open end (one line read as a
+  single drop, not a flow), plus the falling droplet; the three lines
+  stay legible at the 18px minimum and do not crowd the pipe body.
+  Legend towns use the skyline + tree, the town cluster bubble uses
+  it too, and the legend drain size scale matches the new sizes.
+  Smallest icons stay visible when zoomed in: the smallest town is
+  10px (17.5px at zoom 12 via --mk-scale) and the smallest drain is
+  18px (31.5px at zoom 12). Display only, app.js; no data files,
+  no styles.css change. Branch `vikas.singh.76/skyline-town-bigger-drains`.
+
 - 2026-11-29 — s.advitya: Nehru Drain + Allenganj Nala
   satellite look, Prayagraj (John approved 2026-11-28).
   Nehru Drain CLOSED: the pin sits exactly on a dark
@@ -1066,6 +1112,30 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   touched: Meerut is in people.geojson but not in people.csv — a
   pre-existing one-row mismatch. Branch
   `vikas.singh.76/ballaldighi-town-row-2`.
+- 2026-11-30 — vikas.singh.76: Red drain pipes + layer icons in the detail cards
+  (user feedback): the steel-grey pipe body did not read on the satellite
+  basemap, so the pipe body is now red (#cf4444) in pipeIcon and in the
+  legend pipe, while the water keeps the drain's status colour (red for a
+  high load, green for tapped) so the tapped signal survives; estimated
+  drains stay faded with a dashed outline, and the bigger drainSize and
+  three-line water from PR #62 are unchanged. The drain cluster bubble
+  was already red and is untouched. Every detail card now carries its
+  layer's icon inside the typeChip at the top (pipe for Drain and Drain
+  course, clarifier for STP, test tube for water quality, skyline + tree
+  for Town, diamond for Industry), reusing the map icon builders at
+  ~17px; the town card's "Plants vs NGT norms" heading carries the
+  clarifier too. The action list was checked and left alone: its headings
+  name a specific item, not a layer. Also fixed in this branch (user
+  feedback on the Layers panel): layerIcon() still showed the old droplet
+  for drains and a plain circle for water quality, towns and the corridor.
+  The Layers toggles now use the same shapes as the map markers via
+  clusterShapeSVG in currentColor — pipe for drains, clarifier for STPs,
+  test tube for water quality, skyline + tree for towns, dashed-rect
+  outline (RB_ICON.corridor) for the corridor; the diamond and wavy line
+  were already right and are untouched, and the button colours and
+  active/inactive states are unchanged. Display only, app.js + styles.css;
+  no data files. Branch `vikas.singh.76/red-drains-card-icons`.
+
 - 2026-11-29 — s.advitya: 10 km corridor buffer re-checked
   and rebuilt (John approved 2026-11-28). The old buffer was
   never built from the repo river line — it came from OSM
@@ -1091,6 +1161,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   geometry — no new totals invented here. Full record:
   `data/ganga/drains_audit_NOTES.md`. Branch
   `s.advitya/ganga-corridor-buffer`.
+- 2026-12-01 — vikas.singh.76: Siddipet (Godavari) STP locations, round 2 — REBASE of PR #49 onto current main: added the labelled 2 MLD STP (STP-TS-079, satellite-verified HIGH, 18.1189908, 78.8866824) and flagged STP-TS-003 (15 MLD Yellamagutta) with an asterisk: CPCB lists it under Siddipet but every Telangana MPR lists it under Nizamabad, and no Yellammagutta plant exists in Siddipet — kept, treated as unconfirmed. Branch vikas.singh.76/siddipet-2mld-asterisk-v2 (supersedes #49).
 - 2026-11-28 — vikas.singh.76: Sambhajinagar (Chhatrapati
   Sambhajinagar, Godavari) STP locations — first town of the
   Godavari remainder batch. MPCB publishes lat/long for every STP
@@ -1399,6 +1470,16 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Branch `s.advitya/remove-repo-links`.
 
 - 2026-11-29 — s.advitya: John picked drinking-water contamination (fluoride, arsenic, nitrate) as a new project — logged under Ideas / parked; next step is a viability check on the habitation data before any build.
+- 2026-11-30 — s.advitya: John reviewed the walkthrough preview (PR #63): the card stayed in one place instead of moving to each control — reworked it into a moving tour that highlights each control in turn (same branch). Note: my walkthrough claim was wiped from the backlog by vikas.singh.76's skyline-town push (based on a stale copy) and re-applied here.
+
+- 2026-11-30 — s.advitya: John approved the walkthrough (PR #63) with one change — the "?" button should animate on load so people know it can be clicked. Added a brief 3-pulse glow/scale on #tourBtn at load (respects prefers-reduced-motion); same branch.
+
+- 2026-11-30 — s.advitya: John picked the Nashik UX fixes over positional research for now — bolder drain icon (thicker pipe, bigger droplet, floor 18→22px) + visible corridor fill (0.04→0.08); positional research (real Nashik outfall/plant sites for the 29-feature centroid stack) parked for later. Claimed under P0 (branch s.advitya/nashik-ux-fixes).- 2026-12-01 — s.advitya: John picked 'Build it — Varanasi + Prayagraj first' for the DM/CM guidance content. Claimed under P0; building the guidance page with Varanasi + Prayagraj DM cards and the UP CM section from research_notes/dm-cm-reachability-20261130/report.md.
+
+
+
+
+
 - 2026-11-30 — s.advitya: John dropped the drinking-water contamination project after the viability check (PARTIAL) — habitation list unverified and shrinking, sample points already mapped; not going that route.
 
 - 2026-11-29 — s.advitya: Google Maps-style left panels on desktop

@@ -283,8 +283,8 @@ function drainColor(p) {
 }
 function drainSize(p, maxLoad) {
   const load = +p.bod_load_tpd;
-  if (load == null || isNaN(load) || load <= 0) return 13;
-  return Math.round(13 + 26 * Math.sqrt(load / maxLoad));
+  if (load == null || isNaN(load) || load <= 0) return 22;
+  return Math.round(22 + 26 * Math.sqrt(load / maxLoad));
 }
 function pipeIcon(p, maxLoad) {
   const color = drainColor(p);
@@ -292,16 +292,23 @@ function pipeIcon(p, maxLoad) {
   const faded = p.data_status === 'estimated';
   // a horizontal pipe with the open end showing and water flowing out —
   // a drain is a pipe carrying wastewater into the river, not a drop of
-  // water. The pipe body is neutral steel grey so the coloured water
-  // stands out: red for a high load, green for tapped. Size still means
-  // BOD load; estimated drains are faded with a dashed outline.
+  // water. The pipe body is red so it reads on the satellite basemap.
+  // Bolder drawing (John's Nashik screenshot, 2026-11-30): taller body,
+  // thicker streams, bigger droplet — the old fine lines read as a thin
+  // dash next to the plant's solid disc. Floor 22px (was 18), max 48px.
+  // the water still signals the status: red for a high load, green for
+  // tapped. Three wavy streams flow out of the open end (one line read
+  // as a single drop, not a flow), plus the falling droplet. Size still
+  // means BOD load; estimated drains are faded with a dashed outline.
   const svg = '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24">' +
-    '<rect x="1" y="8.5" width="14" height="7" rx="2.5" fill="#8b95a7" ' +
+    '<rect x="1" y="7" width="14" height="10" rx="3" fill="#cf4444" ' +
     'fill-opacity="' + (faded ? 0.55 : 0.95) + '" stroke="#fff" stroke-width="1.2" ' + (faded ? 'stroke-dasharray="2.5 1.8"' : '') + '/>' +
-    '<line x1="3" y1="10.2" x2="13" y2="10.2" stroke="#fff" stroke-width="1" stroke-linecap="round" opacity="0.45"/>' +
-    '<ellipse cx="15" cy="12" rx="2.1" ry="3.5" fill="#2f3640" fill-opacity="' + (faded ? 0.55 : 0.95) + '" stroke="#e5e7eb" stroke-width="1.1"/>' +
-    '<path d="M17 11.6 Q18.8 10.2 20.4 11.8 Q22 13.4 23.2 12" stroke="' + color + '" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-opacity="' + (faded ? 0.55 : 0.95) + '"/>' +
-    '<circle cx="20.8" cy="16.5" r="1.5" fill="' + color + '" fill-opacity="' + (faded ? 0.55 : 0.95) + '"/></svg>';
+    '<line x1="3" y1="9.5" x2="13" y2="9.5" stroke="#fff" stroke-width="1.2" stroke-linecap="round" opacity="0.45"/>' +
+    '<ellipse cx="15" cy="12" rx="2.1" ry="5" fill="#2f3640" fill-opacity="' + (faded ? 0.55 : 0.95) + '" stroke="#e5e7eb" stroke-width="1.1"/>' +
+    '<path d="M17.2 9 Q18.6 8.2 20 9 Q21.4 9.8 22.8 9" stroke="' + color + '" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-opacity="' + (faded ? 0.55 : 0.95) + '"/>' +
+    '<path d="M17.2 12 Q18.6 11.2 20 12 Q21.4 12.8 22.8 12" stroke="' + color + '" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-opacity="' + (faded ? 0.55 : 0.95) + '"/>' +
+    '<path d="M17.2 15 Q18.6 14.2 20 15 Q21.4 15.8 22.8 15" stroke="' + color + '" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-opacity="' + (faded ? 0.55 : 0.95) + '"/>' +
+    '<circle cx="20.8" cy="17" r="2" fill="' + color + '" fill-opacity="' + (faded ? 0.55 : 0.95) + '"/></svg>';
   return L.divIcon({ html: svg, className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
 }
 function stpColor(p) {
@@ -345,11 +352,24 @@ function townIcon(p) {
   const pop = +p.population_2011;
   const r = (pop && !isNaN(pop)) ? Math.max(5, Math.min(17, 4 + 13 * Math.sqrt(pop / 4500000))) : 6;
   const s = Math.round(r * 2);
-  // a rounded square — reads as a settlement at a glance, unlike the old
-  // plain circle, which was indistinguishable from a water-quality
-  // station. Size still means population; blue is unchanged.
+  // a skyline with a tree — three buildings of different heights plus a
+  // small green tree at the edge, which reads as a town/settlement at a
+  // glance, unlike the old rounded square. Size still means population;
+  // blue is unchanged. The tree stays green at every size so the
+  // settlement reads even at the smallest towns.
   const svg = '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24">' +
-    '<rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="#2563eb" stroke="#fff" stroke-width="1.4"/></svg>';
+    '<rect x="1" y="13" width="4.5" height="8" fill="#2563eb" stroke="#fff" stroke-width="1.2"/>' +
+    '<rect x="6.5" y="7" width="5" height="14" fill="#2563eb" stroke="#fff" stroke-width="1.2"/>' +
+    '<rect x="12.5" y="10" width="4" height="11" fill="#2563eb" stroke="#fff" stroke-width="1.2"/>' +
+    '<rect x="2.2" y="15" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="2.2" y="17.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="8" y="10" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="8" y="13" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="8" y="16" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="13.8" y="12.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="13.8" y="15.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="19.4" y="15" width="1.2" height="6" fill="#92400e"/>' +
+    '<circle cx="20" cy="12" r="3" fill="#16a34a" stroke="#fff" stroke-width="0.9"/></svg>';
   return L.divIcon({ html: svg, className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
 }
 function industryIcon(p) {
@@ -364,9 +384,11 @@ function industryIcon(p) {
    no cluster variant — the diamond marker already shows directly. */
 function clusterShapeSVG(kind, color, size) {
   if (kind === 'pipe') return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' +
-    '<rect x="1" y="8.5" width="14" height="7" rx="2.5" fill="' + color + '" stroke="#fff" stroke-width="1.2"/>' +
-    '<ellipse cx="15" cy="12" rx="2.1" ry="3.5" fill="#374151" stroke="#fff" stroke-width="1.1"/>' +
-    '<path d="M17 11.6 Q18.8 10.2 20.4 11.8 Q22 13.4 23.2 12" stroke="#fff" stroke-width="1.9" fill="none" stroke-linecap="round"/></svg>';
+    '<rect x="1" y="7" width="14" height="10" rx="3" fill="' + color + '" stroke="#fff" stroke-width="1.2"/>' +
+    '<ellipse cx="15" cy="12" rx="2.1" ry="5" fill="#374151" stroke="#fff" stroke-width="1.1"/>' +
+    '<path d="M17.2 9 Q18.6 8.2 20 9 Q21.4 9.8 22.8 9" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round"/>' +
+    '<path d="M17.2 12 Q18.6 11.2 20 12 Q21.4 12.8 22.8 12" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round"/>' +
+    '<path d="M17.2 15 Q18.6 14.2 20 15 Q21.4 15.8 22.8 15" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg>';
   if (kind === 'tube') return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' +
     '<path d="M9 3.2 L15 3.2 L15 15 A3 3 0 0 1 9 15 Z" fill="' + color + '" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>' +
     '<rect x="7.6" y="2" width="8.8" height="2.4" rx="1.2" fill="#fff" opacity="0.95"/></svg>';
@@ -375,8 +397,20 @@ function clusterShapeSVG(kind, color, size) {
     '<circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.30"/>' +
     '<line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/>' +
     '<circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
+  // skyline + tree (towns) — the default shape
   return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' +
-    '<rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="' + color + '" stroke="#fff" stroke-width="1.2"/></svg>';
+    '<rect x="1" y="13" width="4.5" height="8" fill="' + color + '" stroke="#fff" stroke-width="1.2"/>' +
+    '<rect x="6.5" y="7" width="5" height="14" fill="' + color + '" stroke="#fff" stroke-width="1.2"/>' +
+    '<rect x="12.5" y="10" width="4" height="11" fill="' + color + '" stroke="#fff" stroke-width="1.2"/>' +
+    '<rect x="2.2" y="15" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="2.2" y="17.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="8" y="10" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="8" y="13" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="8" y="16" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="13.8" y="12.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="13.8" y="15.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/>' +
+    '<rect x="19.4" y="15" width="1.2" height="6" fill="#92400e"/>' +
+    '<circle cx="20" cy="12" r="3" fill="#16a34a" stroke="#fff" stroke-width="0.9"/></svg>';
 }
 function clusterIcon(color, kind) {
   return function (cluster) {
@@ -396,7 +430,7 @@ function clusterIcon(color, kind) {
    magnitude, colour = status are all preserved in relative terms, and the
    tap target grows with the visual (transforms affect hit-testing).
    Scale is 1 at the default zoom 6 and grows to a 1.75 cap by zoom 12,
-   so the largest markers (39-40 px) reach ~70 px and never get absurd
+   so the largest markers (48 px) reach ~84 px and never get absurd
    at very high zoom. Cluster bubbles are excluded: they are already
    34-52 px and dissolve at zoom 12 (towns 10). Markers created later
    (river switch, filter rebuild) inherit the current scale from #map,
@@ -501,7 +535,7 @@ function buildLayers() {
   activeRivers().forEach((river) => {
     const data = state.data[river];
     riverLines.push(L.geoJSON(data.riverGeo, { style: { color: '#1d4ed8', weight: 3.5, opacity: 0.9 } }));
-    corridors.push(L.geoJSON(data.corridor, { style: { color: '#1a1a1a', weight: 3, opacity: 0.9, fillColor: '#3b82f6', fillOpacity: 0.04 } }));
+    corridors.push(L.geoJSON(data.corridor, { style: { color: '#1a1a1a', weight: 3, opacity: 0.9, fillColor: '#3b82f6', fillOpacity: 0.08 } }));
   });
   L_.river = L.layerGroup(riverLines).addTo(map);
   L_.corridor = L.layerGroup(corridors);
@@ -563,7 +597,7 @@ function buildLayers() {
   });
   L_.wq = wc;
   // --- towns (clustered) ---
-  const tc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#2563eb', 'square'), disableClusteringAtZoom: 10, maxClusterRadius: 60 });
+  const tc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#2563eb', 'skyline'), disableClusteringAtZoom: 10, maxClusterRadius: 60 });
   activeRivers().forEach((river) => {
     const data = state.data[river];
     data.people.features.forEach((f) => {
@@ -657,12 +691,22 @@ const RB_ICON = {
   shortcomings: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3Z"/><line x1="12" y1="10" x2="12" y2="14"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>',
   all: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>',
 };
+/* The Layers-panel toggle buttons use the same icon shapes as the map
+   markers, in the button's own colour (currentColor): the layer colour
+   when the layer is on, grey when it is off. clusterShapeSVG gives each
+   layer's shape in a single colour with white details — the same shapes
+   the cluster bubbles use — so the panel and the map always agree. The
+   droplet for drains and the plain-circle fallback are gone: every layer
+   now has its own shape here too. */
 function layerIcon(key) {
-  if (key === 'drains') return '<svg viewBox="0 0 24 24"><path d="M12 2.2C12 2.2 5.4 10.1 5.4 14.7a6.6 6.6 0 0 0 13.2 0C18.6 10.1 12 2.2 12 2.2Z" fill="currentColor"/></svg>';
-  if (key === 'stps') return '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="currentColor"/><circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.3"/><line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
+  if (key === 'drains') return clusterShapeSVG('pipe', 'currentColor', 24);
+  if (key === 'stps') return clusterShapeSVG('tank', 'currentColor', 24);
+  if (key === 'wq') return clusterShapeSVG('tube', 'currentColor', 24);
+  if (key === 'towns') return clusterShapeSVG('skyline', 'currentColor', 24);
   if (key === 'courses') return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 16c3-6 6 6 9 0s6 6 9 0"/></svg>';
   if (key === 'industries') return '<svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" fill="currentColor" transform="rotate(45 12 12)"/></svg>';
-  return '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/></svg>';
+  if (key === 'corridor') return RB_ICON.corridor;
+  return '';
 }
 function roundBtn(key, label, icon, color, active) {
   return '<button class="round-btn' + (active ? ' active' : '') + '" data-rb="' + key + '" type="button">' +
@@ -731,10 +775,10 @@ function legendTools(key) {
 function renderLegend() {
   const secOff = (k) => state.activeLayers.indexOf(k) === -1 ? ' lg-off' : '';
   const maxLoad = Math.max.apply(null, activeRivers().map((r) => RIVERS[r].maxDrainLoad));
-  const pipe = (fill, size, op) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><rect x="1" y="8.5" width="14" height="7" rx="2.5" fill="#8b95a7"' + (op ? ' fill-opacity="' + op + '"' : '') + ' stroke="#fff" stroke-width="1.2"/><ellipse cx="15" cy="12" rx="2.1" ry="3.5" fill="#2f3640"' + (op ? ' fill-opacity="' + op + '"' : '') + ' stroke="#e5e7eb" stroke-width="1.1"/><path d="M17 11.6 Q18.8 10.2 20.4 11.8 Q22 13.4 23.2 12" stroke="' + fill + '" stroke-width="1.9" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><circle cx="20.8" cy="16.5" r="1.5" fill="' + fill + '"' + (op ? ' fill-opacity="' + op + '"' : '') + '/></svg>';
+  const pipe = (fill, size, op) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><rect x="1" y="7" width="14" height="10" rx="3" fill="#cf4444"' + (op ? ' fill-opacity="' + op + '"' : '') + ' stroke="#fff" stroke-width="1.2"/><ellipse cx="15" cy="12" rx="2.1" ry="5" fill="#2f3640"' + (op ? ' fill-opacity="' + op + '"' : '') + ' stroke="#e5e7eb" stroke-width="1.1"/><path d="M17.2 9 Q18.6 8.2 20 9 Q21.4 9.8 22.8 9" stroke="' + fill + '" stroke-width="1.7" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><path d="M17.2 12 Q18.6 11.2 20 12 Q21.4 12.8 22.8 12" stroke="' + fill + '" stroke-width="1.7" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><path d="M17.2 15 Q18.6 14.2 20 15 Q21.4 15.8 22.8 15" stroke="' + fill + '" stroke-width="1.7" fill="none" stroke-linecap="round"' + (op ? ' stroke-opacity="' + op + '"' : '') + '/><circle cx="20.8" cy="17" r="2" fill="' + fill + '"' + (op ? ' fill-opacity="' + op + '"' : '') + '/></svg>';
   const tank = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="' + fill + '"/><circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.3"/><line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/><circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
   const tube = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><path d="M9 3.2 L15 3.2 L15 15 A3 3 0 0 1 9 15 Z" fill="' + fill + '" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><rect x="7.6" y="2" width="8.8" height="2.4" rx="1.2" fill="#fff" opacity="0.95"/></svg>';
-  const sq = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="' + fill + '" stroke="#fff" stroke-width="1.4"/></svg>';
+  const skyline = (fill, size) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><rect x="1" y="13" width="4.5" height="8" fill="' + fill + '" stroke="#fff" stroke-width="1.2"/><rect x="6.5" y="7" width="5" height="14" fill="' + fill + '" stroke="#fff" stroke-width="1.2"/><rect x="12.5" y="10" width="4" height="11" fill="' + fill + '" stroke="#fff" stroke-width="1.2"/><rect x="2.2" y="15" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="2.2" y="17.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="8" y="10" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="8" y="13" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="8" y="16" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="13.8" y="12.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="13.8" y="15.5" width="1.3" height="1.3" fill="#fff" opacity="0.9"/><rect x="19.4" y="15" width="1.2" height="6" fill="#92400e"/><circle cx="20" cy="12" r="3" fill="#16a34a" stroke="#fff" stroke-width="0.9"/></svg>';
   $('#legendBody').innerHTML =
     '<div class="lg-section' + secOff('drains') + '"><div class="lg-head"><span class="lg-name">Drains</span>' + legendTools('drains') + '</div>' +
     '<div class="lg-row"><span class="swatch">' + pipe('#cf4444', 20) + '</span><span><span class="lg-minis">' +
@@ -756,19 +800,19 @@ function renderLegend() {
     '<span class="lg-mini">' + tube('#9ca3af', 16) + '<i>no reading</i></span></span>' +
     '<span class="lg-cap">Latest BOD vs the 3 mg/l bathing limit</span></span></div></div>' +
     '<div class="lg-section' + secOff('towns') + '"><div class="lg-head"><span class="lg-name">Towns</span>' + legendTools('towns') + '</div>' +
-    '<div class="lg-row"><span class="swatch">' + sq('#2563eb', 18) + '</span><span><span class="lg-minis">' +
-    '<span class="lg-mini">' + sq('#2563eb', 10) + '<i>small</i></span>' +
-    '<span class="lg-mini">' + sq('#2563eb', 22) + '<i>large</i></span></span>' +
+    '<div class="lg-row"><span class="swatch">' + skyline('#2563eb', 18) + '</span><span><span class="lg-minis">' +
+    '<span class="lg-mini">' + skyline('#2563eb', 10) + '<i>small</i></span>' +
+    '<span class="lg-mini">' + skyline('#2563eb', 22) + '<i>large</i></span></span>' +
     '<span class="lg-cap">Size = population (2011) &middot; tap for people &amp; MLA</span></span></div></div>' +
     '<div class="lg-section' + secOff('industries') + '"><div class="lg-head"><span class="lg-name">Industries</span>' + legendTools('industries') + '</div>' +
     '<div class="lg-row"><span class="swatch">◆</span><span>Diamond, position approximate</span></div></div>' +
     '<div class="lg-section">' +
     '<div class="legend-scale">' +
     [1, 10, 50, 260].map((v) => {
-      const s = Math.round(13 + 26 * Math.sqrt(Math.min(v, maxLoad) / maxLoad));
+      const s = Math.round(22 + 26 * Math.sqrt(Math.min(v, maxLoad) / maxLoad));
       return '<span class="sc">' + pipe('#cf4444', s) + '<br>' + v + ' t/day</span>';
     }).join('') + '</div>' +
-    '<p class="lg-note">Drain load, tonnes per day. Zoom in: clusters split into single points. Plant locations: 33 of 151 Ganga plants and 15 of 149 Godavari plants are now plotted at their actual sites, verified on satellite imagery; the rest are town centroids.</p></div>';
+    '<p class="lg-note">Drain load, tonnes per day. Zoom in: clusters split into single points. Plant locations: 35 of 151 Ganga plants and 29 of 150 Godavari plants are now plotted at their actual sites, verified on satellite imagery; the rest are town centroids.</p></div>';
   syncSheetFades();
 }
 /* The Legend × toggles the layer — off, then back on again. It shares the
@@ -1069,9 +1113,18 @@ function explainerBOD() {
   return '<p class="note-box"><b>BOD</b> — Biochemical Oxygen Demand: the oxygen microbes need to break down the organic pollution in water. Higher BOD = more polluted. Bathing standard: 3 mg/l or less.</p>';
 }
 /* Prominent type label at the top of every detail card, so the card always
-   says what kind of thing it is about (drain, STP, monitoring station...). */
-function typeChip(label, desc, color) {
-  return '<div class="type-chip" style="--chip:' + color + '"><span class="type-chip-label">' + esc(label) + '</span><span class="type-chip-desc">' + esc(desc) + '</span></div>';
+   says what kind of thing it is about (drain, STP, monitoring station...).
+   The layer's map icon sits inside the chip, next to the label, so the
+   card carries the same shape as the map marker. */
+/* Small inline copy of a layer icon for cards and headings. Reuses the map
+   icon builders (or the cluster shape for a bare layer shape) so the card
+   icon is always the same shape as the map marker; only the size is forced
+   to chip size. */
+function chipIcon(html, size) {
+  return html.replace(/width="\d+(\.\d+)?"/, 'width="' + size + '"').replace(/height="\d+(\.\d+)?"/, 'height="' + size + '"');
+}
+function typeChip(label, desc, color, icon) {
+  return '<div class="type-chip" style="--chip:' + color + '">' + (icon ? '<span class="type-chip-icon">' + icon + '</span>' : '') + '<span class="type-chip-label">' + esc(label) + '</span><span class="type-chip-desc">' + esc(desc) + '</span></div>';
 }
 /* Location line for an STP card, driven by coord_accuracy. Coordinates come
    from latitude/longitude where the file carries them (Ganga) or from _lat/_lon
@@ -1103,7 +1156,7 @@ function showDrain(p) {
     : load >= 50 ? 'One of the worst drains on this river — ' + num(load) + ' tonnes of BOD a day, ' + (p.tapped === true ? 'partly intercepted' : 'entirely untapped') + '.'
     : load >= 10 ? 'A large drain — ' + num(load) + ' tonnes of BOD a day into the river.'
     : 'A small drain by load — ' + num(load) + ' tonnes of BOD a day. Small, but still raw sewage: a drain is never green.';
-  let html = typeChip('Drain', 'Carries sewage and wastewater into the river.', '#cf4444') + '<h2>' + esc(p.name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.source_type || '') + ' · ' + esc(p.river || '') + '</p>';
+  let html = typeChip('Drain', 'Carries sewage and wastewater into the river.', '#cf4444', chipIcon(pipeIcon(p, R.maxDrainLoad).options.html, 17)) + '<h2>' + esc(p.name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.source_type || '') + ' · ' + esc(p.river || '') + '</p>';
   html += takeaway(take);
   html += '<p>' + statusBadge + ' <span class="badge ' + (measured ? 'green' : p.data_status === 'estimated' ? 'amber' : 'grey') + '">' + esc(p.data_status || 'unknown') + '</span></p>';
   html += '<div class="kv">' +
@@ -1144,7 +1197,8 @@ function showStp(p) {
   const R = RIVERS[p._river];
   const isNew = p.is_new_plant === true;
   const util = p.utilisation_pct != null ? +p.utilisation_pct : (p.capacity_mld && p.utilised_mld != null ? (+p.utilised_mld / +p.capacity_mld) * 100 : null);
-  let html = typeChip('Sewage treatment plant', 'Treats sewage before it reaches the river.', '#7c53d6') + '<h2>' + esc(p.plant_name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.technology || '') + (isNew ? ' · <b>commissioned 2024–2026</b>' : '') + '</p>';
+  let html = typeChip('Sewage treatment plant', 'Treats sewage before it reaches the river.', '#7c53d6', chipIcon(stpIcon(p, R.maxStpCap).options.html, 17)) + '<h2>' + esc(p.plant_name) + (p.notes ? ' *' : '') + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.technology || '') + (isNew ? ' · <b>commissioned 2024–2026</b>' : '') + '</p>';
+  if (p.notes) html += '<p class="flag">* ' + esc(p.notes) + '</p>';
   const take = p.ngt_compliant === true ? 'One of the few plants that meets NGT norms — ' + (p._river === 'ganga' ? 'only 19 of 151 plants on the Ganga do.' : p._river === 'yamuna' ? 'only 3 of 115 plants on the Yamuna do.' : p._river === 'sabarmati' ? 'the first on the Sabarmati to do so.' : p._river === 'cauvery' ? 'the first on the Cauvery to do so.' : 'one of only 3 plants on the Godavari that do — Shirdi (16 MLD), Pathanpura (45 MLD) and Rehmat Nagar (25 MLD).')
     : p.ngt_compliant === false ? 'Fails NGT norms' + (p.noncompliance_reason ? ' — ' + esc(p.noncompliance_reason) : '.') + ' Treated sewage that is still too dirty to meet the standard.'
     : 'Never assessed against NGT norms — its outlet quality is not publicly graded.';
@@ -1161,7 +1215,7 @@ function showStp(p) {
   else if (p._river === 'ganga') html += '<p class="note-box">No effluent values published for this plant.</p>';
   else if (p._river === 'sabarmati') html += '<p class="note-box">No effluent values are published for Sabarmati plants — the one exception is Vasna 126 (outlet BOD 44.8 mg/l, World Bank ESIA). Compliance here is graded only from the March 2021 MPR flag.</p>';
   else if (p._river === 'cauvery') html += '<p class="note-box">No effluent values are published for any Cauvery plant — no per-plant outlet BOD is available, so NGT compliance cannot be shown for any of the 68 plants. This is a data limit, not a finding that plants fail. Compliance is graded only from the MPR &ldquo;Complied&rdquo; flag, which means the plant meets the consent standard (BOD 20 mg/l, MoEFCC 2017).</p>';
-  else if (p._river === 'godavari') html += '<p class="note-box">No per-plant total nitrogen or faecal coliform value is published anywhere, and 123 of the 149 plants have no effluent value at all — so the 3-meets-NGT count is partly a data limit. NGT compliance here was graded from the effluent values in the Maharashtra MPR March 2026 annexure where published; those values were not carried into the plant rows, so no outlet-quality bars can be shown.</p>';
+  else if (p._river === 'godavari') html += '<p class="note-box">No per-plant total nitrogen or faecal coliform value is published anywhere, and 124 of the 150 plants have no effluent value at all — so the 3-meets-NGT count is partly a data limit. NGT compliance here was graded from the effluent values in the Maharashtra MPR March 2026 annexure where published; those values were not carried into the plant rows, so no outlet-quality bars can be shown.</p>';
 
   if (p._river === 'ganga') {
     /* ---- Ganga accountability (stp_accountability.csv fields) ---- */
@@ -1205,7 +1259,7 @@ function showStp(p) {
       : p._river === 'cauvery'
       ? 'None of the 68 Cauvery plants discloses any budget figure — no sanctioned cost, funds released/utilised, contractor or award date is published for any of them. No party attribution (who built it / who manages it now) has been compiled for Cauvery plants either — those lines are shown only for Ganga plants, never guessed.'
       : p._river === 'godavari'
-      ? 'Only 6 of the 149 Godavari plants disclose a budget figure (₹516.26 crore across the six); 13 partially, 130 not at all. Funds released vs utilised are disclosed for 0 of 149 plants, and no annual O&amp;M figure is published anywhere. No party attribution (who built it / who manages it now) has been compiled for Godavari plants either — those lines are shown only for Ganga plants, never guessed.'
+      ? 'Only 6 of the 150 Godavari plants disclose a budget figure (₹516.26 crore across the six); 13 partially, 131 not at all. Funds released vs utilised are disclosed for 0 of 150 plants, and no annual O&amp;M figure is published anywhere. No party attribution (who built it / who manages it now) has been compiled for Godavari plants either — those lines are shown only for Ganga plants, never guessed.'
       : 'Only 2 of the 115 Yamuna plants fully disclose their budget, 36 partially, 77 not at all. No party attribution (who built it / who manages it now) has been compiled for Yamuna plants — those lines are shown only for Ganga plants, never guessed.') + '</p>';
     html += actionBox(
       p.ngt_compliant === false ? 'Bring the outlet within NGT norms and publish the plant\u2019s budget and O&M spending.'
@@ -1219,7 +1273,7 @@ function showStp(p) {
 function showWq(p) {
   const bod = +p.bod_latest, doV = +p.do_latest;
   const over = !isNaN(bod) && bod > 3;
-  let html = typeChip('Water-quality monitoring station', 'Where river water is sampled and tested.', '#2f7ea8') + '<h2>' + esc(p.station) + '</h2><p class="sub">' + esc(p.state) + ' · water-quality station · ' + esc(p.source || 'Ganga Knowledge Portal') + '</p>';
+  let html = typeChip('Water-quality monitoring station', 'Where river water is sampled and tested.', '#2f7ea8', chipIcon(wqIcon(p).options.html, 17)) + '<h2>' + esc(p.station) + '</h2><p class="sub">' + esc(p.state) + ' · water-quality station · ' + esc(p.source || 'Ganga Knowledge Portal') + '</p>';
   html += takeaway(isNaN(bod) ? 'No recent BOD reading published for this station.'
     : over ? 'Latest BOD ' + num(bod) + ' mg/l — ' + Math.round(bod / 3 * 10) / 10 + '× the 3 mg/l bathing standard. This stretch is not safe for bathing.'
     : 'Latest BOD ' + num(bod) + ' mg/l — within the 3 mg/l bathing standard.');
@@ -1255,7 +1309,8 @@ function showWq(p) {
   openPanel(html);
 }
 function showCourse(p) {
-  let html = typeChip('Drain course', 'The path this drain takes to the river.', '#b45309') + '<h2>' + esc(p.drain_name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · drain course to the river</p>';
+  const R = RIVERS[p._river];
+  let html = typeChip('Drain course', 'The path this drain takes to the river.', '#b45309', chipIcon(pipeIcon(p, R.maxDrainLoad).options.html, 17)) + '<h2>' + esc(p.drain_name) + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · drain course to the river</p>';
   html += takeaway('This drain runs ' + num(p.course_length_km) + ' km to the river, adding ' + num(p.bod_load_tpd) + ' tonnes of BOD a day — ' + (p.tapped_status === 'Tapped' ? 'intercepted' : 'untapped') + '.');
   html += '<div class="kv">' +
     '<div class="cell"><div class="k">Length</div><div class="v">' + num(p.course_length_km) + ' <small>km</small></div></div>' +
@@ -1269,7 +1324,7 @@ function showCourse(p) {
   openPanel(html);
 }
 function showIndustry(p) {
-  let html = typeChip('Industry', 'Industrial unit in the river catchment.', '#475569') + '<h2>' + esc(p.name) + '</h2><p class="sub">' + esc(p.industry_type || '') + ' · ' + esc(p.town) + ' · ' + esc(p.state) + '</p>';
+  let html = typeChip('Industry', 'Industrial unit in the river catchment.', '#475569', industryIcon(p).options.html.replace('margin:3px', 'margin:0')) + '<h2>' + esc(p.name) + '</h2><p class="sub">' + esc(p.industry_type || '') + ' · ' + esc(p.town) + ' · ' + esc(p.state) + '</p>';
   html += takeaway('Industry on the ' + esc(p.drain_name || 'river') + ' catchment. ' + (p.effluent_mld ? 'Consented/design effluent: ' + num(p.effluent_mld) + ' MLD.' : 'No effluent figure published for this unit.'));
   if (p.effluent_mld) html += '<div class="kv"><div class="cell"><div class="k">Effluent (consented/design)</div><div class="v">' + num(p.effluent_mld) + ' <small>MLD</small></div></div>' +
     '<div class="cell"><div class="k">Linked drain</div><div class="v" style="font-size:13px">' + esc(p.drain_name || 'catchment only') + '</div></div></div>';
@@ -1286,7 +1341,7 @@ function showTown(p) {
   const t = townStats(river, p.town);
   const anchor = river === 'ganga' && ANCHOR_TOWNS.includes(p.town);
   const rr = anchor && state.religionRuling ? state.religionRuling[p.town] : null;
-  let html = typeChip('Town', 'Town on the river corridor.', '#2563eb') + '<h2>' + esc(p.town) + '</h2><p class="sub">' + esc(p.state) + ' · Census 2011 town · ' + esc(p.population_basis || '') + '</p>';
+  let html = typeChip('Town', 'Town on the river corridor.', '#2563eb', chipIcon(townIcon(p).options.html, 17)) + '<h2>' + esc(p.town) + '</h2><p class="sub">' + esc(p.state) + ' · Census 2011 town · ' + esc(p.population_basis || '') + '</p>';
   if (state.userLoc) {
     const feat = state.data[river].people.features.find((f) => f.properties.town === p.town);
     if (feat && feat.geometry) {
@@ -1326,7 +1381,7 @@ function townTabTreat(p, t, river) {
   h += hbarRow('Treatment capacity', t.capacity, Math.max(t.untapped, t.capacity, 1), '#2563eb', num(t.capacity, 0) + ' MLD',
     'Treatment capacity: ' + num(t.capacity, 0) + ' MLD across ' + t.stps + ' plant' + (t.stps === 1 ? '' : 's'));
   h += '<div class="big-pct">' + shortfallPct + '%</div><div class="big-pct-label">shortfall — the share of the town&rsquo;s sewage flow with no treatment capacity behind it</div>';
-  h += '<div class="chart-title">Plants vs NGT norms — one dot per plant</div><div class="dot-row">' +
+  h += '<div class="chart-title"><span class="h-ico">' + clusterShapeSVG('tank', '#7c53d6', 16) + '</span>Plants vs NGT norms — one dot per plant</div><div class="dot-row">' +
     Array.from({ length: t.stps }, (_, i) => {
       const st = state.data[river].stps.features.filter((f) => f.properties.town === p.town)[i];
       const c = !st ? '#9ca3af' : st.properties.ngt_compliant === true ? '#16a34a' : st.properties.ngt_compliant === false ? '#cf4444' : '#9ca3af';
@@ -1705,20 +1760,20 @@ function renderDataTabSingle(river) {
     kpi.innerHTML =
       '<div class="kpi"><div class="n"><span data-count="97" data-dec="0">97</span></div><div class="l">drains listed</div><div class="s">1 measured · 1 estimated · 95 never measured</div></div>' +
       '<div class="kpi"><div class="n"><span data-count="8.5" data-dec="1">8.5</span> t/day</div><div class="l">measured BOD load into the river</div><div class="s">one measured drain only (Nashik city nallas); estimated 13.75 t/day kept separate</div></div>' +
-      '<div class="kpi"><div class="n"><span data-count="3" data-dec="0">3</span> of 149</div><div class="l">treatment plants meet NGT norms</div><div class="s">23 fail · 123 not assessed · 20 meet MoEFCC 2017 — partly a data limit</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="3" data-dec="0">3</span> of 150</div><div class="l">treatment plants meet NGT norms</div><div class="s">23 fail · 124 not assessed · 20 meet MoEFCC 2017 — partly a data limit</div></div>' +
       '<div class="kpi"><div class="n"><span data-count="74.7" data-dec="1">74.7</span>%</div><div class="l">plant utilisation</div><div class="s">1,053.95 of 1,410.25 MLD assessed capacity actually treated · Telangana only 13.8%</div></div>' +
       '<div class="kpi"><div class="n">10.6M</div><div class="l">people in the 10 km corridor (2020)</div><div class="s">GHSL 10.63M vs WorldPop 10.56M — only 0.6% apart</div></div>' +
-      '<div class="kpi"><div class="n">6 of 149</div><div class="l">plants disclose any budget figure</div><div class="s">₹516.26 crore across the six · funds released/utilised: 0 of 149 · no O&amp;M figure anywhere</div></div>';
+      '<div class="kpi"><div class="n">6 of 150</div><div class="l">plants disclose any budget figure</div><div class="s">₹516.26 crore across the six · funds released/utilised: 0 of 150 · no O&amp;M figure anywhere</div></div>';
     $('#findingsText').innerHTML =
       '<p><b>Only 2 of 97 drains have a published flow.</b> The biggest single load is the Nalla Channel at Rajahmundry — 13.75 tonnes of BOD a day, estimated — and the only measured drain is Nashik&rsquo;s city nallas at 8.5 tonnes a day (NEERI, 2014). The other 95 drains are named in state reports but have no published flow or BOD at all.</p>' +
       '<p><b>The worst station is Vasistha downstream of Narasapuram: BOD 58.0 mg/l</b> (2019–21 maximum). The worst stretch is the Maharashtra main stem, BOD up to 28.0 mg/l, Priority II. The lowest oxygen recorded is 1.6 mg/l in the Nakkavagu (June 2021).</p>' +
-      '<p><b>Only 3 of 149 plants meet NGT norms</b> (Shirdi 16, Pathanpura 45, Rehmat Nagar 25); 23 fail and 123 have never been assessed — no effluent value exists for them at all. All 12 Nagpur plants fail. 80 plants are still only proposed (510.5 MLD) and 18 under construction (714.25 MLD) — nearly half the 2,648 MLD capacity does not exist yet.</p>';
+      '<p><b>Only 3 of 150 plants meet NGT norms</b> (Shirdi 16, Pathanpura 45, Rehmat Nagar 25); 23 fail and 124 have never been assessed — no effluent value exists for them at all. All 12 Nagpur plants fail. 80 plants are still only proposed (510.5 MLD) and 18 under construction (714.25 MLD) — nearly half the 2,648 MLD capacity does not exist yet.</p>';
     $('#accountabilityText').innerHTML =
-      '<p><b>Budgets:</b> only 6 of 149 plants disclose a budget figure (₹516.26 crore across the six); 13 partially, 130 not at all. <b>Funds released vs utilised are disclosed for 0 of 149 plants,</b> and no annual O&amp;M figure is published anywhere. Contractor named for 1 scheme only. <b>No party attribution</b> (who built each plant / who manages it now) has been compiled for Godavari plants; those lines appear only on Ganga plant cards.</p>' +
+      '<p><b>Budgets:</b> only 6 of 150 plants disclose a budget figure (₹516.26 crore across the six); 13 partially, 131 not at all. <b>Funds released vs utilised are disclosed for 0 of 150 plants,</b> and no annual O&amp;M figure is published anywhere. Contractor named for 1 scheme only. <b>No party attribution</b> (who built each plant / who manages it now) has been compiled for Godavari plants; those lines appear only on Ganga plant cards.</p>' +
       '<p><b>Operators:</b> no operator is named except SCCL Rudrampur and AMC O&amp;M (Aurangabad).</p>';
     $('#methodText').innerHTML =
       '<p><b>Drains (97):</b> Maharashtra, Telangana and Andhra Pradesh Monthly Progress Reports plus the NEERI Nashik study (2013–14) — no CPCB drain inventory exists for the Godavari. One drain is measured (Nashik city nallas aggregate, 68 MLD × 125 mg/l BOD, NEERI 2014 = 8.5 TPD); one is estimated (Rajahmundry Nalla Channel, 55 MLD × 250 mg/l raw-sewage BOD, the same method as the Ganga estimates); 95 are unmeasured (named in an MPR, no published flow or BOD). Measured and estimated totals are always shown separately and never summed. Telangana MPRs count 83 more drains but never name or locate them, so they are not in this file.</p>' +
-      '<p><b>Treatment plants (149):</b> CPCB National Inventory of STPs, March 2021, Maharashtra MPR March 2026, Telangana MPRs (June 2020, June–August 2022) and AP MPR January 2025. Capacity 2,648.0 MLD (Maharashtra 70 plants, Telangana 76, Andhra Pradesh 3); operational 44, under construction 18, not in operation 7, proposed 80 (510.5 MLD). Utilisation known for 46 plants (1,053.95 MLD). NGT compliance is graded from per-plant effluent values in the Maharashtra MPR March 2026 annexure where published — but those values were not carried into the plant rows, so outlet-quality bars cannot be shown. 15 of the 149 plants are now plotted at their actual sites, verified on satellite imagery (Nashik 10, Nagpur 5); the rest remain town centroids.</p>' +
+      '<p><b>Treatment plants (150):</b> CPCB National Inventory of STPs, March 2021, Maharashtra MPR March 2026, Telangana MPRs (June 2020, June–August 2022) and AP MPR January 2025. Capacity 2,650.0 MLD (Maharashtra 70 plants, Telangana 77, Andhra Pradesh 3); operational 44, under construction 18, not in operation 7, proposed 80 (510.5 MLD), status unconfirmed 1. Utilisation known for 46 plants (1,053.95 MLD). NGT compliance is graded from per-plant effluent values in the Maharashtra MPR March 2026 annexure where published — but those values were not carried into the plant rows, so outlet-quality bars cannot be shown. 29 of the 150 plants are now plotted at their actual sites, verified on satellite imagery (Nashik 10, Nagpur 5, Sambhajinagar 3, Nanded 3, Chandrapur 2, Siddipet 2, Rajahmundry 2, Hinganghat 2); the rest remain town centroids.</p>' +
       '<p><b>Water quality (86 stations):</b> snapshots, not a continuous series — 70 stations carry CPCB Polluted River Stretches 2022 maxima (2019–21, stored as 2021 values); Telangana stations have June–July 2021 monthly samples (the only two comparable points); Andhra Pradesh stations are single January 2025 values. No station has a continuous annual series. No Indravati/Sabari stations; no Chhattisgarh/Odisha MPR was obtained.</p>' +
       '<p><b>Population:</b> a 10 km buffer around the Godavari centreline (OSM relation 2826093, 1,511.3 km), summed from GHSL GHS-POP R2023A (2020) — 10.63 million — with a WorldPop 2020 cross-check of 10.56 million, only 0.6% apart. Town populations are Census of India 2011; all 87 towns have a verified figure.</p>';
     $('#sourceList').innerHTML =
@@ -1733,13 +1788,13 @@ function renderDataTabSingle(river) {
       '<li>OpenStreetMap (river centreline, relation 2826093) — non-government, labelled as such</li>';
     $('#gapsList').innerHTML =
       '<li><b>Drains are the weakest layer</b> — 95 of 97 have no published flow or BOD. Telangana MPRs count 83 more drains but never name or locate them.</li>' +
-      '<li><b>No per-plant total nitrogen or faecal coliform value</b> is published anywhere; 123 of 149 plants have no effluent value at all.</li>' +
-      '<li><b>Budgets undisclosed for 130 of 149 plants;</b> funds released/utilised for 0 of 149; no O&amp;M figures; no operators named (except two).</li>' +
+      '<li><b>No per-plant total nitrogen or faecal coliform value</b> is published anywhere; 124 of 150 plants have no effluent value at all.</li>' +
+      '<li><b>Budgets undisclosed for 131 of 150 plants;</b> funds released/utilised for 0 of 150; no O&amp;M figures; no operators named (except two).</li>' +
       '<li><b>Water quality is snapshots, not a series;</b> no Indravati/Sabari stations; no Chhattisgarh/Odisha MPR obtained.</li>' +
       '<li><b>Telangana STP status after 2022 is unknown</b> — the newest Telangana MPR is June–August 2022.</li>' +
       '<li><b>No drain courses;</b> no tributary centrelines drawn (main stem only); delta distributaries (Gautami/Vasishta) not drawn as separate lines.</li>' +
       '<li><b>Godavari towns have no religion shares, no 20-year ruling history and no urban/rural split</b> compiled — the flyout says so plainly; literacy is blank for 55 towns.</li>' +
-      '<li><b>Most plant points are still town centroids</b> — 15 of 149 plants are now plotted at their actual sites, verified on satellite imagery; drain points are all town centroids, no public source gives drain-site coordinates. River length is 1,511.3 km on the OSM centreline vs 1,465 km published — the OSM line follows meanders.</li>' +
+      '<li><b>Most plant points are still town centroids</b> — 29 of 150 plants are now plotted at their actual sites, verified on satellite imagery; drain points are all town centroids, no public source gives drain-site coordinates. River length is 1,511.3 km on the OSM centreline vs 1,465 km published — the OSM line follows meanders.</li>' +
       '<li><b>One conflict is unresolved:</b> the Nashik new-STP plan (MPR March 2026) vs the September 2026 Kumbh plan — only the Kumbh plan is recorded, to avoid double-counting ~210 MLD.</li>';
   }
   const dl = $('#downloadList');
@@ -1751,7 +1806,7 @@ function renderDataTabSingle(river) {
     ? [['drains.geojson', 'Drains — 11 records'], ['drains.csv', 'Drains — CSV'], ['stps.geojson', 'Treatment plants — 24 records'], ['stps.csv', 'Treatment plants — CSV'], ['stp_budgets.csv', 'Plant budgets — 24 rows'], ['water_quality.geojson', 'Water-quality stations — 10 records'], ['people.geojson', 'Towns — 12 records (Census 2011 + MLAs)'], ['drain_courses.geojson', 'Drain courses — 0 lines'], ['industries.geojson', 'Industries — 1 aggregate row'], ['population.json', 'Corridor population method + totals']]
     : river === 'cauvery'
     ? [['drains.geojson', 'Drains — 14 records'], ['drains.csv', 'Drains — CSV'], ['stps.geojson', 'Treatment plants — 68 records'], ['stps.csv', 'Treatment plants — CSV'], ['stp_budgets.csv', 'Plant budgets — 68 rows'], ['water_quality.geojson', 'Water-quality stations — 22 records'], ['people.geojson', 'Towns — 41 records (Census 2011 + MLAs)'], ['drain_courses.geojson', 'Drain courses — 0 lines'], ['industries.geojson', 'Industries — 8 aggregate rows'], ['population.json', 'Corridor population method + totals']]
-    : [['drains.geojson', 'Drains — 97 records'], ['drains.csv', 'Drains — CSV'], ['stps.geojson', 'Treatment plants — 149 records'], ['stps.csv', 'Treatment plants — CSV'], ['stp_budgets.csv', 'Plant budgets — 149 rows'], ['water_quality.geojson', 'Water-quality stations — 86 records'], ['people.geojson', 'Towns — 87 records (Census 2011 + MLAs)'], ['drain_courses.geojson', 'Drain courses — 0 lines'], ['industries.geojson', 'Industries — 10 rows'], ['population.json', 'Corridor population method + totals']];
+    : [['drains.geojson', 'Drains — 97 records'], ['drains.csv', 'Drains — CSV'], ['stps.geojson', 'Treatment plants — 150 records'], ['stps.csv', 'Treatment plants — CSV'], ['stp_budgets.csv', 'Plant budgets — 150 rows'], ['water_quality.geojson', 'Water-quality stations — 86 records'], ['people.geojson', 'Towns — 87 records (Census 2011 + MLAs)'], ['drain_courses.geojson', 'Drain courses — 0 lines'], ['industries.geojson', 'Industries — 10 rows'], ['population.json', 'Corridor population method + totals']];
   dl.innerHTML = files.map(([f, label]) => '<li><a href="data/' + river + '/' + f + '" download>' + esc(label) + '</a> <span style="color:var(--muted)">(' + f + ')</span></li>').join('');
 }
 function renderDataTab() {
