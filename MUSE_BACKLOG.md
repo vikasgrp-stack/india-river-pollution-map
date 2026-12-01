@@ -90,7 +90,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   land, not a stray black line. Positional research (real sites for the
   29 Nashik features sharing one centroid coordinate) parked for later.
   — claimed by s.advitya, 2026-11-30. Branch `s.advitya/nashik-ux-fixes`.
-- [ ] Onboarding walkthrough on first load (John, 2026-11-30): when
+- [x] Onboarding walkthrough on first load (John, 2026-11-30): when
   the site loads, show a short guided walkthrough (search a town,
   Layers, town/drain panel, people & grievance, glossary) with a
   "Don't show this again" checkbox and Skip on every step, so
@@ -103,7 +103,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   control each step describes and draws a highlight ring around it
   (search button, Layers, the map itself, Action list); on phones
   the card stays a bottom sheet and only the ring moves. — claimed
-  by s.advitya, 2026-11-30. Branch `s.advitya/onboarding-walkthrough`.
+  by s.advitya, 2026-11-30. Branch `s.advitya/onboarding-walkthrough`. Merged 2026-12-01 (PR #63, merge a80504fb).
 - [ ] FIRST — Remove every link to the git repo from the site (John,
   2026-11-29): the site must not expose the repo. The only repo link
   on the site is the Report/feedback correction-issue link
@@ -383,13 +383,6 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 
 - DM/CM guidance content (s.advitya, 2026-12-01): Varanasi + Prayagraj
   DM cards + UP CM section, from the reachability research. See P0.
-
-- Onboarding walkthrough (s.advitya, 2026-11-30): short guided tour
-  on first load (search, Layers, detail panel, people & grievance,
-  glossary), "Don't show this again" checkbox + Skip, localStorage
-  flag (same pattern as `layersHintSeen`), re-openable via a "Take
-  the tour" entry. V2 (2026-11-30): the card moves to each control
-  and highlights it. See P0. Branch `s.advitya/onboarding-walkthrough`.
 
 - Remove repo links from the site (s.advitya, 2026-11-29): the site
   must not expose the git repo — remove the correction-issue link
@@ -1475,7 +1468,11 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 
 - 2026-11-30 — s.advitya: John approved the walkthrough (PR #63) with one change — the "?" button should animate on load so people know it can be clicked. Added a brief 3-pulse glow/scale on #tourBtn at load (respects prefers-reduced-motion); same branch.
 
-- 2026-11-30 — s.advitya: John picked the Nashik UX fixes over positional research for now — bolder drain icon (thicker pipe, bigger droplet, floor 18→22px) + visible corridor fill (0.04→0.08); positional research (real Nashik outfall/plant sites for the 29-feature centroid stack) parked for later. Claimed under P0 (branch s.advitya/nashik-ux-fixes).- 2026-12-01 — s.advitya: John picked 'Build it — Varanasi + Prayagraj first' for the DM/CM guidance content. Claimed under P0; building the guidance page with Varanasi + Prayagraj DM cards and the UP CM section from research_notes/dm-cm-reachability-20261130/report.md.
+- 2026-12-01 — s.advitya: Merged PR #63 (walkthrough, merge a80504fb) after John's go-ahead; branch updated with main first (PR #65 had landed after the branch was cut), preview re-verified (tour auto-opens, all 5 steps, '?' pulse, no regressions), live-verified on production (tourBtn in served files). Phone width still unverified.
+
+- 2026-11-30 — s.advitya: John picked the Nashik UX fixes over positional research for now — bolder drain icon (thicker pipe, bigger droplet, floor 18→22px) + visible corridor fill (0.04→0.08); positional research (real Nashik outfall/plant sites for the 29-feature centroid stack) parked for later. Claimed under P0 (branch s.advitya/nashik-ux-fixes).
+
+- 2026-12-01 — s.advitya: John picked 'Build it — Varanasi + Prayagraj first' for the DM/CM guidance content. Claimed under P0; building the guidance page with Varanasi + Prayagraj DM cards and the UP CM section from research_notes/dm-cm-reachability-20261130/report.md.
 
 
 
