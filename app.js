@@ -75,6 +75,7 @@ const state = {
   religionRuling: null,
   standards: null,
   treatmentGap: null, // data/treatment_gap.json, fetched once at init (PR #33)
+  sourceDocuments: null, // data/source_documents.json, fetched once at init — direct links for card sources
   stdParam: 'BOD',
   userLoc: null,            // { lat, lng } once the user taps "Near me"
 };
@@ -1102,8 +1103,45 @@ function openPanel(html) {
   closeFlyouts();
 }
 $('#panelClose').addEventListener('click', () => { $('#detailPanel').hidden = true; });
+/* Direct source links (data/source_documents.json): a record's source string
+   is split on "; " — each segment naming a document in the registry renders
+   as a link straight to that document (new tab); segments with no registry
+   entry stay plain text, and the whole line is unchanged when the registry
+   failed to load. Matching is on a normalised form (lowercase, month names
+   shortened, punctuation stripped) so "Mar 2021" and "March 2021 (data as
+   of 30.06.2020)" match the same entry. */
+function normalizeSource(s) {
+  return String(s || '').toLowerCase()
+    .replace(/\bjanuary\b/g, 'jan').replace(/\bfebruary\b/g, 'feb').replace(/\bseptember\b/g, 'sep')
+    .replace(/\bsept\b/g, 'sep').replace(/\boctober\b/g, 'oct').replace(/\bnovember\b/g, 'nov')
+    .replace(/\bdecember\b/g, 'dec').replace(/\baugust\b/g, 'aug').replace(/\bapril\b/g, 'apr')
+    .replace(/\bjune\b/g, 'jun').replace(/\bjuly\b/g, 'jul').replace(/\bmarch\b/g, 'mar')
+    .replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function findSourceDoc(segment) {
+  const docs = state.sourceDocuments && state.sourceDocuments.documents;
+  if (!docs) return null;
+  const norm = normalizeSource(segment);
+  if (!norm) return null;
+  for (const d of docs) {
+    for (const alt of (d.match || [])) {
+      if (alt.every((phrase) => norm.indexOf(phrase) !== -1)) return d;
+    }
+  }
+  return null;
+}
 function srcLine(source, asOf) {
-  return '<p class="src">Source: ' + esc(source || '—') + (asOf ? ' · as of ' + esc(asOf) : '') + '. <a href="#" onclick="switchTab(\'data\');return false;">See methodology &amp; sources</a></p>';
+  const text = source || '—';
+  let body;
+  if (state.sourceDocuments) {
+    body = text.split('; ').map((seg) => {
+      const doc = findSourceDoc(seg);
+      return doc ? '<a href="' + esc(doc.url) + '" target="_blank" rel="noopener" title="Open the source document (new tab)">' + esc(seg) + ' &#8599;</a>' : esc(seg);
+    }).join('; ');
+  } else {
+    body = esc(text);
+  }
+  return '<p class="src">Source: ' + body + (asOf ? ' · as of ' + esc(asOf) : '') + '. <a href="#" onclick="switchTab(\'data\');return false;">See methodology &amp; sources</a></p>';
 }
 function takeaway(text) { return '<p class="takeaway">' + text + '</p>'; }
 function actionBox(what, who) {
@@ -2302,6 +2340,7 @@ function readShareParams() {
 (async function init() {
   try { state.religionRuling = await fetchJSON('data/religion_ruling.json'); } catch (e) { state.religionRuling = {}; }
   try { state.treatmentGap = await fetchJSON('data/treatment_gap.json'); } catch (e) { state.treatmentGap = null; }
+  try { state.sourceDocuments = await fetchJSON('data/source_documents.json'); } catch (e) { state.sourceDocuments = null; }
   renderStandards();
   renderGlossary();
   const shareRiver = readShareParams();

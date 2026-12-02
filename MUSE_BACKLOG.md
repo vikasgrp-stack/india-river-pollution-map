@@ -1194,6 +1194,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   known as Nakshatrawadi (same plant, not a second one).
   Godavari satellite-verified 15 -> 18. Branch
   `vikas.singh.76/sambhajinagar-stp-locations`.
+- 2026-12-01 — vikas.singh.76: Direct source links on detail cards — every card's source now links straight to the document it came from (new tab), with 'See methodology & sources' kept as a secondary link. New data/source_documents.json registry (26 documents: CPCB STP inventory 2021, CPCB pre-monsoon 2023 drains, CPCB OA 06/2012 Dec 2023 status report, CPCB polluted river stretches 2022, Ganga Knowledge Portal, 5 NGRBA state STP reports, 10 state monthly progress reports, Rajya Sabha Q.2649, NEERI Godavari Ch. 3 & 5, NGT Southern Zone order 31 Jan 2022, KSPCB water-quality reports); app.js srcLine splits composite sources on '; ' and links each cited document, matching on a normalised form so 'Mar 2021' and 'March 2021' match the same entry; fetch failure falls back to the old plain-text rendering. Verified: harness verify_direct_source_links.js 24/24 — 2,305 of 3,034 card calls get a direct link (97.9% of the 2,354 calls with a non-empty source); 680 town cards have no recorded source and stay plain. Branch vikas.singh.76/direct-source-links.
 - 2026-11-29 — s.advitya: Tributary drains audit, batch A
   (John approved 2026-11-28). The 199 drains with river !=
   Ganga; 11 already had courses (347.76 tpd), 188 uncoursed
