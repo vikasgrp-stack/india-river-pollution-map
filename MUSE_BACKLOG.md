@@ -83,6 +83,21 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   was found resolved via Jansunwai / Janta Darshan — press → NGT/NHRC
   is the documented pollution route. Office contacts only, no personal
   mobiles. — claimed by s.advitya, 2026-12-01.
+- [ ] Location audit — Yamuna, Sabarmati, Cauvery, Godavari (John,
+  2026-12-01): satellite-verify STP + drain + WQ station + industry
+  locations for the four rivers other than Ganga (Ganga STPs already
+  done, PR #1; Ganga drains audit in progress separately). Method:
+  Google Maps satellite + OSM — check each pin against the visible
+  footprint (clarifier tanks / basins for STPs, outfall for drains);
+  move pins to the real site where found, mark `coord_accuracy` =
+  satellite-verified with `coord_source` + `coord_confidence`;
+  unconfirmed features stay at their town centroid — no coordinate
+  invented. Order: Sabarmati STPs first (24, smallest batch),
+  then Yamuna STPs (115), Cauvery STPs (68), then Godavari
+  remainders (Pimpalgaon Baswant, 6 Nagpur unconfirmed, Kumbh 2027
+  plants — after checking vikas.singh.76's open PRs #49/#50);
+  drains / WQ / industries after STPs. — claimed by s.advitya,
+  2026-12-01.
 - [ ] Nashik UX fixes (John, 2026-11-30): from his Nashik screenshot —
   (1) bolder drain icon: taller pipe body, thicker water streams, bigger
   droplet, size floor 18→22px (max stays 48px), legend scale to match;
@@ -376,6 +391,10 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   bubble + pulse show on every fresh load until explicitly dismissed
   with the ×; opening a sheet only hides them for that load. See P0.
   Branch `s.advitya/layers-hint-back`.
+
+- Location audit — other rivers (s.advitya, 2026-12-01): satellite-verify
+  STP + drain + WQ + industry locations for Yamuna, Sabarmati, Cauvery,
+  Godavari (Ganga excluded — done). Sabarmati STPs first. See P0.
 
 - Nashik UX fixes (s.advitya, 2026-11-30): bolder drain pipe icon +
   corridor fill. Positional research parked for later. See P0. Branch
@@ -1474,6 +1493,8 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 - 2026-11-30 — s.advitya: John picked the Nashik UX fixes over positional research for now — bolder drain icon (thicker pipe, bigger droplet, floor 18→22px) + visible corridor fill (0.04→0.08); positional research (real Nashik outfall/plant sites for the 29-feature centroid stack) parked for later. Claimed under P0 (branch s.advitya/nashik-ux-fixes).
 
 - 2026-12-01 — s.advitya: John picked 'Build it — Varanasi + Prayagraj first' for the DM/CM guidance content. Claimed under P0; building the guidance page with Varanasi + Prayagraj DM cards and the UP CM section from research_notes/dm-cm-reachability-20261130/report.md.
+
+- 2026-12-01 — s.advitya: John asked for a location audit of the other four rivers (Ganga excluded — done): satellite-verify STP + drain + WQ + industry locations and move wrong pins to their real sites. Claimed under P0; starting with Sabarmati STPs (24), then Yamuna (115), Cauvery (68), Godavari remainders after checking open PRs #49/#50.
 
 
 
