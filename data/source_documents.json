@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "about": "Direct links to the source documents behind the site's data. Each entry's match is a list of alternatives; an alternative is a list of phrases that must ALL appear (after normalisation: lowercase, month names shortened, punctuation stripped) in one ;-separated segment of a record's source string. First matching entry wins per segment. Order matters: more specific entries come before general ones (e.g. the KSPCB Mar 2022 PDF before the CPCB 2022 polluted-stretches report).",
+  "documents": [
+    {
+      "id": "kspcb-mar-2022",
+      "label": "KSPCB water quality of polluted river stretches, Mar 2022",
+      "url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/Water%20Quality%20Format%20March2022.pdf",
+      "match": [
+        [
+          "kspcb",
+          "mar",
+          "2022"
+        ]
+      ]
+    },
+    {
+      "id": "kspcb-nwmp-index",
+      "label": "KSPCB river water quality reports (NWMP monthly reports index)",
+      "url": "https://kspcb.karnataka.gov.in/status-river-water-quality-under-nwmp-1",
+      "match": [
+        [
+          "kspcb",
+          "apr 2022"
+        ],
+        [
+          "kspcb",
+          "mar 2023"
+        ]
+      ]
+    },
+    {
+      "id": "cpcb-prs-2022",
+      "label": "CPCB Polluted River Stretches for Restoration of Water Quality, 2022",
+      "url": "https://cpcb.gov.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTQ5NF8xNjcxNzc3ODg2X21lZGlhcGhvdG8xODc0Ni5wZGY=",
+      "match": [
+        [
+          "polluted river stretches",
+          "2022"
+        ]
+      ]
+    },
+    {
+      "id": "cpcb-stp-inventory-2021",
+      "label": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021",
+      "url": "https://cpcb.gov.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg==",
+      "match": [
+        [
+          "national inventory of sewage treatment plants"
+        ],
+        [
+          "national inventory of stps"
+        ]
+      ]
+    },
+    {
+      "id": "cpcb-drains-premonsoon-2023",
+      "label": "CPCB drain monitoring, Pre-Monsoon 2023",
+      "url": "https://cpcb.gov.in/ngrba/Drains-Pre-Monsoon-2023.pdf",
+      "match": [
+        [
+          "pre monsoon 2023"
+        ]
+      ]
+    },
+    {
+      "id": "cpcb-oa06-2012-status-2023",
+      "label": "CPCB status report in OA No. 06/2012 (NGT), Dec 2023",
+      "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/Status%20Report%20by%20CPCB%20in%20OA%20No.%2006%20of%202012%20(Nizamuddin%20West%20Association%20Vs%20Union%20of%20India%20%26%20Ors).pdf",
+      "match": [
+        [
+          "status report",
+          "06 2012"
+        ],
+        [
+          "ngt dec 2023 report"
+        ],
+        [
+          "dec 2023 ngt status report"
+        ],
+        [
+          "dec 2023 ngt report"
+        ]
+      ]
+    },
+    {
+      "id": "gyanganga",
+      "label": "Ganga Knowledge Portal (gyanganga.ai)",
+      "url": "https://gyanganga.ai/",
+      "match": [
+        [
+          "gyanganga"
+        ],
+        [
+          "ganga knowledge portal"
+        ]
+      ]
+    },
+    {
+      "id": "mh-mpr-mar-2026",
+      "label": "Maharashtra Monthly Progress Report, March 2026",
+      "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/33_Maharashtra%20-%20MPR%20March%202026.pdf",
+      "match": [
+        [
+          "maharashtra",
+          "mar 2026"
+        ]
+      ]
+    },
+    {
+      "id": "mh-mpr-aug-2020",
+      "label": "Maharashtra Monthly Progress Report, Aug 2020",
+      "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/53_Maharashtra%20MPR%20August-2020.pdf",
+      "match": [
+        [
+          "maharashtra",
+          "aug 2020"
+        ]
+      ]
+    },
+    {
+      "id": "tg-mpr-jun-aug-2022",
+      "label": "Telangana Monthly Progress Report, June-August 2022",
+      "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/44_Telangana%20MPRJune%20to%20August%202022.pdf",
+      "match": [
+        [
+          "telangana",
+          "jun aug 2022"
+        ]
+      ]
+    },
+    {
+      "id": "tg-mpr-jun-sep-2021",
+      "label": "Telangana Monthly Progress Report, June-September 2021",
+      "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/0_Telangana-MPR%20June%20to%20Sept%202021.pdf",
+      "match": [
+        [
+          "telangana",
+          "jun sep 2021"
+        ]
+      ]
+    },
+    {
+      "id": "ka-mpr-nov-2025",
+      "label": "Karnataka Monthly Progress Report, Nov 2025",
+      "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/30_Karnataka%20-%20November%202025.pdf",
+      "match": [
+        [
+          "karnataka",
+          "nov 2025"
+        ]
+      ]
+    },
+    {
+      "id": "ka-mpr-jan-2025",
+      "label": "Karnataka Monthly Progress Report, Jan 2025",
+      "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Karnataka%20-%20MPR%20January%202025.pdf",
+      "match": [
+        [
+          "karnataka",
+          "jan 2025"
+        ]
+      ]
+    },
+    {
+      "id": "tn-mpr-aug-2026",
+      "label": "Tamil Nadu Monthly Progress Report, Aug 2026",
+      "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/6_Tamil%20Nadu%20-%20MPR%20August%202026.pdf",
+      "match": [
+        [
+          "tamil nadu",
+          "aug 2026"
+        ]
+      ]
+    },
+    {
+      "id": "gj-mpr-apr-2021",
+      "label": "Gujarat Monthly Progress Report, Apr 2021",
+      "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/39_Gujarat%20-%20MPR%20April%202021.pdf",
+      "match": [
+        [
+          "gujarat",
+          "apr 2021"
+        ]
+      ]
+    },
+    {
+      "id": "gj-mpr-apr-2020",
+      "label": "Gujarat Monthly Progress Report, Apr 2020",
+      "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/12_Gujarat%20MPR%20Apr%202020.pdf",
+      "match": [
+        [
+          "gujarat",
+          "apr 2020"
+        ]
+      ]
+    },
+    {
+      "id": "ap-mpr-jan-2025",
+      "label": "Andhra Pradesh Monthly Progress Report, Jan 2025",
+      "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/50_Andhra%20Pradesh%20-%20MPR%20Jan%202025.pdf",
+      "match": [
+        [
+          "andhra pradesh",
+          "jan 2025"
+        ]
+      ]
+    },
+    {
+      "id": "rajya-sabha-q2649",
+      "label": "Rajya Sabha Unstarred Q.2649 (16.03.2026), Yamuna water quality annexure",
+      "url": "https://sansad.in/getFile/annex/270/AU2649_XHZbxS.pdf?source=pqars",
+      "match": [
+        [
+          "rajya sabha",
+          "2649"
+        ]
+      ]
+    },
+    {
+      "id": "neeri-ch5",
+      "label": "NEERI, Environmental Status of Godavari River (Nashik), Ch. 5",
+      "url": "https://nmc.gov.in/assets/admin/upload/download/8__Ch5__Nallas_at_Godav___Nov20.pdf",
+      "match": [
+        [
+          "neeri",
+          "ch 5"
+        ]
+      ]
+    },
+    {
+      "id": "neeri-ch3",
+      "label": "NEERI, Environmental Status of Godavari River (Nashik), Ch. 3",
+      "url": "https://nmc.gov.in/assets/admin/upload/download/6__Ch3_Evaluation_of_Infras___Nov20.pdf",
+      "match": [
+        [
+          "neeri",
+          "ch 3"
+        ]
+      ]
+    },
+    {
+      "id": "ngt-sz-31jan2022",
+      "label": "NGT Southern Zone judgment, 31 Jan 2022 (Cauvery pollution case, OA 52 & 67/2020)",
+      "url": "https://indiankanoon.org/doc/55898608/",
+      "match": [
+        [
+          "ngt southern zone",
+          "31 jan 2022"
+        ]
+      ]
+    },
+    {
+      "id": "ngrba-stp-uk-2023",
+      "label": "CPCB NGRBA: Status of STPs in Uttarakhand (Apr-Jul 2023)",
+      "url": "https://cpcb.gov.in/ngrba/reports/Report_stp_UK_2_2023.pdf",
+      "match": [
+        [
+          "report stp uk 2 2023"
+        ]
+      ]
+    },
+    {
+      "id": "ngrba-stp-wb-2023",
+      "label": "CPCB NGRBA: Status of STPs in West Bengal (2023)",
+      "url": "https://cpcb.gov.in/ngrba/reports/Report_stp_WB_3_2023.pdf",
+      "match": [
+        [
+          "report stp wb 3 2023"
+        ]
+      ]
+    },
+    {
+      "id": "ngrba-stp-up-2023",
+      "label": "CPCB NGRBA: Status of STPs in Uttar Pradesh (2023)",
+      "url": "https://cpcb.gov.in/ngrba/reports/Report_stp_UP_4_2023.pdf",
+      "match": [
+        [
+          "report stp up 4 2023"
+        ]
+      ]
+    },
+    {
+      "id": "ngrba-stp-bh-2022",
+      "label": "CPCB NGRBA: Status of STPs in Bihar (2022)",
+      "url": "https://cpcb.gov.in/ngrba/reports/Report_stp_BH_3_2022.pdf",
+      "match": [
+        [
+          "report stp bh 3 2022"
+        ]
+      ]
+    },
+    {
+      "id": "ngrba-stp-jh-2023",
+      "label": "CPCB NGRBA: Status of STPs in Jharkhand (Apr-Jul 2023)",
+      "url": "https://cpcb.gov.in/ngrba/reports/Report_stp_JH_2_2023.pdf",
+      "match": [
+        [
+          "report stp jh 2 2023"
+        ]
+      ]
+    }
+  ]
+}
