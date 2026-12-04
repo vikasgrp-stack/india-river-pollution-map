@@ -1,0 +1,593 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-001",
+    "plant_name": "Bharwara 345 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "UASB",
+    "capacity_mld": 345,
+    "operational_status": "operational",
+    "utilised_mld": 345,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11-26",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 12, COD 55, TSS 33, FC 170 vs NGT 10/50/20/230; updated 26-Nov-2026); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology UASB, commissioned 2011); Reply of Jalkal Vibhag, Nagar Nigam Lucknow, in NGT OA 403/2024, 13-Sep-2025 (Bharwara 345 MLD, maintained by M/s SUEZ); CSE, Bharwara STP co-treatment case study, Jul 2020 (UASB, operator Suez India Pvt. Ltd.)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-002",
+    "plant_name": "Daulatganj 56 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "FAB",
+    "capacity_mld": 56,
+    "operational_status": "operational",
+    "utilised_mld": 56,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11-20",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (two portal rows, 42 MLD + 14 MLD, identical actuals: BOD 14, COD 63, TSS 40, FC 400 vs NGT 10/50/20/230; updated 20-Nov-2026; merged here into the single 56 MLD plant — see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (42 MLD, FAB, commissioned 2002, utilised 14); Reply of Jalkal Vibhag, Nagar Nigam Lucknow, in NGT OA 403/2024, 13-Sep-2025 (Daulatganj 56 MLD in 2 units, maintained by UPJN (Urban) + Suez)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-003",
+    "plant_name": "Daulatganj 39 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 39,
+    "operational_status": "operational",
+    "utilised_mld": 39,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11-26",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 14, COD 72, TSS 35, FC 680 vs NGT 10/50/20/230, design BOD <10/COD <50/TSS <20/FC <230; updated 26-Nov-2026; \"Tapped Overflow discharge of existing 56 MLD Daulatganj STP\"); UP Jal Nigam, Weekly Progress of Namami Gange Ongoing Projects (JJM UP portal), updated 23-Nov-2026 (39 MLD STP Daulatganj, O&M started 05-Nov-2024); Reply of Jalkal Vibhag, Nagar Nigam Lucknow, in NGT OA 403/2024, 13-Sep-2025 (Daulatganj 39 MLD, UPJN (Rural))",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-004",
+    "plant_name": "GH Canal (Haider Canal) 120 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 120,
+    "operational_status": "operational",
+    "utilised_mld": 120,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11-26",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 16, COD 75, TSS 41, FC 780 vs NGT 10/50/20/230; updated 26-Nov-2026; \"Partially Tapped GH Canal Drain\"); Reply of Jalkal Vibhag, Nagar Nigam Lucknow, in NGT OA 403/2024, 13-Sep-2025 (GH Canal 120 MLD, UPJN (Urban); \"under testing\" at Sep 2025)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-005",
+    "plant_name": "Vrindavan Awas Vikas Shaheed Path 37.5 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 37.5,
+    "operational_status": "operational",
+    "utilised_mld": 8,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11-20",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant, maintained by Awas Vikas; BOD 18, COD 84, TSS 44, FC 780 vs NGT 10/50/20/230; updated 20-Nov-2026); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (37.5 MLD Awas Vikas Parishad, SBR, utilised 12, Partially Comply); Reply of Jalkal Vibhag, Nagar Nigam Lucknow, in NGT OA 403/2024, 13-Sep-2025 (Vrindavan Awas Vikas Shaheed Path 37.5 MLD, maintained by Awas Vikas)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-006",
+    "plant_name": "Vrindavan 6.5 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 6.5,
+    "operational_status": "operational",
+    "utilised_mld": 4.5,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11-26",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant, maintained by Awas Vikas; BOD 18, COD 78, TSS 48, FC 700 vs NGT 10/50/20/230; updated 26-Nov-2026); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (6.5 MLD Awas Vikas Parishad, SBR, utilised 5, Partially Comply); Reply of Jalkal Vibhag, Nagar Nigam Lucknow, in NGT OA 403/2024, 13-Sep-2025 (Vrindavan 6.5 MLD, maintained by Jal Kal Vibhag)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-007",
+    "plant_name": "Hathi Park (Smart City) 1.5 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 1.5,
+    "operational_status": "operational",
+    "utilised_mld": 1.4,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11-26",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 12, COD 58, TSS 35, FC 470 vs NGT 10/50/20/230; updated 26-Nov-2026); Reply of Jalkal Vibhag, Nagar Nigam Lucknow, in NGT OA 403/2024, 13-Sep-2025 (Hathi Park (Smart City) 1.5 MLD, maintained by Smart City)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-008",
+    "plant_name": "CG City LDA 19 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 19,
+    "operational_status": "operational",
+    "utilised_mld": 5,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11-26",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant, maintained by Development Authority; BOD 17, COD 84, TSS 46, FC 610 vs NGT 10/50/20/230; updated 26-Nov-2026; \"CG City LDA Sewer will be tapped\"); Reply of Jalkal Vibhag, Nagar Nigam Lucknow, in NGT OA 403/2024, 13-Sep-2025 (CG City 19 MLD, non-operational at Sep 2025 \"due to unavailability of sewer\", maintained by LDA — status changed by Nov 2026, see NOTES)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-009",
+    "plant_name": "Jaunpur 30 MLD",
+    "town": "Jaunpur",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 30,
+    "operational_status": "operational",
+    "utilised_mld": 30.32,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11-26",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Jaunpur, Uttar Pradesh, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 14, COD 92, TSS 26, FC 220 vs NGT 10/50/20/230, design BOD 10/COD 50/TSS 32/FC 230; updated 26-Nov-2026; \"Commissioned in July 2022\"); UP Jal Nigam, Weekly Progress of Namami Gange Projects (jjmup.com), Nov 2026 (I&D and STP at Jaunpur, 30 MLD, 14 drains)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.4888992,
+     25.7967065
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-010",
+    "plant_name": "Sultanpur 10 MLD",
+    "town": "Sultanpur",
+    "state": "Uttar Pradesh",
+    "technology": "OP",
+    "capacity_mld": 10,
+    "operational_status": "operational",
+    "utilised_mld": 6.8,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11-26",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Sultanpur, Uttar Pradesh, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 26, COD 83.20, TSS 34, FC 780 vs NGT 10/50/20/230; updated 26-Nov-2026; \"STP under O&M\"); UP Jal Nigam, Weekly Progress of Namami Gange Projects (jjmup.com), Nov 2026 (10 MLD Oxidation Pond upgradation completed, SCADA under progress)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.2380532,
+     26.2604732
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-011",
+    "plant_name": "Sultanpur 2 MLD",
+    "town": "Sultanpur",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 2,
+    "operational_status": "operational",
+    "utilised_mld": 1.2,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11-26",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Sultanpur, Uttar Pradesh, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 25, COD 76.80, TSS 36, FC 780 vs NGT 10/50/20/230; updated 26-Nov-2026; \"STP UNDER O&M\"); UP Jal Nigam, Weekly Progress of Namami Gange Projects (jjmup.com), Nov 2026 (2 MLD STP work completed, SCADA under progress)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.2380532,
+     26.2604732
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-012",
+    "plant_name": "Sultanpur 5 MLD",
+    "town": "Sultanpur",
+    "state": "Uttar Pradesh",
+    "technology": "OP",
+    "capacity_mld": 5,
+    "operational_status": "operational",
+    "utilised_mld": 3.4,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11-26",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Sultanpur, Uttar Pradesh, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 24, COD 76.80, TSS 36, FC 610 vs NGT 10/50/20/230; updated 26-Nov-2026; \"STP UNDER O&M\"); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (Sultanpur Hathia Nala 5 MLD, Oxidation Pond, utilised 5, Not complying); UP Jal Nigam, Weekly Progress of Namami Gange Projects (jjmup.com), Nov 2026 (5 MLD STP work completed, SCADA under progress)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.2380532,
+     26.2604732
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-013",
+    "plant_name": "Barikala 3.5 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 3.5,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "UP Jal Nigam, Weekly Progress of Namami Gange Ongoing Projects (JJM UP portal), updated 23-Nov-2026 (Pollution Abatement of Gomti River (Phase 1 Part 1) Lucknow, 2 STPs / 42.50 MLD; start 07-Sep-2024); JJM UP portal, Drains Details (Lucknow), Jun 2026 (Barikala Drain: \"Date of start of 3.5 MLD Barikala STP is given on dt. 07.09.2024 to M/s R.K. Engineers Sales Ltd. - Khilari Infrastructures (JV). Construction of Boundary wall work is in progress. SBR Basin-1&2 wall final lift ...\"); Reply of Jalkal Vibhag, Nagar Nigam Lucknow, in NGT OA 403/2024, 13-Sep-2025 (Barikala 3.5 MLD, work in progress, UPJN (Rural))",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-014",
+    "plant_name": "Loniapurwa 50 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 50,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "UP Jal Nigam, Weekly Progress of Namami Gange Ongoing Projects (JJM UP portal), updated 23-Nov-2026 (Pollution Abatement of Gomti River (Phase-II, Part-I) Lucknow, 1 STP / 50 MLD, 3 drains; start 14-Jun-2024; SBR basins under construction, physical progress 26.92% at 23-Nov-2026); JJM UP portal, Drains Details (Lucknow), Jun 2026 (Fazullaiganj Upstream/Downstream + Maheshganj drains: \"Date of start is given on dt. 14.06.2024 to M/s R.K. Engineers Sales Ltd. - Khilari Infrastructures (JV). ... SBR Basin - Excavation, Dressing & Shoring work is in progress\"); Reply of Jalkal Vibhag, Nagar Nigam Lucknow, in NGT OA 403/2024, 13-Sep-2025 (Loniapurwa 50 MLD, work in progress, UPJN (Rural))",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-015",
+    "plant_name": "Bijnor 100 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 100,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "UP Jal Nigam, Weekly Progress of Namami Gange Ongoing Projects (JJM UP portal), updated 23-Nov-2026 (Pollution Abatement of Gomti River (Phase-II, Part-II) Lucknow, HAM, 1 STP / 100 MLD; concession agreement signed 26-Aug-2025; start 23-Jun-2026; physical progress 21.85% at 23-Nov-2026); Reply of Jalkal Vibhag, Nagar Nigam Lucknow, in NGT OA 403/2024, 13-Sep-2025 (Bijnor 100 MLD, LoA issued to M/s Traders & Engineers Pvt. Ltd. on 02-Jun-2025; NMCG approval of the 100 MLD Lucknow HAM project, Aug 2023)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-016",
+    "plant_name": "Basantkunj 160 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 160,
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "JJM UP portal, Drains Details (Lucknow), Jun 2026 (Ali Nagar drain: \"This Sewage will be diverted at proposed 160 MLD Basantkunj\", Jun 2026); UP Jal Nigam, Weekly Progress of Namami Gange Projects (jjmup.com), Nov 2026 (Comprehensive Action Plan of Gomti River (Phase-I, Part-I), Lucknow: DPR of 160 MLD Basantkunj STP sent to NMCG 03-Sep-2026; earlier DPR was 145 MLD)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-017",
+    "plant_name": "Wazirganj 65 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 65,
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "JJM UP portal, Drains Details (Lucknow), Jun 2026 (Wazirganj drain + NER U/s: \"65 MLD Wazirganj STP is being proposed\", Jun 2026)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-018",
+    "plant_name": "Nilmatha 65 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 65,
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "JJM UP portal, Drains Details (Lucknow), Jun 2026 (Nilmatha drain + Ekana drain: \"65 MLD Nilmatha STP is being proposed\", Jun 2026)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-019",
+    "plant_name": "GH Canal 42 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 42,
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "Reply of Jalkal Vibhag, Nagar Nigam Lucknow, in NGT OA 403/2024, 13-Sep-2025 (GH Canal (Under tendering) 42 MLD, AMRUT Programme, UPJN (Urban), Sep 2025)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-020",
+    "plant_name": "Bharwara 75 MLD",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 75,
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "source": "Reply of Jalkal Vibhag, Nagar Nigam Lucknow, in NGT OA 403/2024, 13-Sep-2025 (Bharwara (in phase 3 DPR) 75 MLD, proposed under DPR submitted in NMCG, Sep 2025)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GOM-021",
+    "plant_name": "Madho Tanda 1 MLD",
+    "town": "Madho Tanda",
+    "state": "Uttar Pradesh",
+    "technology": "Nature-based",
+    "capacity_mld": 1,
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Madho Tanda, Puranpur, Pilibhit, Uttar Pradesh, 262122, India",
+    "source": "NMCG, sanction 17-Sep-2026 (Gomti Udgam Sthal rejuvenation, Namami Gange Mission-III): 1 MLD nature-based STP for Madho Tanda village, Pilibhit; lake restoration DPR; 24-month schedule; Master Plan approved Dec 2025 (NMCG official post, 09-Oct-2026; Pilibhit MP post, 17-Sep-2026, reproducing the approval letter)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1210934,
+     28.6225949
+    ]
+   }
+  }
+ ]
+}

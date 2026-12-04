@@ -1,0 +1,173 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sitapur district industries (aggregate, 12 units)",
+    "industry_type": "water-polluting industries, mixed sectors (aggregate)",
+    "town": "Sitapur",
+    "state": "Uttar Pradesh",
+    "drain_name": "",
+    "effluent_mld": 5.124,
+    "effluent_source": "Effluent discharge (treated) as reported by UPPCB, Appendix-3A; consented discharge figures, not measured discharges",
+    "coord_status": "aggregate \u2014 plotted at the district town centroid; individual unit locations ARE published in the source (Appendix-3) and are listed in industries_NOTES.md",
+    "source_name": "UPPCB, 'Action Plan for Restoration of Polluted Stretch of River Gomti, from Sitapur to Kaithi (District Ghazipur)', Appendix-3 (Details of Industries) and Appendix-3A (GAP Analysis of Industries)",
+    "source_url": "https://www.scribd.com/document/718242685/rivers-gomti",
+    "as_of": "2019",
+    "notes": "12 water-polluting industries in Sitapur district in the Gomti polluted stretch (UPPCB Appendix-3/3A). Combined effluent discharge 5124 KLD (5.124 MLD). Effluent figure is effluent DISCHARGE as reported by UPPCB (Appendix-3A, consented figures), not a measured discharge; it is never added to any drain's BOD load. Constituent units: Aasan Ind. Area, Sarai Maluhi (dyeing unit) \u2014 65 KLD; Dalmia Chini Mill (sugar), Ramgarh \u2014 750 KLD; Dalmia Chini Mills (sugar), Jawaharpur \u2014 1000 KLD; Dalmia Chini Mills (distillery), Jawaharpur \u2014 0 KLD (ZLD); JB Daruka Paper, Adbaniya \u2014 850 KLD; Kamlapur Chini Mill (sugar / pulp & paper), Kamlapur \u2014 345 KLD; Madhu India Deco Ltd (dyeing unit), Atariya \u2014 160 KLD; Mohd Aafaq Mohd Ashfaq (yarn/textile), Laherpur Road \u2014 20 KLD; Avadh Sugar Mill (distillery unit), Hargaon \u2014 0 KLD (ZLD); Avadh Sugar Mill (sugar unit), Hargaon \u2014 1624 KLD; Kishan Sahakari Chini Mills, Mahmoodabad \u2014 250 KLD; Singhaniya Milk Product Pvt Ltd, Ramnagar \u2014 60 KLD. Largest unit count in the basin (12 of 30); includes the sugar belt around Hargaon/Jawaharpur/Ramgarh and the Sarayan tributary catchment."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.66,
+     27.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lucknow district industries (aggregate, 6 units)",
+    "industry_type": "water-polluting industries, mixed sectors (aggregate)",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "drain_name": "",
+    "effluent_mld": 5.036,
+    "effluent_source": "Effluent discharge (treated) as reported by UPPCB, Appendix-3A; consented discharge figures, not measured discharges",
+    "coord_status": "aggregate \u2014 plotted at the district town centroid; individual unit locations ARE published in the source (Appendix-3) and are listed in industries_NOTES.md",
+    "source_name": "UPPCB, 'Action Plan for Restoration of Polluted Stretch of River Gomti, from Sitapur to Kaithi (District Ghazipur)', Appendix-3 (Details of Industries) and Appendix-3A (GAP Analysis of Industries)",
+    "source_url": "https://www.scribd.com/document/718242685/rivers-gomti",
+    "as_of": "2019",
+    "notes": "6 water-polluting industries in Lucknow district in the Gomti polluted stretch (UPPCB Appendix-3/3A). Combined effluent discharge 5036 KLD (5.036 MLD). Effluent figure is effluent DISCHARGE as reported by UPPCB (Appendix-3A, consented figures), not a measured discharge; it is never added to any drain's BOD load. Constituent units: C.P. Milk & Food Products Pvt Ltd, Lucknow \u2014 900 KLD; Eveready Industries Ltd, Aishbagh \u2014 170 KLD; HAL Ltd, Faizabad Road \u2014 1766 KLD; Lucknow Producer Co-operative Milk Union Ltd, Jopling Road \u2014 300 KLD; Scooter India Ltd, Sarojini Nagar \u2014 900 KLD; Banaskantha District Dairy (Banas Dairy), CG City \u2014 1000 KLD."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.95,
+     26.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Barabanki district industries (aggregate, 4 units)",
+    "industry_type": "water-polluting industries, mixed sectors (aggregate)",
+    "town": "Barabanki",
+    "state": "Uttar Pradesh",
+    "drain_name": "",
+    "effluent_mld": 2.38,
+    "effluent_source": "Effluent discharge (treated) as reported by UPPCB, Appendix-3A; consented discharge figures, not measured discharges",
+    "coord_status": "aggregate \u2014 plotted at the district town centroid; individual unit locations ARE published in the source (Appendix-3) and are listed in industries_NOTES.md",
+    "source_name": "UPPCB, 'Action Plan for Restoration of Polluted Stretch of River Gomti, from Sitapur to Kaithi (District Ghazipur)', Appendix-3 (Details of Industries) and Appendix-3A (GAP Analysis of Industries)",
+    "source_url": "https://www.scribd.com/document/718242685/rivers-gomti",
+    "as_of": "2019",
+    "notes": "4 water-polluting industries in Barabanki district in the Gomti polluted stretch (UPPCB Appendix-3/3A). Combined effluent discharge 2380 KLD (2.38 MLD). Effluent figure is effluent DISCHARGE as reported by UPPCB (Appendix-3A, consented figures), not a measured discharge; it is never added to any drain's BOD load. Constituent units: Amroon Foods Pvt Ltd (slaughter house), Kursi Road \u2014 765 KLD; Brindawan Bottlers Pvt Ltd, Shafedabad \u2014 635 KLD; Haidergarh Chini Mill Ltd, Pokhra (Haidergarh) \u2014 480 KLD; C.P. Milk & Food Products Pvt Ltd, Barabanki \u2014 500 KLD."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.193,
+     26.9263
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Amethi district industries (aggregate, 3 units)",
+    "industry_type": "water-polluting industries, mixed sectors (aggregate)",
+    "town": "Jagdishpur",
+    "state": "Uttar Pradesh",
+    "drain_name": "Kadu Nala",
+    "effluent_mld": 15.905,
+    "effluent_source": "Effluent discharge (treated) as reported by UPPCB, Appendix-3A; consented discharge figures, not measured discharges",
+    "coord_status": "aggregate \u2014 plotted at Jagdishpur town centroid (all 3 units are in the Jagdishpur industrial area); individual unit locations ARE published in the source (Appendix-3) and are listed in industries_NOTES.md",
+    "source_name": "UPPCB, 'Action Plan for Restoration of Polluted Stretch of River Gomti, from Sitapur to Kaithi (District Ghazipur)', Appendix-3 (Details of Industries) and Appendix-3A (GAP Analysis of Industries)",
+    "source_url": "https://www.scribd.com/document/718242685/rivers-gomti",
+    "as_of": "2019",
+    "notes": "3 water-polluting industries in Amethi district in the Gomti polluted stretch (UPPCB Appendix-3/3A). Combined effluent discharge 15905 KLD (15.905 MLD). Effluent figure is effluent DISCHARGE as reported by UPPCB (Appendix-3A, consented figures), not a measured discharge; it is never added to any drain's BOD load. Constituent units: BHEL, Industrial Area, Jagdishpur \u2014 900 KLD; Hindustan Aeronautics Ltd (HAL), Korwa, Munshiganj \u2014 2765 KLD; Indogulf Fertilizer Ltd, Jagdishpur \u2014 12240 KLD. Indogulf Fertilizer alone is 12,240 KLD \u2014 41% of the whole basin's industrial effluent, and Amethi district is 53% of the basin total. HAL Korwa's 2,765 KLD includes 2,750 KLD domestic sewage and only 15 KLD industrial effluent; BHEL's 900 KLD includes 600 KLD domestic and 300 KLD industrial \u2014 so the basin's industrial-only effluent is about 26.5 MLD, not 29.8 MLD."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.6198,
+     26.4561
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sultanpur district industries (aggregate, 1 unit)",
+    "industry_type": "water-polluting industries, mixed sectors (aggregate)",
+    "town": "Sultanpur",
+    "state": "Uttar Pradesh",
+    "drain_name": "",
+    "effluent_mld": 0.25,
+    "effluent_source": "Effluent discharge (treated) as reported by UPPCB, Appendix-3A; consented discharge figures, not measured discharges",
+    "coord_status": "aggregate \u2014 plotted at the district town centroid; individual unit locations ARE published in the source (Appendix-3) and are listed in industries_NOTES.md",
+    "source_name": "UPPCB, 'Action Plan for Restoration of Polluted Stretch of River Gomti, from Sitapur to Kaithi (District Ghazipur)', Appendix-3 (Details of Industries) and Appendix-3A (GAP Analysis of Industries)",
+    "source_url": "https://www.scribd.com/document/718242685/rivers-gomti",
+    "as_of": "2019",
+    "notes": "1 water-polluting industries in Sultanpur district in the Gomti polluted stretch (UPPCB Appendix-3/3A). Combined effluent discharge 250 KLD (0.25 MLD). Effluent figure is effluent DISCHARGE as reported by UPPCB (Appendix-3A, consented figures), not a measured discharge; it is never added to any drain's BOD load. Constituent units: Kisan Sahkari Chini Mill, Sultanpur \u2014 250 KLD."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.0722,
+     26.2583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hardoi district industries (aggregate, 2 units)",
+    "industry_type": "water-polluting industries, mixed sectors (aggregate)",
+    "town": "Hardoi",
+    "state": "Uttar Pradesh",
+    "drain_name": "",
+    "effluent_mld": 0.74,
+    "effluent_source": "Effluent discharge (treated) as reported by UPPCB, Appendix-3A; consented discharge figures, not measured discharges",
+    "coord_status": "aggregate \u2014 plotted at the district town centroid; individual unit locations ARE published in the source (Appendix-3) and are listed in industries_NOTES.md",
+    "source_name": "UPPCB, 'Action Plan for Restoration of Polluted Stretch of River Gomti, from Sitapur to Kaithi (District Ghazipur)', Appendix-3 (Details of Industries) and Appendix-3A (GAP Analysis of Industries)",
+    "source_url": "https://www.scribd.com/document/718242685/rivers-gomti",
+    "as_of": "2019",
+    "notes": "2 water-polluting industries in Hardoi district in the Gomti polluted stretch (UPPCB Appendix-3/3A). Combined effluent discharge 740 KLD (0.74 MLD). Effluent figure is effluent DISCHARGE as reported by UPPCB (Appendix-3A, consented figures), not a measured discharge; it is never added to any drain's BOD load. Constituent units: Varun Beverages Ltd, Sandila Industrial Area \u2014 740 KLD; SAF Yeast Co Ltd, Sandila Industrial Area \u2014 0 KLD (ZLD)."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.12,
+     27.42
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Unnao district industries (aggregate, 2 units)",
+    "industry_type": "water-polluting industries, mixed sectors (aggregate)",
+    "town": "Unnao",
+    "state": "Uttar Pradesh",
+    "drain_name": "",
+    "effluent_mld": 0.412,
+    "effluent_source": "Effluent discharge (treated) as reported by UPPCB, Appendix-3A; consented discharge figures, not measured discharges",
+    "coord_status": "aggregate \u2014 plotted at the district town centroid; individual unit locations ARE published in the source (Appendix-3) and are listed in industries_NOTES.md",
+    "source_name": "UPPCB, 'Action Plan for Restoration of Polluted Stretch of River Gomti, from Sitapur to Kaithi (District Ghazipur)', Appendix-3 (Details of Industries) and Appendix-3A (GAP Analysis of Industries)",
+    "source_url": "https://www.scribd.com/document/718242685/rivers-gomti",
+    "as_of": "2019",
+    "notes": "2 water-polluting industries in Unnao district in the Gomti polluted stretch (UPPCB Appendix-3/3A). Combined effluent discharge 412 KLD (0.412 MLD). Effluent figure is effluent DISCHARGE as reported by UPPCB (Appendix-3A, consented figures), not a measured discharge; it is never added to any drain's BOD load. Constituent units: Marsh Agro Foods Ltd (slaughter house), Bichpari \u2014 0 KLD (ZLD); Brindawan Bottlers (P) Ltd, Makhdumpur, Nawabganj \u2014 412 KLD. Brindawan Bottlers discharges to the Sai river (a Gomti tributary joining near Jaunpur), not to the Gomti directly; Marsh Agro Foods is ZLD."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.49,
+     26.55
+    ]
+   }
+  }
+ ]
+}

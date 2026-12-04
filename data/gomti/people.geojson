@@ -1,0 +1,1193 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.95,
+     26.85
+    ]
+   },
+   "properties": {
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "population_2011": 2817105,
+    "population_basis": "Census 2011, Lucknow M Corp. town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 82.5,
+    "sex_ratio": 928,
+    "urban_pct": 66.2,
+    "rural_pct": 33.8,
+    "urban_rural_basis": "Lucknow district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 11.4, \"agricultural_labourers_pct\": 13.2, \"household_industry_pct\": 6.5, \"other_workers_pct\": 69.0, \"basis\": \"Lucknow district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 69.0% of workers are in other (non-farm) work; about 11.4% are cultivators; about 13.2% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Ravidas Mehrotra",
+    "mla_party": "Samajwadi Party (SP)",
+    "constituency": "Lucknow Central",
+    "mla_election_year": 2022,
+    "mla_source": "ECI-compiled UP 2022 results table (topanalytica.in); absent from the MyNeta winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Lucknow)",
+    "notes": "Town centre 1.42 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Lucknow M Corp. town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 city-centre seat convention (cf. Hindon Meerut precedent): Lucknow Central. Coordinates: Wikipedia article coordinates (Lucknow), Nov 2026. Population is the Lucknow M Corp. town-proper figure 2,817,105 \u2014 NOT the urban agglomeration 2,902,601 shown in the Wikipedia infobox; the article area 631 km2 is UA/district-scale and is not used, so no density is given.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.689,
+     25.7472
+    ]
+   },
+   "properties": {
+    "town": "Jaunpur",
+    "state": "Uttar Pradesh",
+    "population_2011": 180362,
+    "population_basis": "Census 2011, Jaunpur NPP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 81.22,
+    "sex_ratio": 925,
+    "urban_pct": 7.7,
+    "rural_pct": 92.3,
+    "urban_rural_basis": "Jaunpur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 37.6, \"agricultural_labourers_pct\": 30.4, \"household_industry_pct\": 6.2, \"other_workers_pct\": 25.8, \"basis\": \"Jaunpur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 25.8% of workers are in other (non-farm) work; about 37.6% are cultivators; about 30.4% are agricultural labourers; about 6.2% are in household industry.\"}",
+    "mla_name": "Girish Chandra Yadav",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Jaunpur",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "nominatim",
+    "notes": "Town centre 0.25 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Jaunpur NPP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 town is the HQ of Jaunpur AC. Coordinates: nominatim, Nov 2026.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.0722222,
+     26.2583333
+    ]
+   },
+   "properties": {
+    "town": "Sultanpur",
+    "state": "Uttar Pradesh",
+    "population_2011": 107640,
+    "population_basis": "Census 2011, Sultanpur NPP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 87.59,
+    "sex_ratio": 908,
+    "urban_pct": 5.3,
+    "rural_pct": 94.7,
+    "urban_rural_basis": "Sultanpur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 27.3, \"agricultural_labourers_pct\": 40.4, \"household_industry_pct\": 6.9, \"other_workers_pct\": 25.5, \"basis\": \"Sultanpur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 25.5% of workers are in other (non-farm) work; about 27.3% are cultivators; about 40.4% are agricultural labourers; about 6.9% are in household industry.\"}",
+    "mla_name": "Vinod Singh",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Sultanpur",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Sultanpur, Uttar Pradesh)",
+    "notes": "Town centre 1.38 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Sultanpur NPP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 town is the HQ of Sultanpur AC. Coordinates: Wikipedia article coordinates (Sultanpur, Uttar Pradesh), Nov 2026.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9346001,
+     26.8381
+    ]
+   },
+   "properties": {
+    "town": "Lucknow Cantonment",
+    "state": "Uttar Pradesh",
+    "population_2011": 63003,
+    "population_basis": "Census 2011, Lucknow Cantonment CB town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 85.88,
+    "sex_ratio": 722,
+    "urban_pct": 66.2,
+    "rural_pct": 33.8,
+    "urban_rural_basis": "Lucknow district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 11.4, \"agricultural_labourers_pct\": 13.2, \"household_industry_pct\": 6.5, \"other_workers_pct\": 69.0, \"basis\": \"Lucknow district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 69.0% of workers are in other (non-farm) work; about 11.4% are cultivators; about 13.2% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Brajesh Pathak",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Lucknow Cantonment",
+    "mla_election_year": 2022,
+    "mla_source": "ECI-compiled UP 2022 results table (topanalytica.in); absent from the MyNeta winners table served 27 Nov 2026 (constituency listed as \"LUCKNOW CANTT.\")",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "nominatim",
+    "notes": "Town centre 2.26 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Lucknow Cantonment CB town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 Cantonment Board row; Lucknow Cantonment AC. Coordinates: nominatim, Nov 2026. Separate Census town row from Lucknow M Corp.; do not merge the two Lucknow rows.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.8833333,
+     26.9833333
+    ]
+   },
+   "properties": {
+    "town": "Bakshi Ka Talab",
+    "state": "Uttar Pradesh",
+    "population_2011": 49166,
+    "population_basis": "Census 2011, Bakshi Ka Talab NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": 41.9,
+    "population_density_per_sqkm": 1173,
+    "literacy_pct": 73.83,
+    "sex_ratio": 916,
+    "urban_pct": 66.2,
+    "rural_pct": 33.8,
+    "urban_rural_basis": "Lucknow district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 11.4, \"agricultural_labourers_pct\": 13.2, \"household_industry_pct\": 6.5, \"other_workers_pct\": 69.0, \"basis\": \"Lucknow district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 69.0% of workers are in other (non-farm) work; about 11.4% are cultivators; about 13.2% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Yogesh Shukla",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Bakshi Ka Talab",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Bakshi Ka Talab)",
+    "notes": "Town centre 3.80 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Bakshi Ka Talab NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 town is the HQ of Bakshi Ka Talab AC. Coordinates: Wikipedia article coordinates (Bakshi Ka Talab), Nov 2026.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2166667,
+     27.95
+    ]
+   },
+   "properties": {
+    "town": "Mohammadi",
+    "state": "Uttar Pradesh",
+    "population_2011": 44968,
+    "population_basis": "Census 2011, Mohammadi NPP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 62.91,
+    "sex_ratio": 902,
+    "urban_pct": 11.5,
+    "rural_pct": 88.5,
+    "urban_rural_basis": "Lakhimpur Kheri district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 41.8, \"agricultural_labourers_pct\": 33.4, \"household_industry_pct\": 3.8, \"other_workers_pct\": 21.0, \"basis\": \"Lakhimpur Kheri district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 21.0% of workers are in other (non-farm) work; about 41.8% are cultivators; about 33.4% are agricultural labourers; about 3.8% are in household industry.\"}",
+    "mla_name": "Lokendra Pratap Singh",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Mohammadi",
+    "mla_election_year": 2022,
+    "mla_source": "ECI-compiled UP 2022 results table (topanalytica.in); absent from the MyNeta winners table served 27 Nov 2026 (constituency spelled \"Mohammdi\" in the source)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Mohammadi, Uttar Pradesh)",
+    "notes": "Town centre 4.57 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Mohammadi NPP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 town is the HQ of Mohammdi AC (ECI/MyNeta spell it 'Mohammdi'). Coordinates: Wikipedia article coordinates (Mohammadi, Uttar Pradesh), Nov 2026.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.203426,
+     27.619866
+    ]
+   },
+   "properties": {
+    "town": "Pihani",
+    "state": "Uttar Pradesh",
+    "population_2011": 36014,
+    "population_basis": "Census 2011, Pihani NPP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": 5.0,
+    "population_density_per_sqkm": 7203,
+    "literacy_pct": 61.51,
+    "sex_ratio": 915,
+    "urban_pct": 13.2,
+    "rural_pct": 86.8,
+    "urban_rural_basis": "Hardoi district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 45.2, \"agricultural_labourers_pct\": 30.8, \"household_industry_pct\": 4.5, \"other_workers_pct\": 19.4, \"basis\": \"Hardoi district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 19.4% of workers are in other (non-farm) work; about 45.2% are cultivators; about 30.8% are agricultural labourers; about 4.5% are in household industry.\"}",
+    "mla_name": "Shyam Prakash",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Gopamau",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Pihani)",
+    "notes": "Town centre 9.56 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Pihani NPP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 wards of Pihani Municipality fall in Gopamau AC (bharatsurvey.org, LGD-based). Coordinates: Wikipedia article coordinates (Pihani), Nov 2026. Borderline: within 1 km of the 10 km buffer edge; the coordinate choice could flip inclusion \u2014 see people_NOTES.md.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.33,
+     26.83
+    ]
+   },
+   "properties": {
+    "town": "Zaidpur",
+    "state": "Uttar Pradesh",
+    "population_2011": 34443,
+    "population_basis": "Census 2011, Zaidpur NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 49.5,
+    "sex_ratio": 941,
+    "urban_pct": 10.1,
+    "rural_pct": 89.9,
+    "urban_rural_basis": "Barabanki district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 38.4, \"agricultural_labourers_pct\": 35.4, \"household_industry_pct\": 6.5, \"other_workers_pct\": 19.7, \"basis\": \"Barabanki district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 19.7% of workers are in other (non-farm) work; about 38.4% are cultivators; about 35.4% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Gaurav Kumar",
+    "mla_party": "Samajwadi Party (SP)",
+    "constituency": "Zaidpur",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Zaidpur)",
+    "notes": "Town centre 8.59 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Zaidpur NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 town is the HQ of Zaidpur AC. Coordinates: Wikipedia article coordinates (Zaidpur), Nov 2026. MyNeta/ECI name is 'Gaurav Kumar'; some sources give 'Gaurav Kumar Rawat'.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.1829,
+     26.9061
+    ]
+   },
+   "properties": {
+    "town": "Barel",
+    "state": "Uttar Pradesh",
+    "population_2011": 27207,
+    "population_basis": "Census 2011, Barel CT town row (populationindia.com Primary Census Abstract)",
+    "area_km2": 5.0,
+    "population_density_per_sqkm": 5441,
+    "literacy_pct": 83.24,
+    "sex_ratio": 824,
+    "urban_pct": 10.1,
+    "rural_pct": 89.9,
+    "urban_rural_basis": "Barabanki district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 38.4, \"agricultural_labourers_pct\": 35.4, \"household_industry_pct\": 6.5, \"other_workers_pct\": 19.7, \"basis\": \"Barabanki district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 19.7% of workers are in other (non-farm) work; about 38.4% are cultivators; about 35.4% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Dharmraj Singh Yadav",
+    "mla_party": "Samajwadi Party (SP)",
+    "constituency": "Barabanki",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "mapsofindia.com village page, Barel, Nawabganj Tehsil, Bara Banki (26.9061, 81.1829; Census code 164845 matches the PI town code); housing.com agrees (26.9046, 81.1902). The Wikipedia 'Barel' article coords 26.9668, 81.1899 do not match either source and were not used",
+    "notes": "Town centre 9.61 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Barel CT town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 Barel (CT) is listed among the major localities of Barabanki AC (smsmedia.net constituency profile). Coordinates: mapsofindia.com village page, Barel, Nawabganj Tehsil, Bara Banki (26.9061, 81.1829; Census code 164845 matches the PI town code); housing.com agrees (26.9046, 81.1902). The Wikipedia 'Barel' article coords 26.9668, 81.1899 do not match either source and were not used, Nov 2026. Borderline: within 1 km of the 10 km buffer edge; the coordinate choice could flip inclusion \u2014 see people_NOTES.md. Wikipedia 'Barel' article coordinates (26.9668, 81.1899) do not match the town's mapsofindia/Census-code point and were not used.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.83,
+     27.28
+    ]
+   },
+   "properties": {
+    "town": "Sidhauli",
+    "state": "Uttar Pradesh",
+    "population_2011": 24976,
+    "population_basis": "Census 2011, Sidhauli NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": 12.0,
+    "population_density_per_sqkm": 2081,
+    "literacy_pct": 79.08,
+    "sex_ratio": 908,
+    "urban_pct": 11.8,
+    "rural_pct": 88.2,
+    "urban_rural_basis": "Sitapur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 40.1, \"agricultural_labourers_pct\": 33.3, \"household_industry_pct\": 5.0, \"other_workers_pct\": 21.6, \"basis\": \"Sitapur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 21.6% of workers are in other (non-farm) work; about 40.1% are cultivators; about 33.3% are agricultural labourers; about 5.0% are in household industry.\"}",
+    "mla_name": "Manish Rawat",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Sidhauli",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Sidhauli)",
+    "notes": "Town centre 9.50 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Sidhauli NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 named in the Delimitation Order 2008 extent for Sidhauli AC (Sidhauli NP listed). Coordinates: Wikipedia article coordinates (Sidhauli), Nov 2026. Borderline: within 1 km of the 10 km buffer edge; the coordinate choice could flip inclusion \u2014 see people_NOTES.md.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.18,
+     25.55
+    ]
+   },
+   "properties": {
+    "town": "Saidpur",
+    "state": "Uttar Pradesh",
+    "population_2011": 24338,
+    "population_basis": "Census 2011, Saidpur NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": 5.21,
+    "population_density_per_sqkm": 4671,
+    "literacy_pct": 76.58,
+    "sex_ratio": 914,
+    "urban_pct": 7.6,
+    "rural_pct": 92.4,
+    "urban_rural_basis": "Ghazipur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 30.6, \"agricultural_labourers_pct\": 36.2, \"household_industry_pct\": 5.7, \"other_workers_pct\": 27.5, \"basis\": \"Ghazipur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 27.5% of workers are in other (non-farm) work; about 30.6% are cultivators; about 36.2% are agricultural labourers; about 5.7% are in household industry.\"}",
+    "mla_name": "Ankit Bharti",
+    "mla_party": "Samajwadi Party (SP)",
+    "constituency": "Saidpur",
+    "mla_election_year": 2022,
+    "mla_source": "ECI-compiled UP 2022 results table (topanalytica.in); absent from the MyNeta winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Saidpur, Ghazipur)",
+    "notes": "Town centre 4.78 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Saidpur NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 town is the HQ of Saidpur AC. Coordinates: Wikipedia article coordinates (Saidpur, Ghazipur), Nov 2026. Earlier guess 'Subhash Pasi' (2017 winner) was wrong; the 2022 winner is Ankit Bharti (SP).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.7,
+     25.8166667
+    ]
+   },
+   "properties": {
+    "town": "Khetasarai",
+    "state": "Uttar Pradesh",
+    "population_2011": 19438,
+    "population_basis": "Census 2011, Khetasarai NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 72.21,
+    "sex_ratio": 951,
+    "urban_pct": 7.7,
+    "rural_pct": 92.3,
+    "urban_rural_basis": "Jaunpur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 37.6, \"agricultural_labourers_pct\": 30.4, \"household_industry_pct\": 6.2, \"other_workers_pct\": 25.8, \"basis\": \"Jaunpur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 25.8% of workers are in other (non-farm) work; about 37.6% are cultivators; about 30.4% are agricultural labourers; about 6.2% are in household industry.\"}",
+    "mla_name": "Girish Chandra Yadav",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Jaunpur",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikidata P625 (Kheta Sarai, Q2229250)",
+    "notes": "Town centre 6.40 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Khetasarai NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 all surrounding Shah Ganj-block villages (PIN 222139, Khetasarai post office) are in Jaunpur AC (onefivenine.com). Coordinates: Wikidata P625 (Kheta Sarai, Q2229250), Nov 2026.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.8,
+     26.88
+    ]
+   },
+   "properties": {
+    "town": "Kakori",
+    "state": "Uttar Pradesh",
+    "population_2011": 19403,
+    "population_basis": "Census 2011, Kakori NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 65.43,
+    "sex_ratio": 910,
+    "urban_pct": 66.2,
+    "rural_pct": 33.8,
+    "urban_rural_basis": "Lucknow district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 11.4, \"agricultural_labourers_pct\": 13.2, \"household_industry_pct\": 6.5, \"other_workers_pct\": 69.0, \"basis\": \"Lucknow district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 69.0% of workers are in other (non-farm) work; about 11.4% are cultivators; about 13.2% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Jai Devi",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Malihabad",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Kakori)",
+    "notes": "Town centre 7.40 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Kakori NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 Malihabad AC area includes 'Kakori Town Area' (Lucknow district election plan 2012). Coordinates: Wikipedia article coordinates (Kakori), Nov 2026.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.5166667,
+     27.45
+    ]
+   },
+   "properties": {
+    "town": "Misrikh-cum-Neemsar",
+    "state": "Uttar Pradesh",
+    "population_2011": 18388,
+    "population_basis": "Census 2011, Misrikh-cum-Neemsar NPP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 80.39,
+    "sex_ratio": 897,
+    "urban_pct": 11.8,
+    "rural_pct": 88.2,
+    "urban_rural_basis": "Sitapur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 40.1, \"agricultural_labourers_pct\": 33.3, \"household_industry_pct\": 5.0, \"other_workers_pct\": 21.6, \"basis\": \"Sitapur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 21.6% of workers are in other (non-farm) work; about 40.1% are cultivators; about 33.3% are agricultural labourers; about 5.0% are in household industry.\"}",
+    "mla_name": "Ramkrishna Bhargava",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Misrikh",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Misrikh)",
+    "notes": "Town centre 8.47 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Misrikh-cum-Neemsar NPP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 named in the Delimitation Order 2008 extent for Misrikh AC ('Misrikh-Cum-Neemsar MB'). Coordinates: Wikipedia article coordinates (Misrikh), Nov 2026. PI population 18,388; Wikipedia infobox gives 18,390 (2-person difference; PI figure used).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.28,
+     28.2
+    ]
+   },
+   "properties": {
+    "town": "Khutar",
+    "state": "Uttar Pradesh",
+    "population_2011": 17423,
+    "population_basis": "Census 2011, Khutar NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 66.73,
+    "sex_ratio": 900,
+    "urban_pct": 19.8,
+    "rural_pct": 80.2,
+    "urban_rural_basis": "Shahjahanpur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 38.7, \"agricultural_labourers_pct\": 30.8, \"household_industry_pct\": 3.5, \"other_workers_pct\": 27.0, \"basis\": \"Shahjahanpur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 27.0% of workers are in other (non-farm) work; about 38.7% are cultivators; about 30.8% are agricultural labourers; about 3.5% are in household industry.\"}",
+    "mla_name": "Chetram",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Powayan",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Khutar)",
+    "notes": "Town centre 9.17 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Khutar NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 named in the ECI Delimitation Order 2008 extent for Powayan AC (Khutar NP listed). Coordinates: Wikipedia article coordinates (Khutar), Nov 2026. Borderline: within 1 km of the 10 km buffer edge; the coordinate choice could flip inclusion \u2014 see people_NOTES.md.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.3666667,
+     26.6166667
+    ]
+   },
+   "properties": {
+    "town": "Haidergarh",
+    "state": "Uttar Pradesh",
+    "population_2011": 17200,
+    "population_basis": "Census 2011, Haidergarh NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 74.13,
+    "sex_ratio": 927,
+    "urban_pct": 10.1,
+    "rural_pct": 89.9,
+    "urban_rural_basis": "Barabanki district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 38.4, \"agricultural_labourers_pct\": 35.4, \"household_industry_pct\": 6.5, \"other_workers_pct\": 19.7, \"basis\": \"Barabanki district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 19.7% of workers are in other (non-farm) work; about 38.4% are cultivators; about 35.4% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Dinesh Rawat",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Haidergarh",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Haidergarh)",
+    "notes": "Town centre 4.70 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Haidergarh NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 town is the HQ of Haidergarh AC. Coordinates: Wikipedia article coordinates (Haidergarh), Nov 2026.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.28,
+     27.55
+    ]
+   },
+   "properties": {
+    "town": "Gopamau",
+    "state": "Uttar Pradesh",
+    "population_2011": 15526,
+    "population_basis": "Census 2011, Gopamau NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": 3.05,
+    "population_density_per_sqkm": 5090,
+    "literacy_pct": 52.25,
+    "sex_ratio": 895,
+    "urban_pct": 13.2,
+    "rural_pct": 86.8,
+    "urban_rural_basis": "Hardoi district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 45.2, \"agricultural_labourers_pct\": 30.8, \"household_industry_pct\": 4.5, \"other_workers_pct\": 19.4, \"basis\": \"Hardoi district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 19.4% of workers are in other (non-farm) work; about 45.2% are cultivators; about 30.8% are agricultural labourers; about 4.5% are in household industry.\"}",
+    "mla_name": "Shyam Prakash",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Gopamau",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Gopamau)",
+    "notes": "Town centre 3.85 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Gopamau NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 town is the HQ of Gopamau AC. Coordinates: Wikipedia article coordinates (Gopamau), Nov 2026.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2778,
+     27.8342
+    ]
+   },
+   "properties": {
+    "town": "Barwar",
+    "state": "Uttar Pradesh",
+    "population_2011": 14196,
+    "population_basis": "Census 2011, Barwar NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 48.7,
+    "sex_ratio": 881,
+    "urban_pct": 11.5,
+    "rural_pct": 88.5,
+    "urban_rural_basis": "Lakhimpur Kheri district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 41.8, \"agricultural_labourers_pct\": 33.4, \"household_industry_pct\": 3.8, \"other_workers_pct\": 21.0, \"basis\": \"Lakhimpur Kheri district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 21.0% of workers are in other (non-farm) work; about 41.8% are cultivators; about 33.4% are agricultural labourers; about 3.8% are in household industry.\"}",
+    "mla_name": "Lokendra Pratap Singh",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Mohammadi",
+    "mla_election_year": 2022,
+    "mla_source": "ECI-compiled UP 2022 results table (topanalytica.in); absent from the MyNeta winners table served 27 Nov 2026 (constituency spelled \"Mohammdi\" in the source)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "mapsofindia.com village page, Barwar, Mohammdi Tehsil, Kheri; the Wikipedia article coords 25.50583, 79.13972 are a different Barwar (Hamirpur/Jhansi area) \u2014 the Kheri town's SFD profile (CSE India) confirms it is the Lakhimpur Kheri NP on the Gomti",
+    "notes": "Town centre 2.96 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Barwar NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 named in the Delimitation Order 2008 extent for Mohammdi AC ('Barbar NP of Mohammdi Tehsil', Wikipedia Mohammdi AC article). Coordinates: mapsofindia.com village page, Barwar, Mohammdi Tehsil, Kheri; the Wikipedia article coords 25.50583, 79.13972 are a different Barwar (Hamirpur/Jhansi area) \u2014 the Kheri town's SFD profile (CSE India) confirms it is the Lakhimpur Kheri NP on the Gomti, Nov 2026.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.5059484,
+     26.6358767
+    ]
+   },
+   "properties": {
+    "town": "Subeha",
+    "state": "Uttar Pradesh",
+    "population_2011": 13772,
+    "population_basis": "Census 2011, Subeha NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 55.25,
+    "sex_ratio": 944,
+    "urban_pct": 10.1,
+    "rural_pct": 89.9,
+    "urban_rural_basis": "Barabanki district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 38.4, \"agricultural_labourers_pct\": 35.4, \"household_industry_pct\": 6.5, \"other_workers_pct\": 19.7, \"basis\": \"Barabanki district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 19.7% of workers are in other (non-farm) work; about 38.4% are cultivators; about 35.4% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Dinesh Rawat",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Haidergarh",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode (loose q)",
+    "notes": "Town centre 1.17 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Subeha NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: medium \u2014 Subeha is in Haidergarh tehsil (pargana Subeha) and all surrounding Haidargarh-block villages with Subeha as post office (PIN 227302) are in Haidergarh AC (onefivenine.com); bharatsurvey.org says Zaidpur \u2014 rejected as contradicted by the surrounding villages and tehsil; confirm against the ECI delimitation schedule. Coordinates: Nominatim geocode (loose q), Nov 2026.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.15,
+     26.76
+    ]
+   },
+   "properties": {
+    "town": "Amethi",
+    "state": "Uttar Pradesh",
+    "population_2011": 13530,
+    "population_basis": "Census 2011, Amethi NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 59.2,
+    "sex_ratio": 908,
+    "urban_pct": 66.2,
+    "rural_pct": 33.8,
+    "urban_rural_basis": "Lucknow district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 11.4, \"agricultural_labourers_pct\": 13.2, \"household_industry_pct\": 6.5, \"other_workers_pct\": 69.0, \"basis\": \"Lucknow district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 69.0% of workers are in other (non-farm) work; about 11.4% are cultivators; about 13.2% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Amresh Kumar",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Mohanlalganj",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Amethi, Lucknow)",
+    "notes": "Town centre 1.97 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Amethi NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 Amethi NP, Gosaiganj block, Mohanlalganj tehsil, is in Mohanlalganj AC (onefivenine.com). Coordinates: Wikipedia article coordinates (Amethi, Lucknow), Nov 2026. NOT Amethi town in Amethi district (a different town ~60 km SE, outside the buffer).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.922734,
+     25.635152
+    ]
+   },
+   "properties": {
+    "town": "Kerakat",
+    "state": "Uttar Pradesh",
+    "population_2011": 13525,
+    "population_basis": "Census 2011, Kerakat NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": 5.0,
+    "population_density_per_sqkm": 2705,
+    "literacy_pct": 80.84,
+    "sex_ratio": 936,
+    "urban_pct": 7.7,
+    "rural_pct": 92.3,
+    "urban_rural_basis": "Jaunpur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 37.6, \"agricultural_labourers_pct\": 30.4, \"household_industry_pct\": 6.2, \"other_workers_pct\": 25.8, \"basis\": \"Jaunpur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 25.8% of workers are in other (non-farm) work; about 37.6% are cultivators; about 30.4% are agricultural labourers; about 6.2% are in household industry.\"}",
+    "mla_name": "Tufani Saroj",
+    "mla_party": "Samajwadi Party (SP)",
+    "constituency": "Kerakat",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Kerakat)",
+    "notes": "Town centre 0.29 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Kerakat NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 town is the HQ of Kerakat AC. Coordinates: Wikipedia article coordinates (Kerakat), Nov 2026. MyNeta/ECI spelling 'Tufani Saroj'; Wikipedia spells 'Toofani Saroj' \u2014 same person.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.4180556,
+     26.7694444
+    ]
+   },
+   "properties": {
+    "town": "Siddhaur",
+    "state": "Uttar Pradesh",
+    "population_2011": 12438,
+    "population_basis": "Census 2011, Siddhaur NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 54.17,
+    "sex_ratio": 922,
+    "urban_pct": 10.1,
+    "rural_pct": 89.9,
+    "urban_rural_basis": "Barabanki district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 38.4, \"agricultural_labourers_pct\": 35.4, \"household_industry_pct\": 6.5, \"other_workers_pct\": 19.7, \"basis\": \"Barabanki district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 19.7% of workers are in other (non-farm) work; about 38.4% are cultivators; about 35.4% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Gaurav Kumar",
+    "mla_party": "Samajwadi Party (SP)",
+    "constituency": "Zaidpur",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Siddhaur)",
+    "notes": "Town centre 9.39 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Siddhaur NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 all surrounding Sidhaur-block villages are in Zaidpur AC (onefivenine.com); bharatsurvey.org agrees. Coordinates: Wikipedia article coordinates (Siddhaur), Nov 2026. Borderline: within 1 km of the 10 km buffer edge; the coordinate choice could flip inclusion \u2014 see people_NOTES.md.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.2,
+     26.87
+    ]
+   },
+   "properties": {
+    "town": "Satrikh",
+    "state": "Uttar Pradesh",
+    "population_2011": 12107,
+    "population_basis": "Census 2011, Satrikh NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 56.29,
+    "sex_ratio": 901,
+    "urban_pct": 10.1,
+    "rural_pct": 89.9,
+    "urban_rural_basis": "Barabanki district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 38.4, \"agricultural_labourers_pct\": 35.4, \"household_industry_pct\": 6.5, \"other_workers_pct\": 19.7, \"basis\": \"Barabanki district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 19.7% of workers are in other (non-farm) work; about 38.4% are cultivators; about 35.4% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Dharmraj Singh Yadav",
+    "mla_party": "Samajwadi Party (SP)",
+    "constituency": "Barabanki",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Satrikh)",
+    "notes": "Town centre 7.56 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Satrikh NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 bharatsurvey.org (LGD-based) maps Satrikh NP to Barabanki AC. Coordinates: Wikipedia article coordinates (Satrikh), Nov 2026.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.3437067,
+     27.7175858
+    ]
+   },
+   "properties": {
+    "town": "Maigalganj",
+    "state": "Uttar Pradesh",
+    "population_2011": 11325,
+    "population_basis": "Census 2011, Maigalganj CT town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 73.34,
+    "sex_ratio": 901,
+    "urban_pct": 11.5,
+    "rural_pct": 88.5,
+    "urban_rural_basis": "Lakhimpur Kheri district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 41.8, \"agricultural_labourers_pct\": 33.4, \"household_industry_pct\": 3.8, \"other_workers_pct\": 21.0, \"basis\": \"Lakhimpur Kheri district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 21.0% of workers are in other (non-farm) work; about 41.8% are cultivators; about 33.4% are agricultural labourers; about 3.8% are in household industry.\"}",
+    "mla_name": "Lokendra Pratap Singh",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Mohammadi",
+    "mla_election_year": 2022,
+    "mla_source": "ECI-compiled UP 2022 results table (topanalytica.in); absent from the MyNeta winners table served 27 Nov 2026 (constituency spelled \"Mohammdi\" in the source)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "nominatim",
+    "notes": "Town centre 4.99 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Maigalganj CT town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: medium \u2014 in Pasgawan KC, named in the Mohammdi AC extent; all surrounding Pasgawan-block villages (PIN 261505, Maigal Ganj post office) are in Mohammdi AC (onefivenine.com). Coordinates: nominatim, Nov 2026.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.7,
+     25.7
+    ]
+   },
+   "properties": {
+    "town": "Jafarabad",
+    "state": "Uttar Pradesh",
+    "population_2011": 10792,
+    "population_basis": "Census 2011, Jafarabad NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 74.99,
+    "sex_ratio": 935,
+    "urban_pct": 7.7,
+    "rural_pct": 92.3,
+    "urban_rural_basis": "Jaunpur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 37.6, \"agricultural_labourers_pct\": 30.4, \"household_industry_pct\": 6.2, \"other_workers_pct\": 25.8, \"basis\": \"Jaunpur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 25.8% of workers are in other (non-farm) work; about 37.6% are cultivators; about 30.4% are agricultural labourers; about 6.2% are in household industry.\"}",
+    "mla_name": "Jagdish Narayan",
+    "mla_party": "Suheldev Bharatiya Samaj Party (SBSP)",
+    "constituency": "Zafrabad",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Jafarabad, Uttar Pradesh)",
+    "notes": "Town centre 3.23 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Jafarabad NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 Jafarabad NP is the HQ town of Zafrabad AC (bharatsurvey.org, LGD-based); constituency spelled 'Zafrabad'. Coordinates: Wikipedia article coordinates (Jafarabad, Uttar Pradesh), Nov 2026. Party is the Suheldev Bharatiya Samaj Party (SBSP).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9842,
+     26.8086
+    ]
+   },
+   "properties": {
+    "town": "Sarsawan",
+    "state": "Uttar Pradesh",
+    "population_2011": 10655,
+    "population_basis": "Census 2011, Sarsawan CT town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 79.13,
+    "sex_ratio": 921,
+    "urban_pct": 66.2,
+    "rural_pct": 33.8,
+    "urban_rural_basis": "Lucknow district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 11.4, \"agricultural_labourers_pct\": 13.2, \"household_industry_pct\": 6.5, \"other_workers_pct\": 69.0, \"basis\": \"Lucknow district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 69.0% of workers are in other (non-farm) work; about 11.4% are cultivators; about 13.2% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Yogesh Shukla",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Bakshi Ka Talab",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "mapsofindia.com village page, Sarsawan, Lucknow Tehsil, Lucknow (26.8086, 80.9842); wikiedit.org agrees (26.8070719, 80.9953952)",
+    "notes": "Town centre 2.27 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Sarsawan CT town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 Sarsawan locality, Bakshi-ka-talab, is in Bakshi Kaa Talab AC (onefivenine.com). Coordinates: mapsofindia.com village page, Sarsawan, Lucknow Tehsil, Lucknow (26.8086, 80.9842); wikiedit.org agrees (26.8070719, 80.9953952), Nov 2026. NOT Sarsawan in Saharanpur district (Nakur AC) or Sarsawan in Barabanki district (Kursi AC) \u2014 this is the Lucknow CT.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.45,
+     27.28
+    ]
+   },
+   "properties": {
+    "town": "Beniganj",
+    "state": "Uttar Pradesh",
+    "population_2011": 10173,
+    "population_basis": "Census 2011, Beniganj NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": 4.5,
+    "population_density_per_sqkm": 2261,
+    "literacy_pct": 73.72,
+    "sex_ratio": 858,
+    "urban_pct": 13.2,
+    "rural_pct": 86.8,
+    "urban_rural_basis": "Hardoi district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 45.2, \"agricultural_labourers_pct\": 30.8, \"household_industry_pct\": 4.5, \"other_workers_pct\": 19.4, \"basis\": \"Hardoi district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 19.4% of workers are in other (non-farm) work; about 45.2% are cultivators; about 30.8% are agricultural labourers; about 4.5% are in household industry.\"}",
+    "mla_name": "Rampal Verma",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Balamau",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Beniganj)",
+    "notes": "Town centre 5.61 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Beniganj NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: medium \u2014 bharatsurvey.org (LGD-based) maps Beniganj NP to Balamau AC; in Sandila tehsil; confirm against the ECI delimitation schedule. Coordinates: Wikipedia article coordinates (Beniganj), Nov 2026. Balamau AC is reserved (SC).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.12,
+     26.77
+    ]
+   },
+   "properties": {
+    "town": "Gosainganj",
+    "state": "Uttar Pradesh",
+    "population_2011": 9649,
+    "population_basis": "Census 2011, Gosainganj NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 71.31,
+    "sex_ratio": 920,
+    "urban_pct": 66.2,
+    "rural_pct": 33.8,
+    "urban_rural_basis": "Lucknow district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 11.4, \"agricultural_labourers_pct\": 13.2, \"household_industry_pct\": 6.5, \"other_workers_pct\": 69.0, \"basis\": \"Lucknow district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 69.0% of workers are in other (non-farm) work; about 11.4% are cultivators; about 13.2% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Amresh Kumar",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Mohanlalganj",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Gosainganj, Lucknow)",
+    "notes": "Town centre 3.84 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Gosainganj NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 bharatsurvey.org (LGD-based) maps Gosainganj NP (Lucknow) to Mohanlalganj AC. Coordinates: Wikipedia article coordinates (Gosainganj, Lucknow), Nov 2026.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.3427778,
+     26.0122222
+    ]
+   },
+   "properties": {
+    "town": "Koeripur",
+    "state": "Uttar Pradesh",
+    "population_2011": 8927,
+    "population_basis": "Census 2011, Koeripur NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 72.31,
+    "sex_ratio": 941,
+    "urban_pct": 5.3,
+    "rural_pct": 94.7,
+    "urban_rural_basis": "Sultanpur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 27.3, \"agricultural_labourers_pct\": 40.4, \"household_industry_pct\": 6.9, \"other_workers_pct\": 25.5, \"basis\": \"Sultanpur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 25.5% of workers are in other (non-farm) work; about 27.3% are cultivators; about 40.4% are agricultural labourers; about 6.9% are in household industry.\"}",
+    "mla_name": "Sitaram Verma",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Lambhua",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikidata P625 (Koeripur, Q2232291)",
+    "notes": "Town centre 5.03 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Koeripur NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 bharatsurvey.org (LGD-based) maps Koeripur NP to Lambhua AC. Coordinates: Wikidata P625 (Koeripur, Q2232291), Nov 2026.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.5875,
+     26.5336111
+    ]
+   },
+   "properties": {
+    "town": "Mahona",
+    "state": "Uttar Pradesh",
+    "population_2011": 8557,
+    "population_basis": "Census 2011, Mahona NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 62.59,
+    "sex_ratio": 897,
+    "urban_pct": 66.2,
+    "rural_pct": 33.8,
+    "urban_rural_basis": "Lucknow district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 11.4, \"agricultural_labourers_pct\": 13.2, \"household_industry_pct\": 6.5, \"other_workers_pct\": 69.0, \"basis\": \"Lucknow district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 69.0% of workers are in other (non-farm) work; about 11.4% are cultivators; about 13.2% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Yogesh Shukla",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Bakshi Ka Talab",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Mahona)",
+    "notes": "Town centre 8.26 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Mahona NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 BKT AC town areas include 'Bakshi ka Talab, Itounja, Mahona' (Lucknow district election plan 2012). Coordinates: Wikipedia article coordinates (Mahona), Nov 2026.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.38,
+     26.17
+    ]
+   },
+   "properties": {
+    "town": "Kadipur",
+    "state": "Uttar Pradesh",
+    "population_2011": 8010,
+    "population_basis": "Census 2011, Kadipur NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": 4.0,
+    "population_density_per_sqkm": 2003,
+    "literacy_pct": 80.42,
+    "sex_ratio": 947,
+    "urban_pct": 5.3,
+    "rural_pct": 94.7,
+    "urban_rural_basis": "Sultanpur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 27.3, \"agricultural_labourers_pct\": 40.4, \"household_industry_pct\": 6.9, \"other_workers_pct\": 25.5, \"basis\": \"Sultanpur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 25.5% of workers are in other (non-farm) work; about 27.3% are cultivators; about 40.4% are agricultural labourers; about 6.9% are in household industry.\"}",
+    "mla_name": "Rajesh Kumar Gautam",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Kadipur",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Kadipur)",
+    "notes": "Town centre 3.65 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Kadipur NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 town is the HQ of Kadipur AC. Coordinates: Wikipedia article coordinates (Kadipur), Nov 2026. MyNeta name 'Rajesh Kumar Gautam'; Wikipedia shortens it to 'Rajesh Gautam'.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.8,
+     26.45
+    ]
+   },
+   "properties": {
+    "town": "Musafirkhana",
+    "state": "Uttar Pradesh",
+    "population_2011": 7999,
+    "population_basis": "Census 2011, Musafirkhana NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": 0.59,
+    "population_density_per_sqkm": 13558,
+    "literacy_pct": 84.17,
+    "sex_ratio": 931,
+    "urban_pct": 5.3,
+    "rural_pct": 94.7,
+    "urban_rural_basis": "Sultanpur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 27.3, \"agricultural_labourers_pct\": 40.4, \"household_industry_pct\": 6.9, \"other_workers_pct\": 25.5, \"basis\": \"Sultanpur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 25.5% of workers are in other (non-farm) work; about 27.3% are cultivators; about 40.4% are agricultural labourers; about 6.9% are in household industry.\"}",
+    "mla_name": "Rakesh Pratap Singh",
+    "mla_party": "Samajwadi Party (SP)",
+    "constituency": "Gauriganj",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Musafirkhana)",
+    "notes": "Town centre 1.38 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Musafirkhana NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: medium \u2014 bharatsurvey.org (LGD-based) maps Musafirkhana NP to Gauriganj AC; confirm against the ECI delimitation schedule. Coordinates: Wikipedia article coordinates (Musafirkhana), Nov 2026. Wikipedia area 0.59 km2 looks suspiciously small for a town of 7,999; density 13,558/km2 should be treated with caution. The 2012 electoral-college list shows the then Jagdishpur MLA residing in Musafirkhana \u2014 residence, not constituency.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.92,
+     27.08
+    ]
+   },
+   "properties": {
+    "town": "Itaunja",
+    "state": "Uttar Pradesh",
+    "population_2011": 7305,
+    "population_basis": "Census 2011, Itaunja NP town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 71.3,
+    "sex_ratio": 844,
+    "urban_pct": 66.2,
+    "rural_pct": 33.8,
+    "urban_rural_basis": "Lucknow district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 11.4, \"agricultural_labourers_pct\": 13.2, \"household_industry_pct\": 6.5, \"other_workers_pct\": 69.0, \"basis\": \"Lucknow district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 69.0% of workers are in other (non-farm) work; about 11.4% are cultivators; about 13.2% are agricultural labourers; about 6.5% are in household industry.\"}",
+    "mla_name": "Yogesh Shukla",
+    "mla_party": "Bharatiya Janata Party (BJP)",
+    "constituency": "Bakshi Ka Talab",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (Itaunja)",
+    "notes": "Town centre 7.93 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Itaunja NP town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 BKT AC town areas include 'Bakshi ka Talab, Itounja, Mahona' (Lucknow district election plan 2012). Coordinates: Wikipedia article coordinates (Itaunja), Nov 2026.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.7458333,
+     25.6102778
+    ]
+   },
+   "properties": {
+    "town": "Mahimapur",
+    "state": "Uttar Pradesh",
+    "population_2011": 5280,
+    "population_basis": "Census 2011, Mahimapur CT town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 79.88,
+    "sex_ratio": 942,
+    "urban_pct": 7.7,
+    "rural_pct": 92.3,
+    "urban_rural_basis": "Jaunpur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 37.6, \"agricultural_labourers_pct\": 30.4, \"household_industry_pct\": 6.2, \"other_workers_pct\": 25.8, \"basis\": \"Jaunpur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 25.8% of workers are in other (non-farm) work; about 37.6% are cultivators; about 30.4% are agricultural labourers; about 6.2% are in household industry.\"}",
+    "mla_name": "Lucky Yadav",
+    "mla_party": "Samajwadi Party (SP)",
+    "constituency": "Malhani",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikidata P625 (Mahimapur, Q107525935)",
+    "notes": "Town centre 7.17 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Mahimapur CT town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: medium \u2014 all surrounding Sirkoni/Dharmapur-block villages (PIN 222136) are in Malhani AC (onefivenine.com); confirm against the ECI delimitation schedule. Coordinates: Wikidata P625 (Mahimapur, Q107525935), Nov 2026.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.9216667,
+     25.6897222
+    ]
+   },
+   "properties": {
+    "town": "Banjarepur",
+    "state": "Uttar Pradesh",
+    "population_2011": 5108,
+    "population_basis": "Census 2011, Banjarepur CT town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 76.9,
+    "sex_ratio": 923,
+    "urban_pct": 7.7,
+    "rural_pct": 92.3,
+    "urban_rural_basis": "Jaunpur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 37.6, \"agricultural_labourers_pct\": 30.4, \"household_industry_pct\": 6.2, \"other_workers_pct\": 25.8, \"basis\": \"Jaunpur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 25.8% of workers are in other (non-farm) work; about 37.6% are cultivators; about 30.4% are agricultural labourers; about 6.2% are in household industry.\"}",
+    "mla_name": "Tufani Saroj",
+    "mla_party": "Samajwadi Party (SP)",
+    "constituency": "Kerakat",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikidata P625 (Banjarepur, Q107525702)",
+    "notes": "Town centre 6.19 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Banjarepur CT town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: high \u2014 Banjarepur (Muftiganj block, PIN 222142) is in Kerakat AC (onefivenine.com; villageinfo.org). Coordinates: Wikidata P625 (Banjarepur, Q107525702), Nov 2026. A second Banjarepur exists at Gaurabadshahpur (Sadar tehsil, PIN 222133) in Zafrabad AC \u2014 a different settlement.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.7080556,
+     25.6469444
+    ]
+   },
+   "properties": {
+    "town": "Sadatmasaura",
+    "state": "Uttar Pradesh",
+    "population_2011": 4800,
+    "population_basis": "Census 2011, Sadatmasaura CT town row (populationindia.com Primary Census Abstract)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 66.09,
+    "sex_ratio": 958,
+    "urban_pct": 7.7,
+    "rural_pct": 92.3,
+    "urban_rural_basis": "Jaunpur district, Census 2011 (urban share of district population)",
+    "livelihoods": "{\"cultivators_pct\": 37.6, \"agricultural_labourers_pct\": 30.4, \"household_industry_pct\": 6.2, \"other_workers_pct\": 25.8, \"basis\": \"Jaunpur district, Census 2011, main+marginal workers (populationindia.com district PCA, 2011 geography)\", \"plain_language\": \"about 25.8% of workers are in other (non-farm) work; about 37.6% are cultivators; about 30.4% are agricultural labourers; about 6.2% are in household industry.\"}",
+    "mla_name": "Lucky Yadav",
+    "mla_party": "Samajwadi Party (SP)",
+    "constituency": "Malhani",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikidata P625 (Sadatmasaura, Q48725312)",
+    "notes": "Town centre 6.56 km from the Gomti centreline (10 km buffer). Population basis: Census 2011, Sadatmasaura CT town row (populationindia.com Primary Census Abstract). Constituency mapping confidence: medium \u2014 all surrounding Sirkoni/Dharmapur-block villages (PIN 222136) are in Malhani AC (onefivenine.com); confirm against the ECI delimitation schedule. Coordinates: Wikidata P625 (Sadatmasaura, Q48725312), Nov 2026.",
+    "featured": "False"
+   }
+  }
+ ]
+}

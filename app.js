@@ -67,6 +67,16 @@ const RIVERS = {
     maxDrainLoad: 98.6, maxStpCap: 137,
     stateAgency: { 'Uttar Pradesh': 'UP Jal Nigam' },
   },
+  gomti: {
+    label: 'Gomti',
+    dir: 'data/gomti',
+    files: { drains: 'drains.geojson', stps: 'stps.geojson', wq: 'water_quality.geojson',
+             people: 'people.geojson', courses: 'drain_courses.geojson', industries: 'industries.geojson',
+             river: 'gomti_river.geojson', corridor: 'gomti_corridor_buffer.geojson', population: 'population.json' },
+    center: [26.94, 81.66], zoom: 7,
+    maxDrainLoad: 32.74, maxStpCap: 345,
+    stateAgency: { 'Uttar Pradesh': 'UP Jal Nigam' },
+  },
 };
 const ANCHOR_TOWNS = ['Haridwar', 'Kanpur', 'Prayagraj', 'Varanasi', 'Patna', 'Bhagalpur', 'Kolkata'];
 const PARTY_COLORS = { 'BJP': '#f97316', 'SP': '#cf4444', 'INC': '#38bdf8', 'AITC': '#16a34a',
@@ -74,14 +84,14 @@ const PARTY_COLORS = { 'BJP': '#f97316', 'SP': '#cf4444', 'INC': '#38bdf8', 'AIT
 const STATE_AGENCY_DEFAULT = 'state executing agency + State Pollution Control Board';
 
 const state = {
-  riverFilter: 'all',   // 'all' | 'ganga' | 'yamuna' | 'sabarmati' | 'cauvery' | 'godavari' | 'hindon' — the map shows ALL rivers at once by default
+  riverFilter: 'all',   // 'all' | 'ganga' | 'yamuna' | 'sabarmati' | 'cauvery' | 'godavari' | 'hindon' | 'gomti' — the map shows ALL rivers at once by default
   basemap: 'streets',
   activeLayers: ['drains', 'stps', 'wq', 'towns', 'courses', 'industries', 'corridor'], // selected layers; every key = all layers shown
   shortcomingsOnly: false,
   data: {},                 // per-river cache: { drains, stps, wq, people, courses, industries, river, corridor, population }
   layers: {},               // leaflet layer objects for the current scope
   townIndex: {},            // "Town · River" -> { river, props }
-  stpBudgetById: {},        // yamuna + sabarmati + cauvery + godavari + hindon budgets
+  stpBudgetById: {},        // yamuna + sabarmati + cauvery + godavari + hindon + gomti budgets
   religionRuling: null,
   standards: null,
   treatmentGap: null, // data/treatment_gap.json, fetched once at init (PR #33)
@@ -498,7 +508,7 @@ async function loadRiverData(river) {
       }
     });
   } catch (e) { /* series stays latest-only */ }
-  if (river === 'yamuna' || river === 'sabarmati' || river === 'cauvery' || river === 'godavari' || river === 'hindon') {
+  if (river === 'yamuna' || river === 'sabarmati' || river === 'cauvery' || river === 'godavari' || river === 'hindon' || river === 'gomti') {
     const budgets = parseCSV(await fetchText(d + '/stp_budgets.csv'));
     budgets.forEach((b) => { state.stpBudgetById[b.stp_id] = b; });
   }
@@ -1248,7 +1258,7 @@ function showStp(p) {
   const util = p.utilisation_pct != null ? +p.utilisation_pct : (p.capacity_mld && p.utilised_mld != null ? (+p.utilised_mld / +p.capacity_mld) * 100 : null);
   let html = typeChip('Sewage treatment plant', 'Treats sewage before it reaches the river.', '#7c53d6', chipIcon(stpIcon(p, R.maxStpCap).options.html, 17)) + '<h2>' + esc(p.plant_name) + (p.notes ? ' *' : '') + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.technology || '') + (isNew ? ' · <b>commissioned 2024–2026</b>' : '') + '</p>';
   if (p.notes) html += '<p class="flag">* ' + esc(p.notes) + '</p>';
-  const take = p.ngt_compliant === true ? 'One of the few plants that meets NGT norms — ' + (p._river === 'ganga' ? 'only 19 of 151 plants on the Ganga do.' : p._river === 'yamuna' ? 'only 3 of 117 plants on the Yamuna do.' : p._river === 'sabarmati' ? 'the first on the Sabarmati to do so.' : p._river === 'cauvery' ? 'the first on the Cauvery to do so.' : p._river === 'hindon' ? 'none of the 35 Hindon plants meets NGT norms — 0 of 35, partly a data limit (see the Data tab).' : 'one of only 3 plants on the Godavari that do — Shirdi (16 MLD), Pathanpura (45 MLD) and Rehmat Nagar (25 MLD).')
+  const take = p.ngt_compliant === true ? 'One of the few plants that meets NGT norms — ' + (p._river === 'ganga' ? 'only 19 of 151 plants on the Ganga do.' : p._river === 'yamuna' ? 'only 3 of 117 plants on the Yamuna do.' : p._river === 'sabarmati' ? 'the first on the Sabarmati to do so.' : p._river === 'cauvery' ? 'the first on the Cauvery to do so.' : p._river === 'hindon' ? 'none of the 35 Hindon plants meets NGT norms — 0 of 35, partly a data limit (see the Data tab).' : p._river === 'gomti' ? 'none of the 21 Gomti plants meets NGT norms — 0 of 21, partly a data limit (see the Data tab).' : 'one of only 3 plants on the Godavari that do — Shirdi (16 MLD), Pathanpura (45 MLD) and Rehmat Nagar (25 MLD).')
     : p.ngt_compliant === false ? 'Fails NGT norms' + (p.noncompliance_reason ? ' — ' + esc(p.noncompliance_reason) : '.') + ' Treated sewage that is still too dirty to meet the standard.'
     : 'Never assessed against NGT norms — its outlet quality is not publicly graded.';
   html += takeaway(take);
@@ -1266,6 +1276,7 @@ function showStp(p) {
   else if (p._river === 'cauvery') html += '<p class="note-box">No effluent values are published for any Cauvery plant — no per-plant outlet BOD is available, so NGT compliance cannot be shown for any of the 68 plants. This is a data limit, not a finding that plants fail. Compliance is graded only from the MPR &ldquo;Complied&rdquo; flag, which means the plant meets the consent standard (BOD 20 mg/l, MoEFCC 2017).</p>';
   else if (p._river === 'godavari') html += '<p class="note-box">No per-plant total nitrogen or faecal coliform value is published anywhere, and 124 of the 150 plants have no effluent value at all — so the 3-meets-NGT count is partly a data limit. NGT compliance here was graded from the effluent values in the Maharashtra MPR March 2026 annexure where published; those values were not carried into the plant rows, so no outlet-quality bars can be shown.</p>';
   else if (p._river === 'hindon') html += '<p class="note-box">No per-plant effluent values are published for any Hindon plant in the data files — except the 8 plants in the Oct 2026 joint CPCB–UPPCB inspection table (outlet BOD/COD/TSS/FC/TC in stps_NOTES.md). NGT compliance is graded from that inspection and the CPCB Dec 2023 status report; 0 plants can be shown meeting NGT norms, partly a data limit.</p>';
+  else if (p._river === 'gomti') html += '<p class="note-box">No per-plant effluent values are carried in the plant rows — the JJM Nov 2026 effluent actuals (outlet BOD/COD/TSS/FC) are quoted in each plant&rsquo;s source line and tabulated in stps_NOTES.md. NGT compliance was graded per-parameter from those actuals; 0 plants can be shown meeting NGT norms, partly a data limit. The JJM portal&rsquo;s own &ldquo;Compliant&rdquo; flag reflects MoEFCC-style limits, not an NGT verdict.</p>';
 
   if (p._river === 'ganga') {
     /* ---- Ganga accountability (stp_accountability.csv fields) ---- */
@@ -1312,6 +1323,8 @@ function showStp(p) {
       ? 'Only 6 of the 150 Godavari plants disclose a budget figure (₹516.26 crore across the six); 13 partially, 131 not at all. Funds released vs utilised are disclosed for 0 of 150 plants, and no annual O&amp;M figure is published anywhere. No party attribution (who built it / who manages it now) has been compiled for Godavari plants either — those lines are shown only for Ganga plants, never guessed.'
       : p._river === 'hindon'
       ? 'Only 6 of the 35 Hindon plants disclose any budget figure (₹1,119.33 crore sanctioned across the six under-construction NMCG projects); funds released vs utilised are disclosed for 0 of 35 plants, and no annual O&amp;M figure is published anywhere. No party attribution (who built it / who manages it now) has been compiled for Hindon plants either — those lines are shown only for Ganga plants, never guessed.'
+      : p._river === 'gomti'
+      ? 'Only 8 of the 21 Gomti plants disclose any budget figure (₹1,132.86 crore sanctioned across the five projects that publish a cost); funds released are disclosed for 0 of 21 plants, and no annual O&amp;M figure is published anywhere. No party attribution (who built it / who manages it now) has been compiled for Gomti plants either — those lines are shown only for Ganga plants, never guessed.'
       : 'Only 4 of the 117 Yamuna plants fully disclose their budget, 36 partially, 77 not at all. No party attribution (who built it / who manages it now) has been compiled for Yamuna plants — those lines are shown only for Ganga plants, never guessed.') + '</p>';
     html += actionBox(
       p.ngt_compliant === false ? 'Bring the outlet within NGT norms and publish the plant\u2019s budget and O&M spending.'
@@ -1347,12 +1360,12 @@ function showWq(p) {
       '<p class="chart-sub">Trend: <b>' + esc(p.bod_trend || '—') + '</b> (' + (p.bod_change_pct != null ? (+p.bod_change_pct > 0 ? '+' : '') + p.bod_change_pct + '%' : 'change not computed') + ')</p>';
   }
   {
-    const years = p._river === 'yamuna' ? [2021, 2022, 2023, 2024, 2025] : p._river === 'sabarmati' ? [2018, 2020, 2023] : p._river === 'cauvery' ? [2009, 2022, 2023, 2025] : p._river === 'godavari' ? [2021, 2025] : p._river === 'hindon' ? [2022, 2023, 2024] : [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025];
+    const years = p._river === 'yamuna' ? [2021, 2022, 2023, 2024, 2025] : p._river === 'sabarmati' ? [2018, 2020, 2023] : p._river === 'cauvery' ? [2009, 2022, 2023, 2025] : p._river === 'godavari' ? [2021, 2025] : p._river === 'hindon' ? [2022, 2023, 2024] : p._river === 'gomti' ? [2021, 2022, 2023, 2024, 2025] : [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025];
     const vals = years.map((y) => { const v = +p['bod_' + y]; return isNaN(v) ? null : v; });
     if (vals.some((v) => v != null)) {
       html += '<div class="chart-title">BOD by year, ' + years[0] + '–' + years[years.length - 1] + '</div>' + sparkline(vals, '#cf4444', years) +
         '<p class="chart-sub">' + years.map((y, i) => y + ': ' + (vals[i] == null ? '—' : num(vals[i]))).join(' · ') + ' mg/l.' +
-        (p._river === 'yamuna' ? ' No usable 2014–2020 series exists publicly.' : p._river === 'sabarmati' ? ' Three non-comparable snapshots: 2018 stretch maxima, 2020 lockdown-month samples, 2023 yearly averages — no continuous series.' : p._river === 'cauvery' ? ' Four non-comparable snapshots: 2009 CPCB values (Tamil Nadu stations only — shown in the &ldquo;Change since&rdquo; comparison; no per-year column exists for 2009), 2022 and 2023 KSPCB March samples, 2025 MPR single-month samples — no continuous series.' : p._river === 'godavari' ? ' Two non-comparable snapshots: 2021 values are CPCB 2019–21 stretch maxima plus Telangana June–July 2021 monthly samples; 2025 values are Andhra Pradesh January 2025 single-month samples — no continuous series.' : p._river === 'hindon' ? ' Snapshots, not a series — 2022 UPPCB annual averages, 2022–23 CPCB snapshot maxima, one 2024 reading. No continuous series exists publicly.' : '') + ' Hover a dot for that year&rsquo;s reading.</p>';
+        (p._river === 'yamuna' ? ' No usable 2014–2020 series exists publicly.' : p._river === 'sabarmati' ? ' Three non-comparable snapshots: 2018 stretch maxima, 2020 lockdown-month samples, 2023 yearly averages — no continuous series.' : p._river === 'cauvery' ? ' Four non-comparable snapshots: 2009 CPCB values (Tamil Nadu stations only — shown in the &ldquo;Change since&rdquo; comparison; no per-year column exists for 2009), 2022 and 2023 KSPCB March samples, 2025 MPR single-month samples — no continuous series.' : p._river === 'godavari' ? ' Two non-comparable snapshots: 2021 values are CPCB 2019–21 stretch maxima plus Telangana June–July 2021 monthly samples; 2025 values are Andhra Pradesh January 2025 single-month samples — no continuous series.' : p._river === 'hindon' ? ' Snapshots, not a series — 2022 UPPCB annual averages, 2022–23 CPCB snapshot maxima, one 2024 reading. No continuous series exists publicly.' : p._river === 'gomti' ? ' Snapshots, not a series — 2021 full-year averages, single winter months (Oct 2021, Nov 2022, Dec 2023, Dec 2024), a Sep 2023–Aug 2024 mean, one Sep 2024 inspection day and single research samples. No continuous series exists publicly.' : '') + ' Hover a dot for that year&rsquo;s reading.</p>';
     }
   }
   html += explainerBOD();
@@ -1646,9 +1659,9 @@ function buildActionList() {
     });
   const ordered = items.slice(0, 30);
   state.actionItems = ordered;
-  const scope = state.riverFilter === 'all' ? 'all six rivers' : 'the ' + RIVERS[state.riverFilter].label;
+  const scope = state.riverFilter === 'all' ? 'all seven rivers' : 'the ' + RIVERS[state.riverFilter].label;
   $('#actionIntro').innerHTML = state.riverFilter === 'all'
-    ? 'The <b>30</b> worst problems across all six rivers, worst first — drawn from <b>842</b> drains carrying <b>1,175.83 tonnes</b> of BOD a day, while only <b>25 of 538</b> treatment plants meet NGT norms. Each one says what must happen and who is responsible. Tap any row to fly the map to it.'
+    ? 'The <b>30</b> worst problems across all seven rivers, worst first — drawn from <b>940</b> drains carrying <b>1,175.85 tonnes</b> of BOD a day, while only <b>25 of 559</b> treatment plants meet NGT norms. Each one says what must happen and who is responsible. Tap any row to fly the map to it.'
     : 'The <b>30</b> worst problems on ' + scope + ', worst first — the biggest untapped drains, the biggest failing treatment plants, and the towns with the largest untreated gap. Each one says what must happen and who is responsible. Tap any row to fly the map to it.';
   $('#actionList').innerHTML = ordered.map((it, i) => {
     const bw = it.barMax > 0 ? Math.max(2, Math.min(100, (it.barValue / it.barMax) * 100)) : 0;
@@ -1894,6 +1907,54 @@ function renderDataTabSingle(river) {
       '<li><b>100 OA 593 micro-nalas are not rowed individually</b> — Saharanpur Nagar Nigam landmark nalas (140.04 MLD combined) are recorded in drains_NOTES.md, not plotted.</li>' +
       '<li><b>WorldPop cross-check pending;</b> river length is 323.9 km on the OSM centreline vs 400 km published — the 76 km gap is unresolved.</li>' +
       '<li><b>Hindon towns have no religion shares and no 20-year ruling history compiled</b> — the flyout says so plainly; livelihoods are qualitative only (no worker-category split).</li>';
+  } else if (river === 'gomti') {
+    kpi.innerHTML =
+      '<div class="kpi"><div class="n"><span data-count="98" data-dec="0">98</span></div><div class="l">drains listed</div><div class="s">2 measured · 55 estimated · 41 never measured</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="0.02" data-dec="2">0.02</span> t/day</div><div class="l">measured BOD load into the river</div><div class="s">measured only — both measured drains reach the river directly; estimated 107.36 t/day kept separate</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="0" data-dec="0">0</span> of 21</div><div class="l">treatment plants meet NGT norms</div><div class="s">12 fail · 9 not assessed · 12 meet MoEFCC 2017 — a data limit, not a finding</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="92.4" data-dec="1">92.4</span>%</div><div class="l">plant utilisation</div><div class="s">620.62 of 671.50 MLD assessed capacity actually treated</div></div>' +
+      '<div class="kpi"><div class="n">14.7M</div><div class="l">people in the 10 km corridor (2020)</div><div class="s">GHSL only — WorldPop cross-check pending</div></div>' +
+      '<div class="kpi"><div class="n">8 of 21</div><div class="l">plants disclose any budget figure</div><div class="s">₹1,132.86 crore sanctioned · funds released: 0 of 21 · no O&amp;M figure anywhere</div></div>';
+    $('#findingsText').innerHTML =
+      '<p><b>The biggest drain is GH Canal Nala, Lucknow — 32.74 tonnes of BOD a day</b> (130.97 MLD, estimated), then Sarkata Nala (13.55 TPD) and Nilmatha Drain (10.12 TPD). Only 2 of 98 drains have a published BOD reading at all — the other 55 loads are estimated from published flow × 250 mg/l raw-sewage BOD, and 41 drains have no load. 53 of 98 drains are untapped.</p>' +
+      '<p><b>The worst station is Bharwara, Lucknow (GOM-15) — dissolved oxygen 1.2 mg/l in Dec 2023, BOD 13.0 mg/l in Dec 2024, faecal coliform 94,000–130,000 MPN/100 ml</b> (~38–52× the bathing limit). The highest single BOD reading is 26.0 mg/l at Sitapur–Hardoi Bypass (GOM-10, pre-monsoon 2022). The worst stretch is Lucknow city, Kudiyaghat → Pipraghat/Bharwara — every reading since 2021 is Category E / Below E. The river recovers downstream (Jaunpur DO ~7.5–7.9, BOD ~3). Priority III, Sitapur–Varanasi stretch.</p>' +
+      '<p><b>Not one of the 21 treatment plants can be shown meeting NGT norms — 12 fail, 9 not assessed.</b> That is partly a data limit: the JJM portal flags all 12 operational plants &ldquo;Compliant&rdquo;, but that flag is judged against MoEFCC-style limits, not NGT norms; the 12 were graded per-parameter from JJM Nov 2026 effluent actuals. No STP at all exists in Sitapur, Hardoi, Barabanki, Lakhimpur Kheri, Shahjahanpur city, Jagdishpur or Kerakat — their sewage is untreated.</p>';
+    $('#accountabilityText').innerHTML =
+      '<p><b>Budgets:</b> only 8 of 21 plants disclose any budget figure — ₹1,132.86 crore sanctioned combined across the five projects that publish a cost. Funds released is blank for all 21 plants; the only money-in-the-ground figure is ₹162.38 crore of financial progress on 3 ongoing Lucknow projects. Bharwara 345 MLD has three conflicting published cost figures (₹360 cr, ₹400 cr, ₹263.04 cr) and none is recorded as the per-plant sanction. No party attribution (who built each plant / who manages it now) has been compiled for Gomti plants; those lines appear only on Ganga plant cards.</p>' +
+      '<p><b>Operators:</b> only a few maintaining bodies are published — Bharwara 345 MLD under M/s SUEZ (Suez India), Daulatganj 56 under UP Jal Nigam, the Vrindavan plants under Awas Vikas / Jal Kal Vibhag, Hathi Park under the Smart City mission and CG City under the LDA. No operator is published for the other plants.</p>';
+    $('#methodText').innerHTML =
+      '<p><b>Drains (98):</b> UP government OA 593 1,385-drain table (2026) and JJM UP portal drains tables (Lucknow riverwise summary, Jul–Nov 2026). 2 measured (0.25 MLD / 0.02 TPD — the only two Gomti drains anywhere with a published BOD reading, Bajrang Ghat Drains 1 and 2, Jaunpur, NGT OA 1044/2024 joint inspection, Sep 2024); 55 estimated as published flow × 250 mg/l raw-sewage BOD, the same method as the Ganga estimates; 41 unmeasured. Partially tapped drains carry load on the untapped residual only; shares assigned to a proposed STP still count as reaching the river. Measured and estimated totals are always shown separately and never summed.</p>' +
+      '<p><b>Treatment plants (21):</b> CPCB National Inventory of STPs, March 2021 (primary on capacity/technology), JJM UP portal Existing STP Details (Nov 2026 — utilisation and effluent actuals) and the Jalkal reply in NGT OA 403/2024 (Lucknow status and costs). Capacity 1,233.00 MLD; utilisation known for 12 plants (620.62 MLD). All points are town centroids — no public source gives plant-site coordinates. Budgets from state/NMCG publications, joined by plant ID — 13 of 21 rows undisclosed.</p>' +
+      '<p><b>Water quality (29 stations):</b> snapshots, not a continuous series — 2021 full-year averages, single winter months (Oct 2021, Nov 2022, Dec 2023, Dec 2024), a Sep 2023–Aug 2024 mean, one Sep 2024 inspection day, single research samples and Jan–Jun 2025 averages. No values before 2021; no pH before 2022; no faecal streptococci data anywhere. 9 stations have estimated coordinates.</p>' +
+      '<p><b>Population:</b> a 10 km buffer around the Gomti centreline (OSM relation 325822, 902.3 km; published length 940 km — the 37.7 km gap is unresolved), summed from GHSL GHS-POP R2023A (2020) — 14.75 million. The WorldPop 2020 cross-check is pending. Town populations are Census of India 2011; all 36 towns have a verified figure.</p>';
+    $('#sourceList').innerHTML =
+      '<li>UP government — NGT OA 593/2017 state-wide 1,385-drain table (2026) + JJM UP portal drains tables (Lucknow riverwise summary, Jul–Nov 2026) — drain flows and tapped splits</li>' +
+      '<li>NGT OA 1044/2024 joint inspection (19 Sep 2024) — the only two measured drain BOD readings in the basin</li>' +
+      '<li>CPCB — National Inventory of Sewage Treatment Plants, March 2021 (plant list, capacities)</li>' +
+      '<li>JJM UP portal — &ldquo;Existing STP Details&rdquo; (Nov 2026) — STP utilisation and effluent actuals</li>' +
+      '<li>NGT OA 403/2024 (Jalkal reply, 13-Sep-2025) — Lucknow STP status and costs</li>' +
+      '<li>UPPCB — &ldquo;Action Plan for Restoration of Polluted Stretch of River Gomti, Sitapur to Kaithi&rdquo; (NGT OA 673/2018) — industry aggregates (Appendix-3/3A) and the 2019-vintage basin picture</li>' +
+      '<li>UPPCB monthly advisories (Oct 2021, Nov 2022, Dec 2023, Dec 2024) + UPPCB &ldquo;Water Quality of River Gomti in UP, Year 2025&rdquo; — water-quality stations</li>' +
+      '<li>CPCB polluted river stretches reports — Priority III, Sitapur–Varanasi stretch</li>' +
+      '<li>Census of India 2011 (town populations); MyNeta (ADR) UP 2022 winners list + ECI-compiled results (MLAs)</li>' +
+      '<li>GHSL GHS-POP R2023A 2020 (corridor population — non-government, labelled as such); WorldPop cross-check pending</li>' +
+      '<li>OpenStreetMap (river centreline, relation 325822) — non-government, labelled as such</li>';
+    $('#gapsList').innerHTML =
+      '<li><b>Almost no measured drain data</b> — only 2 of 98 drains have a published BOD reading (0.25 MLD / 0.02 TPD). The entire 107.36 TPD estimated load rests on the 250 mg/l raw-sewage assumption.</li>' +
+      '<li><b>Partial-tap residual method</b> — partially tapped drains carry load on the untapped residual only; shares assigned to a proposed STP still count as reaching the river. The judgement is worth 134.42 MLD / 33.60 TPD; both alternates are recorded in drains_NOTES.md.</li>' +
+      '<li><b>Pilibhit unresolved</b> — JJM attributes 100 MLD via 4 unnamed &ldquo;Drain-1…4&rdquo; placeholders; OA 593 assigns all named Pilibhit drains to the Deva River. No Pilibhit rows were added.</li>' +
+      '<li><b>Jamuria Drain flow disagreement</b> — 30 vs 18 vs 14 MLD; OA 593&rsquo;s 30 MLD used, the others recorded in drains_NOTES.md.</li>' +
+      '<li><b>Sai River drains excluded</b> — notably Lucknow Kila Mohammadi, 56.44 MLD. The Sai is a Gomti tributary; its drains need a separate tributary pass.</li>' +
+      '<li><b>No STP in seven towns</b> — Sitapur, Hardoi, Barabanki, Lakhimpur Kheri, Shahjahanpur city, Jagdishpur and Kerakat have no plant at all; their sewage is untreated.</li>' +
+      '<li><b>Budgets undisclosed for 13 of 21 plants;</b> funds released blank for all 21; Bharwara 345 MLD has three conflicting published costs (₹360 cr / ₹400 cr / ₹263.04 cr); Jaunpur&rsquo;s components sum ₹13.88 cr short of its published sanction.</li>' +
+      '<li><b>NGT OA 298/2022 filings not retrieved</b> — the single most valuable follow-up source for both STPs and water quality.</li>' +
+      '<li><b>Water quality is snapshots, not a series;</b> bod_trend is blank for all 29 stations; 9 stations have estimated coordinates; UPPCB&rsquo;s annual tables have the Gaughat and Manjhighat columns transposed (the build follows the monthly advisories).</li>' +
+      '<li><b>13 Census towns could not be geocoded</b> (5 Sultanpur CTs cluster near the river and could plausibly be IN; Obaree, a Barabanki-city CT, is the most likely missing 37th row). 5 medium-confidence AC mappings need confirmation.</li>' +
+      '<li><b>No plant-site coordinates exist publicly</b> — all 21 plant points are town centroids. Gomti plant ids are STP-GOM-001…021, a new prefix that does not collide with Yamuna or Hindon.</li>' +
+      '<li><b>No drain courses</b> — no named Gomti drain has a drawable waterway in OSM.</li>' +
+      '<li><b>WorldPop cross-check pending;</b> river length is 902.3 km on the OSM centreline vs 940 km published — the 37.7 km gap is unresolved.</li>' +
+      '<li><b>Industries are 2019 vintage;</b> Appendix-3 and 3A disagree on 18 of 30 units; no CETP exists in the sources used.</li>' +
+      '<li><b>Gomti towns have no religion shares and no 20-year ruling history compiled</b> — the flyout says so plainly.</li>';
   } else {
     kpi.innerHTML =
       '<div class="kpi"><div class="n"><span data-count="97" data-dec="0">97</span></div><div class="l">drains listed</div><div class="s">1 measured · 1 estimated · 95 never measured</div></div>' +
@@ -1946,6 +2007,8 @@ function renderDataTabSingle(river) {
     ? [['drains.geojson', 'Drains — 14 records'], ['drains.csv', 'Drains — CSV'], ['stps.geojson', 'Treatment plants — 68 records'], ['stps.csv', 'Treatment plants — CSV'], ['stp_budgets.csv', 'Plant budgets — 68 rows'], ['water_quality.geojson', 'Water-quality stations — 22 records'], ['people.geojson', 'Towns — 41 records (Census 2011 + MLAs)'], ['drain_courses.geojson', 'Drain courses — 0 lines'], ['industries.geojson', 'Industries — 8 aggregate rows'], ['population.json', 'Corridor population method + totals']]
     : river === 'hindon'
     ? [['drains.geojson', 'Drains — 76 records'], ['drains.csv', 'Drains — CSV'], ['stps.geojson', 'Treatment plants — 35 records'], ['stps.csv', 'Treatment plants — CSV'], ['stp_budgets.csv', 'Plant budgets — 35 rows'], ['water_quality.geojson', 'Water-quality stations — 25 records'], ['people.geojson', 'Towns — 20 records (Census 2011 + MLAs)'], ['drain_courses.geojson', 'Drain courses — 0 lines'], ['industries.geojson', 'Industries — 13 rows'], ['industries.csv', 'Industries — CSV'], ['population.json', 'Corridor population method + totals']]
+    : river === 'gomti'
+    ? [['drains.geojson', 'Drains — 98 records'], ['drains.csv', 'Drains — CSV'], ['stps.geojson', 'Treatment plants — 21 records'], ['stps.csv', 'Treatment plants — CSV'], ['stp_budgets.csv', 'Plant budgets — 21 rows'], ['water_quality.geojson', 'Water-quality stations — 29 records'], ['people.geojson', 'Towns — 36 records (Census 2011 + MLAs)'], ['drain_courses.geojson', 'Drain courses — 0 lines'], ['industries.geojson', 'Industries — 7 rows'], ['industries.csv', 'Industries — CSV'], ['population.json', 'Corridor population method + totals']]
     : [['drains.geojson', 'Drains — 97 records'], ['drains.csv', 'Drains — CSV'], ['stps.geojson', 'Treatment plants — 150 records'], ['stps.csv', 'Treatment plants — CSV'], ['stp_budgets.csv', 'Plant budgets — 150 rows'], ['water_quality.geojson', 'Water-quality stations — 86 records'], ['people.geojson', 'Towns — 87 records (Census 2011 + MLAs)'], ['drain_courses.geojson', 'Drain courses — 0 lines'], ['industries.geojson', 'Industries — 10 rows'], ['population.json', 'Corridor population method + totals']];
   dl.innerHTML = files.map(([f, label]) => '<li><a href="data/' + river + '/' + f + '" download>' + esc(label) + '</a> <span style="color:var(--muted)">(' + f + ')</span></li>').join('');
 }
@@ -1957,25 +2020,25 @@ function renderDataTab() {
     // combined view: render each river's sections, capture them, compose with headings
     const grab = {};
     ['kpiGrid', 'findingsText', 'accountabilityText', 'methodText', 'sourceList', 'gapsList', 'downloadList', 'treatmentGapText'].forEach((id) => { grab[id] = {}; });
-    ['ganga', 'yamuna', 'sabarmati', 'cauvery', 'godavari', 'hindon'].forEach((river) => {
+    ['ganga', 'yamuna', 'sabarmati', 'cauvery', 'godavari', 'hindon', 'gomti'].forEach((river) => {
       renderDataTabSingle(river);
       document.getElementById('treatmentGapText').innerHTML = treatmentGapHTML(river);
       Object.keys(grab).forEach((id) => { grab[id][river] = document.getElementById(id).innerHTML; });
     });
     $('#kpiGrid').innerHTML =
-      '<div class="kpi"><div class="n"><span data-count="842" data-dec="0">842</span></div><div class="l">drains listed by CPCB</div><div class="s">588 Ganga + 56 Yamuna + 11 Sabarmati + 14 Cauvery + 97 Godavari + 76 Hindon · 436 measured · 104 estimated · 302 never measured</div></div>' +
-      '<div class="kpi"><div class="n"><span data-count="1175.83" data-dec="2">1,175.83</span> t/day</div><div class="l">measured BOD load into the rivers</div><div class="s">584.85 Ganga + 368.07 Yamuna + 10.8 Sabarmati + 8.5 Godavari + 203.61 Hindon direct — 21.95 subsidiary excluded, joins another drain · Cauvery: no measured drain</div></div>' +
-      '<div class="kpi"><div class="n"><span data-count="25" data-dec="0">25</span> of 538</div><div class="l">treatment plants meet NGT norms</div><div class="s">19 Ganga + 3 Yamuna + 0 Sabarmati + 0 Cauvery + 3 Godavari + 0 Hindon · 258 fail · 255 not assessed</div></div>' +
-      '<div class="kpi"><div class="n">148–157M</div><div class="l">people in the 10 km corridors (2020)</div><div class="s">Ganga 74–81M + Yamuna 34.3–36.6M + Sabarmati 9.4M + Cauvery 9.0M + Godavari 10.6M + Hindon 10.5M GHSL only — ranges, not one number (Sabarmati &amp; Cauvery GHSL only; Godavari GHSL 10.63M vs WorldPop 10.56M; Hindon WorldPop cross-check pending)</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="940" data-dec="0">940</span></div><div class="l">drains listed by CPCB</div><div class="s">588 Ganga + 56 Yamuna + 11 Sabarmati + 14 Cauvery + 97 Godavari + 76 Hindon + 98 Gomti · 438 measured · 159 estimated · 343 never measured</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="1175.85" data-dec="2">1,175.85</span> t/day</div><div class="l">measured BOD load into the rivers</div><div class="s">584.85 Ganga + 368.07 Yamuna + 10.8 Sabarmati + 8.5 Godavari + 203.61 Hindon + 0.02 Gomti — 21.95 subsidiary excluded, joins another drain · Cauvery: no measured drain</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="25" data-dec="0">25</span> of 559</div><div class="l">treatment plants meet NGT norms</div><div class="s">19 Ganga + 3 Yamuna + 0 Sabarmati + 0 Cauvery + 3 Godavari + 0 Hindon + 0 Gomti · 270 fail · 264 not assessed</div></div>' +
+      '<div class="kpi"><div class="n">162–171M</div><div class="l">people in the 10 km corridors (2020)</div><div class="s">Ganga 74–81M + Yamuna 34.3–36.6M + Sabarmati 9.4M + Cauvery 9.0M + Godavari 10.6M + Hindon 10.5M + Gomti 14.7M GHSL only — ranges, not one number (Sabarmati &amp; Cauvery GHSL only; Godavari GHSL 10.63M vs WorldPop 10.56M; Hindon &amp; Gomti WorldPop cross-check pending)</div></div>' +
       '<div class="kpi"><div class="n">₹7,466 cr</div><div class="l">verified sanctioned build cost — Ganga</div><div class="s">across 60 distinct projects · funds released/utilised disclosed for 0 of 151 plants</div></div>' +
       '<div class="kpi"><div class="n">77 of 117</div><div class="l">Yamuna plants disclose no budget at all</div><div class="s">only 4 fully disclosed · 36 partially</div></div>';
-    $('#findingsText').innerHTML = '<h4>Ganga</h4>' + grab.findingsText.ganga + '<h4>Yamuna</h4>' + grab.findingsText.yamuna + '<h4>Sabarmati</h4>' + grab.findingsText.sabarmati + '<h4>Cauvery</h4>' + grab.findingsText.cauvery + '<h4>Godavari</h4>' + grab.findingsText.godavari + '<h4>Hindon</h4>' + grab.findingsText.hindon;
-    $('#accountabilityText').innerHTML = '<h4>Ganga</h4>' + grab.accountabilityText.ganga + '<h4>Yamuna</h4>' + grab.accountabilityText.yamuna + '<h4>Sabarmati</h4>' + grab.accountabilityText.sabarmati + '<h4>Cauvery</h4>' + grab.accountabilityText.cauvery + '<h4>Godavari</h4>' + grab.accountabilityText.godavari + '<h4>Hindon</h4>' + grab.accountabilityText.hindon;
-    $('#methodText').innerHTML = '<h4>Ganga</h4>' + grab.methodText.ganga + '<h4>Yamuna</h4>' + grab.methodText.yamuna + '<h4>Sabarmati</h4>' + grab.methodText.sabarmati + '<h4>Cauvery</h4>' + grab.methodText.cauvery + '<h4>Godavari</h4>' + grab.methodText.godavari + '<h4>Hindon</h4>' + grab.methodText.hindon;
-    $('#sourceList').innerHTML = '<li><b>Ganga</b></li>' + grab.sourceList.ganga + '<li><b>Yamuna</b></li>' + grab.sourceList.yamuna + '<li><b>Sabarmati</b></li>' + grab.sourceList.sabarmati + '<li><b>Cauvery</b></li>' + grab.sourceList.cauvery + '<li><b>Godavari</b></li>' + grab.sourceList.godavari + '<li><b>Hindon</b></li>' + grab.sourceList.hindon;
-    $('#gapsList').innerHTML = '<li><b>Ganga</b></li>' + grab.gapsList.ganga + '<li><b>Yamuna</b></li>' + grab.gapsList.yamuna + '<li><b>Sabarmati</b></li>' + grab.gapsList.sabarmati + '<li><b>Cauvery</b></li>' + grab.gapsList.cauvery + '<li><b>Godavari</b></li>' + grab.gapsList.godavari + '<li><b>Hindon</b></li>' + grab.gapsList.hindon;
-    $('#downloadList').innerHTML = '<li><b>Ganga</b></li>' + grab.downloadList.ganga + '<li><b>Yamuna</b></li>' + grab.downloadList.yamuna + '<li><b>Sabarmati</b></li>' + grab.downloadList.sabarmati + '<li><b>Cauvery</b></li>' + grab.downloadList.cauvery + '<li><b>Godavari</b></li>' + grab.downloadList.godavari + '<li><b>Hindon</b></li>' + grab.downloadList.hindon;
-    $('#treatmentGapText').innerHTML = '<h4>Ganga</h4>' + grab.treatmentGapText.ganga + '<h4>Yamuna</h4>' + grab.treatmentGapText.yamuna + '<h4>Sabarmati</h4>' + grab.treatmentGapText.sabarmati + '<h4>Cauvery</h4>' + grab.treatmentGapText.cauvery + '<h4>Godavari</h4>' + grab.treatmentGapText.godavari + '<h4>Hindon</h4>' + grab.treatmentGapText.hindon;
+    $('#findingsText').innerHTML = '<h4>Ganga</h4>' + grab.findingsText.ganga + '<h4>Yamuna</h4>' + grab.findingsText.yamuna + '<h4>Sabarmati</h4>' + grab.findingsText.sabarmati + '<h4>Cauvery</h4>' + grab.findingsText.cauvery + '<h4>Godavari</h4>' + grab.findingsText.godavari + '<h4>Hindon</h4>' + grab.findingsText.hindon + '<h4>Gomti</h4>' + grab.findingsText.gomti;
+    $('#accountabilityText').innerHTML = '<h4>Ganga</h4>' + grab.accountabilityText.ganga + '<h4>Yamuna</h4>' + grab.accountabilityText.yamuna + '<h4>Sabarmati</h4>' + grab.accountabilityText.sabarmati + '<h4>Cauvery</h4>' + grab.accountabilityText.cauvery + '<h4>Godavari</h4>' + grab.accountabilityText.godavari + '<h4>Hindon</h4>' + grab.accountabilityText.hindon + '<h4>Gomti</h4>' + grab.accountabilityText.gomti;
+    $('#methodText').innerHTML = '<h4>Ganga</h4>' + grab.methodText.ganga + '<h4>Yamuna</h4>' + grab.methodText.yamuna + '<h4>Sabarmati</h4>' + grab.methodText.sabarmati + '<h4>Cauvery</h4>' + grab.methodText.cauvery + '<h4>Godavari</h4>' + grab.methodText.godavari + '<h4>Hindon</h4>' + grab.methodText.hindon + '<h4>Gomti</h4>' + grab.methodText.gomti;
+    $('#sourceList').innerHTML = '<li><b>Ganga</b></li>' + grab.sourceList.ganga + '<li><b>Yamuna</b></li>' + grab.sourceList.yamuna + '<li><b>Sabarmati</b></li>' + grab.sourceList.sabarmati + '<li><b>Cauvery</b></li>' + grab.sourceList.cauvery + '<li><b>Godavari</b></li>' + grab.sourceList.godavari + '<li><b>Hindon</b></li>' + grab.sourceList.hindon + '<li><b>Gomti</b></li>' + grab.sourceList.gomti;
+    $('#gapsList').innerHTML = '<li><b>Ganga</b></li>' + grab.gapsList.ganga + '<li><b>Yamuna</b></li>' + grab.gapsList.yamuna + '<li><b>Sabarmati</b></li>' + grab.gapsList.sabarmati + '<li><b>Cauvery</b></li>' + grab.gapsList.cauvery + '<li><b>Godavari</b></li>' + grab.gapsList.godavari + '<li><b>Hindon</b></li>' + grab.gapsList.hindon + '<li><b>Gomti</b></li>' + grab.gapsList.gomti;
+    $('#downloadList').innerHTML = '<li><b>Ganga</b></li>' + grab.downloadList.ganga + '<li><b>Yamuna</b></li>' + grab.downloadList.yamuna + '<li><b>Sabarmati</b></li>' + grab.downloadList.sabarmati + '<li><b>Cauvery</b></li>' + grab.downloadList.cauvery + '<li><b>Godavari</b></li>' + grab.downloadList.godavari + '<li><b>Hindon</b></li>' + grab.downloadList.hindon + '<li><b>Gomti</b></li>' + grab.downloadList.gomti;
+    $('#treatmentGapText').innerHTML = '<h4>Ganga</h4>' + grab.treatmentGapText.ganga + '<h4>Yamuna</h4>' + grab.treatmentGapText.yamuna + '<h4>Sabarmati</h4>' + grab.treatmentGapText.sabarmati + '<h4>Cauvery</h4>' + grab.treatmentGapText.cauvery + '<h4>Godavari</h4>' + grab.treatmentGapText.godavari + '<h4>Hindon</h4>' + grab.treatmentGapText.hindon + '<h4>Gomti</h4>' + grab.treatmentGapText.gomti;
   }
   // every KPI gets a hover tooltip with its full figure and source line
   document.querySelectorAll('#kpiGrid .kpi').forEach((el) => {

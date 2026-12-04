@@ -1,0 +1,309 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 14747956,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 81.3790E/26.8125N) around the Gomti centreline: OSM relation 325822 (Gomat Taal, Pilibhit district, Uttar Pradesh to the Ganga at Kaithi, Ghazipur district, 902.3 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 11345,
+  "centreline_length_km": 902.3,
+  "cells_in_buffer": 14843,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": null,
+   "status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": null
+  }
+ },
+ "towns": [
+  {
+   "town": "Lucknow",
+   "state": "Uttar Pradesh",
+   "population_2011": 2817105,
+   "basis": "Census 2011, Lucknow M Corp. town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Lucknow', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jaunpur",
+   "state": "Uttar Pradesh",
+   "population_2011": 180362,
+   "basis": "Census 2011, Jaunpur NPP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Jaunpur', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sultanpur",
+   "state": "Uttar Pradesh",
+   "population_2011": 107640,
+   "basis": "Census 2011, Sultanpur NPP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Sultanpur', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Lucknow Cantonment",
+   "state": "Uttar Pradesh",
+   "population_2011": 63003,
+   "basis": "Census 2011, Lucknow Cantonment CB town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Lucknow Cantonment', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bakshi Ka Talab",
+   "state": "Uttar Pradesh",
+   "population_2011": 49166,
+   "basis": "Census 2011, Bakshi Ka Talab NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Bakshi Ka Talab', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mohammadi",
+   "state": "Uttar Pradesh",
+   "population_2011": 44968,
+   "basis": "Census 2011, Mohammadi NPP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Mohammadi', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pihani",
+   "state": "Uttar Pradesh",
+   "population_2011": 36014,
+   "basis": "Census 2011, Pihani NPP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Pihani', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Zaidpur",
+   "state": "Uttar Pradesh",
+   "population_2011": 34443,
+   "basis": "Census 2011, Zaidpur NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Zaidpur', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Barel",
+   "state": "Uttar Pradesh",
+   "population_2011": 27207,
+   "basis": "Census 2011, Barel CT town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Barel', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sidhauli",
+   "state": "Uttar Pradesh",
+   "population_2011": 24976,
+   "basis": "Census 2011, Sidhauli NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Sidhauli', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Saidpur",
+   "state": "Uttar Pradesh",
+   "population_2011": 24338,
+   "basis": "Census 2011, Saidpur NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Saidpur', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Khetasarai",
+   "state": "Uttar Pradesh",
+   "population_2011": 19438,
+   "basis": "Census 2011, Khetasarai NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Khetasarai', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kakori",
+   "state": "Uttar Pradesh",
+   "population_2011": 19403,
+   "basis": "Census 2011, Kakori NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Kakori', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Misrikh-cum-Neemsar",
+   "state": "Uttar Pradesh",
+   "population_2011": 18388,
+   "basis": "Census 2011, Misrikh-cum-Neemsar NPP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Misrikh-cum-Neemsar', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Khutar",
+   "state": "Uttar Pradesh",
+   "population_2011": 17423,
+   "basis": "Census 2011, Khutar NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Khutar', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Haidergarh",
+   "state": "Uttar Pradesh",
+   "population_2011": 17200,
+   "basis": "Census 2011, Haidergarh NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Haidergarh', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Gopamau",
+   "state": "Uttar Pradesh",
+   "population_2011": 15526,
+   "basis": "Census 2011, Gopamau NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Gopamau', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Barwar",
+   "state": "Uttar Pradesh",
+   "population_2011": 14196,
+   "basis": "Census 2011, Barwar NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Barwar', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Subeha",
+   "state": "Uttar Pradesh",
+   "population_2011": 13772,
+   "basis": "Census 2011, Subeha NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Subeha', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Amethi",
+   "state": "Uttar Pradesh",
+   "population_2011": 13530,
+   "basis": "Census 2011, Amethi NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Amethi', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kerakat",
+   "state": "Uttar Pradesh",
+   "population_2011": 13525,
+   "basis": "Census 2011, Kerakat NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Kerakat', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Siddhaur",
+   "state": "Uttar Pradesh",
+   "population_2011": 12438,
+   "basis": "Census 2011, Siddhaur NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Siddhaur', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Satrikh",
+   "state": "Uttar Pradesh",
+   "population_2011": 12107,
+   "basis": "Census 2011, Satrikh NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Satrikh', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Maigalganj",
+   "state": "Uttar Pradesh",
+   "population_2011": 11325,
+   "basis": "Census 2011, Maigalganj CT town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Maigalganj', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jafarabad",
+   "state": "Uttar Pradesh",
+   "population_2011": 10792,
+   "basis": "Census 2011, Jafarabad NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Jafarabad', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sarsawan",
+   "state": "Uttar Pradesh",
+   "population_2011": 10655,
+   "basis": "Census 2011, Sarsawan CT town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Sarsawan', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Beniganj",
+   "state": "Uttar Pradesh",
+   "population_2011": 10173,
+   "basis": "Census 2011, Beniganj NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Beniganj', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Gosainganj",
+   "state": "Uttar Pradesh",
+   "population_2011": 9649,
+   "basis": "Census 2011, Gosainganj NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Gosainganj', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Koeripur",
+   "state": "Uttar Pradesh",
+   "population_2011": 8927,
+   "basis": "Census 2011, Koeripur NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Koeripur', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mahona",
+   "state": "Uttar Pradesh",
+   "population_2011": 8557,
+   "basis": "Census 2011, Mahona NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Mahona', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kadipur",
+   "state": "Uttar Pradesh",
+   "population_2011": 8010,
+   "basis": "Census 2011, Kadipur NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Kadipur', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Musafirkhana",
+   "state": "Uttar Pradesh",
+   "population_2011": 7999,
+   "basis": "Census 2011, Musafirkhana NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Musafirkhana', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Itaunja",
+   "state": "Uttar Pradesh",
+   "population_2011": 7305,
+   "basis": "Census 2011, Itaunja NP town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Itaunja', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mahimapur",
+   "state": "Uttar Pradesh",
+   "population_2011": 5280,
+   "basis": "Census 2011, Mahimapur CT town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Mahimapur', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Banjarepur",
+   "state": "Uttar Pradesh",
+   "population_2011": 5108,
+   "basis": "Census 2011, Banjarepur CT town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Banjarepur', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sadatmasaura",
+   "state": "Uttar Pradesh",
+   "population_2011": 4800,
+   "basis": "Census 2011, Sadatmasaura CT town row (populationindia.com Primary Census Abstract)",
+   "source": "Wikipedia 'Sadatmasaura', citing Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "river": {
+  "name": "Gomti",
+  "osm_relation": 325822,
+  "centreline_length_km": 902.3,
+  "published_length_km": 940,
+  "length_note": "OSM centreline as built is 902.3 km; the most-cited published figure is 940 km (Wikipedia text, IJSRD/CPCB literature); the Wikipedia infobox says 960 km and the UPPCB action plan says ~821 km (unexplained). The 37.7 km gap vs 940 km is unresolved — see river_NOTES.md.",
+  "from": "Gomat Taal, Pilibhit district, Uttar Pradesh (80.1449, 28.3667)",
+  "to": "Ganga river at Kaithi, Ghazipur district, Uttar Pradesh (83.1726, 25.5076)",
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 11345
+ },
+ "drains": {
+  "count": 98,
+  "by_data_status": {
+   "measured": 2,
+   "estimated": 55,
+   "unmeasured": 41
+  },
+  "measured": {
+   "count": 2,
+   "flow_mld": 0.25,
+   "bod_tpd": 0.02,
+   "direct": {
+    "count": 2,
+    "flow_mld": 0.25,
+    "bod_tpd": 0.02,
+    "note": "Both measured drains reach the river directly. No subsidiary drain-to-drain mapping is published for the Gomti, so nothing is held back as subsidiary."
+   },
+   "subsidiary": {
+    "count": 0,
+    "flow_mld": 0.0,
+    "bod_tpd": 0.0,
+    "note": "No drain-to-drain mapping is published; no measured drain is classified subsidiary."
+   }
+  },
+  "estimated": {
+   "count": 55,
+   "flow_mld": 429.26,
+   "bod_tpd": 107.36
+  },
+  "unmeasured": {
+   "count": 41,
+   "flow_mld": 97.08,
+   "bod_tpd": 0.0,
+   "note": "The 97.08 MLD is flow on tapped / partially tapped drains only (30 Tapped rows carry flow; 10 of the 11 Untapped rows have no published flow at all) — intercepted flow that does not reach the river. No BOD load is assigned to any unmeasured drain."
+  },
+  "note": "Measured and estimated totals are separate and are never summed into a single \"total pollution\" figure. Only 2 drains anywhere on the Gomti have a published BOD reading (NGT OA 1044/2024 joint inspection, Sep 2024); the entire estimated load rests on the 250 mg/l assumption (Ganga v1.1 method). Partially tapped drains carry load on the untapped residual only (total minus flow tapped to an EXISTING STP); shares assigned to a proposed STP still count as reaching the river — see drains_NOTES.md.",
+  "bod_tpd_by_state_measured_direct": {
+   "Uttar Pradesh": 0.02
+  },
+  "flow_mld_by_state_measured_direct": {
+   "Uttar Pradesh": 0.25
+  },
+  "tapped_status": {
+   "Tapped": 30,
+   "Untapped": 53,
+   "Partially tapped": 15
+  },
+  "top_10_by_bod_tpd": [
+   {
+    "drain": "GH Canal Nala",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 32.74,
+    "flow_mld": 130.97,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Sarkata Nala",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 13.55,
+    "flow_mld": 54.18,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Nilmatha Drain",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 10.12,
+    "flow_mld": 40.49,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Wazirganj Nala",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 7.59,
+    "flow_mld": 30.35,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Jamuria Drain",
+    "town": "Nawabganj",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 7.5,
+    "flow_mld": 30.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Gomti Nagar Drain",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 6.05,
+    "flow_mld": 24.21,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Kukrail Nala",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 4.69,
+    "flow_mld": 18.77,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Nagaria Drain",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 3.74,
+    "flow_mld": 14.94,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Faizullahganj Upstream",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 2.45,
+    "flow_mld": 9.79,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Maheshganj",
+    "town": "Lucknow",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 2.25,
+    "flow_mld": 8.99,
+    "data_status": "estimated"
+   }
+  ],
+  "top_towns_by_bod_tpd_measured_direct": [
+   {
+    "town": "Jaunpur",
+    "bod_tpd": 0.02,
+    "flow_mld": 0.25
+   }
+  ],
+  "groups": {
+   "main stem": 90,
+   "Peeli Nadi": 4,
+   "Reth River": 1,
+   "Garra Nala": 1,
+   "Loni River": 1,
+   "Behta River": 1
+  }
+ },
+ "stps": {
+  "count": 21,
+  "by_state": {
+   "Uttar Pradesh": 21
+  },
+  "capacity_mld_total": 1233.0,
+  "operational_status": {
+   "operational": 12,
+   "under construction": 3,
+   "proposed": 6
+  },
+  "utilised_mld_known_plants": 12,
+  "utilised_mld_total": 620.62,
+  "utilised_mld_unknown_plants": 9,
+  "utilised_mld_assessed_capacity": 671.5,
+  "utilisation_pct_of_assessed": 92.4,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 12,
+  "ngt_compliance_null": 9,
+  "moefcc_compliant": 12,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 9,
+  "budgets": {
+   "undisclosed": 13,
+   "disclosed": 8,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 1132.86,
+   "funds_utilised_crore_disclosed": 162.38,
+   "note": "funds_utilised_crore is financial progress on 3 ongoing Lucknow projects only; funds_released_crore is blank for all 21 plants — no separate released figure is published anywhere. Sanctioned total counts each project once (see stp_budgets_NOTES.md)."
+  },
+  "note": "0 plants are shown meeting NGT norms — the 12 operational plants were graded per-parameter from JJM Nov 2026 effluent actuals; the JJM portal's own \"Compliant\" flag reflects MoEFCC-style limits, not an NGT verdict. No STP at all exists in Sitapur, Hardoi, Barabanki, Lakhimpur Kheri, Shahjahanpur city, Jagdishpur or Kerakat — their sewage is untreated. Gomti STP ids are STP-GOM-001...021 (new prefix; Hindon/Yamuna collide on STP-UP-###)."
+ },
+ "water_quality": {
+  "stations": 29,
+  "bod_trend": null,
+  "series_years": null,
+  "note": "Per-year columns are non-comparable snapshots from different sources, not a time series — do not chart them as a trend. The columns mix 2021 full-year averages, single winter months (Oct 2021, Nov 2022, Dec 2023, Dec 2024), Anjum Sep 2023–Aug 2024 means (2024 column), a single-day NGT inspection (Sep 2024), single research samples (Kumari 2022), and Jan–Jun-only 2025 averages. bod_trend and bod_change_pct are blank for every station. No faecal streptococci data anywhere; no values before 2021; no pH before 2022.",
+  "worst_station": {
+   "station_code": "GOM-15",
+   "station": "Gomti, D/s Bharwara (after STP Nala meets the Gomti), Lucknow",
+   "bod_latest_mg_l": 10.9,
+   "do_latest_mg_l": 2.9,
+   "note": "Lowest DO in the dataset (1.2 mg/l, Dec 2023 advisory; BOD 12.8 mg/l the same month); BOD 13.0 mg/l Dec 2024; Jan–Jun 2025 average DO 2.9, BOD 10.9 (the bod_latest/do_latest values above). Faecal coliform 94,000–130,000 MPN/100 ml (bathing limit 2,500)."
+  },
+  "worst_stretch": "Lucknow city, Kudiyaghat → Pipraghat/Bharwara (GOM-12–17) — every reading since 2021 is Category E / Below E (DO 1.2–4.1, BOD 7.4–13.2, FC up to 130,000). The river recovers downstream (Jaunpur DO ~7.5–7.9, BOD ~3).",
+  "highest_bod_single_reading": {
+   "station_code": "GOM-10",
+   "station": "Gomti at Sitapur-Hardoi Bypass, Lucknow",
+   "bod_mg_l": 26.0,
+   "note": "Kumari & Awasthi 2025, pre-monsoon 2022 sample; DO 4.0."
+  },
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "fc_latest_max_mpn_100ml": {
+   "station_code": "GOM-17",
+   "value": 117333.0
+  },
+  "priority_class": "CPCB Priority III, Sitapur–Varanasi stretch (BOD 3.1–18.0 mg/l, Sept 2018)"
+ },
+ "people": {
+  "towns": 36,
+  "towns_with_population_2011": 36,
+  "towns_with_mla": 36,
+  "summed_town_population_2011": 3704748,
+  "note": "The summed town population is NOT the corridor population; see population below. 36 rows = 35 distinct towns + Lucknow as two Census rows (M Corp. and Cantonment Board)."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 14747956,
+  "corridor_10km_worldpop_2020": null,
+  "worldpop_status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+  "buffer_area_km2": 11345,
+  "cells_in_buffer_ghsl": 14843
+ },
+ "industries": {
+  "rows": 7,
+  "district_aggregate_rows": 7,
+  "cluster_cetp_rows_without_effluent": 0,
+  "units_total": 30,
+  "effluent_mld_total_generation": 29.847,
+  "note": "7 district aggregate rows carry the basin effluent figure (UPPCB Action Plan for the Gomti polluted stretch, NGT OA 673/2018, Appendix-3A consented discharges, 30 units, 29.847 MLD). ~3.35 MLD of the total is actually domestic sewage (HAL Korwa 2.750 + BHEL 0.600 MLD); industrial-only ≈ 26.5 MLD. Appendix-3 and 3A disagree on 18 of 30 units — 3A used throughout, alternates recorded in industries_NOTES.md. Effluent figures are consented discharges, never measured, and never added to any drain load. No CETP exists in the sources used. Figures are 2019 vintage."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Gomti drain course can be drawn honestly from the sources available: Overpass is unreachable from this VM (HTTP 406), Nominatim has no entry for any named Gomti drain except Kadu Nala, and the one candidate OSM way found (Kadu Nala, way 975185062) was rejected — tagged stream not drain, ends stop 7 km and 14 km short of the Gomti, no published BOD/flow. See drain_courses_NOTES.md."
+ }
+}
