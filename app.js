@@ -1238,7 +1238,7 @@ function showStp(p) {
   const util = p.utilisation_pct != null ? +p.utilisation_pct : (p.capacity_mld && p.utilised_mld != null ? (+p.utilised_mld / +p.capacity_mld) * 100 : null);
   let html = typeChip('Sewage treatment plant', 'Treats sewage before it reaches the river.', '#7c53d6', chipIcon(stpIcon(p, R.maxStpCap).options.html, 17)) + '<h2>' + esc(p.plant_name) + (p.notes ? ' *' : '') + '</h2><p class="sub">' + esc(p.town) + ' · ' + esc(p.state) + ' · ' + esc(p.technology || '') + (isNew ? ' · <b>commissioned 2024–2026</b>' : '') + '</p>';
   if (p.notes) html += '<p class="flag">* ' + esc(p.notes) + '</p>';
-  const take = p.ngt_compliant === true ? 'One of the few plants that meets NGT norms — ' + (p._river === 'ganga' ? 'only 19 of 151 plants on the Ganga do.' : p._river === 'yamuna' ? 'only 3 of 115 plants on the Yamuna do.' : p._river === 'sabarmati' ? 'the first on the Sabarmati to do so.' : p._river === 'cauvery' ? 'the first on the Cauvery to do so.' : 'one of only 3 plants on the Godavari that do — Shirdi (16 MLD), Pathanpura (45 MLD) and Rehmat Nagar (25 MLD).')
+  const take = p.ngt_compliant === true ? 'One of the few plants that meets NGT norms — ' + (p._river === 'ganga' ? 'only 19 of 151 plants on the Ganga do.' : p._river === 'yamuna' ? 'only 3 of 117 plants on the Yamuna do.' : p._river === 'sabarmati' ? 'the first on the Sabarmati to do so.' : p._river === 'cauvery' ? 'the first on the Cauvery to do so.' : 'one of only 3 plants on the Godavari that do — Shirdi (16 MLD), Pathanpura (45 MLD) and Rehmat Nagar (25 MLD).')
     : p.ngt_compliant === false ? 'Fails NGT norms' + (p.noncompliance_reason ? ' — ' + esc(p.noncompliance_reason) : '.') + ' Treated sewage that is still too dirty to meet the standard.'
     : 'Never assessed against NGT norms — its outlet quality is not publicly graded.';
   html += takeaway(take);
@@ -1299,7 +1299,7 @@ function showStp(p) {
       ? 'None of the 68 Cauvery plants discloses any budget figure — no sanctioned cost, funds released/utilised, contractor or award date is published for any of them. No party attribution (who built it / who manages it now) has been compiled for Cauvery plants either — those lines are shown only for Ganga plants, never guessed.'
       : p._river === 'godavari'
       ? 'Only 6 of the 150 Godavari plants disclose a budget figure (₹516.26 crore across the six); 13 partially, 131 not at all. Funds released vs utilised are disclosed for 0 of 150 plants, and no annual O&amp;M figure is published anywhere. No party attribution (who built it / who manages it now) has been compiled for Godavari plants either — those lines are shown only for Ganga plants, never guessed.'
-      : 'Only 2 of the 115 Yamuna plants fully disclose their budget, 36 partially, 77 not at all. No party attribution (who built it / who manages it now) has been compiled for Yamuna plants — those lines are shown only for Ganga plants, never guessed.') + '</p>';
+      : 'Only 4 of the 117 Yamuna plants fully disclose their budget, 36 partially, 77 not at all. No party attribution (who built it / who manages it now) has been compiled for Yamuna plants — those lines are shown only for Ganga plants, never guessed.') + '</p>';
     html += actionBox(
       p.ngt_compliant === false ? 'Bring the outlet within NGT norms and publish the plant\u2019s budget and O&M spending.'
         : 'Keep it compliant, and publish its budget and O&M spending so the performance can be checked.',
@@ -1635,7 +1635,7 @@ function buildActionList() {
   state.actionItems = ordered;
   const scope = state.riverFilter === 'all' ? 'all five rivers' : 'the ' + RIVERS[state.riverFilter].label;
   $('#actionIntro').innerHTML = state.riverFilter === 'all'
-    ? 'The <b>30</b> worst problems across all five rivers, worst first — drawn from <b>781</b> drains carrying <b>962.89 tonnes</b> of BOD a day, while only <b>25 of 507</b> treatment plants meet NGT norms. Each one says what must happen and who is responsible. Tap any row to fly the map to it.'
+    ? 'The <b>30</b> worst problems across all five rivers, worst first — drawn from <b>766</b> drains carrying <b>972.22 tonnes</b> of BOD a day, while only <b>25 of 503</b> treatment plants meet NGT norms. Each one says what must happen and who is responsible. Tap any row to fly the map to it.'
     : 'The <b>30</b> worst problems on ' + scope + ', worst first — the biggest untapped drains, the biggest failing treatment plants, and the towns with the largest untreated gap. Each one says what must happen and who is responsible. Tap any row to fly the map to it.';
   $('#actionList').innerHTML = ordered.map((it, i) => {
     const bw = it.barMax > 0 ? Math.max(2, Math.min(100, (it.barValue / it.barMax) * 100)) : 0;
@@ -1687,8 +1687,8 @@ function renderDataTabSingle(river) {
   const kpi = $('#kpiGrid'), R = RIVERS[river];
   if (river === 'ganga') {
     kpi.innerHTML =
-      '<div class="kpi"><div class="n"><span data-count="609" data-dec="0">609</span></div><div class="l">drains listed by CPCB (2023)</div><div class="s">374 measured · 64 estimated · 171 never measured</div></div>' +
-      '<div class="kpi"><div class="n"><span data-count="585.17" data-dec="2">585.17</span> t/day</div><div class="l">measured BOD load into the river</div><div class="s">~96% of measured flow is untapped</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="588" data-dec="0">588</span></div><div class="l">drains listed by CPCB (2023)</div><div class="s">364 measured · 62 estimated · 162 never measured</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="584.85" data-dec="2">584.85</span> t/day</div><div class="l">measured BOD load into the river</div><div class="s">~96% of measured flow is untapped</div></div>' +
       '<div class="kpi"><div class="n"><span data-count="19" data-dec="0">19</span> of 151</div><div class="l">treatment plants meet NGT norms</div><div class="s">104 fail · 28 not assessed</div></div>' +
       '<div class="kpi"><div class="n"><span data-count="28" data-dec="0">28</span>%</div><div class="l">of sewage actually treated (national)</div><div class="s">20,235 of 72,368 MLD — CPCB 2021</div></div>' +
       '<div class="kpi"><div class="n">74–81M</div><div class="l">people in the 10 km corridor (2020)</div><div class="s">GHSL 81.2M vs WorldPop 74.2M — a range, not one number</div></div>' +
@@ -1702,7 +1702,7 @@ function renderDataTabSingle(river) {
       '<p><b>Operator named</b> for 132 of 151 plants (54 of them state-pattern / HAM-scope, per-plant unconfirmed); 19 undisclosed. <b>Build cost disclosed</b> for 113 (₹7,466.16 crore verified across 60 distinct projects — each shared project counted once, never summed down the column); 38 not publicly disclosed. <b>Annual O&amp;M figure</b> for only 27 plants, all in Uttar Pradesh; 124 undisclosed. <b>Funds released vs utilised: disclosed for 0 of 151 plants.</b> Contractor named for only 5 plants; award date for 4; cost-overrun figure for 2.</p>' +
       '<p>HAM concessions cover 18 plants / 918 MLD (34.8% of capacity), all with 15-year O&amp;M. The largest operator is KMDA (29 plants / 470 MLD). Kanpur&rsquo;s six plants sit with Kanpur River Management Pvt Ltd (Shapoorji Pallonji + SSG); Prayagraj&rsquo;s nine with Prayagraj Water Pvt Ltd.</p>';
     $('#methodText').innerHTML =
-      '<p><b>Drains (609):</b> extracted from the CPCB report &ldquo;Status of drains, Pre-Monsoon 2023&rdquo; (437 main stem + 172 tributaries). Measured totals match the published CPCB figures (14,097.51 MLD flow; 585.17 TPD BOD). 63 drains were unmeasured in the report; their loads were estimated by apportioning each town&rsquo;s estimated sewage (population × 185 litres per person per day × 0.8) equally across that town&rsquo;s unmeasured drains — 1,861.68 MLD / 465.42 TPD across 64 drains — and every estimated value is labelled as estimated with the method. Note: the CPCB PDF itself could not be downloaded (its host returned errors), so extraction used a search-engine full-text copy of the PDF; re-check against the original when the host recovers.</p>' +
+      '<p><b>Drains (588):</b> extracted from the CPCB report &ldquo;Status of drains, Pre-Monsoon 2023&rdquo; (437 main stem + 172 tributaries). Measured totals for the 588 drains in this file are 14,083.31 MLD flow and 584.85 TPD BOD (the full 609-row CPCB inventory was 14,097.51 MLD / 585.17 TPD — the 21-row &ldquo;UP — Yamuna&rdquo; section was moved out of this file, since those drains discharge to the Yamuna, not the Ganga). 62 drains were estimated in the report; their loads were estimated by apportioning each town&rsquo;s estimated sewage (population × 185 litres per person per day × 0.8) equally across that town&rsquo;s unmeasured drains — 1,697.02 MLD / 424.25 TPD across 62 drains — and every estimated value is labelled as estimated with the method. Note: the CPCB PDF itself could not be downloaded (its host returned errors), so extraction used a search-engine full-text copy of the PDF; re-check against the original when the host recovers.</p>' +
       '<p><b>Treatment plants (145 + 6 new):</b> CPCB National Inventory of STPs (Mar 2021) plus NGRBA state reports 2022–23, joined to budgets, operators, O&amp;M and effluent measurements. 33 of the 151 plants are now plotted at their actual sites, verified on satellite imagery (Prayagraj, Varanasi, Kanpur, Patna, Haridwar); the rest remain town centroids. Four of the six plants commissioned or expanded in 2024–2026 (Assi-BHU, Shuklaganj, North Barrackpore, Chakdah) are listed with no coordinates and are never plotted; the other two (Kankarbagh, Digha) now have satellite-verified sites.</p>' +
       '<p><b>Water quality (115 stations):</b> Ganga Knowledge Portal (gyanganga.ai), BOD/DO/pH series 2014–2025; 112 stations current to 2025. Five stations have no coordinates and are never plotted.</p>' +
       '<p><b>Population:</b> a 10 km buffer around the river centreline, summed from GHSL GHS-POP R2023A (2020) with a WorldPop 2020 cross-check — presented as a range (74–81 million). The &gt;500 million figure sometimes quoted is the whole Ganga basin, not the corridor, and is never used as the corridor figure. Town populations are Census of India 2011.</p>';
@@ -1717,7 +1717,7 @@ function renderDataTabSingle(river) {
       '<li>GHSL GHS-POP R2023A and WorldPop 2020 (corridor population — non-government, labelled as such)</li>' +
       '<li>OpenStreetMap (river centrelines) — non-government, labelled as such</li>';
     $('#gapsList').innerHTML =
-      '<li><b>63 drains unmeasured</b> in the CPCB report — their loads are estimated, not measured, and labelled so.</li>' +
+      '<li><b>62 drains estimated</b> in the CPCB report — their loads are estimated, not measured, and labelled so.</li>' +
       '<li><b>Most plant points are still town centroids</b> — 33 of 151 plants are now plotted at their actual sites, verified on satellite imagery; 5 plants (incl. 4 commissioned 2024–2026) have no coordinates at all and are never plotted, and 2 more (Phaphamau, Jhunsi) could not be confirmed on satellite and stay at the town centroid.</li>' +
       '<li><b>5 water-quality stations</b> have no coordinates and are never plotted.</li>' +
       '<li><b>Funds released vs utilised: disclosed for 0 of 151 plants.</b> The money trail cannot be checked from public sources.</li>' +
@@ -1727,23 +1727,23 @@ function renderDataTabSingle(river) {
       '<li><b>10.6 km gap at the Farakka bifurcation</b> in the river line — left open rather than inventing a connector.</li>';
   } else if (river === 'yamuna') {
     kpi.innerHTML =
-      '<div class="kpi"><div class="n"><span data-count="50" data-dec="0">50</span></div><div class="l">drains listed</div><div class="s">38 measured · 2 estimated · 10 never measured</div></div>' +
-      '<div class="kpi"><div class="n"><span data-count="358.42" data-dec="2">358.42</span> t/day</div><div class="l">measured BOD load into the river</div><div class="s">Delhi carries 271.58 of it</div></div>' +
-      '<div class="kpi"><div class="n"><span data-count="3" data-dec="0">3</span> of 115</div><div class="l">treatment plants meet NGT norms</div><div class="s">105 fail · 7 not assessed · 15 meet MoEFCC 2017</div></div>' +
-      '<div class="kpi"><div class="n"><span data-count="76" data-dec="0">76</span>%</div><div class="l">plant utilisation</div><div class="s">3,979.67 of 5,226.56 MLD actually treated</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="56" data-dec="0">56</span></div><div class="l">drains listed</div><div class="s">41 measured · 2 estimated · 13 never measured</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="368.07" data-dec="2">368.07</span> t/day</div><div class="l">measured BOD load into the river</div><div class="s">Delhi carries 271.58 of it</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="3" data-dec="0">3</span> of 117</div><div class="l">treatment plants meet NGT norms</div><div class="s">105 fail · 9 not assessed · 15 meet MoEFCC 2017</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="72" data-dec="0">72</span>%</div><div class="l">plant utilisation</div><div class="s">3,979.67 of 5,506.56 MLD actually treated</div></div>' +
       '<div class="kpi"><div class="n">34.3–36.6M</div><div class="l">people in the 10 km corridor (2020)</div><div class="s">GHSL 36.6M vs WorldPop 34.3M — a range, not one number</div></div>' +
-      '<div class="kpi"><div class="n">77 of 115</div><div class="l">plants disclose no budget at all</div><div class="s">only 2 fully disclosed · 36 partially</div></div>';
+      '<div class="kpi"><div class="n">77 of 117</div><div class="l">plants disclose no budget at all</div><div class="s">only 4 fully disclosed · 36 partially</div></div>';
     $('#findingsText').innerHTML =
-      '<p><b>Delhi carries 271.58 of the 358.42 measured tonnes of BOD a day.</b> The top drain is Najafgarh + Supplementary at 111.77 TPD, then Panipat (61.84) and Shahdara (52.71).</p>' +
+      '<p><b>Delhi carries 271.58 of the 368.07 measured tonnes of BOD a day.</b> The top drain is Najafgarh + Supplementary at 111.77 TPD, then Panipat (61.84) and Shahdara (52.71).</p>' +
       '<p><b>The worst stretch is Wazirabad–Okhla:</b> dissolved oxygen was nil at ISBT, ITO, Nizamuddin and Asagarpur in September–October 2023. Only Palla and Wazirabad met bathing criteria.</p>' +
-      '<p><b>Only 3 of 115 treatment plants meet NGT norms</b> (Coronation Pillar New, Nilothi Phase II, Behrampur II) under the strict all-parameters test including faecal coliform. Delhi&rsquo;s 13 common effluent treatment plants run at 34% of capacity; a CPCB 2024 inspection found 49 of 189 grossly polluting industries non-compliant.</p>';
+      '<p><b>Only 3 of 117 treatment plants meet NGT norms</b> (Coronation Pillar New, Nilothi Phase II, Behrampur II) under the strict all-parameters test including faecal coliform. Delhi&rsquo;s 13 common effluent treatment plants run at 34% of capacity; a CPCB 2024 inspection found 49 of 189 grossly polluting industries non-compliant.</p>';
     $('#accountabilityText').innerHTML =
-      '<p><b>Budgets:</b> only 2 of 115 plants fully disclose their budget, 36 partially, 77 not at all. Where undisclosed, the card says so plainly — never guessed. <b>No party attribution</b> (who built each plant / who manages it now) has been compiled for Yamuna plants; those lines appear only on Ganga plant cards.</p>';
+      '<p><b>Budgets:</b> only 4 of 117 plants fully disclose their budget, 36 partially, 77 not at all. Where undisclosed, the card says so plainly — never guessed. <b>No party attribution</b> (who built each plant / who manages it now) has been compiled for Yamuna plants; those lines appear only on Ganga plant cards.</p>';
     $('#methodText').innerHTML =
-      '<p><b>Drains (50):</b> CPCB drain data for the Yamuna. Measured and estimated totals are always shown separately and never summed: measured 4,664.41 MLD / 358.42 TPD (38 drains); estimated 164.66 MLD / 41.16 TPD (2 drains, apportioned from town population the same way as the Ganga estimates); 10 drains unmeasured.</p>' +
-      '<p><b>Treatment plants (115):</b> CPCB inventory, 5,226.56 MLD designed capacity, 113 operational. Utilisation known for 110 plants (3,979.67 MLD). All points are town centroids — no public source gives plant-site coordinates. Budgets from state/NMCG publications, joined by plant ID.</p>' +
+      '<p><b>Drains (56):</b> CPCB drain data for the Yamuna. Measured and estimated totals are always shown separately and never summed: measured 4,961.64 MLD / 368.07 TPD (41 drains); estimated 164.66 MLD / 41.16 TPD (2 drains, apportioned from town population the same way as the Ganga estimates); 13 drains unmeasured.</p>' +
+      '<p><b>Treatment plants (117):</b> CPCB inventory, 5,506.56 MLD designed capacity, 113 operational. Utilisation known for 110 plants (3,979.67 MLD). All points are town centroids — no public source gives plant-site coordinates. Budgets from state/NMCG publications, joined by plant ID.</p>' +
       '<p><b>Water quality (35 stations):</b> series 2021–2025 only — no usable 2014–2020 annual Yamuna series exists publicly, so earlier years are never charted. DO values are midpoints of reported min–max ranges.</p>' +
-      '<p><b>Population:</b> a 10 km buffer around the Yamuna centreline (OSM relation 326077, 1,504.4 km), summed from GHSL GHS-POP R2023A (2020) with a WorldPop 2020 cross-check — presented as a range (34.3–36.6 million). Town populations are Census of India 2011; 6 towns have no verified 2011 figure.</p>';
+      '<p><b>Population:</b> a 10 km buffer around the Yamuna centreline (OSM relation 326077, 1,504.4 km), summed from GHSL GHS-POP R2023A (2020) with a WorldPop 2020 cross-check — presented as a range (34.3–36.6 million). Town populations are Census of India 2011; 5 towns have no verified 2011 figure.</p>';
     $('#sourceList').innerHTML =
       '<li>CPCB — drain data and STP inventory (drains, plants, capacities, utilisation)</li>' +
       '<li>CPCB 2024 inspection of grossly polluting industries (189 GPIs; 49 non-compliant)</li>' +
@@ -1754,14 +1754,14 @@ function renderDataTabSingle(river) {
       '<li>GHSL GHS-POP R2023A and WorldPop 2020 (corridor population — non-government, labelled as such)</li>' +
       '<li>OpenStreetMap (river centreline, relation 326077) — non-government, labelled as such</li>';
     $('#gapsList').innerHTML =
-      '<li><b>10 drains unmeasured</b> and 2 estimated — their loads are not measured, and are labelled so.</li>' +
-      '<li><b>No plant-site coordinates exist publicly</b> — all 115 plant points are town centroids.</li>' +
-      '<li><b>Budgets undisclosed for 77 of 115 plants;</b> only 2 fully disclosed.</li>' +
+      '<li><b>13 drains unmeasured</b> and 2 estimated — their loads are not measured, and are labelled so.</li>' +
+      '<li><b>No plant-site coordinates exist publicly</b> — all 117 plant points are town centroids; 2 approved plants (Rithala 159 MLD and Sen Nursing Home Drain 91 MLD) have no location yet and are never plotted.</li>' +
+      '<li><b>Budgets undisclosed for 77 of 117 plants;</b> only 4 fully disclosed.</li>' +
       '<li><b>No party attribution compiled for Yamuna plants</b> — built/managed party lines are not shown, never guessed.</li>' +
       '<li><b>No 2014–2020 water-quality series</b> exists publicly; charts start in 2021.</li>' +
-      '<li><b>Yamuna towns have no religion shares and no 20-year ruling history</b> compiled — the flyout says so plainly; livelihoods are qualitative only.</li>' +
-      '<li><b>Only 2 drain courses</b> (Najafgarh 114.51 km, Barapulla 2.76 km) have named waterways in OSM; the other top drains are not named waterways.</li>' +
-      '<li><b>Industries are aggregates/clusters only</b> — no public geocoded GPI list exists; the Delhi aggregate row (189 units) has no coordinates and is not plotted.</li>';
+      '<li><b>Yamuna towns have no religion shares and no 20-year ruling history</b> compiled — the flyout says so plainly; livelihoods are district-level Census 2011 shares in 4 categories (cultivators / agricultural labourers / household industry / other workers).</li>' +
+      '<li><b>Only 3 drain courses</b> (Najafgarh 122.48 km, Barapulla 2.76 km, Shahdara 12.54 km, approximate) have named waterways in OSM; the other top drains are not named waterways.</li>' +
+      '<li><b>Delhi&rsquo;s 13 common effluent treatment plants are now individual rows</b> with locations; the 189-unit aggregate row (grossly polluting industries) has no coordinates and is not plotted.</li>';
   } else if (river === 'sabarmati') {
     kpi.innerHTML =
       '<div class="kpi"><div class="n"><span data-count="11" data-dec="0">11</span></div><div class="l">drains listed</div><div class="s">1 measured · 8 estimated · 2 never measured</div></div>' +
@@ -1884,9 +1884,9 @@ function renderDataTabSingle(river) {
   }
   const dl = $('#downloadList');
   const files = river === 'ganga'
-    ? [['drains.geojson', 'Drains — 609 records'], ['drains.csv', 'Drains — CSV'], ['stp_accountability.geojson', 'Treatment plants with accountability — 151 records'], ['stp_accountability.csv', 'Treatment plants with accountability — CSV'], ['water_quality.geojson', 'Water-quality stations — 115 records'], ['people.geojson', 'Towns — 494 records (Census 2011 + MLAs)'], ['drain_courses.geojson', 'Drain courses — 66 lines'], ['industries.geojson', 'Industries — 25 records'], ['standards_comparison.csv', 'Standards comparison — India vs EU/US/WHO'], ['population.json', 'Corridor population method + totals']]
+    ? [['drains.geojson', 'Drains — 588 records'], ['drains.csv', 'Drains — CSV'], ['stp_accountability.geojson', 'Treatment plants with accountability — 151 records'], ['stp_accountability.csv', 'Treatment plants with accountability — CSV'], ['water_quality.geojson', 'Water-quality stations — 115 records'], ['people.geojson', 'Towns — 494 records (Census 2011 + MLAs)'], ['drain_courses.geojson', 'Drain courses — 66 lines'], ['industries.geojson', 'Industries — 25 records'], ['standards_comparison.csv', 'Standards comparison — India vs EU/US/WHO'], ['population.json', 'Corridor population method + totals']]
     : river === 'yamuna'
-    ? [['drains.geojson', 'Drains — 50 records'], ['drains.csv', 'Drains — CSV'], ['stps.geojson', 'Treatment plants — 115 records'], ['stps.csv', 'Treatment plants — CSV'], ['stp_budgets.csv', 'Plant budgets — 115 rows'], ['water_quality.geojson', 'Water-quality stations — 35 records'], ['people.geojson', 'Towns — 45 records (Census 2011 + MLAs)'], ['drain_courses.geojson', 'Drain courses — 2 lines'], ['industries.geojson', 'Industries — 4 plotted clusters'], ['population.json', 'Corridor population method + totals']]
+    ? [['drains.geojson', 'Drains — 56 records'], ['drains.csv', 'Drains — CSV'], ['stps.geojson', 'Treatment plants — 117 records'], ['stps.csv', 'Treatment plants — CSV'], ['stp_budgets.csv', 'Plant budgets — 117 rows'], ['water_quality.geojson', 'Water-quality stations — 35 records'], ['people.geojson', 'Towns — 120 records (Census 2011 + MLAs)'], ['drain_courses.geojson', 'Drain courses — 3 lines'], ['drain_courses.csv', 'Drain courses — CSV'], ['industries.geojson', 'Industries — 17 rows'], ['industries.csv', 'Industries — CSV'], ['population.json', 'Corridor population method + totals']]
     : river === 'sabarmati'
     ? [['drains.geojson', 'Drains — 11 records'], ['drains.csv', 'Drains — CSV'], ['stps.geojson', 'Treatment plants — 24 records'], ['stps.csv', 'Treatment plants — CSV'], ['stp_budgets.csv', 'Plant budgets — 24 rows'], ['water_quality.geojson', 'Water-quality stations — 10 records'], ['people.geojson', 'Towns — 12 records (Census 2011 + MLAs)'], ['drain_courses.geojson', 'Drain courses — 0 lines'], ['industries.geojson', 'Industries — 1 aggregate row'], ['population.json', 'Corridor population method + totals']]
     : river === 'cauvery'
@@ -1908,12 +1908,12 @@ function renderDataTab() {
       Object.keys(grab).forEach((id) => { grab[id][river] = document.getElementById(id).innerHTML; });
     });
     $('#kpiGrid').innerHTML =
-      '<div class="kpi"><div class="n"><span data-count="781" data-dec="0">781</span></div><div class="l">drains listed by CPCB</div><div class="s">609 Ganga + 50 Yamuna + 11 Sabarmati + 14 Cauvery + 97 Godavari · 414 measured · 87 estimated · 280 never measured</div></div>' +
-      '<div class="kpi"><div class="n"><span data-count="962.89" data-dec="2">962.89</span> t/day</div><div class="l">measured BOD load into the rivers</div><div class="s">585.17 Ganga + 358.42 Yamuna + 10.8 Sabarmati + 8.5 Godavari · Cauvery: no measured drain</div></div>' +
-      '<div class="kpi"><div class="n"><span data-count="25" data-dec="0">25</span> of 507</div><div class="l">treatment plants meet NGT norms</div><div class="s">19 Ganga + 3 Yamuna + 0 Sabarmati + 0 Cauvery + 3 Godavari · 235 fail · 247 not assessed</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="766" data-dec="0">766</span></div><div class="l">drains listed by CPCB</div><div class="s">588 Ganga + 56 Yamuna + 11 Sabarmati + 14 Cauvery + 97 Godavari · 407 measured · 85 estimated · 274 never measured</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="972.22" data-dec="2">972.22</span> t/day</div><div class="l">measured BOD load into the rivers</div><div class="s">584.85 Ganga + 368.07 Yamuna + 10.8 Sabarmati + 8.5 Godavari · Cauvery: no measured drain</div></div>' +
+      '<div class="kpi"><div class="n"><span data-count="25" data-dec="0">25</span> of 503</div><div class="l">treatment plants meet NGT norms</div><div class="s">19 Ganga + 3 Yamuna + 0 Sabarmati + 0 Cauvery + 3 Godavari · 235 fail · 243 not assessed</div></div>' +
       '<div class="kpi"><div class="n">137–147M</div><div class="l">people in the 10 km corridors (2020)</div><div class="s">Ganga 74–81M + Yamuna 34.3–36.6M + Sabarmati 9.4M + Cauvery 9.0M + Godavari 10.6M — ranges, not one number (Sabarmati &amp; Cauvery GHSL only; Godavari GHSL 10.63M vs WorldPop 10.56M)</div></div>' +
       '<div class="kpi"><div class="n">₹7,466 cr</div><div class="l">verified sanctioned build cost — Ganga</div><div class="s">across 60 distinct projects · funds released/utilised disclosed for 0 of 151 plants</div></div>' +
-      '<div class="kpi"><div class="n">77 of 115</div><div class="l">Yamuna plants disclose no budget at all</div><div class="s">only 2 fully disclosed · 36 partially</div></div>';
+      '<div class="kpi"><div class="n">77 of 117</div><div class="l">Yamuna plants disclose no budget at all</div><div class="s">only 4 fully disclosed · 36 partially</div></div>';
     $('#findingsText').innerHTML = '<h4>Ganga</h4>' + grab.findingsText.ganga + '<h4>Yamuna</h4>' + grab.findingsText.yamuna + '<h4>Sabarmati</h4>' + grab.findingsText.sabarmati + '<h4>Cauvery</h4>' + grab.findingsText.cauvery + '<h4>Godavari</h4>' + grab.findingsText.godavari;
     $('#accountabilityText').innerHTML = '<h4>Ganga</h4>' + grab.accountabilityText.ganga + '<h4>Yamuna</h4>' + grab.accountabilityText.yamuna + '<h4>Sabarmati</h4>' + grab.accountabilityText.sabarmati + '<h4>Cauvery</h4>' + grab.accountabilityText.cauvery + '<h4>Godavari</h4>' + grab.accountabilityText.godavari;
     $('#methodText').innerHTML = '<h4>Ganga</h4>' + grab.methodText.ganga + '<h4>Yamuna</h4>' + grab.methodText.yamuna + '<h4>Sabarmati</h4>' + grab.methodText.sabarmati + '<h4>Cauvery</h4>' + grab.methodText.cauvery + '<h4>Godavari</h4>' + grab.methodText.godavari;
