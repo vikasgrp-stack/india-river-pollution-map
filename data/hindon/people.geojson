@@ -1,0 +1,665 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "population_2011": 705478,
+    "population_basis": "Wikipedia infobox (Census 2011; M Corp + OG)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 76.32,
+    "sex_ratio": 891,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Woodcraft and paper, textiles, agriculture trade\"}",
+    "mla_name": "Rajiv Gumber",
+    "mla_party": "BJP",
+    "constituency": "Saharanpur Nagar",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "District HQ. MyNeta spells the MLA \"Rajeev Gumber\"; ECI/Wikipedia spelling is Rajiv Gumber.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.54583333,
+     29.96388889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "population_2011": 392768,
+    "population_basis": "Census 2011 (Muzaffarnagar NPP); citypopulation.de",
+    "area_km2": 12.04,
+    "population_density_per_sqkm": 32622,
+    "literacy_pct": 79.8,
+    "sex_ratio": 899,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Sugar mills, paper, steel, agriculture — the \\\"sugarbowl of UP\\\"\"}",
+    "mla_name": "Kapil Dev Aggarwal",
+    "mla_party": "BJP",
+    "constituency": "Muzaffarnagar",
+    "mla_election_year": 2022,
+    "mla_source": "Wikipedia, Muzaffarnagar Assembly constituency (ECI results); absent from the MyNeta winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2: centroid 17.25 km from the river. District HQ; its drains and STPs discharge to the Hindon system (Titawi/Budhana drains). Do NOT use the Wikipedia infobox figure 494,792 — that is the urban agglomeration.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.705,
+     29.4675
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Meerut",
+    "state": "Uttar Pradesh",
+    "population_2011": 1305429,
+    "population_basis": "Census 2011 (Meerut M Corp)",
+    "area_km2": 141.9,
+    "population_density_per_sqkm": 9200,
+    "literacy_pct": 75.66,
+    "sex_ratio": 897,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Sports goods, scissors, brassware, agriculture trade\"}",
+    "mla_name": "Rafiq Ansari",
+    "mla_party": "SP",
+    "constituency": "Meerut",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2: centroid 22.83 km from the river. District HQ; the Hindon passes through Meerut district (Baparsi, Sardhana drain, Kinauni reach). Meerut has three assembly seats (Meerut, Meerut Cantt, Meerut South); Meerut is the city-centre seat used here. Do NOT use the infobox 1,571,434 or the UA 1,424,908.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.71,
+     28.98
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "population_2011": 1648643,
+    "population_basis": "Census 2011 (Ghaziabad Municipal Corporation, final)",
+    "area_km2": 210.0,
+    "population_density_per_sqkm": 7851,
+    "literacy_pct": 84.78,
+    "sex_ratio": 885,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Industry, manufacturing, services (NCR)\"}",
+    "mla_name": "Sanjeev Sharma",
+    "mla_party": "BJP",
+    "constituency": "Ghaziabad",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia, Ghaziabad Assembly constituency (ECI results, 2024 by-election)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "2022 winner Atul Garg (BJP) resigned after winning the Lok Sabha in 2024; Sanjeev Sharma (BJP) won the Nov 2024 by-election. Do NOT use the infobox 1,729,000 (a current estimate) or the UA 2,358,525.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.42,
+     28.67
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Noida",
+    "state": "Uttar Pradesh",
+    "population_2011": 637272,
+    "population_basis": "Census 2011 (Noida CT, final)",
+    "area_km2": 203.0,
+    "population_density_per_sqkm": 3139,
+    "literacy_pct": 86.53,
+    "sex_ratio": 824,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"IT and services, industry\"}",
+    "mla_name": "Pankaj Singh",
+    "mla_party": "BJP",
+    "constituency": "Noida",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Literacy 86.53% is the final effective (7+) rate; the provisional 88.58% quoted in the Wikipedia prose is the provisional-PCA figure. Infobox density 2,463 does not reconcile with 637,272 / 203 km2 (= 3,139).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.32,
+     28.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "population_2011": 107676,
+    "population_basis": "Census 2011 (Greater Noida CT, provisional); Wikipedia infobox",
+    "area_km2": 380.0,
+    "population_density_per_sqkm": 283,
+    "literacy_pct": 86.54,
+    "sex_ratio": 836,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Industry, education, services\"}",
+    "mla_name": "Tejpal Singh Nagar",
+    "mla_party": "BJP",
+    "constituency": "Dadri",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "City-centre sectors fall in Dadri AC (Dadri AC includes Surajpur/Greater Noida). Area is the GNIDA notified area. censusindia2011.com lists a conflicting 8,980 for a smaller Greater Noida (CT) unit — see people_NOTES.md.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.51,
+     28.47
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Shamli",
+    "state": "Uttar Pradesh",
+    "population_2011": 107266,
+    "population_basis": "Census 2011 (Shamli NPP, final)",
+    "area_km2": 26.23,
+    "population_density_per_sqkm": 4089,
+    "literacy_pct": 80.32,
+    "sex_ratio": 876,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Market town; agriculture (sugarcane) and trade\"}",
+    "mla_name": "Persann Kumar Chaudhary",
+    "mla_party": "RLD",
+    "constituency": "Shamli",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article text coordinates (29.45, 77.32; the Wikipedia API returned no coordinates)",
+    "notes": "Tier 2: centroid 17.64 km from the river. District HQ (Shamli district carved out of Muzaffarnagar 28 Sept 2011); Shamli drain flows via the Krishni to the Hindon (CPCB 2024 report, Fig. 15). Effective literacy 80.32% (citypopulation.de A7+ literates 74,886 of 93,230); censusindia2011.com's 69.81% is the crude rate. Name spelled \"Persann Kumar Chaudhary\" in ECI/Wikipedia records; press often renders \"Prasoon Chaudhary\".",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.32,
+     29.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Baghpat",
+    "state": "Uttar Pradesh",
+    "population_2011": 50310,
+    "population_basis": "Census 2011 (Baghpat NPP)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 61.43,
+    "sex_ratio": 903,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Market town; agriculture (sugarcane) and trade\"}",
+    "mla_name": "Yogesh Dhama",
+    "mla_party": "BJP",
+    "constituency": "Baghpat",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2: centroid 19.30 km from the river (12.70 km by the Nominatim district point). District HQ; its drains feed the Hindon via the Krishni system. Effective literacy 61.43% (Wikipedia/Census 2011); censusindia2011.com's 50.71% is the crude rate.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.22,
+     28.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sardhana",
+    "state": "Uttar Pradesh",
+    "population_2011": 58252,
+    "population_basis": "Census 2011 (Sardhana NPP); citypopulation.de",
+    "area_km2": 5.0,
+    "population_density_per_sqkm": 11650,
+    "literacy_pct": 63.18,
+    "sex_ratio": 931,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Market town; agriculture and trade\"}",
+    "mla_name": "Atul Pradhan",
+    "mla_party": "SP",
+    "constituency": "Sardhana",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2: centroid 10.69 km from the river. The Sardhana drain discharges to the Hindon at the Galheta/Kinauni reach (CPCB 2024 report). censusindia2011.com's \"Sardhana (NPP)\" page gives 19,776 — a mislabelled unit (its own ward table sums past that); 58,252 is the NPP figure (census2011.co.in tehsil table, citypopulation.de).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.61,
+     29.145
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Budhana",
+    "state": "Uttar Pradesh",
+    "population_2011": 53722,
+    "population_basis": "Census 2011 (Budhana NP)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 64.76,
+    "sex_ratio": 906,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Market town; agriculture (sugarcane) and trade\"}",
+    "mla_name": "Rajpal Singh Baliyan",
+    "mla_party": "RLD",
+    "constituency": "Budhana",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Effective literacy 64.76% (citypopulation.de A7+ literates 28,681 of 44,291); censusindia2011.com's 53.39% and the Wikipedia prose \"females 47.5% (28,180)\" are crude/garbled — see people_NOTES.md.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.47,
+     29.28
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Charthawal",
+    "state": "Uttar Pradesh",
+    "population_2011": 20653,
+    "population_basis": "Census 2011 (Charthawal NP); citypopulation.de",
+    "area_km2": 8.75,
+    "population_density_per_sqkm": 2360,
+    "literacy_pct": 67.72,
+    "sex_ratio": 925,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Market town; agriculture and trade\"}",
+    "mla_name": "Pankaj Kumar Malik",
+    "mla_party": "SP",
+    "constituency": "Charthawal",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode (the Wikipedia API returned no coordinates)",
+    "notes": "Effective literacy 67.72% (citypopulation.de A7+ literates 11,765 of 17,374). censusindia2011.com's \"Charthawal (NP)\" page shows 13,318 — a mislabelled unit; 20,653 is the NP figure (citypopulation.de, Wikipedia list of towns).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5945806,
+     29.5426243
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Deoband",
+    "state": "Uttar Pradesh",
+    "population_2011": 97037,
+    "population_basis": "Census 2011 (Deoband NPP)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 75.23,
+    "sex_ratio": 812,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Market town; agriculture and trade; Islamic seminary town (Darul Uloom)\"}",
+    "mla_name": "Brijesh Singh",
+    "mla_party": "BJP",
+    "constituency": "Deoband",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list (listed as \"Brijesh\"); Wikipedia, Deoband Assembly constituency (ECI results)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Effective literacy 75.23% (census2011.co.in); censusindia2011.com's 65.78% is the crude rate.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.677,
+     29.692
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Muradnagar",
+    "state": "Uttar Pradesh",
+    "population_2011": 95208,
+    "population_basis": "Census 2011 (Muradnagar NPP)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 73.63,
+    "sex_ratio": 894,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Market town; industry and agriculture\"}",
+    "mla_name": "Ajit Pal Tyagi",
+    "mla_party": "BJP",
+    "constituency": "Muradnagar",
+    "mla_election_year": 2022,
+    "mla_source": "Wikipedia, Muradnagar Assembly constituency (ECI results); absent from the MyNeta winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Wikipedia infobox figure 408,643 is wrong (mangled 2006 text); 95,208 is the NPP figure. Effective literacy 73.63% (census2011.co.in); censusindia2011.com's 62.23% is the crude rate.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5,
+     28.78
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dadri",
+    "state": "Uttar Pradesh",
+    "population_2011": 91189,
+    "population_basis": "Census 2011 (Dadri NPP)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 74.37,
+    "sex_ratio": 866,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Market town; industry (Greater Noida fringe) and agriculture\"}",
+    "mla_name": "Tejpal Singh Nagar",
+    "mla_party": "BJP",
+    "constituency": "Dadri",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Wikipedia infobox 783,094 and censusindia2011.com's 15,154 are both wrong; 91,189 is the NPP figure (census2011.co.in, citypopulation.de series 1991: 32,883; 2001: 57,416; 2011: 91,189). Effective literacy 74.37% (citypopulation.de A7+ literates 56,740 of 76,298).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.553,
+     28.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Loni",
+    "state": "Uttar Pradesh",
+    "population_2011": 516082,
+    "population_basis": "Census 2011 (Loni NPP)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 75.24,
+    "sex_ratio": 876,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Industry and trade (Delhi fringe)\"}",
+    "mla_name": "Nand Kishor Gurjar",
+    "mla_party": "BJP",
+    "constituency": "Loni",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list (listed as \"Nandkishor\"); Wikipedia, Loni Assembly constituency (ECI results)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 1 (borderline): centroid 10.33 km from the river by Wikipedia coordinates but 9.26 km by the Nominatim point. globemetrics.org gives a conflicting literacy of 72.1%; 75.24% is the census2011.co.in effective (7+) rate.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.28,
+     28.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Gagalheri",
+    "state": "Uttar Pradesh",
+    "population_2011": 7776,
+    "population_basis": "Census 2011 (Gagalhedi Must. CT; mapsofindia.com)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Farming\"}",
+    "mla_name": "Ashu Malik",
+    "mla_party": "SP",
+    "constituency": "Saharanpur",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population is for Gagalhedi Must. census town (code 109634); nagar-panchayat status unverified. Constituency per smsmedia.net village-to-AC mapping (Gagalhedi Must. in Saharanpur AC no. 4); the Wikipedia Saharanpur AC wards table does not list it. Literacy and sex ratio not compiled.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6637307,
+     29.9748134
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Titawi",
+    "state": "Uttar Pradesh",
+    "population_2011": 5969,
+    "population_basis": "Census 2011 (Titavi village; onefivenine.com, Muzaffarnagar tehsil village list)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Farming\"}",
+    "mla_name": "Pankaj Kumar Malik",
+    "mla_party": "SP",
+    "constituency": "Charthawal",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Village name spelled \"Titavi\" in Census lists, \"Titawi\" in Wikipedia (article says ~8,000 in 2006 — not Census 2011). Constituency per villageinfo.in (Titavi falls under Charthawal AC); villageinfo.org says Muzaffarnagar AC and the Wikipedia infobox says \"Baghra\" (the pre-2008 constituency name) — see people_NOTES.md. Literacy and sex ratio not compiled.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.53333333,
+     29.46666667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bisrakh",
+    "state": "Uttar Pradesh",
+    "population_2011": 5470,
+    "population_basis": "Census 2011 (Bisrakh Jalalpur village, code 120139; vill.co.in, villagedatabase.com)",
+    "area_km2": 9.12,
+    "population_density_per_sqkm": 600,
+    "literacy_pct": "",
+    "sex_ratio": 873,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Farming\"}",
+    "mla_name": "Tejpal Singh Nagar",
+    "mla_party": "BJP",
+    "constituency": "Dadri",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "censusindia2011.com gives a conflicting 4,876 for the same village code; 5,470 is used (vill.co.in and villagedatabase.com agree, with the village code). Constituency per the Wikipedia Dadri AC article, which names Bisrakh Jalalpur in the Dadri extent; onefivenine.com says Noida AC — see people_NOTES.md. Literacy not compiled. Village is the legendary birthplace of Ravana (local belief).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.432116,
+     28.571298
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Baparsi",
+    "state": "Uttar Pradesh",
+    "population_2011": 3454,
+    "population_basis": "Census 2011 (Baparsi village, code 118578; villageinfo.in)",
+    "area_km2": 6.63,
+    "population_density_per_sqkm": 521,
+    "literacy_pct": 75.44,
+    "sex_ratio": 872,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Farming\"}",
+    "mla_name": "Ghulam Mohammed",
+    "mla_party": "RLD",
+    "constituency": "Siwal Khas",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list (constituency listed as \"SIWALKHAS\")",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "mapsofindia.com village coordinates",
+    "notes": "Do not confuse with Baparsa village (29.0890, 77.6908, Daurala block, pop 2,645). Constituency per villageinfo.in (Baparsi falls under Siwal Khas AC). censusindia2011.com's 63.14% is the crude literacy rate; 75.44% is effective (7+): literates 2,181 of 2,891 aged 7+.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.49694832,
+     29.18098731
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Surana",
+    "state": "Uttar Pradesh",
+    "population_2011": 8435,
+    "population_basis": "Census 2011 (Surana village, code 119559; villagedatabase.com)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": 842,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Hindon towns; see people_NOTES.md.\", \"plain_language\": \"Farming\"}",
+    "mla_name": "Manju Shiwach",
+    "mla_party": "BJP",
+    "constituency": "Modinagar",
+    "mla_election_year": 2022,
+    "mla_source": "Wikipedia, Modinagar Assembly constituency (ECI results); absent from the MyNeta winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Constituency per the icbse.com school record (Surana falls under \"Moni Nagar\"/Modinagar AC); the village is in Muradnagar block but Modinagar tehsil. Literacy not compiled (censusindia2011.com's 62.48% is the crude rate). Name spelled \"Manju Shiwach\" in ECI records; press often \"Manju Sivach\".",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.42135,
+     28.8593
+    ]
+   }
+  }
+ ]
+}

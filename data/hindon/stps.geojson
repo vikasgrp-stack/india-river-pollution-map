@@ -1,0 +1,985 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-001",
+    "plant_name": "Mahilpur Road 38 MLD",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "technology": "UASB",
+    "capacity_mld": 38,
+    "operational_status": "operational",
+    "utilised_mld": 38,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2026-09-22",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Saharanpur, Uttar Pradesh, India",
+    "source": "UPPCB affidavit in NGT OA 859/2022, 31-Oct-2026, para 9 (joint CPCB-UPPCB inspection, Sep-Oct 2026) (sampled 22-Sep-2026: BOD 25, COD 184, TSS 45, FC 690, TC 420); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology UASB, commissioned 1998)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-002",
+    "plant_name": "Saharanpur New 135 MLD",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 135,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Saharanpur, Uttar Pradesh, India",
+    "source": "UP Jal Nigam, Weekly Progress of Namami Gange Ongoing Projects (JJM UP portal), updated 23-Nov-2026",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-003",
+    "plant_name": "Deoband 20 MLD",
+    "town": "Deoband",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 20,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Deoband, Saharanpur, Uttar Pradesh, India",
+    "source": "UP Jal Nigam, Weekly Progress of Namami Gange Ongoing Projects (JJM UP portal), updated 23-Nov-2026",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6712233,
+     29.7226695
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-004",
+    "plant_name": "Kidwai Nagar WSP 32.5 MLD",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "technology": "OP",
+    "capacity_mld": 32.5,
+    "operational_status": "operational",
+    "utilised_mld": 32.5,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2026-10-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Muzaffarnagar, Uttar Pradesh, India",
+    "source": "UPPCB affidavit in NGT OA 859/2022, 31-Oct-2026, para 9 (joint CPCB-UPPCB inspection, Sep-Oct 2026) (sampled 08-Oct-2026, Nagar Palika Parishad plant: BOD 22, COD 76, TSS 32, FC 910, TC 2400); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology OP, commissioned 2002)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-005",
+    "plant_name": "Kidwai Nagar New 32.5 MLD",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 32.5,
+    "operational_status": "operational",
+    "utilised_mld": 20.25,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2026-10-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Muzaffarnagar, Uttar Pradesh, India",
+    "source": "UPPCB affidavit in NGT OA 859/2022, 31-Oct-2026, para 9 (joint CPCB-UPPCB inspection, Sep-Oct 2026) (sampled 08-Oct-2026, near A2Z Garbage Plant: BOD 8, COD 32, TSS 16, FC 700, TC 2200); JJM UP portal, Existing STP Details, Nov 2026 (utilisation)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-006",
+    "plant_name": "Shahwali 22 MLD",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 22,
+    "operational_status": "operational",
+    "utilised_mld": 21.5,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2026-10-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Muzaffarnagar, Uttar Pradesh, India",
+    "source": "UPPCB affidavit in NGT OA 859/2022, 31-Oct-2026, para 9 (joint CPCB-UPPCB inspection, Sep-Oct 2026) (sampled 08-Oct-2026: BOD 8.2, COD 36, TSS 14, FC 480, TC 1700); JJM UP portal, Existing STP Details, Nov 2026 (utilisation; under O&M since Apr 2024)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-007",
+    "plant_name": "Budhana 10 MLD",
+    "town": "Budhana",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 10,
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2026-10-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Budhana, Muzaffarnagar, Uttar Pradesh, India",
+    "source": "UPPCB affidavit in NGT OA 859/2022, 31-Oct-2026, para 9 (joint CPCB-UPPCB inspection, Sep-Oct 2026) (sampled 08-Oct-2026: BOD 8, COD 36, TSS 16, FC 360, TC 2000); CPCB report in OA 512/2024, Jul 2024, Ch. 6 (inspection Nov 2022) (10 MLD under construction at Budhana, Nov 2022-Mar 2023)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4711067,
+     29.3159344
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-008",
+    "plant_name": "Shamli 40 MLD",
+    "town": "Shamli",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 40,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Shamli, Uttar Pradesh, India",
+    "source": "UP Jal Nigam, Weekly Progress of Namami Gange Ongoing Projects (JJM UP portal), updated 23-Nov-2026",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.2901344,
+     29.4811508
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-009",
+    "plant_name": "Banat 5 MLD",
+    "town": "Banat",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 5,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Banat, Shamli, Uttar Pradesh, 247776, India",
+    "source": "UP Jal Nigam, Weekly Progress of Namami Gange Ongoing Projects (JJM UP portal), updated 23-Nov-2026",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3535346,
+     29.4637943
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-010",
+    "plant_name": "Bantikhera and Babri 5 MLD",
+    "town": "Bantikhera",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 5,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Babri, Shamli, Uttar Pradesh, 251305, India (Bantikhera village has no Nominatim entry; Babri, the co-served village, used as the centroid)",
+    "source": "UP Jal Nigam, Weekly Progress of Namami Gange Ongoing Projects (JJM UP portal), updated 23-Nov-2026",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4280357,
+     29.4925426
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-011",
+    "plant_name": "Thanabhawan 10 MLD",
+    "town": "Thanabhawan",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 10,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "CHC Thanabhawan, MDR10W, Thana Bhawan, Shamli, Uttar Pradesh, 247777, India",
+    "source": "UP Jal Nigam, Weekly Progress of Namami Gange Ongoing Projects (JJM UP portal), updated 23-Nov-2026",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4251074,
+     29.5909007
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-012",
+    "plant_name": "Indirapuram 74 MLD",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 74,
+    "operational_status": "operational",
+    "utilised_mld": 76.18,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2023-12",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ghaziabad, Uttar Pradesh, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 5 (compliance, inspection Dec 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2013)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-013",
+    "plant_name": "Indirapuram Trans-Hindon 56 MLD",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "technology": "UASB",
+    "capacity_mld": 56,
+    "operational_status": "operational",
+    "utilised_mld": 59.73,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2026-10-07",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ghaziabad, Uttar Pradesh, India",
+    "source": "UPPCB affidavit in NGT OA 859/2022, 31-Oct-2026, para 9 (joint CPCB-UPPCB inspection, Sep-Oct 2026) (sampled 07-Oct-2026: BOD 22, COD 82, TSS 39, FC 830, TC 3400); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology UASB, commissioned 2000)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-014",
+    "plant_name": "Indirapuram GDA 56 MLD",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 56,
+    "operational_status": "operational",
+    "utilised_mld": 18.5,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2026-10-13",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ghaziabad, Uttar Pradesh, India",
+    "source": "UPPCB affidavit in NGT OA 859/2022, 31-Oct-2026, para 9 (joint CPCB-UPPCB inspection, Sep-Oct 2026) (sampled 13-Oct-2026, UPGNN plant: BOD 8, COD 48, TSS 10, FC 400, TC 2200); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2012)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-015",
+    "plant_name": "Dudahaida Vijay Nagar 56 MLD",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 56,
+    "operational_status": "operational",
+    "utilised_mld": 56.86,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2023-12",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ghaziabad, Uttar Pradesh, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 5 (compliance, inspection Dec 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2013)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-016",
+    "plant_name": "Dudahaida Vijay Nagar 70 MLD",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "technology": "UASB",
+    "capacity_mld": 70,
+    "operational_status": "operational",
+    "utilised_mld": 79.82,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2026-10-13",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ghaziabad, Uttar Pradesh, India",
+    "source": "UPPCB affidavit in NGT OA 859/2022, 31-Oct-2026, para 9 (joint CPCB-UPPCB inspection, Sep-Oct 2026) (sampled 13-Oct-2026, UASBR Dundahaida: BOD 26, COD 88, TSS 45, FC 610, TC 4900); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology UASB, commissioned 2000)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-017",
+    "plant_name": "Govindpuram 56 MLD",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 56,
+    "operational_status": "operational",
+    "utilised_mld": 15,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2023-12",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ghaziabad, Uttar Pradesh, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 5 (compliance, inspection Dec 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2014)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-018",
+    "plant_name": "Morty 56 MLD",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 56,
+    "operational_status": "operational",
+    "utilised_mld": 27.9,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2023-12",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ghaziabad, Uttar Pradesh, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 5 (compliance, inspection Dec 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2018)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-019",
+    "plant_name": "Loni Sadullabad 30 MLD",
+    "town": "Loni",
+    "state": "Uttar Pradesh",
+    "technology": "MBBR",
+    "capacity_mld": 30,
+    "operational_status": "operational",
+    "utilised_mld": 19.3,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2023-12",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Loni, Ghaziabad, Uttar Pradesh, 201102, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 5 (compliance, inspection Dec 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation; listed as Loni (Sadulabad)); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology MBBR, not operational in Mar 2021)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.2900919,
+     28.7317295
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-020",
+    "plant_name": "Bapudham 56 MLD",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 56,
+    "operational_status": "operational",
+    "utilised_mld": 1.5,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2023-12",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ghaziabad, Uttar Pradesh, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 5 (compliance, inspection Dec 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2014)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-021",
+    "plant_name": "Tronica City Loni 5 MLD",
+    "town": "Loni",
+    "state": "Uttar Pradesh",
+    "technology": "MBR",
+    "capacity_mld": 5,
+    "operational_status": "operational",
+    "utilised_mld": 4.5,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2023-12",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Loni, Ghaziabad, Uttar Pradesh, 201102, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 5 (compliance, inspection Dec 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation; listed as Loni, UPSIDC); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology MBR, commissioned 2019)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.2900919,
+     28.7317295
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-022",
+    "plant_name": "Modinagar 20 MLD",
+    "town": "Modinagar",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 20,
+    "operational_status": "operational",
+    "utilised_mld": 7.58,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Modinagar, Ghaziabad, Uttar Pradesh, 201204, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 18, COD 82, TSS 27, FC 400 vs design <30/<250/<50/1000)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5770873,
+     28.8320713
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-023",
+    "plant_name": "Sector 50 25 MLD",
+    "town": "Noida",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 25,
+    "operational_status": "operational",
+    "utilised_mld": 16,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2023-06",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2 (compliance, inspection Jun 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2015)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3272147,
+     28.5706333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-024",
+    "plant_name": "Sector 50 34 MLD",
+    "town": "Noida",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 34,
+    "operational_status": "operational",
+    "utilised_mld": 32,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2023-06",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2 (compliance, inspection Jun 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation; JJM lists this plant as \"50 MLD Sector-50\", capacity 34 MLD); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2012)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3272147,
+     28.5706333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-025",
+    "plant_name": "Sector 123 35 MLD",
+    "town": "Noida",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 35,
+    "operational_status": "operational",
+    "utilised_mld": 17,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2023-06",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2 (compliance, inspection Jun 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2011)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3272147,
+     28.5706333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-026",
+    "plant_name": "Sector 123 80 MLD",
+    "town": "Noida",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 80,
+    "operational_status": "operational",
+    "utilised_mld": 62,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2023-06",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2 (compliance, inspection Jun 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3272147,
+     28.5706333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-027",
+    "plant_name": "Sector 168 50 MLD",
+    "town": "Noida",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 50,
+    "operational_status": "operational",
+    "utilised_mld": 19,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2023-06",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2 (compliance, inspection Jun 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2015)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3272147,
+     28.5706333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-028",
+    "plant_name": "Sector 168 100 MLD",
+    "town": "Noida",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 100,
+    "operational_status": "operational",
+    "utilised_mld": 65,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2023-06",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2 (compliance, inspection Jun 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3272147,
+     28.5706333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-029",
+    "plant_name": "Sector 54 33 MLD",
+    "town": "Noida",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 33,
+    "operational_status": "operational",
+    "utilised_mld": 14,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2023-06",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2 (compliance, inspection Jun 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2011)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3272147,
+     28.5706333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-030",
+    "plant_name": "Sector 54 54 MLD",
+    "town": "Noida",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 54,
+    "operational_status": "operational",
+    "utilised_mld": 44,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "False",
+    "inspection_date": "2023-06",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India",
+    "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2 (compliance, inspection Jun 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2012)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3272147,
+     28.5706333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-031",
+    "plant_name": "Kasna 137 MLD",
+    "town": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 137,
+    "operational_status": "operational",
+    "utilised_mld": 95,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Greater Noida, Gautam Buddha Nagar, Uttar Pradesh, 210310, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 12, COD 82, TSS 22, FC 680 vs design <30/<250/<50/1000); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2015)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5137649,
+     28.4670734
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-032",
+    "plant_name": "Ecotech-2 15 MLD",
+    "town": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 15,
+    "operational_status": "operational",
+    "utilised_mld": 10,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Greater Noida, Gautam Buddha Nagar, Uttar Pradesh, 210310, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 12, COD 74, TSS 20, FC 830 vs design <30/<250/<50/1000)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5137649,
+     28.4670734
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-033",
+    "plant_name": "Ecotech-3 20 MLD",
+    "town": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 20,
+    "operational_status": "operational",
+    "utilised_mld": 12,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Greater Noida, Gautam Buddha Nagar, Uttar Pradesh, 210310, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 10, COD 66, TSS 25, FC 400 vs design <30/<250/<50/1000)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5137649,
+     28.4670734
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-034",
+    "plant_name": "Badalpur 2 MLD",
+    "town": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 2,
+    "operational_status": "operational",
+    "utilised_mld": 2,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Greater Noida, Gautam Buddha Nagar, Uttar Pradesh, 210310, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 8, COD 54, TSS 10, FC 610 vs design <30/<250/<50/1000)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5137649,
+     28.4670734
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-HIN-035",
+    "plant_name": "YEIDA 5 MLD",
+    "town": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": 5,
+    "operational_status": "operational",
+    "utilised_mld": 3,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "2026-11",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Greater Noida, Gautam Buddha Nagar, Uttar Pradesh, 210310, India",
+    "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 10, COD 64, TSS 19, FC 830 vs design <30/<250/<50/1000)",
+    "as_of": "2026-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5137649,
+     28.4670734
+    ]
+   }
+  }
+ ]
+}

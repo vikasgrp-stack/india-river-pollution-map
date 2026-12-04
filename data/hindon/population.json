@@ -1,0 +1,182 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 10505559,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 77.4905E/29.2141N) around the Hindon centreline: OSM relation 10303405 (Shakumbhari Devi Range, Saharanpur district, Uttar Pradesh to the Yamuna at Sector-150, Noida, 323.9 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 4439,
+  "centreline_length_km": 323.9,
+  "cells_in_buffer": 5822,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": null,
+   "status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": null
+  }
+ },
+ "towns": [
+  {
+   "town": "Saharanpur",
+   "state": "Uttar Pradesh",
+   "population_2011": 705478,
+   "basis": "Wikipedia infobox (Census 2011; M Corp + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Muzaffarnagar",
+   "state": "Uttar Pradesh",
+   "population_2011": 392768,
+   "basis": "Census 2011 (Muzaffarnagar NPP); citypopulation.de",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Meerut",
+   "state": "Uttar Pradesh",
+   "population_2011": 1305429,
+   "basis": "Census 2011 (Meerut M Corp)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ghaziabad",
+   "state": "Uttar Pradesh",
+   "population_2011": 1648643,
+   "basis": "Census 2011 (Ghaziabad Municipal Corporation, final)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Noida",
+   "state": "Uttar Pradesh",
+   "population_2011": 637272,
+   "basis": "Census 2011 (Noida CT, final)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Greater Noida",
+   "state": "Uttar Pradesh",
+   "population_2011": 107676,
+   "basis": "Census 2011 (Greater Noida CT, provisional); Wikipedia infobox",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Shamli",
+   "state": "Uttar Pradesh",
+   "population_2011": 107266,
+   "basis": "Census 2011 (Shamli NPP, final)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Baghpat",
+   "state": "Uttar Pradesh",
+   "population_2011": 50310,
+   "basis": "Census 2011 (Baghpat NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sardhana",
+   "state": "Uttar Pradesh",
+   "population_2011": 58252,
+   "basis": "Census 2011 (Sardhana NPP); citypopulation.de",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Budhana",
+   "state": "Uttar Pradesh",
+   "population_2011": 53722,
+   "basis": "Census 2011 (Budhana NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Charthawal",
+   "state": "Uttar Pradesh",
+   "population_2011": 20653,
+   "basis": "Census 2011 (Charthawal NP); citypopulation.de",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Deoband",
+   "state": "Uttar Pradesh",
+   "population_2011": 97037,
+   "basis": "Census 2011 (Deoband NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Muradnagar",
+   "state": "Uttar Pradesh",
+   "population_2011": 95208,
+   "basis": "Census 2011 (Muradnagar NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dadri",
+   "state": "Uttar Pradesh",
+   "population_2011": 91189,
+   "basis": "Census 2011 (Dadri NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Loni",
+   "state": "Uttar Pradesh",
+   "population_2011": 516082,
+   "basis": "Census 2011 (Loni NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Gagalheri",
+   "state": "Uttar Pradesh",
+   "population_2011": 7776,
+   "basis": "Census 2011 (Gagalhedi Must. CT; mapsofindia.com)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Titawi",
+   "state": "Uttar Pradesh",
+   "population_2011": 5969,
+   "basis": "Census 2011 (Titavi village; onefivenine.com, Muzaffarnagar tehsil village list)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bisrakh",
+   "state": "Uttar Pradesh",
+   "population_2011": 5470,
+   "basis": "Census 2011 (Bisrakh Jalalpur village, code 120139; vill.co.in, villagedatabase.com)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Baparsi",
+   "state": "Uttar Pradesh",
+   "population_2011": 3454,
+   "basis": "Census 2011 (Baparsi village, code 118578; villageinfo.in)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Surana",
+   "state": "Uttar Pradesh",
+   "population_2011": 8435,
+   "basis": "Census 2011 (Surana village, code 119559; villagedatabase.com)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled from people.csv (20 towns, Census 2011 sum 5,918,089). urban_agglomeration_2011 is null for every town: people.csv carries no urban-agglomeration column (Muzaffarnagar UA 495,543 and Meerut UA 1,424,908 appear only as prose in people_NOTES.md and were not entered). Source is \"Census of India 2011\" for every town with a population — the underlying census named in each row's population_basis — not the Sabarmati script's templated Wikipedia attribution, which would misattribute towns whose basis names another publisher."
+}

@@ -1,0 +1,274 @@
+{
+ "river": {
+  "name": "Hindon",
+  "osm_relation": 10303405,
+  "centreline_length_km": 323.9,
+  "published_length_km": 400,
+  "length_note": "OSM centreline as built is 323.9 km; the published figure is 400 km (Wikipedia, NGT OA 859/2022, CPCB source-mapping report). The 76 km gap is unresolved — see river_NOTES.md.",
+  "from": "Shakumbhari Devi Range, Upper Shivalik foothills, Saharanpur district, Uttar Pradesh (77.5970, 30.0457)",
+  "to": "Yamuna river near Sector-150 / village Gharbara, Greater Noida, Gautam Buddh Nagar, Uttar Pradesh (77.4938, 28.4118)",
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 4439
+ },
+ "drains": {
+  "count": 76,
+  "by_data_status": {
+   "measured": 29,
+   "estimated": 19,
+   "unmeasured": 28
+  },
+  "measured": {
+   "count": 29,
+   "flow_mld": 1084.89,
+   "bod_tpd": 225.56,
+   "direct": {
+    "count": 25,
+    "flow_mld": 1030.94,
+    "bod_tpd": 203.61,
+    "note": "25 drains whose flow reaches the river directly. This is the headline measured total."
+   },
+   "subsidiary": {
+    "count": 4,
+    "flow_mld": 53.95,
+    "bod_tpd": 21.95,
+    "note": "4 measured drains whose flow joins another drain, not the river (Nai Basti Khalapar -> Suzroo; Jatt Mujheda, Kukra, Begrajpur Industrial -> Dhandera). Kept separate; adding them to the direct total would double-count."
+   }
+  },
+  "estimated": {
+   "count": 19,
+   "flow_mld": 119.56,
+   "bod_tpd": 29.88
+  },
+  "unmeasured": {
+   "count": 28,
+   "flow_mld": 36.08,
+   "bod_tpd": 0.0,
+   "note": "The 36.08 MLD is tapped / partially tapped flow only (Sahawali 21.0, Chawala Property Dealer-Hathi Gate 12.6, Opposite Janak Hotel 1.17, Dhamola Nadi ka Pul 1.31) — intercepted flow that does not reach the river. No BOD load is assigned to any unmeasured drain."
+  },
+  "note": "Measured and estimated totals are separate and are never summed into a single \"total pollution\" figure. Direct measured loads exclude the 4 subsidiary drains.",
+  "bod_tpd_by_state_measured_direct": {
+   "Uttar Pradesh": 196.3,
+   "Uttarakhand": 7.31
+  },
+  "flow_mld_by_state_measured_direct": {
+   "Uttar Pradesh": 1010.9,
+   "Uttarakhand": 20.04
+  },
+  "tapped_status": {
+   "Partially tapped": 7,
+   "Tapped": 2,
+   "Untapped": 67
+  },
+  "top_10_by_bod_tpd": [
+   {
+    "drain": "Dhandera drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 98.6,
+    "flow_mld": 130.16,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Dasna drain",
+    "town": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 30.08,
+    "flow_mld": 412.06,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Kishanpur drain",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 19.57,
+    "flow_mld": 95.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Jatt Mujheda drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 17.97,
+    "flow_mld": 8.06,
+    "data_status": "measured",
+    "subsidiary_of": "Dhandera drain"
+   },
+   {
+    "drain": "Laddawala drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 16.69,
+    "flow_mld": 79.11,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Sheela drain",
+    "town": "Roorkee",
+    "state": "Uttarakhand",
+    "bod_tpd": 7.31,
+    "flow_mld": 20.04,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Nandgram drain",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 6.81,
+    "flow_mld": 27.24,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Hindon Vihar Right drain",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 4.74,
+    "flow_mld": 11.75,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Shamli drain",
+    "town": "Shamli",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 4.48,
+    "flow_mld": 93.41,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Chilkana Nalla (Dhobi Ghat)",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "bod_tpd": 4.35,
+    "flow_mld": 17.41,
+    "data_status": "estimated"
+   }
+  ],
+  "top_towns_by_bod_tpd_measured_direct": [
+   {
+    "town": "Muzaffarnagar",
+    "bod_tpd": 122.78
+   },
+   {
+    "town": "Greater Noida",
+    "bod_tpd": 30.08
+   },
+   {
+    "town": "Saharanpur",
+    "bod_tpd": 23.27
+   },
+   {
+    "town": "Ghaziabad",
+    "bod_tpd": 15.42
+   },
+   {
+    "town": "Roorkee",
+    "bod_tpd": 7.31
+   },
+   {
+    "town": "Shamli",
+    "bod_tpd": 4.48
+   },
+   {
+    "town": "Deoband",
+    "bod_tpd": 0.26
+   },
+   {
+    "town": "Ramala",
+    "bod_tpd": 0.01
+   }
+  ]
+ },
+ "stps": {
+  "count": 35,
+  "by_state": {
+   "Uttar Pradesh": 35
+  },
+  "capacity_mld_total": 1475.0,
+  "operational_status": {
+   "operational": 29,
+   "under construction": 6
+  },
+  "utilised_mld_known_plants": 28,
+  "utilised_mld_total": 870.12,
+  "utilised_mld_unknown_plants": 7,
+  "utilised_mld_assessed_capacity": 1250.0,
+  "utilisation_pct_of_assessed": 69.6,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 23,
+  "ngt_compliance_null": 12,
+  "moefcc_compliant": 10,
+  "moefcc_non_compliant": 19,
+  "moefcc_compliance_null": 6,
+  "budgets": {
+   "undisclosed": 29,
+   "disclosed": 6,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 1119.33,
+   "funds_utilised_crore_disclosed": 199.3,
+   "note": "funds_utilised_crore is the UP Jal Nigam weekly table \"Financial Progress (Cr)\" at 23-Nov-2026; the portal does not say whether that is funds released or funds utilised. funds_released_crore is blank for all 35 plants."
+  },
+  "note": "0 plants are shown meeting NGT norms — partly a data limit (the 6 Greater Noida / Modinagar plants graded MoEFCC-True on JJM portal data have NGT left null, and the 12 inspected-but-compliant plants of Sep-Oct 2026 are unnamed in the filed affidavit), not a finding that no plant meets NGT norms. 4 plants report utilisation above design capacity (JJM portal, as published, not capped). Hindon STP ids were STP-UP-001...035 at build time and collided with Yamuna STP-UP-001...040 for different plants — remapped to STP-HIN-001...035 at wiring (4 Dec 2026); see COVERAGE_AND_GAPS.md."
+ },
+ "water_quality": {
+  "stations": 25,
+  "bod_trend": null,
+  "series_years": null,
+  "note": "Per-year columns are non-comparable snapshots from different sources, not a time series — do not chart them as a trend. UPPCB 2022 annual averages (7 stations); CPCB Nov 2022-Mar 2023 snapshot maxima/minima (15 stations, assigned to year 2023); one 2024 Garhi Chaukhandi reading; Galheta 2009-2020 ranges only; Oct 2026 spot faecal coliform at 3 Ghaziabad points. bod_trend and bod_change_pct are blank for every station. No faecal coliform series, no TN/TP series, no real-time stations.",
+  "worst_station": {
+   "station_code": "HIN-02",
+   "station": "Janta Bridge, Saharanpur (Saharanpur-Dehradun Road)",
+   "bod_latest_mg_l": 369.0,
+   "do_latest_mg_l": 0.0
+  },
+  "worst_stretch": "Janta Bridge-Maheshpur, Saharanpur (CPCB 2022-23: DO Nil-0.9 mg/l, BOD 14-369 mg/l)",
+  "do_nil_stations": 12,
+  "do_nil_station_codes": [
+   "HIN-02",
+   "HIN-03",
+   "HIN-05",
+   "HIN-06",
+   "HIN-11",
+   "HIN-12",
+   "HIN-16",
+   "HIN-19",
+   "HIN-22",
+   "HIN-23",
+   "HIN-24",
+   "HIN-25"
+  ],
+  "fc_max_2022_annual_avg_mpn_100ml": {
+   "station_code": "HIN-20",
+   "value": 834167.0
+  },
+  "fc_latest_max_mpn_100ml": {
+   "station_code": "HIN-23",
+   "value": 706667.0
+  },
+  "priority_class": "CPCB Priority I (most polluted class), Saharanpur-Ghaziabad stretch, continuously since 2015"
+ },
+ "people": {
+  "towns": 20,
+  "towns_with_population_2011": 20,
+  "towns_with_mla": 20,
+  "summed_town_population_2011": 5918089,
+  "note": "The summed town population is NOT the corridor population; see population below."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 10505559,
+  "corridor_10km_worldpop_2020": null,
+  "worldpop_status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+  "buffer_area_km2": 4439,
+  "cells_in_buffer_ghsl": 5822
+ },
+ "industries": {
+  "rows": 13,
+  "district_aggregate_rows": 7,
+  "cluster_cetp_rows_without_effluent": 6,
+  "units_total": 358,
+  "effluent_mld_total_generation": 70.8189,
+  "note": "7 district aggregate rows carry the basin effluent figure (UPPCB 09.07.2024 effluent GENERATION, 358 units, 70.8189 MLD); 6 cluster/CETP rows carry no effluent figure, so the basin total is counted exactly once. Effluent generation is not a measured discharge and is never added to any drain load."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Hindon drain course can be drawn honestly from the sources available: Nominatim has no entry for any named Hindon drain, Overpass is unreachable from this VM, and the two candidate OSM channels found (Jawli corridor chain; named \"Bhuriya Nala\") were both rejected with reasons in drain_courses_NOTES.md."
+ }
+}

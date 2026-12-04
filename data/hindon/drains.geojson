@@ -1,0 +1,2513 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nagdehi drain",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 0.74 MLD; BOD 34-237 mg/l, COD 103-349 mg/l (CPCB, round III) [plotted at Saharanpur, Uttar Pradesh, India]",
+    "flow_mld": 0.74,
+    "bod_load_tpd": 0.1,
+    "bod_mg_l": 135.5,
+    "cod_mg_l": 226.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Star Paper Mill drain",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 20.75-23.76 MLD; BOD 61-198 mg/l, COD 181-338 mg/l (CPCB) [plotted at Saharanpur, Uttar Pradesh, India]",
+    "flow_mld": 22.26,
+    "bod_load_tpd": 2.88,
+    "bod_mg_l": 129.5,
+    "cod_mg_l": 259.5,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bajaj Sugar Mill drain",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 0.05 KLD; BOD 20-74 mg/l, COD 82-211 mg/l (CPCB)",
+    "flow_mld": 5e-05,
+    "bod_load_tpd": 0.0,
+    "bod_mg_l": 47.0,
+    "cod_mg_l": 146.5,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5566959,
+     29.7095995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Daya Sugar Mill drain",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Industrial",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Dry at monitoring (CPCB); no flow or BOD published",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Titawi drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 2.34-4.93 MLD; BOD 190-197 mg/l, COD 373-399 mg/l (CPCB) [plotted at Muzaffarnagar, Uttar Pradesh, India]",
+    "flow_mld": 3.64,
+    "bod_load_tpd": 0.7,
+    "bod_mg_l": 193.5,
+    "cod_mg_l": 386.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dhobi Ghat drain",
+    "town": "Budhana",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow could not be measured (low flow); BOD 180-574 mg/l, COD 455-1435 mg/l (CPCB)",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 377.0,
+    "cod_mg_l": 945.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4711067,
+     29.3159344
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sabzi Mandi drain",
+    "town": "Budhana",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow could not be measured (solid-waste dumping); BOD 115-267 mg/l, COD 273-800 mg/l (CPCB)",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 191.0,
+    "cod_mg_l": 536.5,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4711067,
+     29.3159344
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shamshan Ghat drain",
+    "town": "Budhana",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow could not be measured (solid-waste dumping); BOD 130-159 mg/l, COD 344-368 mg/l (CPCB)",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 144.5,
+    "cod_mg_l": 356.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4711067,
+     29.3159344
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sardhana drain",
+    "town": "Sardhana",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 263-460 mg/l, COD 770-1555 mg/l (CPCB)",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 361.5,
+    "cod_mg_l": 1162.5,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6362019,
+     29.1486525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nanu Culvert drain, Sardhana",
+    "town": "Sardhana",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 8.26 MLD (OA 593 table, row 964); no BOD published",
+    "flow_mld": 8.26,
+    "bod_load_tpd": 2.06,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6362019,
+     29.1486525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kinauni drain",
+    "town": "Kinauni",
+    "state": "Uttar Pradesh",
+    "source_type": "Industrial",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow (bed wet, intermittent discharge; CPCB collected no sample); BOD 30-36 mg/l, COD 164-198 mg/l (UPPCB, Oct 2022) [plotted at Meerut, Uttar Pradesh, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 32.5,
+    "cod_mg_l": 166.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT order 15 Dec 2023, OA 859/2022 (UPPCB drain monitoring, Oct 2022); CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2022-10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7679671,
+     29.0018557
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ramala drain",
+    "town": "Ramala",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Krishni",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 0.6 MLD; BOD 11 mg/l, COD 59 mg/l (CPCB); meets Krishni near Gopalpur Khadana, Baghpat",
+    "flow_mld": 0.6,
+    "bod_load_tpd": 0.01,
+    "bod_mg_l": 11.0,
+    "cod_mg_l": 59.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.2712505,
+     29.2224631
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jawli drain",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 33-55 mg/l, COD 107-221 mg/l (CPCB); carries Tronica City CETP treated effluent [plotted at Ghaziabad, Uttar Pradesh, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 44.0,
+    "cod_mg_l": 164.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Raj Nagar Extension drain",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 36 mg/l, COD 117 mg/l (CPCB); carries Morty 56 MLD STP treated sewage",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 36.0,
+    "cod_mg_l": 117.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4002995,
+     28.6856358
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Karedha (Karhera) drain",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 4.72 MLD (OA 593 table, \"karhera drain\", row 521); BOD 139-167 mg/l, COD 529-538 mg/l (CPCB)",
+    "flow_mld": 4.72,
+    "bod_load_tpd": 0.72,
+    "bod_mg_l": 153.0,
+    "cod_mg_l": 533.5,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024); Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hindon Vihar Left drain",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 11.41-16.6 MLD; BOD 181-302 mg/l, COD 574-803 mg/l (CPCB) [plotted at Ghaziabad, Uttar Pradesh, India [town centroid fallback]]",
+    "flow_mld": 14.01,
+    "bod_load_tpd": 3.38,
+    "bod_mg_l": 241.5,
+    "cod_mg_l": 688.5,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hindon Vihar Right drain",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 7.85-15.65 MLD; BOD 168-639 mg/l, COD 656-2018 mg/l (CPCB) [plotted at Ghaziabad, Uttar Pradesh, India [town centroid fallback]]",
+    "flow_mld": 11.75,
+    "bod_load_tpd": 4.74,
+    "bod_mg_l": 403.5,
+    "cod_mg_l": 1337.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kaila Bhatta drain",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 33.97 MLD; BOD 71 mg/l, COD 278 mg/l (CPCB) [plotted at Ghaziabad, Uttar Pradesh, India [town centroid fallback]]",
+    "flow_mld": 33.97,
+    "bod_load_tpd": 2.41,
+    "bod_mg_l": 71.0,
+    "cod_mg_l": 278.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Arthala drain",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 5.41 MLD (OA 593 table, row 522); BOD 52 mg/l, COD 208 mg/l (CPCB)",
+    "flow_mld": 5.41,
+    "bod_load_tpd": 0.28,
+    "bod_mg_l": 52.0,
+    "cod_mg_l": 208.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024); Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3918919,
+     28.676999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Indirapuram drain",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 88 mg/l, COD 285 mg/l (CPCB); carries discharge of 74+56+56 MLD Indirapuram STPs (non-complying)",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 88.0,
+    "cod_mg_l": 285.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3644168,
+     28.6380466
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pratap Vihar drain",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 27.91 MLD; BOD 102 mg/l, COD 422 mg/l (CPCB)",
+    "flow_mld": 27.91,
+    "bod_load_tpd": 2.85,
+    "bod_mg_l": 102.0,
+    "cod_mg_l": 422.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4097432,
+     28.6444638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rahul Vihar drain",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 5.46 MLD (OA 593 table, row 527); BOD 176-206 mg/l, COD 736-743 mg/l (CPCB)",
+    "flow_mld": 5.46,
+    "bod_load_tpd": 1.04,
+    "bod_mg_l": 191.0,
+    "cod_mg_l": 739.5,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024); Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.40736,
+     28.6387843
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nandgram drain",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 27.24 MLD (OA 593 table, row 524); no BOD published [plotted at Ghaziabad, Uttar Pradesh, India [town centroid fallback]]",
+    "flow_mld": 27.24,
+    "bod_load_tpd": 6.81,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "City Forest drain",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 2.24 MLD (OA 593 table, row 523); no BOD published",
+    "flow_mld": 2.24,
+    "bod_load_tpd": 0.56,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3904606,
+     28.6989207
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dasna drain",
+    "town": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 412.06 MLD; BOD 73 mg/l, COD 356 mg/l (CPCB, at Yusufpur village, Greater Noida) [plotted at Greater Noida, Gautam Buddha Nagar, Uttar Pradesh, 210310, India]",
+    "flow_mld": 412.06,
+    "bod_load_tpd": 30.08,
+    "bod_mg_l": 73.0,
+    "cod_mg_l": 356.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5137649,
+     28.4670734
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bhoorgarhi-Kalugarhi drain",
+    "town": "Dasna",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published (Colour 167 Hazen, TDS 1552 mg/l, Fe 7.698 mg/l only); subsidiary of Dasna drain (CPCB) [subsidiary of Dasna drain — load excluded from direct total] [plotted at Dasna, NH9, Masuri, Ghaziabad, Uttar Pradesh, 201009, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5446152,
+     28.693684
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "B.S. Road drain",
+    "town": "Dasna",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published (Fe 5.296 mg/l only); subsidiary of Dasna drain (CPCB) [subsidiary of Dasna drain — load excluded from direct total]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5446152,
+     28.693684
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gaur City drain",
+    "town": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow could not be measured; BOD 90 mg/l, COD 280 mg/l (CPCB); merges with Dasna drain [subsidiary of Dasna drain — load excluded from direct total]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 90.0,
+    "cod_mg_l": 280.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4274445,
+     28.6054205
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hawaliya drain",
+    "town": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow could not be measured; BOD 19 mg/l, COD 97 mg/l (CPCB); meets Hindon at Gharbara village [plotted at Greater Noida, Gautam Buddha Nagar, Uttar Pradesh, 210310, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 19.0,
+    "cod_mg_l": 97.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5137649,
+     28.4670734
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kot Escape Canal drain",
+    "town": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow could not be measured; BOD 5 mg/l, COD 57 mg/l (CPCB); treated STP effluent meets Hawaliya drain via Kot Escape at Kasna [subsidiary of Hawaliya drain — load excluded from direct total] [plotted at Greater Noida, Gautam Buddha Nagar, Uttar Pradesh, 210310, India [town centroid fallback]]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 5.0,
+    "cod_mg_l": 57.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5137649,
+     28.4670734
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lakhnawali drain",
+    "town": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Named only in UPPCB complaints (Water Act s.43) against GNIDA; no flow or BOD published [plotted at Greater Noida, Gautam Buddha Nagar, Uttar Pradesh, 210310, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "UPPCB affidavit 31 Oct 2026, OA 859/2022 (complaints re Dasna / Lakhnawali / Hawaliya drains)",
+    "as_of": "2026-10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5137649,
+     28.4670734
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Muradnagar I&D Nallah-1",
+    "town": "Muradnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 10 MLD (OA 593 table, row 534); no BOD published",
+    "flow_mld": 10.0,
+    "bod_load_tpd": 2.5,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5033582,
+     28.7733808
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Meetli Rajwaha drain",
+    "town": "Khekada",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 4.23 MLD (OA 593 table, row 515); no BOD published",
+    "flow_mld": 4.23,
+    "bod_load_tpd": 1.06,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3090945,
+     28.8546858
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Madh village drain",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "Dhamola",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.71 MLD; BOD 17 mg/l, COD 100 mg/l (CPCB) [plotted at Saharanpur, Uttar Pradesh, India]",
+    "flow_mld": 1.71,
+    "bod_load_tpd": 0.03,
+    "bod_mg_l": 17.0,
+    "cod_mg_l": 100.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Numaish Camp drain",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "Dhamola",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 10 MLD; BOD 63-76 mg/l, COD 197-258 mg/l (CPCB) [plotted at Saharanpur, Uttar Pradesh, India]",
+    "flow_mld": 10.0,
+    "bod_load_tpd": 0.69,
+    "bod_mg_l": 69.5,
+    "cod_mg_l": 227.5,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kamdhenu Complex (KD Complex) industrial drain",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Industrial",
+    "river": "Hindon",
+    "group": "Dhamola",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 28-204 mg/l, COD 142-545 mg/l (CPCB); Cd 7.09, Cu 15.95 mg/l",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 116.0,
+    "cod_mg_l": 343.5,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Paondhoi drain",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "Paondhoi",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 64 mg/l, COD 170 mg/l (CPCB)",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 64.0,
+    "cod_mg_l": 170.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kishanpur drain",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "Dhamola",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 95 MLD; BOD 206 mg/l, COD 347 mg/l (CPCB)",
+    "flow_mld": 95.0,
+    "bod_load_tpd": 19.57,
+    "bod_mg_l": 206.0,
+    "cod_mg_l": 347.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Braj Transport Nala",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Dhamola",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 8.73 MLD (OA 593 table, row 535); no BOD published",
+    "flow_mld": 8.73,
+    "bod_load_tpd": 2.18,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Taj Nalla",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Dhamola",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 14.36 MLD (OA 593 table, row 536); no BOD published",
+    "flow_mld": 14.36,
+    "bod_load_tpd": 3.59,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chilkana Nalla (Dhobi Ghat)",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Dhamola",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 17.41 MLD (OA 593 table, row 537); no BOD published; NOT the Budhana Dhobi Ghat drain",
+    "flow_mld": 17.41,
+    "bod_load_tpd": 4.35,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gaddhe Wali Gali drain",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Dhamola",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 2.71 MLD (OA 593 table, row 584); no BOD published",
+    "flow_mld": 2.71,
+    "bod_load_tpd": 0.68,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Paondhoi Right side drain (from Dhobi Ghat IPS)",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Paondhoi",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 3.57 MLD (OA 593 table, row 595); no BOD published",
+    "flow_mld": 3.57,
+    "bod_load_tpd": 0.89,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Near Janak Hotel drain",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Paondhoi",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.0 MLD (OA 593 table, row 561); no BOD published",
+    "flow_mld": 1.0,
+    "bod_load_tpd": 0.25,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dhamola Nadi ka Pul (Sapna Takies) drain",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Dhamola",
+    "tapped": "True",
+    "tapped_status": "Tapped",
+    "flow_raw": "Flow 1.31 MLD (OA 593 table, row 217) but tapped to STP, so no river load is assigned; no BOD published",
+    "flow_mld": 1.31,
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Opposite Janak Hotel drain",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Dhamola",
+    "tapped": "False",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "Flow 1.17 MLD (OA 593 table, row 364), partially tapped to 38 MLD STP; intercepted share unquantified, so no river load is assigned; no BOD published",
+    "flow_mld": 1.17,
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chawala Property Dealer - Hathi Gate drain (Partial)",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Dhamola",
+    "tapped": "False",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "Flow 12.6 MLD (OA 593 table, row 372), partially tapped to 38 MLD STP; intercepted share unquantified, so no river load is assigned; no BOD published",
+    "flow_mld": 12.6,
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Deoband drain",
+    "town": "Deoband",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 12.51 MLD; BOD 21 mg/l, COD 77 mg/l (CPCB); OA 593 splits it as Sugar Mills Drain 5.41 + Kuti Drain 7.79 MLD",
+    "flow_mld": 12.51,
+    "bod_load_tpd": 0.26,
+    "bod_mg_l": 21.0,
+    "cod_mg_l": 77.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6712233,
+     29.7226695
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sheela drain",
+    "town": "Roorkee",
+    "state": "Uttarakhand",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 20.04 MLD; BOD 365 mg/l, COD 702 mg/l (CPCB); originates Roorkee, Uttarakhand; monitored at Lakhnauta",
+    "flow_mld": 20.04,
+    "bod_load_tpd": 7.31,
+    "bod_mg_l": 365.0,
+    "cod_mg_l": 702.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7968053,
+     29.731428
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Maleera village drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow too low to measure; BOD 54 mg/l, COD 187 mg/l (CPCB) [plotted at Muzaffarnagar, Uttar Pradesh, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 54.0,
+    "cod_mg_l": 187.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Badhai Khurd drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Named by CPCB (carries sewage of Deoband, Bahadurpur, Rankhandi, Thamana, Aakhlour, Badhai Kalan, Hoshiyarpur, Badhai Khurd, Said Nagla, Kacholli + Triveni sugar effluent); no flow or BOD published [plotted at Muzaffarnagar, Uttar Pradesh, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Niyazupura drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 17.1-17.5 MLD; BOD 119-230 mg/l, COD 398-552 mg/l (CPCB) [plotted at Muzaffarnagar, Uttar Pradesh, India]",
+    "flow_mld": 17.3,
+    "bod_load_tpd": 3.02,
+    "bod_mg_l": 174.5,
+    "cod_mg_l": 475.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Laddawala drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "Overflow 65.94-92.27 MLD after tapping to 32.5 MLD STP via IPS-1; BOD 163-259 mg/l, COD 504-1150 mg/l (CPCB)",
+    "flow_mld": 79.11,
+    "bod_load_tpd": 16.69,
+    "bod_mg_l": 211.0,
+    "cod_mg_l": 827.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shamli Road drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow could not be measured (closed pipeline); BOD 117-202 mg/l, COD 291-694 mg/l (CPCB)",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 159.5,
+    "cod_mg_l": 492.5,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Krishnapuri drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "Flow could not be measured (closed pipeline); BOD 122 mg/l, COD 444 mg/l (CPCB); OA 593 lists it tapped, 16.83 MLD (row 238) and 2 MLD (row 236); CPCB: partially tapped to 32.5 MLD STP",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 122.0,
+    "cod_mg_l": 444.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024); Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khadarwala drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "Flow could not be measured (closed pipeline); BOD 164 mg/l, COD 568 mg/l (CPCB); OA 593 lists \"Khadhanwala Drain\" tapped, 5.41 MLD (row 239); CPCB: partially tapped to 32.5 MLD STP",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 164.0,
+    "cod_mg_l": 568.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024); Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Suzroo village drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "Flow 25.92 MLD at confluence; BOD 111 mg/l, COD 571 mg/l (CPCB); carries Suzroo + Nai Basti Khalapar sewage and treated effluent of 32.5 MLD STP [plotted at Muzaffarnagar, Uttar Pradesh, India]",
+    "flow_mld": 25.92,
+    "bod_load_tpd": 2.88,
+    "bod_mg_l": 111.0,
+    "cod_mg_l": 571.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nai Basti Khalapar drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "Flow 17.59 MLD; BOD 36 mg/l, COD 135 mg/l (CPCB); 2nd-order drain of Suzroo village drain [subsidiary of Suzroo village drain — load excluded from direct total]",
+    "flow_mld": 17.59,
+    "bod_load_tpd": 0.63,
+    "bod_mg_l": 36.0,
+    "cod_mg_l": 135.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dhandera drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 112.13-148.18 MLD before confluence with Kali-West; BOD 547-968 mg/l, COD 1322-2214 mg/l (CPCB) [plotted at Muzaffarnagar, Uttar Pradesh, India]",
+    "flow_mld": 130.16,
+    "bod_load_tpd": 98.6,
+    "bod_mg_l": 757.5,
+    "cod_mg_l": 1768.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jatt Mujheda drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Industrial",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 8.06 MLD; BOD 2230 mg/l, COD 4264 mg/l (CPCB); subsidiary of Dhandera drain [subsidiary of Dhandera drain — load excluded from direct total] [plotted at Muzaffarnagar, Uttar Pradesh, India]",
+    "flow_mld": 8.06,
+    "bod_load_tpd": 17.97,
+    "bod_mg_l": 2230.0,
+    "cod_mg_l": 4264.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kukra drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 26.47 MLD; BOD 62 mg/l, COD 219 mg/l (CPCB); subsidiary of Dhandera drain (via Sandhawali) [subsidiary of Dhandera drain — load excluded from direct total] [plotted at Muzaffarnagar, Uttar Pradesh, India]",
+    "flow_mld": 26.47,
+    "bod_load_tpd": 1.64,
+    "bod_mg_l": 62.0,
+    "cod_mg_l": 219.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Begrajpur Industrial drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Industrial",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.73-1.92 MLD; BOD 936 mg/l, COD 474-3444 mg/l, pH <2-2.3 (CPCB); subsidiary of Dhandera drain [subsidiary of Dhandera drain — load excluded from direct total] [plotted at Muzaffarnagar, Uttar Pradesh, India]",
+    "flow_mld": 1.83,
+    "bod_load_tpd": 1.71,
+    "bod_mg_l": 936.0,
+    "cod_mg_l": 1959.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mansoorpur drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1 MLD before confluence (3.13 MLD at Husenpur Bopara); BOD 404 mg/l at confluence (571-579 mg/l upstream), COD 870 mg/l (CPCB)",
+    "flow_mld": 1.0,
+    "bod_load_tpd": 0.4,
+    "bod_mg_l": 404.0,
+    "cod_mg_l": 870.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7184253,
+     29.3571835
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pur Baliyan drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.99-2.51 MLD; BOD 188-252 mg/l, COD 425-520 mg/l (CPCB) [plotted at Muzaffarnagar, Uttar Pradesh, India]",
+    "flow_mld": 2.25,
+    "bod_load_tpd": 0.49,
+    "bod_mg_l": 220.0,
+    "cod_mg_l": 472.5,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sahawali drain",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "source_type": "Domestic",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "True",
+    "tapped_status": "Tapped",
+    "flow_raw": "Flow 21 MLD (OA 593 table, row 237) but tapped to STP, so no river load is assigned; no BOD published [plotted at Muzaffarnagar, Uttar Pradesh, India]",
+    "flow_mld": 21.0,
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khatauli drain",
+    "town": "Khatauli",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Kali (West)",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 9 MLD (OA 593 table, row 598); no BOD published",
+    "flow_mld": 9.0,
+    "bod_load_tpd": 2.25,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7374607,
+     29.2738601
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Thaska drain",
+    "town": "Shamli",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Krishni",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 98 mg/l, COD 354 mg/l (CPCB); meets Krishni near Bhanera Khemchand, Nanauta",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 98.0,
+    "cod_mg_l": 354.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4175857,
+     29.7129613
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sikka drain",
+    "town": "Shamli",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Krishni",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 48 mg/l, COD 256 mg/l (CPCB); UPPCB Oct 2022 sampled BOD 104-118 mg/l",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 48.0,
+    "cod_mg_l": 256.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024); NGT order 15 Dec 2023, OA 859/2022 (UPPCB drain monitoring, Oct 2022)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.2901344,
+     29.4811508
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shamli drain",
+    "town": "Shamli",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Krishni",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 93.41 MLD; BOD 48 mg/l, COD 254 mg/l (CPCB)",
+    "flow_mld": 93.41,
+    "bod_load_tpd": 4.48,
+    "bod_mg_l": 48.0,
+    "cod_mg_l": 254.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, \"Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches\" (monitoring Nov 2022-Mar 2023; report forwarded 11 Aug 2023; filed in NGT OA 569/2023 and OA 512/2024)",
+    "as_of": "2023-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.2901344,
+     29.4811508
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Thana Bhawan Drain No. 1 (Near Bada Buda Talab)",
+    "town": "Thana Bhawan",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Krishni",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.4 MLD (OA 593 table, row 600); no BOD published",
+    "flow_mld": 1.4,
+    "bod_load_tpd": 0.35,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4169206,
+     29.5869304
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Thana Bhawan Drain No. 2 (Near Shamli Adda)",
+    "town": "Thana Bhawan",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Krishni",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.4 MLD (OA 593 table, row 601); no BOD published",
+    "flow_mld": 1.4,
+    "bod_load_tpd": 0.35,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4169206,
+     29.5869304
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Thana Bhawan Drain No. 4 (Charthawal Road)",
+    "town": "Thana Bhawan",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Krishni",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 3.2 MLD (OA 593 table, row 603); no BOD published",
+    "flow_mld": 3.2,
+    "bod_load_tpd": 0.8,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4169206,
+     29.5869304
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Banat Drain No. 1 (Near Muzaffarnagar Road)",
+    "town": "Banat",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Krishni",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.01 MLD (OA 593 table, row 605); no BOD published",
+    "flow_mld": 1.01,
+    "bod_load_tpd": 0.25,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3535346,
+     29.4637943
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Banat Drain No. 2 (Near Karaunda Road)",
+    "town": "Banat",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Krishni",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.6 MLD (OA 593 table, row 606); no BOD published",
+    "flow_mld": 1.6,
+    "bod_load_tpd": 0.4,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3535346,
+     29.4637943
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jalalabad Drain No. 1 (Jain Gate to Krishni River)",
+    "town": "Jalalabad",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Krishni",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.0 MLD (OA 593 table, row 1153); no BOD published",
+    "flow_mld": 1.0,
+    "bod_load_tpd": 0.25,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.438035,
+     29.6179381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jalalabad Drain No. 3 (Behind ITI to Krishni River)",
+    "town": "Jalalabad",
+    "state": "Uttar Pradesh",
+    "source_type": "Mixed",
+    "river": "Hindon",
+    "group": "Krishni",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.2 MLD (OA 593 table, row 1155); no BOD published",
+    "flow_mld": 1.2,
+    "bod_load_tpd": 0.3,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Additional submissions by Secretary, Environment, Forest & Climate Change, UP, in NGT OA 593/2017 (state-wide 1,385-drain table, 2025 status; filed 2026)",
+    "as_of": "2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.438035,
+     29.6179381
+    ]
+   }
+  }
+ ]
+}

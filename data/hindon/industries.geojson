@@ -1,0 +1,317 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Muzaffarnagar district industries (aggregate, 56 units)",
+    "industry_type": "water-polluting industries, mixed sectors (aggregate)",
+    "town": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "drain_name": "",
+    "effluent_mld": 29.046,
+    "effluent_source": "Effluent generation reported by UPPCB (09.07.2024); not a measured discharge",
+    "coord_status": "aggregate — plotted at the district town centroid; individual unit locations not published",
+    "source_name": "UPPCB report dated 09.07.2024, reproduced in NGT order 11.07.2024, OA 859/2022 (with OA 512/2024)",
+    "source_url": "",
+    "as_of": "2024-07-09",
+    "notes": "56 industries present in the district, 16 on dry process/ZLD; effluent generation 29,046.0 KLD; installed treatment capacity 29,046.0 KLD, gap reported as nil by UPPCB. Effluent figure is effluent GENERATION as reported by UPPCB, not a measured discharge and not a consented limit; it is never added to any drain's BOD load. Largest effluent generation in the basin. CPCB's 2022-23 GPI inventory counts 45 GPIs here, 35 of them pulp & paper — the basin's paper hub (Kinauni/Mansoorpur belt; Dhandera and Jatt Mujhera drains). UPPCB reported 81 of the basin's 358 units non-compliant (show-cause notices to 51, closure orders to 13, environmental compensation of Rs 156.26 lakh imposed, recovery not stated)."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7429333,
+     29.4496979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Saharanpur district industries (aggregate, 47 units)",
+    "industry_type": "water-polluting industries, mixed sectors (aggregate)",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "drain_name": "",
+    "effluent_mld": 17.104,
+    "effluent_source": "Effluent generation reported by UPPCB (09.07.2024); not a measured discharge",
+    "coord_status": "aggregate — plotted at the district town centroid; individual unit locations not published",
+    "source_name": "UPPCB report dated 09.07.2024, reproduced in NGT order 11.07.2024, OA 859/2022 (with OA 512/2024)",
+    "source_url": "",
+    "as_of": "2024-07-09",
+    "notes": "47 industries present in the district, 2 on dry process/ZLD; effluent generation 17,104.0 KLD; installed treatment capacity 17,104.0 KLD, gap reported as nil by UPPCB. Effluent figure is effluent GENERATION as reported by UPPCB, not a measured discharge and not a consented limit; it is never added to any drain's BOD load. CPCB's 2022-23 GPI inventory counts 33 GPIs here (19 textile, 4 sugar, 3 distillery, 3 slaughter house). Drains: Dhamola, Kamdhenu Complex, Daya Sugar Mill, Nagdehi. UPPCB reported 81 of the basin's 358 units non-compliant (show-cause notices to 51, closure orders to 13, environmental compensation of Rs 156.26 lakh imposed, recovery not stated)."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ghaziabad district industries (aggregate, 219 units)",
+    "industry_type": "water-polluting industries, mixed sectors (aggregate)",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "drain_name": "",
+    "effluent_mld": 13.5429,
+    "effluent_source": "Effluent generation reported by UPPCB (09.07.2024); not a measured discharge",
+    "coord_status": "aggregate — plotted at the district town centroid; individual unit locations not published",
+    "source_name": "UPPCB report dated 09.07.2024, reproduced in NGT order 11.07.2024, OA 859/2022 (with OA 512/2024)",
+    "source_url": "",
+    "as_of": "2024-07-09",
+    "notes": "219 industries present in the district, 6 on dry process/ZLD; effluent generation 13,542.9 KLD; installed treatment capacity 13,542.9 KLD, gap reported as nil by UPPCB. Effluent figure is effluent GENERATION as reported by UPPCB, not a measured discharge and not a consented limit; it is never added to any drain's BOD load. Most units in the basin (219 of 358). CPCB's 2022-23 GPI inventory counts 230 GPIs here, 204 of them textile — the basin's textile hub (Loni/Tronica City, Sahibabad, Roop Nagar & Arya Nagar). Drains: Jawli, Karedha, Hindon Vihar, Rahul Vihar, Arthala, Kaila, Sahibabad. UPPCB reported 81 of the basin's 358 units non-compliant (show-cause notices to 51, closure orders to 13, environmental compensation of Rs 156.26 lakh imposed, recovery not stated)."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shamli district industries (aggregate, 6 units)",
+    "industry_type": "water-polluting industries, mixed sectors (aggregate)",
+    "town": "Shamli",
+    "state": "Uttar Pradesh",
+    "drain_name": "",
+    "effluent_mld": 3.48,
+    "effluent_source": "Effluent generation reported by UPPCB (09.07.2024); not a measured discharge",
+    "coord_status": "aggregate — plotted at the district town centroid; individual unit locations not published",
+    "source_name": "UPPCB report dated 09.07.2024, reproduced in NGT order 11.07.2024, OA 859/2022 (with OA 512/2024)",
+    "source_url": "",
+    "as_of": "2024-07-09",
+    "notes": "6 industries present in the district, 3 on dry process/ZLD; effluent generation 3,480.0 KLD; installed treatment capacity 3,480.0 KLD, gap reported as nil by UPPCB. Effluent figure is effluent GENERATION as reported by UPPCB, not a measured discharge and not a consented limit; it is never added to any drain's BOD load. CPCB's 2022-23 GPI inventory counts 5 GPIs here (2 sugar, 2 pulp & paper, 1 distillery). UPPCB reported 81 of the basin's 358 units non-compliant (show-cause notices to 51, closure orders to 13, environmental compensation of Rs 156.26 lakh imposed, recovery not stated)."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.2901344,
+     29.4811508
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Greater Noida district industries (aggregate, 24 units)",
+    "industry_type": "water-polluting industries, mixed sectors (aggregate)",
+    "town": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "drain_name": "",
+    "effluent_mld": 3.836,
+    "effluent_source": "Effluent generation reported by UPPCB (09.07.2024); not a measured discharge",
+    "coord_status": "aggregate — plotted at the district town centroid; individual unit locations not published",
+    "source_name": "UPPCB report dated 09.07.2024, reproduced in NGT order 11.07.2024, OA 859/2022 (with OA 512/2024)",
+    "source_url": "",
+    "as_of": "2024-07-09",
+    "notes": "24 industries present in the district, 1 on dry process/ZLD; effluent generation 3,836.0 KLD; installed treatment capacity 4,200.0 KLD, gap reported as nil by UPPCB. Effluent figure is effluent GENERATION as reported by UPPCB, not a measured discharge and not a consented limit; it is never added to any drain's BOD load. Gautam Buddh Nagar district. Installed treatment capacity (4,200 KLD) exceeds reported generation (3,836 KLD) — the only district where UPPCB reports capacity above generation. CPCB's 2022-23 GPI inventory counts 36 GPIs here (25 textile). UPPCB reported 81 of the basin's 358 units non-compliant (show-cause notices to 51, closure orders to 13, environmental compensation of Rs 156.26 lakh imposed, recovery not stated)."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5137649,
+     28.4670734
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Meerut district industries (aggregate, 5 units)",
+    "industry_type": "water-polluting industries, mixed sectors (aggregate)",
+    "town": "Meerut",
+    "state": "Uttar Pradesh",
+    "drain_name": "",
+    "effluent_mld": 2.81,
+    "effluent_source": "Effluent generation reported by UPPCB (09.07.2024); not a measured discharge",
+    "coord_status": "aggregate — plotted at the district town centroid; individual unit locations not published",
+    "source_name": "UPPCB report dated 09.07.2024, reproduced in NGT order 11.07.2024, OA 859/2022 (with OA 512/2024)",
+    "source_url": "",
+    "as_of": "2024-07-09",
+    "notes": "5 industries present in the district, 2 on dry process/ZLD; effluent generation 2,810.0 KLD; installed treatment capacity 2,810.0 KLD, gap reported as nil by UPPCB. Effluent figure is effluent GENERATION as reported by UPPCB, not a measured discharge and not a consented limit; it is never added to any drain's BOD load. CPCB's 2022-23 GPI inventory counts 4 GPIs here (1 distillery, 1 slaughter house, 2 textile). UPPCB reported 81 of the basin's 358 units non-compliant (show-cause notices to 51, closure orders to 13, environmental compensation of Rs 156.26 lakh imposed, recovery not stated)."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7679671,
+     29.0018557
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Baghpat district industries (aggregate, 1 units)",
+    "industry_type": "water-polluting industries, mixed sectors (aggregate)",
+    "town": "Baghpat",
+    "state": "Uttar Pradesh",
+    "drain_name": "",
+    "effluent_mld": 1.0,
+    "effluent_source": "Effluent generation reported by UPPCB (09.07.2024); not a measured discharge",
+    "coord_status": "aggregate — plotted at the district town centroid; individual unit locations not published",
+    "source_name": "UPPCB report dated 09.07.2024, reproduced in NGT order 11.07.2024, OA 859/2022 (with OA 512/2024)",
+    "source_url": "",
+    "as_of": "2024-07-09",
+    "notes": "1 industries present in the district, 0 on dry process/ZLD; effluent generation 1,000.0 KLD; installed treatment capacity 1,000.0 KLD, gap reported as nil by UPPCB. Effluent figure is effluent GENERATION as reported by UPPCB, not a measured discharge and not a consented limit; it is never added to any drain's BOD load. One unit. CPCB's 2022-23 GPI inventory counts 7 GPIs in Baghpat (1 food & beverages, 2 pulp & paper, 1 sugar, 3 textile) — a different inventory from UPPCB's 09.07.2024 return, see industries_NOTES.md; the UPPCB figure is used here so the seven district rows sum to the published basin total. UPPCB reported 81 of the basin's 358 units non-compliant (show-cause notices to 51, closure orders to 13, environmental compensation of Rs 156.26 lakh imposed, recovery not stated)."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3062737,
+     29.0374779
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tronica City CETP",
+    "industry_type": "common effluent treatment plant",
+    "town": "Tronica City",
+    "state": "Uttar Pradesh",
+    "drain_name": "Jawli drain",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "industrial-area centroid (Nominatim: Tronica City, Loni); plant-gate coordinates not published",
+    "source_name": "CPCB, 'Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches' (Aug 2023), annexed to CPCB reply 17.03.2025 in OA 1338/2024",
+    "source_url": "",
+    "as_of": "2023-08",
+    "notes": "CETP exists and discharges treated effluent via the Jawli drain into the Hindon near Bhenara Khurd village, Ghaziabad. 43 GPIs in the Jawli catchment (7 textile dyeing, 36 yarn/textile processing) + 1 non-GPI. No installed capacity, treated flow or outlet quality is published in the sources used, so no effluent figure is given. CPCB action point: upgrade the CETP and ensure compliance. Effluent figures are consented/design figures where published, never measurements, and are never added to any drain's load."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.2680521,
+     28.7829844
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Roop Nagar & Arya Nagar (Loni) textile cluster",
+    "industry_type": "textile dyeing and processing cluster",
+    "town": "Loni",
+    "state": "Uttar Pradesh",
+    "drain_name": "Jawli drain",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "aggregate — plotted at the Loni town centroid; individual unit locations not published",
+    "source_name": "CPCB, 'Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches' (Aug 2023), annexed to CPCB reply 17.03.2025 in OA 1338/2024",
+    "source_url": "",
+    "as_of": "2023-08",
+    "notes": "~80 textile units (CPCB Ch.8 CETP list). No CETP exists yet: CPCB recommends installing one for this cluster. No per-cluster effluent figure is published, so none is given; the cluster's effluent is inside the Ghaziabad district aggregate row. May overlap the Tronica City CETP catchment (also Loni/Jawli drain). Effluent figures are consented/design figures where published, never measurements, and are never added to any drain's load."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.2900919,
+     28.7317295
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sahibabad Site-4 industrial cluster",
+    "industry_type": "mixed industrial cluster",
+    "town": "Sahibabad",
+    "state": "Uttar Pradesh",
+    "drain_name": "Sahibabad drain",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "aggregate — plotted at the Sahibabad locality centroid; individual unit locations not published",
+    "source_name": "CPCB, 'Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches' (Aug 2023), annexed to CPCB reply 17.03.2025 in OA 1338/2024",
+    "source_url": "",
+    "as_of": "2023-08",
+    "notes": "~60 mixed-sector units (CPCB Ch.8 CETP list). No CETP exists yet: CPCB recommends installing one for this cluster. No per-cluster effluent figure is published, so none is given; the cluster's effluent is inside the Ghaziabad district aggregate row. CPCB's per-drain tables name yarn/textile and dyeing units on Site-4. Effluent figures are consented/design figures where published, never measurements, and are never added to any drain's load."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3681893,
+     28.6676672
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Karedha Industrial Area cluster",
+    "industry_type": "mixed industrial cluster (incl. metal/battery recycling)",
+    "town": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "drain_name": "Karedha drain",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "aggregate — plotted at the Ghaziabad town centroid; the Karedha locality has no geocoder hit and individual unit locations are not published",
+    "source_name": "CPCB, 'Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches' (Aug 2023), annexed to CPCB reply 17.03.2025 in OA 1338/2024",
+    "source_url": "",
+    "as_of": "2023-08",
+    "notes": "~10 units plus many recycling/processing units (CPCB Ch.8 CETP list). No CETP exists yet: CPCB recommends installing one for this cluster. The Karedha drain (BOD 139–167 mg/l, COD 529–538 mg/l, CPCB 2022–23) carries sewage from Karedha and probable industrial wastewater. No per-cluster effluent figure is published, so none is given; the cluster's effluent is inside the Ghaziabad district aggregate row. Effluent figures are consented/design figures where published, never measurements, and are never added to any drain's load."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4586967,
+     28.7749966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dhamola & KD Complex drain catchment textile cluster",
+    "industry_type": "textile cluster",
+    "town": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "drain_name": "Dhamola river; Kamdhenu Complex drain",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "aggregate — plotted at the Saharanpur town centroid; individual unit locations not published",
+    "source_name": "CPCB, 'Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches' (Aug 2023), annexed to CPCB reply 17.03.2025 in OA 1338/2024",
+    "source_url": "",
+    "as_of": "2023-08",
+    "notes": "~15 textile units and others in the catchment of the Dhamola river and KD (Kamdhenu) Complex drain (CPCB Ch.8 CETP list). No CETP exists yet: CPCB recommends installing one for this cluster. CPCB's drain tables record four textile units on Janta Road, Saharanpur, discharging treated effluent to the Kamdhenu Complex drain. No per-cluster effluent figure is published, so none is given; the cluster's effluent is inside the Saharanpur district aggregate row. Effluent figures are consented/design figures where published, never measurements, and are never added to any drain's load."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5040646,
+     29.9856799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Surajpur Industrial Area cluster",
+    "industry_type": "mixed industrial cluster",
+    "town": "Surajpur",
+    "state": "Uttar Pradesh",
+    "drain_name": "",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "aggregate — plotted at the Surajpur locality centroid; individual unit locations not published",
+    "source_name": "CPCB, 'Pollution Source Mapping of River Hindon & its Tributaries and Restoration Plan for Polluted Stretches' (Aug 2023), annexed to CPCB reply 17.03.2025 in OA 1338/2024",
+    "source_url": "",
+    "as_of": "2023-08",
+    "notes": "~14 textile units and others (CPCB Ch.8 CETP list, Gautam Buddh Nagar). No CETP exists yet: CPCB recommends installing one for this cluster. No per-cluster effluent figure is published, so none is given; the cluster's effluent is inside the Greater Noida (Gautam Buddh Nagar) district aggregate row. Effluent figures are consented/design figures where published, never measurements, and are never added to any drain's load."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.4786055,
+     28.5106529
+    ]
+   }
+  }
+ ]
+}
