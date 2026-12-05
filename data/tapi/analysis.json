@@ -1,0 +1,205 @@
+{
+ "river": {
+  "name": "Tapi",
+  "osm_relation": 6048892,
+  "centreline_length_km": 792.9,
+  "published_length_km": 724,
+  "length_note": "OSM centreline 792.9 km vs published 724 km (+68.9 km, +9.5%). Published 724 km is the Wikipedia infobox figure and the CWC / India-WRIS Tapi Basin report figure. See river_NOTES.md.",
+  "from": {
+   "place": "Multai, Betul district, Madhya Pradesh (source)",
+   "coordinates": [
+    78.1965718,
+    21.7020361
+   ]
+  },
+  "to": {
+   "place": "Gulf of Khambhat near Hazira / Dumas, Surat district, Gujarat (mouth)",
+   "coordinates": [
+    72.6595401,
+    21.0545456
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 14283
+ },
+ "drains": {
+  "count": 66,
+  "by_data_status": {
+   "estimated": 57,
+   "measured": 9
+  },
+  "measured": {
+   "count": 9,
+   "flow_mld": 14.5,
+   "bod_tpd": 0.67,
+   "note": "9 Nepanagar-Burhanpur nallas (Madhya Pradesh, May 2019 survey, MP Tapti Action Plan Table 4): published flow x published BOD. Biggest measured: Pandarol Nalla, Burhanpur, 3.0 MLD -> 0.20 TPD. MP flows are catchment allocations, not gauged flows (the plan says so)."
+  },
+  "estimated": {
+   "count": 57,
+   "flow_mld": 381.14,
+   "bod_tpd": 95.32,
+   "note": "57 estimated drains: Gujarat 50 drains, 370.15 MLD / 92.59 TPD (published flows from the Gujarat MPR drain table x 250 mg/l — no per-drain BOD published, so the flows are measured but the loads are estimates); Bhusawal 7 nalas, 10.99 MLD / 2.73 TPD (the Maharashtra MPR Sep 2021 publishes Bhusawal sewage generation as 11.00 MLD with 0.00 treatment, apportioned equally across the 7 named nalas — the population formula's 27.74 MLD was rejected). The Gujarat 50 flows sum to 370.15 MLD against NGT OA 50/2018's 370.1 MLD untreated total, so the MPR table is the drain-level breakdown of that figure."
+  },
+  "unmeasured": {
+   "count": 0,
+   "flow_mld": 0,
+   "bod_tpd": 0,
+   "note": "0 unmeasured drains: every named drain in the file carries either a published flow+BOD (measured) or a published flow / published town total (estimated). Unnamed drains (e.g. Maharashtra main-stem towns beyond Bhusawal, Abrama/Uttaran at Surat) have no rows — see drains_NOTES.md."
+  },
+  "note": "There is NO consolidated per-drain inventory for the Tapi: Surat's discharge points are described in studies, not tabulated with flows. The Gujarat Revised Action Plan's Tables 3/4/5 (drain particulars, drain water quality, sub-tributary effluent) are known to exist but could not be downloaded — if retrieved, some or all Gujarat rows could become measured. Measured and estimated totals are separate and are never summed into a single total-pollution figure; they are also different vintages (MP May 2019, Gujarat Feb 2022, Bhusawal Sep 2021).",
+  "tapped_status": {
+   "Untapped": 59,
+   "Partially tapped": 7
+  },
+  "top_10_by_bod_mg_l": [
+   {
+    "drain": "Koliwad",
+    "town": "Koliwad",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Rataniya",
+    "town": "Rataniya",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Tarsada",
+    "town": "Tarsada",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Village near Tarsada",
+    "town": "Tarsada",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Mori",
+    "town": "Mori",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Bhamaiya",
+    "town": "Bhamaiya",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Vaghechha",
+    "town": "Vaghechha",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Timba",
+    "town": "Timba",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Machhi",
+    "town": "Machhi",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Dhatva",
+    "town": "Dhatva",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   }
+  ]
+ },
+ "stps": {
+  "count": 84,
+  "physical_plants": 87,
+  "grouped_rows": 3,
+  "by_state": {
+   "Madhya Pradesh": 6,
+   "Maharashtra": 9,
+   "Gujarat": 69
+  },
+  "capacity_mld_total": 2777.39,
+  "operational_status": {
+   "operational": 44,
+   "under construction": 5,
+   "proposed": 34,
+   "under trial run": 1
+  },
+  "utilised_mld_known_plants": 29,
+  "utilised_mld_total": 1387.09,
+  "utilised_mld_unknown_plants": 55,
+  "utilised_mld_assessed_capacity": 2098.29,
+  "utilisation_pct_of_assessed": 66.1,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 84,
+  "moefcc_compliant": 0,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 84,
+  "budgets": {
+   "undisclosed": 81,
+   "disclosed": 3,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 335.35,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "3 of 84 plants disclose a sanctioned cost: Jalgaon Shivajinagar Rs 172.42 crore (AMRUT scheme), Burhanpur 18 MLD Rs 93.50 crore (AMRUT 2.0 DPR), Surat Saniya Hemad Rs 69.43 crore (SMC tender estimate, not sanctioned). All three are whole-scheme/tender figures, not STP-alone costs. Zero rows disclose funds released/utilised. One contractor published (Surjit Construction, Chopda, work order 04.10.2024).",
+  "note": "Surat dominates: its 11 operational sites hold 1,812.50 MLD capacity and 1,243.48 MLD utilised (68.6% of their own capacity); the town's 18 rows total 2,334.22 MLD including 6 proposed plants (470 MLD) and Varachha under trial run (51.72 MLD). 34 of 84 rows (517.92 MLD) are still proposed. Utilisation 66.1% is of operational + trial-run capacity WITH A KNOWN utilisation (1,387.09 of 2,098.29 MLD); the 15 village plants (Tapi Suddhikaran clusters, 12.86 MLD, STP-TAP-035...054) are operational but publish no utilisation, so they are excluded from that denominator — the STP worker's 65.7% used the full operational capacity (2,111.15 MLD) instead. Khadsad 100 MLD vanished from the Aug 2026 Gujarat MPR with no explanation and is excluded; Tarsadi 9 MLD's basin is unresolved (likely Kim, not Tapi) and is excluded. Khandwa stays in the Narmada file, not here. The 15 village plants (Tapi Suddhikaran clusters 1-4 — the STP worker's NOTES say 14, a miscount; the file has 15 rows, STP-TAP-035...054) exist in one MPR table only — no utilisation, technology, or budget published. Utilisation swings wildly month-to-month with no explanation (Dhoran Pardi 10.42 -> 0.19 MLD between Jul and Aug 2026)."
+ },
+ "water_quality": {
+  "stations": 34,
+  "bod_trend": null,
+  "series_years": "2024 annual means/medians/minima only (CPCB NWMP 2024); 0 stations with a genuine multi-year series. No annual values for any other year in the per-year columns. A 2013 vs 2024 comparison (two points, 11 years apart) is in wq_NOTES.md only, not a trend.",
+  "worst_station": {
+   "station_code": "TAP-19",
+   "station": "Purna at Dhupeshwar, U/S of Malkapur water works (tributary)",
+   "bod_latest_mg_l": 7.3
+  },
+  "worst_stretch": "Pedhi, Priority III (CPCB PRS 2025, max BOD 12 in 2022-23) — the basin's only current Priority III. Historically worst: Tapi Raver-Shahada, Priority III in 2018 and 2022 (max 18.5), now Priority IV (Burhanpur-Ubad, max 9.6 at Prakasha). Gujarat Tapi was delisted in PRS 2025. CPCB and MPCB disagree on several stretch priorities — the file follows CPCB and the disagreements are in wq_NOTES.md.",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "do_minimum_mg_l": {
+   "station_code": "TAP-29",
+   "station": "Burai before confluence to Tapi river, Mukudas (tributary)",
+   "value": 2.3
+  },
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "TAP-09"
+   ],
+   "value": 170.0
+  },
+  "fc_latest_max_note": "Amravati at Dadhal (TAP-34), FC median 43 MPN/100 ml (2024, n=10). The raw max is Kukurmunda FC 170, but that rests on n=1 (single reading, not a median) and is flagged in the row and notes. No station median exceeds 43 — against the 2,500 bathing criterion, the Tapi's 2024 problem is BOD/DO, not faecal coliform.",
+  "priority_class": "Pedhi Priority III (PRS 2025); Tapi Burhanpur-Ubad Priority IV; Gujarat Tapi delisted (PRS 2025)",
+  "note": "The worst station by BOD is on a tributary: TAP-19 Purna at Dhupeshwar, 7.3 mg/l (2024 annual mean, n=6, range 3.0-20.0). Highest main-stem mean is Bhusawal 5.7 mg/l. The whole Gujarat reach and MP reach sit at 1.0-2.0 mg/l. FS is at the 2 MPN/100 ml reporting floor at all 28 stations where published — effectively uninformative. No NWMP 2024 station at the Multai origin, in the estuary below ONGC Bridge, or at Prakasha; no 2024 station for Morna (2013 BOD mean 26.6, max 78 — current state unknown)."
+ },
+ "people": {
+  "towns": 38,
+  "towns_with_population_2011": 38,
+  "towns_with_mla": 38,
+  "summed_town_population_2011": 6222517,
+  "note": "The summed town population is NOT the corridor population; see population below. 38 towns: MP, Maharashtra and Gujarat. Include rule: town centre within 10 km of the centreline, plus 4 flagged district HQs that fail it — Jalgaon 12.16 km, Betul 15.71 km, Nandurbar 16.19 km, Vyara 16.21 km (Mahanadi Raipur precedent). Closest exclusions: Baben (CT) 10.03 km, Chopda 10.39 km, Shahade 10.81 km, Bardoli 12.34 km (Mindhola, not Tapi), Dhule 39.84 km, Khandwa 43.51 km (Narmada town). Vadodara excluded (Vishwamitri, not Tapi). Songadh AC was abolished in 2008 — Songadh town is in Nizar (ST). Surat 4,501,610 is M Corp. + OG; the recorded seat Surat West is a judgement call (city spans 7 seats)."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 11381919,
+  "corridor_10km_worldpop_2020": 11216301,
+  "worldpop_status": "computed",
+  "buffer_area_km2": 14283,
+  "cells_in_buffer_ghsl": 17904
+ },
+ "industries": {
+  "rows": 22,
+  "rows_with_effluent_figure": 1,
+  "effluent_mld_total": null,
+  "note": "No basin total exists and bases are never blended: the only reported discharge is Reliance Industries Hazira Manufacturing Division, 44.702 MLD average treated effluent (incl. domestic sewage) Oct 2024-Mar 2025 to the Tapi estuary via marine diffuser (half-yearly EC compliance, filed May 2025). Surat's five textile CETPs (322.2 MLD load on 355.5 MLD capacity) do NOT discharge to the Tapi — they discharge to khadis meeting the Mindhola estuary and the Gulf of Khambhat, and are in the file as boundary markers with blank volumes. GPCB's claim of 'no industrial wastewater discharge into the Tapi' is true for the CETPs but conflicts with Reliance's estuary discharge. Nepa Ltd's only published discharge (81.2 MLD, c.1994) was excluded as ~30 years old; the mill halted production again 18 Oct 2026."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Tapi drain course can be drawn honestly from the sources available: no published drain-course geometry was found for any drain in the basin."
+ }
+}

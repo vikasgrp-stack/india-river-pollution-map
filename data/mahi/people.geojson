@@ -1,0 +1,335 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "town": "Banswara",
+        "state": "Rajasthan",
+        "population_2011": 99969,
+        "population_basis": "Census 2011 (M)",
+        "area_km2": "16.01",
+        "population_density_per_sqkm": "6244.2",
+        "literacy_pct": "85.72",
+        "sex_ratio": 960,
+        "urban_pct": "7.10",
+        "rural_pct": "92.90",
+        "urban_rural_basis": "Banswara district, Census 2011 (urban 7.10%)",
+        "livelihoods": "{\"cultivators_pct\": 59.6, \"agricultural_labourers_pct\": 21.8, \"household_industry_pct\": 2.2, \"other_workers_pct\": 16.5, \"basis\": \"Banswara district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Cultivation dominates \\u2014 about three in five workers are cultivators; agricultural labour about one in five, non-farm work about one in six.\"}",
+        "mla_name": "Arjun Singh Bamaniya",
+        "mla_party": "INC",
+        "constituency": "Banswara (ST)",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta Rajasthan Assembly Election 2023 winners list (myneta.info)",
+        "data_vintage": "Census 2011; MLA as of Nov 2026 (Rajasthan Assembly Election 2023)",
+        "coord_source": "Wikipedia coordinate (23.55, 74.45); Nominatim point (23.4915, 74.3502) rejected \u2014 about 11 km off",
+        "notes": "Banswara \u2014 Census town code 800601, Banswara district (Rajasthan). Population 99,969 (M 51,000 / F 48,969); effective literacy 85.72% (literates 75,169). Area 16.01 km2 (citypopulation.de; given for the M+OG total 101,017, so the density is indicative). The Mahi passes the town; the river is the town's eastern edge. MLA: Banswara (ST) \u2014 Arjun Singh Bamaniya (INC), 2023 (93,017 votes, margin 1,400). On the river.",
+        "featured": "True"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.45,
+          23.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "town": "Kadana",
+        "state": "Gujarat",
+        "population_2011": 1520,
+        "population_basis": "Census 2011 (village)",
+        "area_km2": "2.4416",
+        "population_density_per_sqkm": "622.5",
+        "literacy_pct": "85.42",
+        "sex_ratio": 834,
+        "urban_pct": "14.01",
+        "rural_pct": "85.99",
+        "urban_rural_basis": "Panch Mahals district, Census 2011 (urban 14.01%)",
+        "livelihoods": "{\"cultivators_pct\": 41.6, \"agricultural_labourers_pct\": 34.3, \"household_industry_pct\": 1.0, \"other_workers_pct\": 23.1, \"basis\": \"Panch Mahals district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates \\u2014 about two in five workers are cultivators and about one in three are agricultural labourers; only about one in four works outside agriculture.\"}",
+        "mla_name": "Kuber Dindor",
+        "mla_party": "BJP",
+        "constituency": "Santrampur (ST)",
+        "mla_election_year": 2022,
+        "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+        "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+        "coord_source": "Wikipedia coordinate (23.2897, 73.8384); Nominatim agrees (23.2896820, 73.8380384)",
+        "notes": "Kadana \u2014 Census village code 517923, Kadana taluka, Panch Mahals (2011 geography; now Mahisagar district). Population 1,520 (M 829 / F 691); effective literacy 85.42% (literates 1,166). Area 244.16 ha (DCHB Part B). Village at the Kadana Dam on the Mahi; Wikipedia's '129,545' is the taluka total, not the village. MLA: Santrampur (ST) \u2014 Kuberbhai Mansukhbhai Dindor (BJP), 2022; Santrampur AC covers Santrampur + Kadana talukas. At the dam on the river.",
+        "featured": "True"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8384,
+          23.2897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "town": "Lunawada",
+        "state": "Gujarat",
+        "population_2011": 36954,
+        "population_basis": "Census 2011 (M)",
+        "area_km2": "12.77",
+        "population_density_per_sqkm": "2893.8",
+        "literacy_pct": "88.43",
+        "sex_ratio": 928,
+        "urban_pct": "14.01",
+        "rural_pct": "85.99",
+        "urban_rural_basis": "Panch Mahals district, Census 2011 (urban 14.01%)",
+        "livelihoods": "{\"cultivators_pct\": 41.6, \"agricultural_labourers_pct\": 34.3, \"household_industry_pct\": 1.0, \"other_workers_pct\": 23.1, \"basis\": \"Panch Mahals district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates \\u2014 about two in five workers are cultivators and about one in three are agricultural labourers; only about one in four works outside agriculture.\"}",
+        "mla_name": "Gulabsinh Chauhan",
+        "mla_party": "INC",
+        "constituency": "Lunawada",
+        "mla_election_year": 2022,
+        "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+        "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+        "coord_source": "Wikipedia coordinate (23.1333, 73.6167)",
+        "notes": "Lunawada \u2014 Census town code 802583, Panch Mahals. Population 36,954 (M 19,166 / F 17,788); effective literacy 88.43% (literates 28,737). Area 12.77 km2 (citypopulation.de). Town on the Mahi (the river passes its eastern side). MLA: Lunawada \u2014 Gulabsinh Somsinh Chauhan (INC), 2022. On the river.",
+        "featured": "True"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.6167,
+          23.1333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "town": "Sevalia",
+        "state": "Gujarat",
+        "population_2011": 457,
+        "population_basis": "Census 2011 (village)",
+        "area_km2": "0.7102",
+        "population_density_per_sqkm": "643.5",
+        "literacy_pct": "70.71",
+        "sex_ratio": 912,
+        "urban_pct": "14.01",
+        "rural_pct": "85.99",
+        "urban_rural_basis": "Panch Mahals district, Census 2011 (urban 14.01%)",
+        "livelihoods": "{\"cultivators_pct\": 41.6, \"agricultural_labourers_pct\": 34.3, \"household_industry_pct\": 1.0, \"other_workers_pct\": 23.1, \"basis\": \"Panch Mahals district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates \\u2014 about two in five workers are cultivators and about one in three are agricultural labourers; only about one in four works outside agriculture.\"}",
+        "mla_name": "Gulabsinh Chauhan",
+        "mla_party": "INC",
+        "constituency": "Lunawada",
+        "mla_election_year": 2022,
+        "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+        "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+        "coord_source": "Nominatim point (22.8179, 73.4048); no Wikipedia page for the village",
+        "notes": "Sevalia \u2014 Census village code 518387 (spelled 'Sevaliya' in the Census), Lunawada taluka, Panch Mahals. Population 457 (M 239 / F 218); effective literacy 70.71% (literates 268). Area 71.02 ha (DCHB Part B). Village on the Mahi at the Sevalia railway bridge (Mahi railway bridge sign 'MAHI' at Sevaliya). Do NOT use the '2,466' figure shown for 'Sevaliya, Lunawada' on censusindia2011.com \u2014 those numbers are Agarwada village (code 518327) mislabelled. Nominatim labels it 'Godhra Taluka' but the DCHB village PCA places it in the Lunawada CD block, so it falls in Lunawada AC. MLA: Lunawada \u2014 Gulabsinh Somsinh Chauhan (INC), 2022. On the river.",
+        "featured": "True"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.4048,
+          22.8179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "town": "Vasad",
+        "state": "Gujarat",
+        "population_2011": 14384,
+        "population_basis": "Census 2011 (village)",
+        "area_km2": "13.5832",
+        "population_density_per_sqkm": "1059.0",
+        "literacy_pct": "89.30",
+        "sex_ratio": 910,
+        "urban_pct": "30.34",
+        "rural_pct": "69.66",
+        "urban_rural_basis": "Anand district, Census 2011 (urban 30.34%)",
+        "livelihoods": "{\"cultivators_pct\": 18.0, \"agricultural_labourers_pct\": 41.0, \"household_industry_pct\": 1.9, \"other_workers_pct\": 39.0, \"basis\": \"Anand district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Agricultural labour is the largest share (about two in five workers), followed by non-farm work (about two in five) and cultivation (under one in five).\"}",
+        "mla_name": "Amit Chavda",
+        "mla_party": "INC",
+        "constituency": "Anklav",
+        "mla_election_year": 2022,
+        "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+        "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+        "coord_source": "Wikipedia coordinate (22.45, 73.0667)",
+        "notes": "Vasad \u2014 Census village code 516943, Anand taluka, Anand district. Population 14,384 (M 7,530 / F 6,854); effective literacy 89.30% (literates 11,525). Area 1,358.32 ha (DCHB Part B). Village on the north bank of the Mahi (Vasad road/rail crossing). MLA: Anklav \u2014 Amit Chavda (INC), 2022. Vasad is in Anklav AC per the ECI Delimitation Order 2008 (Anklav AC segments list includes Vasad among Anand Taluka part villages) \u2014 NOT Anand AC. On the river.",
+        "featured": "False"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0667,
+          22.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "town": "Borsad",
+        "state": "Gujarat",
+        "population_2011": 63377,
+        "population_basis": "Census 2011 (M)",
+        "area_km2": "24.89",
+        "population_density_per_sqkm": "2546.3",
+        "literacy_pct": "88.05",
+        "sex_ratio": 932,
+        "urban_pct": "30.34",
+        "rural_pct": "69.66",
+        "urban_rural_basis": "Anand district, Census 2011 (urban 30.34%)",
+        "livelihoods": "{\"cultivators_pct\": 18.0, \"agricultural_labourers_pct\": 41.0, \"household_industry_pct\": 1.9, \"other_workers_pct\": 39.0, \"basis\": \"Anand district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Agricultural labour is the largest share (about two in five workers), followed by non-farm work (about two in five) and cultivation (under one in five).\"}",
+        "mla_name": "Ramanbhai Solanki",
+        "mla_party": "BJP",
+        "constituency": "Borsad",
+        "mla_election_year": 2022,
+        "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+        "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+        "coord_source": "Wikipedia coordinate (22.42, 72.90)",
+        "notes": "Borsad \u2014 Census town code 802568, Anand district. Population 63,377 (M 32,798 / F 30,579); effective literacy 88.05% (literates 49,079). Area 24.89 km2 (citypopulation.de). MLA: Borsad \u2014 Solanki Ramanbhai Bhikhabhai (BJP), 2022; Rajendrasinh Parmar (INC) was the runner-up, not the winner (he won in 2017). 6.26 km from the centreline (waypoint polyline; see NOTES \u00a71).",
+        "featured": "False"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9,
+          22.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "town": "Vadodara",
+        "state": "Gujarat",
+        "population_2011": 1670806,
+        "population_basis": "Census 2011 (M Corp.)",
+        "area_km2": "159.31",
+        "population_density_per_sqkm": "10487.8",
+        "literacy_pct": "90.63",
+        "sex_ratio": 921,
+        "urban_pct": "49.59",
+        "rural_pct": "50.41",
+        "urban_rural_basis": "Vadodara district, Census 2011 (urban 49.59%)",
+        "livelihoods": "{\"cultivators_pct\": 18.4, \"agricultural_labourers_pct\": 33.7, \"household_industry_pct\": 1.0, \"other_workers_pct\": 46.8, \"basis\": \"Vadodara district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Nearly half of workers are in non-farm jobs; about a third are agricultural labourers and under a fifth are cultivators.\"}",
+        "mla_name": "Manisha Vakil",
+        "mla_party": "BJP",
+        "constituency": "Vadodara City",
+        "mla_election_year": 2022,
+        "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+        "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+        "coord_source": "Wikipedia coordinate (22.30, 73.19)",
+        "notes": "Vadodara \u2014 Census town code 802563 (M Corp.), Vadodara district. Population 1,670,806 (M 869,647 / F 801,159); effective literacy 90.63% (literates 1,364,157). Area 159.31 km2 (Vadodara Municipal Corporation census note; globemetrics cites Census A-4 166.2 km2 as an alternative). M+OG population 1,752,371 (not used). FLAGGED basin town: 20.86 km from the centreline (waypoint polyline); a published crustacean study says the Mahi 'flows around 12 km from Baroda' (city edge). Included as the VECL industrial source city and district HQ (Mahanadi Raipur precedent). MLA: Vadodara City \u2014 Manisha Vakil (BJP), 2022 (130,705 votes, margin 98,597).",
+        "featured": "True"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19,
+          22.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "town": "Anand",
+        "state": "Gujarat",
+        "population_2011": 198282,
+        "population_basis": "Census 2011 (M)",
+        "area_km2": "47.89",
+        "population_density_per_sqkm": "4140.4",
+        "literacy_pct": "89.47",
+        "sex_ratio": 934,
+        "urban_pct": "30.34",
+        "rural_pct": "69.66",
+        "urban_rural_basis": "Anand district, Census 2011 (urban 30.34%)",
+        "livelihoods": "{\"cultivators_pct\": 18.0, \"agricultural_labourers_pct\": 41.0, \"household_industry_pct\": 1.9, \"other_workers_pct\": 39.0, \"basis\": \"Anand district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Agricultural labour is the largest share (about two in five workers), followed by non-farm work (about two in five) and cultivation (under one in five).\"}",
+        "mla_name": "Yogesh R. Patel",
+        "mla_party": "BJP",
+        "constituency": "Anand",
+        "mla_election_year": 2022,
+        "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+        "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+        "coord_source": "Wikipedia coordinate (22.556, 72.951); Nominatim point (22.474, 72.736) rejected \u2014 about 26 km off",
+        "notes": "Anand \u2014 Census town code 802562, Anand district HQ. Population 198,282 (M 102,548 / F 95,734); effective literacy 89.47% (literates 158,375; children 0-6 21,269, M-only \u2014 the 22,542 figure is M+OG). Area 47.89 km2 (Wikipedia Geography section, 2011 municipal area; the infobox 85.67 km2 is the post-2024 corporation area and mapsofindia's 22.7 km2 is a 2010 figure). M+OG population 209,410 (not used). FLAGGED basin town: 16.23 km from the centreline (waypoint polyline); included as the estuary district HQ (Mahanadi Raipur precedent). MLA: Anand \u2014 Yogesh R. Patel (Bapji) (BJP), 2022.",
+        "featured": "True"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.951,
+          22.556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "town": "Khambhat",
+        "state": "Gujarat",
+        "population_2011": 83715,
+        "population_basis": "Census 2011 (M)",
+        "area_km2": "",
+        "population_density_per_sqkm": "",
+        "literacy_pct": "88.14",
+        "sex_ratio": 941,
+        "urban_pct": "30.34",
+        "rural_pct": "69.66",
+        "urban_rural_basis": "Anand district, Census 2011 (urban 30.34%)",
+        "livelihoods": "{\"cultivators_pct\": 18.0, \"agricultural_labourers_pct\": 41.0, \"household_industry_pct\": 1.9, \"other_workers_pct\": 39.0, \"basis\": \"Anand district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Agricultural labour is the largest share (about two in five workers), followed by non-farm work (about two in five) and cultivation (under one in five).\"}",
+        "mla_name": "Chirag Patel",
+        "mla_party": "INC",
+        "constituency": "Khambhat",
+        "mla_election_year": 2022,
+        "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+        "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+        "coord_source": "Wikipedia coordinate (22.30, 72.62); Nominatim (22.3167, 72.6243) agrees",
+        "notes": "Khambhat \u2014 Census town code 802567, Anand district. Population 83,715 (M 43,139 / F 40,576); effective literacy 88.14% (literates 66,236). M-only area NOT published (M+OG area 80.77 km2 per citypopulation.de; Wikipedia infobox area 2,932.9 km2 is the taluka, not the town), so area and density are blank. M+OG population 99,164 (not used). Wikipedia article text '201,964' is wrong (stale/taluka figure). Town on the Mahi estuary (Gulf of Khambhat). MLA: Khambhat \u2014 Chiragkumar Arvindbhai Patel (INC), 2022 (margin 3,711). On the estuary.",
+        "featured": "True"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.62,
+          22.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "town": "Sarod",
+        "state": "Gujarat",
+        "population_2011": 7854,
+        "population_basis": "Census 2011 (village)",
+        "area_km2": "73.8023",
+        "population_density_per_sqkm": "106.4",
+        "literacy_pct": "83.50",
+        "sex_ratio": 945,
+        "urban_pct": "33.84",
+        "rural_pct": "66.16",
+        "urban_rural_basis": "Bharuch district, Census 2011 (urban 33.84%)",
+        "livelihoods": "{\"cultivators_pct\": 12.5, \"agricultural_labourers_pct\": 40.4, \"household_industry_pct\": 1.4, \"other_workers_pct\": 45.7, \"basis\": \"Bharuch district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Non-farm work leads (nearly half of workers), with agricultural labour at about two in five and cultivation at about one in eight.\"}",
+        "mla_name": "D. K. Swami",
+        "mla_party": "BJP",
+        "constituency": "Jambusar",
+        "mla_election_year": 2022,
+        "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+        "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+        "coord_source": "mapsofindia village coordinates (22.1644, 72.7404); other mirrors agree within about 1 km (chennaiiq 22.1713, 72.7465; Sarod S.O. 22.1696, 72.7462)",
+        "notes": "Sarod \u2014 Census village code 521873, Jambusar taluka, Bharuch district. Population 7,854 (M 4,039 / F 3,815); effective literacy 83.50% (literates 5,723). Area 7,380.23 ha (village directory). Village on the south bank of the Mahi estuary; the VECL channel's J-Point discharge is just downstream of Sarod (CPCB ECPL report, Feb 2010). MLA: Jambusar \u2014 Devkishordasji Bhaktisvarupdasji Swami (BJP), 2022 (91,533 votes, margin 27,380); Jambusar AC covers Jambusar + Amod talukas. On the estuary.",
+        "featured": "False"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7404,
+          22.1644
+        ]
+      }
+    }
+  ]
+}

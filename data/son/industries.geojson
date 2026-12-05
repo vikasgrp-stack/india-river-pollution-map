@@ -1,0 +1,461 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "NTPC Vindhyachal Super Thermal Power Station, Waidhan",
+    "industry_type": "coal thermal power (4,760 MW)",
+    "town": "Waidhan",
+    "state": "Madhya Pradesh",
+    "drain_name": "Rihand Reservoir → Rihand River → Son River",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. Water source is the discharge canal of NTPC Singrauli STPP (NTPC plant page). NGT OA 164/2018 (order 14.07.2020) records the 06.10.2019 breach of its fly-ash dyke, with slurry travelling to the Rihand Reservoir; a CPCB–IIT Roorkee joint-committee damage assessment put the NTPC breach damage at Rs 104 crore. No routine effluent discharge volume, ETP capacity or consent figure is published for this plant.",
+    "coord_status": "Nominatim Waidhan town point (24.2048552N, 82.6428870E); no plant-gate coordinates published",
+    "source_name": "National Green Tribunal — Ashwani Kumar Dubey vs Union of India, OA 164/2018 (Singrauli/Sonebhadra thermal power pollution), order dated 14.07.2020",
+    "source_url": "https://indiankanoon.org/doc/118344773/",
+    "as_of": "2020",
+    "notes": "India's largest coal plant (4,760 MW: 6x210 + 2x500 + 2x500 + 2x500 + 1x500 MW). ROUTING: the plant sits on the Rihand Reservoir, not on the Son main stem; its load reaches the Son only via the Rihand, which joins the Son near Chopan. NGT levied interim environmental compensation of Rs 4.16 crore, Rs 27 lakh and Rs 45.90 lakh across three plants for the Singrauli damage (SC stayed recovery). Also see aggregate belt row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.642887,
+     24.2048552
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "NTPC Singrauli Super Thermal Power Station, Shaktinagar",
+    "industry_type": "coal thermal power (2,000 MW)",
+    "town": "Shaktinagar",
+    "state": "Uttar Pradesh",
+    "drain_name": "Rihand Reservoir → Rihand River → Son River",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. Water supply is drawn from the Rihand Reservoir (NTPC Singrauli Region page); its hot-water discharge canal feeds NTPC Vindhyachal. NTPC ash-availability data (30.06.2021) records 76.457 MMT of pond ash stock at Singrauli — a STOCK, not a discharge. No routine effluent discharge volume, ETP capacity or consent figure is published for this plant.",
+    "coord_status": "Nominatim Shakti Nagar station point (24.1229471N, 82.7045864E); no plant-gate coordinates published",
+    "source_name": "NTPC Limited — NTPC in Singrauli Region (accessed 28 Nov 2026)",
+    "source_url": "https://ntpc.co.in/about-us/corporate-functions/corporate-citizenship/ntpc-singrauli-region",
+    "as_of": "2026",
+    "notes": "NTPC's first plant (5x200 MW + 2x500 MW), at Shaktinagar, Sonebhadra. ROUTING: Rihand Reservoir → Rihand → Son (confluence near Chopan). Its discharge canal is Vindhyachal's water source — the two plants are hydraulically linked, so do not double-count any water figure across them."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.7045864,
+     24.1229471
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "NTPC Rihand Super Thermal Power Station, Rihandnagar",
+    "industry_type": "coal thermal power (3,000 MW)",
+    "town": "Rihandnagar",
+    "state": "Uttar Pradesh",
+    "drain_name": "Rihand Reservoir → Rihand River → Son River",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. Water source is the Rihand Reservoir (NTPC plant page). NTPC ash-availability data (30.06.2021) records 39.469 MMT of pond ash stock at Rihand — a STOCK, not a discharge. No routine effluent discharge volume, ETP capacity or consent figure is published for this plant.",
+    "coord_status": "Nominatim Rihand Nagar point (24.0247746N, 82.8164880E, KV Rihand Nagar); no plant-gate coordinates published",
+    "source_name": "NTPC Limited — Rihand Super Thermal Power Station (plant page, accessed 28 Nov 2026)",
+    "source_url": "https://ntpc.co.in/rihand",
+    "as_of": "2026",
+    "notes": "3,000 MW (5x500 MW, Stages I–III), P.O. Rihandnagar, Sonebhadra. ROUTING: Rihand Reservoir → Rihand → Son (confluence near Chopan). Coal from NCL Amlohri/Dudhichua mines."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.816488,
+     24.0247746
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sasan Ultra Mega Power Project (Sasan Power Ltd, Reliance Power), Sasan",
+    "industry_type": "coal thermal power (3,960 MW UMPP)",
+    "town": "Sasan",
+    "state": "Madhya Pradesh",
+    "drain_name": "Rihand Reservoir → Rihand River → Son River",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. Water is drawn from the Govind Ballabh Pant Sagar (Rihand Reservoir); the EAC minutes record a 47 cusec requirement for the (unbuilt) 3x660 MW expansion — a WITHDRAWAL, not a discharge. NGT order 18.01.2022 records the 10/15.04.2020 breach of its fly-ash dyke near Harrahva village: 6 people killed, ash slurry reaching the Rihand Reservoir through a nallah/drain. No routine effluent discharge volume, ETP capacity or consent figure is published for this plant.",
+    "coord_status": "OSM industrial landuse 'Sasan UMPP' via Nominatim (23.9713628N, 82.6256496E) — plant-gate polygon centroid",
+    "source_name": "National Green Tribunal — OA 164/2018 and connected matters, order dated 18.01.2022 (Sasan ash-dyke breach 15.04.2020; fly-ash stock 1,670.602 MMT)",
+    "source_url": "https://www.scribd.com/document/964499834/NGT-Order-Dated-18-01-2022",
+    "as_of": "2022",
+    "notes": "6x660 MW UMPP at Sasan village, Singrauli. ROUTING: Rihand Reservoir → Rihand → Son. The 2020 breach is the deadliest of the three Singrauli ash-dyke breaches (Essar 07.08.2019, NTPC Vindhyachal 06.10.2019, Sasan 10.04.2020). NGT OA 164/2018 + OA 148/2020. Plant-gate OSM polygon used for coordinates."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.6256496,
+     23.9713628
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mahan Thermal Power Plant (Mahan Energen Ltd, Essar Power), Singrauli",
+    "industry_type": "coal thermal power (1,200 MW)",
+    "town": "Singrauli",
+    "state": "Madhya Pradesh",
+    "drain_name": "Rihand Reservoir → Rihand River → Son River",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. On 07.08.2019 its ash dyke breached, spilling >1 lakh tonne of fly ash over ~50 hectares / 100+ acres of farmland (ASAR/IDR); the CPCB–IIT Roorkee joint-committee damage assessment put the Essar breach damage at Rs 7.35 crore and NGT levied Rs 10 crore interim compensation. The breach slurry reached local water bodies and the Rihand system. No routine effluent discharge volume, ETP capacity or consent figure is published for this plant.",
+    "coord_status": "OSM industrial landuse 'Mahan Thermal Power Plant' via Nominatim (24.0062974N, 82.4086365E) — plant-gate polygon centroid",
+    "source_name": "IDR / ASAR — Lest We Forget: a status report of neglect of coal ash accidents in India, Aug 2019–May 2021 (Essar Mahan breach 7 Aug 2019)",
+    "source_url": "https://idronline.org/ground-up-stories/fly-ash-accident-from-a-power-plant-destroys-farmers-crops/",
+    "as_of": "2019",
+    "notes": "2x600 MW at Badhaura, Singrauli (Essar Power MP Ltd, now Mahan Energen). ROUTING: Rihand Reservoir → Rihand → Son. First of the three Singrauli ash-dyke breaches (07.08.2019). Plant-gate OSM polygon used for coordinates."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.4086365,
+     24.0062974
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Anpara Thermal Power Station (UPRVUNL, Units A & B), Anpara",
+    "industry_type": "coal thermal power (1,630 MW)",
+    "town": "Anpara",
+    "state": "Uttar Pradesh",
+    "drain_name": "Rihand Reservoir → Rihand River → Son River",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. The NGT Core Committee (2015, reproduced in OA 164/2018 filings) records that fly ash and bottom ash of Anpara (A&B) are disposed in an ash dyke at Belvadah village on the bank of the Rihand Reservoir and 'the over flow from the ash pond, after settling, is discharged into the reservoir' — discharge of ash-pond OVERFLOW, with no volume published. Stoppage was proposed once ash-water recirculation systems (AWRS) were commissioned (Anpara C's AWRS built; A&B's at an advanced stage in 2020). No routine effluent volume, ETP capacity or consent figure is published.",
+    "coord_status": "Nominatim Anpara town point (24.2055078N, 82.7715236E); no plant-gate coordinates published",
+    "source_name": "NGT OA 164/2018 — I.A. (Ashwani Kumar Dubey), Core Committee recommendations on Anpara ash-pond overflow to Rihand Reservoir",
+    "source_url": "https://www.livelaw.in/pdf_upload/pdf_upload-369232.pdf",
+    "as_of": "2020",
+    "notes": "UPRVUNL, P.O. Anpara, Sonebhadra (3x210 MW + 2x500 MW). ROUTING: ash-pond overflow → Rihand Reservoir → Rihand → Son. The only Singrauli plant for which a routine (not breach) discharge to the reservoir is documented in the NGT record — but still with no published volume, so effluent_mld stays blank."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.7715236,
+     24.2055078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lanco Anpara Power Ltd (Anpara C), Anpara",
+    "industry_type": "coal thermal power (1,200 MW)",
+    "town": "Anpara",
+    "state": "Uttar Pradesh",
+    "drain_name": "Rihand Reservoir → Rihand River → Son River",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. Same Belvadah ash dyke as Anpara (A&B): the NGT Core Committee records ash-pond overflow discharged into the Rihand Reservoir, with stoppage proposed once its ash-water recirculation system (AWRS) was commissioned — AWRS at Anpara C 'has been constructed' (2020 filing). No routine effluent volume, ETP capacity or consent figure is published.",
+    "coord_status": "Nominatim Anpara town point (24.2055078N, 82.7715236E); no plant-gate coordinates published",
+    "source_name": "NGT OA 164/2018 — I.A. (Ashwani Kumar Dubey), Core Committee recommendations on Anpara ash-pond overflow to Rihand Reservoir",
+    "source_url": "https://www.livelaw.in/pdf_upload/pdf_upload-369232.pdf",
+    "as_of": "2020",
+    "notes": "2x600 MW (Lanco), Anpara, Sonebhadra. ROUTING: ash-pond overflow → Rihand Reservoir → Rihand → Son. Do not double-count with the Anpara (A&B) row: both share the Belvadah dyke and the same overflow route."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.7715236,
+     24.2055078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Obra Thermal Power Station (UPRVUNL), Obra",
+    "industry_type": "coal thermal power (Obra B 5x200 MW + 2x660 MW Obra C extension)",
+    "town": "Obra",
+    "state": "Uttar Pradesh",
+    "drain_name": "Rihand Reservoir → Rihand River → Son River",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. The Obra expansion EIA supplementary information (Feb 2016) was required to provide 'an integrated water balance factoring effluent treatment plan of desired degree to fulfill Zero Liquid Discharge' — a DESIGN requirement, not a measured discharge and not evidence of current ZLD. No routine effluent volume, ETP capacity or consent figure is published for this plant.",
+    "coord_status": "Nominatim Obra town point (24.4676117N, 82.9932634E); no plant-gate coordinates published",
+    "source_name": "UPRVUNL — Supplementary Information on EIA, proposed 2x660 MW extension units, Obra TPS, Sonebhadra (Feb 2016; ZLD water balance required)",
+    "source_url": "https://environmentclearance.nic.in/writereaddata/Online/EDS/0_0_28_Feb_2016_1812388301SupplementaryInformation.pdf",
+    "as_of": "2016",
+    "notes": "UPRVUNL, Obra, Sonebhadra, on the Rihand Reservoir. ROUTING: Rihand Reservoir → Rihand → Son. The 2x660 MW Obra C extension was EC-appraised 2016; a 2024-25 tender covers a 3rd raising of its ash dyke. ZLD is a requirement on paper; whether the operating plant achieves it is unpublished."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.9932634,
+     24.4676117
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hindalco Industries Ltd — Renukoot (aluminium smelter + captive power)",
+    "industry_type": "aluminium smelting (alumina refining / smelter; red mud)",
+    "town": "Renukoot",
+    "state": "Uttar Pradesh",
+    "drain_name": "Dongia Nallah / drains → Rihand Reservoir → Rihand River → Son River",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. CTO dated 15.05.2020 (UPPCB, valid 01.01.2020–31.12.2024) authorises discharge of industrial effluent through an ETP — the authorised QUANTITY is not stated in the material read. The NGT Joint Committee recommended environmental compensation of Rs 1,36,80,000 for 'not achieving the prescribed ZLD conditions and discharging untreated sewage into the environment'; Hindalco disputes this and states it has 'not discharged untreated industrial effluent or sewage outside its premises'. The NGT Core Committee (Feb 2018) noted the industry 'has taken a zero waste discharge initiative though no such action plan could be obtained'. No volume, so effluent_mld stays blank.",
+    "coord_status": "Nominatim Renukoot station point (24.2032305N, 83.0400348E); no plant-gate coordinates published",
+    "source_name": "Hindalco Industries Ltd (Renukoot) — Objections to Joint Committee Report dated 11.01.2022, filed in NGT OA 164/2018 (CTO 15.05.2020; EC Rs 1,36,80,000 recommended)",
+    "source_url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/Objections%20filed%20by%20Hindalco%20Industries%20in%20OA%20NO%20164%20of%202018%20%28Ashwani%20Kumar%20Dubey%20Vs.%20UOI%20%26%20Ors.%29.pdf",
+    "as_of": "2022",
+    "notes": "Aditya Birla Group aluminium complex at Renukoot, Sonebhadra, on the Rihand Reservoir. ROUTING: Dongia Nallah → Rihand Reservoir → Rihand → Son. Red-mud leachate is the standing concern (Core Committee: no red mud to leach to groundwater; piezometers around red-mud sites). The ZLD question is contested between the Joint Committee and the company — recorded as a dispute, not resolved here. Supreme Court order 04.07.2023 (Civil Appeals 15-16/2020) is the latest appellate word."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.0400348,
+     24.2032305
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Aditya Birla Chemicals Ltd (chlor-alkali / caustic soda), Renukoot",
+    "industry_type": "chlor-alkali (caustic soda)",
+    "town": "Renukoot",
+    "state": "Uttar Pradesh",
+    "drain_name": "Dongia Nallah → Rihand Reservoir → Rihand River → Son River",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. CSE (2012) found mercury 0.01 ppm in the Rihand Reservoir 'where the caustic soda manufacturing unit of Aditya Birla Chemicals Limited releases its effluent (Dongiya nallah)' (via CREA, 2020); the CPCB Core Committee found effluent in Dongia Nallah at pH 10.9, 'indicating improper treatment of effluent by the industries in the area'. No discharge volume, ETP capacity or consent figure is published for this unit.",
+    "coord_status": "Nominatim Renukoot station point (24.2032305N, 83.0400348E); no plant-gate coordinates published",
+    "source_name": "Centre for Research on Energy and Clean Air (CREA) — Ash dyke breach in Singrauli: a recurring affront to public health (Apr 2020)",
+    "source_url": "https://energyandcleanair.org/ash-dyke-breach-in-singrauli-a-repetitive-phenomena-causing-havoc-to-public-health/",
+    "as_of": "2020",
+    "notes": "Chlor-alkali unit at Renukoot, Sonebhadra (Aditya Birla Chemicals, now part of Grasim Industries' chemicals business). ROUTING: Dongia Nallah → Rihand Reservoir → Rihand → Son. The mercury-in-reservoir finding is the sharpest single water-quality number in the Singrauli record (CSE 2012: hand-pump water at Dibulganj 0.026 ppm Hg, 26x the BIS limit; fish near Dongia Nallah 0.447 ppm methylmercury, ~2x the FSSAI standard)."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.0400348,
+     24.2032305
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jaypee Nigrie Super Thermal Power Plant (Jaiprakash Power Ventures), Nigrie",
+    "industry_type": "coal thermal power (1,320 MW) + cement grinding unit",
+    "town": "Nigrie",
+    "state": "Madhya Pradesh",
+    "drain_name": "Gopad River → Son River",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. WITHDRAWAL (not a discharge): the MP Water Resources Department has permitted JPVL to draw 42 MCM of water per year from the Gopad River (EC compliance Oct 2025–Mar 2026); the EIA executive summary puts water requirement at 4,500 m3/hr. Ash pond is inside the plant boundary; fly ash is used in the adjacent cement grinding unit / other Jaypee cement plants. No routine effluent discharge volume, ETP capacity or consent figure is published.",
+    "coord_status": "Nominatim Nigrie village point (24.1512150N, 81.9166754E); no plant-gate coordinates published",
+    "source_name": "Jaiprakash Power Ventures Ltd — Half-yearly EC Compliance Report, Jaypee Nigrie STPP, Oct 2025–Mar 2026 (30th report)",
+    "source_url": "https://www.jppowerventures.com/wp-content/uploads/2026/04/EC-Compliance-report-Oct2025-March2026-JNSTPPNigrie-.pdf",
+    "as_of": "2025-26",
+    "notes": "2x660 MW at Nigri/Nigrie village, Sarai tehsil, Singrauli. ROUTING: this is the one Singrauli thermal plant NOT on the Rihand — it draws from the Gopad River (0.5 km W of the site), a direct Son tributary, and its drainage is towards the Gopad → Son. Do not route it via the Rihand. The grinding unit's capacity is stated as 2.0 MTPA in the EIA and 4.0 MTPA in later compliance filings — discrepancy noted, not resolved."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.9166754,
+     24.151215
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Amarkantak Thermal Power Station (MPPGCL), Chachai",
+    "industry_type": "coal thermal power (Phase I & II, 290 MW; 1x660 MW replacement EC'd 2022)",
+    "town": "Chachai",
+    "state": "Madhya Pradesh",
+    "drain_name": "Tanki Nallah → Son River",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. NGT OA 35/2022 (CZ) records the 11.02.2022 breach of its Chachai ash pond: fly ash and water reached the Son, ~1.5 km from the ash dyke, contaminating ~10 acres of farmland. The CTO requires an ash-water recirculation system (AWRS) ensuring 100% recirculation of ash-dyke overflow, and NGT (21.03.2023) directed no discharge of wastewater/seepage from the ash pond into Tanki Nallah and a permanent concrete check dam on it. WITHDRAWAL: the 1x660 MW replacement PFR puts water requirement at ~11,760 KLD from the Suthna Reservoir and the Sone River. No routine effluent volume is published.",
+    "coord_status": "Nominatim Chachai town point (23.1643430N, 81.6565738E); no plant-gate coordinates published",
+    "source_name": "NGT (Central Zone, Bhopal) — Budhsen Rathour vs Union of India, OA 35/2022 (CZ), order 21.03.2023 (Amarkantak TPS Chachai ash-dyke breach 11 Feb 2022; Tanki Nallah → Son)",
+    "source_url": "https://indiankanoon.org/doc/46699043/",
+    "as_of": "2023",
+    "notes": "MPPGCL, Chachai village, Anuppur. ROUTING: Tanki Nallah → Son main stem (the plant is ~1.5 km from the river) — a DIRECT Son discharge route, not via the Rihand. Unit 1 (1x120 MW, 1977) was decommissioned 13.01.2015; the 1x660 MW supercritical replacement was EC-reconsidered Oct 2022. Ash generation ~258 TPD dry / 819 TPD wet; fly-ash utilisation 64.29% (CEA 2020-21) — below the fly-ash notification."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.6565738,
+     23.164343
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "MB Power Ltd (Moser Baer) — Anuppur Thermal Power Project, Jaithari",
+    "industry_type": "coal thermal power (1,200 MW)",
+    "town": "Jaithari",
+    "state": "Madhya Pradesh",
+    "drain_name": "Son River (direct — dam on the Son at Jaithari)",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. The MPPCB Sone Action Plan (Shahdol RO) records a dam constructed by M.B. Power Ltd at Jaithari (villages Koytar & Dhurvasin) on the Sone — a WITHDRAWAL/impoundment structure, not a discharge. No effluent volume, ETP capacity or consent figure is published for this plant.",
+    "coord_status": "Nominatim Jaithari town point (23.0431285N, 81.7956590E); no plant-gate coordinates published",
+    "source_name": "Madhya Pradesh Pollution Control Board (Regional Office Shahdol) — Proposed Action Plan for Rejuvenation of Sone River (NGT OA 673/2018)",
+    "source_url": "https://www.mppcb.mp.gov.in/proc/soneAction%20Plan%20For%20rejuvenation22.pdf",
+    "as_of": "2019",
+    "notes": "2x600 MW at Jaithari, Anuppur, on the Son main stem upstream of the Bansagar dam. ROUTING: direct Son — the plant dams the river itself for water. The MPPCB Sone plan (2019) is the source for the plant's presence on the river; no discharge or compliance detail is given in the passages read."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.795659,
+     23.0431285
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Orient Paper Mills (OPM), Amlai",
+    "industry_type": "pulp & paper",
+    "town": "Amlai",
+    "state": "Madhya Pradesh",
+    "drain_name": "Son River (direct — mill on the riverbank)",
+    "effluent_mld": null,
+    "effluent_source": "No published CURRENT discharge volume. The mill's effluent reaches the Son directly (Ahirwar et al. 2015, 2017: 'all kind of wastewaters directly received by Son river'). HISTORICAL GENERATION (not a current discharge): a 1988 IPPTA case study tabulates the mill's drains — Grade-II untreated effluent 31,860 m3/day (~31.9 MLD) and combined tail-end drains ~8,630 + ~1,940 m3/day — 1988 figures, superseded by later ETP installation and not usable as a present-day discharge. 2014-15 sampling found Hg up to 0.057 mg/L and Cd up to 0.086 mg/L in the effluent, above BIS limits; the heavy-metal pollution index of the effluent averaged 1,993.96 against a critical limit of 100. No current discharge volume is published.",
+    "coord_status": "Nominatim Amlai town point (23.1756232N, 81.5740653E); no plant-gate coordinates published",
+    "source_name": "Ahirwar et al. (2015) — Study of Heavy Metal Pollution from Effluent of Orient Paper Mill, Amalai (Shahdol), Int. J. Innov. Res. Dev. 4(11): 28-38",
+    "source_url": "https://www.researchgate.net/publication/323917986_Study_of_Heavy_Metal_Pollution_from_Effluent_of_Orient_Paper_Mill_Amalai_Shahdol_MP_by_MK_Ahirwar_GS_Gupta_N_Kirar_P_Ahirwar_International_Journal_of_Innovative_Research_Development_Oct_2015_311_28-38",
+    "as_of": "2015",
+    "notes": "Paper mill at Amlai (Amalai), Shahdol, on the bank of the Son; the MPPCB Sone Action Plan notes its intake well on the river. ROUTING: direct to the Son main stem. The only Son-basin industry with published effluent QUALITY data (Hg/Cd exceedances) — but still no published discharge VOLUME, so effluent_mld stays blank. Also mentioned alongside it in the 2017 study: a soda factory and Amarkantak TPS wastewater reaching the same stretch."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.5740653,
+     23.1756232
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dalmia DSP Ltd (Kalyanpur Cements) — Banjari Cement Plant, Banjari",
+    "industry_type": "cement (integrated, ~1 MTPA)",
+    "town": "Banjari",
+    "state": "Bihar",
+    "drain_name": "Son River (plant on the Sone at Banjari)",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. No effluent, ETP or consent figure is published for this plant in any source read. Cement manufacture here is a dry-process plant (1994); water use and any discharge route to the Son are unpublished.",
+    "coord_status": "Nominatim Banjari village point (24.6749095N, 83.9925651E); no plant-gate coordinates published",
+    "source_name": "Dalmia DSP (Kalyanpur) Banjari Cement Plant — Global Energy Monitor (operating integrated plant, Banjari, Rohtas)",
+    "source_url": "https://www.gem.wiki/Dalmia_DSP_Banjari_Cement_Plant",
+    "as_of": "2026",
+    "notes": "Integrated cement plant at Banjari, Rohtas — Bihar's only integrated cement plant (est. 1937 as Kalyanpur Cements; acquired by Dalmia Cement Bharat 2018, operating as Dalmia DSP Ltd). ROUTING: the plant stands on the Sone itself (Banjari is on the river). Nearest railhead Dehri-on-Sone, 36 km. No discharge figure exists; the row records presence on the river only."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.9925651,
+     24.6749095
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Singrauli–Sonebhadra thermal & mining belt (aggregate)",
+    "industry_type": "aggregate — coal thermal power + coal mining + aluminium + chlor-alkali, Singrauli (MP) / Sonebhadra (UP)",
+    "town": "Waidhan",
+    "state": "Madhya Pradesh",
+    "drain_name": "Rihand Reservoir → Rihand River → Son River",
+    "effluent_mld": null,
+    "effluent_source": "No published aggregate effluent volume for the belt. NGT OA 164/2018 record: the area is a CPCB Critically Polluted Area / polluted industrial cluster; 'thermal power plants and nearly 1,000 other polluting industries' (NGT, quoted 2014); ~23 GW installed coal capacity in the region (CREA/SANDRP 2020); CEPI 62.59 (Sahu et al. 2014, via 2025 NCL study). NGT order 18.01.2022: accumulated fly ash at the respondent TPPs 1,670.602 MMT as on 31.12.2021 — a STOCK, not a discharge. Bhardwaj et al. (2020): 88% of groundwater and 90% of surface-water samples contaminated with Hg; all samples above the WHO As limit (10 ppb). No per-unit or aggregate discharge figure exists.",
+    "coord_status": "Nominatim Waidhan town point (24.2048552N, 82.6428870E); no plant-gate coordinates published",
+    "source_name": "National Green Tribunal — Ashwani Kumar Dubey vs Union of India, OA 164/2018 (Singrauli/Sonebhadra thermal power pollution), order dated 14.07.2020",
+    "source_url": "https://indiankanoon.org/doc/118344773/",
+    "as_of": "2020",
+    "notes": "OVERLAPS rows 1–10 above (all Singrauli/Sonebhadra per-unit rows) — do NOT add to them, and do NOT use any figure from it as a Son load (it carries no discharge volume). The belt's load reaches the Son via the Rihand Reservoir/River, except Jaypee Nigrie (via the Gopad). The Rihand is the reservoir for the whole belt and the area's drinking-water source — that is why the ash-pond overflows and breaches are the belt's water story, not a routine effluent flow."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.642887,
+     24.2048552
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Northern Coalfields Ltd (NCL) — Singrauli coalfield (aggregate)",
+    "industry_type": "aggregate — open-cast coal mining (NCL)",
+    "town": "Waidhan",
+    "state": "Madhya Pradesh",
+    "drain_name": "Mine drains / nalas → Rihand Reservoir & Gopad River → Son River",
+    "effluent_mld": null,
+    "effluent_source": "No published aggregate mine-water discharge volume. NCL operates the Singrauli open-cast mines (Jayant, Nigahi, Dudhichua, Khadia, Bina, Kakri, Gorbi, Jhingurdah, Amlohri) feeding the belt's power plants; a 2025 study of NCL water resources records acid mine drainage from exposed pyrite/arsenopyrite and ETPs/settling ponds at the mines (e.g. Jayant ETP inspected Mar 2026) — with no discharge volume published. Mine water, fly-ash slurry water and overburden leachate are the pathways; volumes are unpublished per mine and in aggregate.",
+    "coord_status": "Nominatim Waidhan town point (24.2048552N, 82.6428870E); no plant-gate coordinates published",
+    "source_name": "Physics and Chemistry of the Earth (2025) — Provenance assessment of trace elements in water resources of Northern Coalfield Limited, Central India (CEPI 62.59; seven coal-fired plants)",
+    "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S1474706525002426",
+    "as_of": "2025",
+    "notes": "OVERLAPS the Singrauli belt aggregate row and the coal-supply chain of rows 1–4 — do NOT add to them. Coal source for NTPC Vindhyachal (Nigahi), NTPC Rihand (Amlohri/Dudhichua) and Sasan (Moher/Amelia). Mine-water routing is split: most NCL mines drain towards the Rihand Reservoir, Jaypee's Amelia block towards the Gopad. No per-mine discharge figure was found in any source read; do not use the Churcha-mine acid-drainage study (EJAET 2015) — that mine is in the Hasdeo basin, Chhattisgarh, not the Son."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.642887,
+     24.2048552
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Son sand mining ghats — Aurangabad & Rohtas districts (aggregate)",
+    "industry_type": "aggregate — river sand mining (licensed ghats + illegal extraction)",
+    "town": "Aurangabad",
+    "state": "Bihar",
+    "drain_name": "Son River (direct — riverbed extraction)",
+    "effluent_mld": null,
+    "effluent_source": "No effluent volume — sand mining produces no effluent; the load is sediment/hydrology, not a discharge, so effluent_mld is blank by nature, not by missing data. CPCB report 27.07.2020 (NGT OA 513/2019) inspected the Son ghats in Aurangabad & Rohtas: lessee M/s Aditya Multicon Pvt Ltd (leases extended to 31.10.2020); illegal mining found near Kesao ghat (HEMM footprints, kutcha pavement inside the river), extraction below/near bridge pillars of the Son bridge, and sand dug to 50 ft in places against a 3 m permitted depth (Bhojpur case). No extraction volume is published in the material read.",
+    "coord_status": "Nominatim Aurangabad (Bihar) town point (24.8033201N, 84.4110198E); ghats are spread along the river, no single ghat coordinate published",
+    "source_name": "CPCB — Report on sand mining at different ghats on river Son in Aurangabad and Rohtas districts, Bihar, 27.07.2020 (NGT OA 513/2019; lessee M/s Aditya Multicon Pvt Ltd)",
+    "source_url": "https://www.indiaenvironmentportal.org.in/in-court/report-on-sand-mining-at-different-ghats-on-river-son-in-aurangabad-and-rohtas-districts-bihar-27072020/",
+    "as_of": "2020",
+    "notes": "OVERLAPS nothing in the per-unit rows — sand mining is a separate pressure. The CPCB committee (IIT(ISM) Dhanbad, MoEF&CC RO Ranchi, CPCB Kolkata) inspected 24.06.2020. The ghats are spread along the river in two districts; plotted at the Aurangabad town point. See also the Bhojpur/Patna aggregate row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.4110198,
+     24.8033201
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Son sand mining ghats — Bhojpur & Patna districts (aggregate)",
+    "industry_type": "aggregate — river sand mining (licensed ghats + illegal extraction)",
+    "town": "Koilwar",
+    "state": "Bihar",
+    "drain_name": "Son River (direct — riverbed extraction)",
+    "effluent_mld": null,
+    "effluent_source": "No effluent volume — sand mining produces no effluent; effluent_mld is blank by nature. NGT order 29.07.2019 (Anil Kumar Rai): M/s Broadson Commodities Pvt. Ltd. mining the Sone riverbed in Bhojpur district, digging to 50 ft against a 3 m permitted depth, temporary bridges built over the river, groundwater level falling nearby. NGT order 05.02.2024 (suo-motu): large-scale illegal sand mining on the Sone in Patna, Bhojpur, Rohtas, Aurangabad, Saran and Vaishali districts; 20 arrested and 40 boats seized in a Dec 2023 police operation; the syndicate had attacked/killed police officials. A Dec 2025 Patna raid near Mahabalipur Canal fined operators Rs 36 lakh. No extraction volume is published.",
+    "coord_status": "Nominatim Koilwar town point (25.5801196N, 84.7572565E); ghats are spread along the river, no single ghat coordinate published",
+    "source_name": "NGT order 29.07.2019 (Anil Kumar Rai vs MoEF&CC) — illegal sand mining on Sone riverbed, Bhojpur district (M/s Broadson Commodities Pvt. Ltd.)",
+    "source_url": "https://www.indiaenvironmentportal.org.in/in-court/order-of-the-national-green-tribunal-regarding-illegal-sand-mining-on-river-bed-of-sone-river-bhojpur-district-bihar-29072019/",
+    "as_of": "2019",
+    "notes": "OVERLAPS nothing in the per-unit rows. Plotted at Koilwar, the Son-side town in Bhojpur district on the sand-mining belt (Dehri-on-Sone–Koilwar). The sand belt is the Son's most-litigated industry after the Singrauli thermal belt: OA 513/2019, the 2019 Bhojpur order, the 2024 suo-motu case and NGT OA 1184/2024 (sand mining vs Gangetic dolphins in Ganga tributaries, incl. the Son)."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.7572565,
+     25.5801196
+    ]
+   }
+  }
+ ]
+}

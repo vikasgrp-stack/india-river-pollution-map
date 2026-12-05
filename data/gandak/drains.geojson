@@ -1,0 +1,137 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sri Ram Nagar Drain",
+    "town": "Gopalganj",
+    "state": "Bihar",
+    "source_type": "Domestic",
+    "river": "Gandak",
+    "group": "Gandaki",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Bihar MPR July 2025, Annexure-10, row 297: Flowing, flow 0.57 MLD, BOD 115 mg/l, Domestic, catchment 'Ward No.- 17 and 20', traceable length 1 km, sampling point 0.008 km from confluence, recipient 'Gandaki Nala'. The Gandaki Nala is the Gandaki River (cGanga Bihar River Atlas 2023, Appendix 1 entry 162: origin 26.51N 84.46E at Gopalganj town, destination 25.76N 85.03E, confluence with the Gandak River, 168 km; Gandak Basin network table p.44 entry 5: 'Gandaki River, R2, 168 km'). Group 'Gandaki'. Plotted at the Gopalganj town place node (26.4609692, 84.4398292); no drain-mouth coordinate is published. No interception of this drain is recorded in any source retrieved (the 2019 Bihar action plan's 11 MLD Gopalganj STP was a proposal, DPR submitted 26-09-2018, with no completion in the July 2025 MPR's I&D/STP progress table).",
+    "flow_mld": 0.57,
+    "bod_load_tpd": 0.07,
+    "bod_mg_l": 115.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Bihar MPR July 2025 (NGT OA 673/2018), Annexure-10, 'Details of Drains (Flowing and Standing under ULBs in Bihar)'; transcription in work/drains/raw/bihar_mpr_jul2025_annexure10_gandak_rows.txt; recipient 'Gandaki Nala' = Gandaki River, a Gandak tributary (cGanga Bihar River Atlas 2023, Appendix 1 entry 162 and Gandak Basin mainstem network table p.44 entry 5; transcription in work/drains/raw/cganga_atlas_gandaki_notes.txt)",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.4398292,
+     26.4609692
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Haziapur Pool Drain",
+    "town": "Gopalganj",
+    "state": "Bihar",
+    "source_type": "Domestic",
+    "river": "Gandak",
+    "group": "Gandaki",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Bihar MPR July 2025, Annexure-10, row 298: Flowing, flow 1.84 MLD, BOD 70 mg/l, Domestic, catchment 'Ward No.- 10, 26 and 27, Kaithwalia, Haziapur, Ram Naresh Nagar', traceable length 2 km, sampling point 'At confluence', recipient 'Gandaki Nala'. The Gandaki Nala is the Gandaki River (cGanga Bihar River Atlas 2023, Appendix 1 entry 162; see Sri Ram Nagar Drain row). Group 'Gandaki'. Plotted at the Gopalganj town place node (26.4609692, 84.4398292); no drain-mouth coordinate is published. Spelling 'Haziapur' as printed. No interception recorded.",
+    "flow_mld": 1.84,
+    "bod_load_tpd": 0.13,
+    "bod_mg_l": 70.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Bihar MPR July 2025 (NGT OA 673/2018), Annexure-10, 'Details of Drains (Flowing and Standing under ULBs in Bihar)'; transcription in work/drains/raw/bihar_mpr_jul2025_annexure10_gandak_rows.txt; recipient 'Gandaki Nala' = Gandaki River, a Gandak tributary (cGanga Bihar River Atlas 2023, Appendix 1 entry 162 and Gandak Basin mainstem network table p.44 entry 5; transcription in work/drains/raw/cganga_atlas_gandaki_notes.txt)",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.4398292,
+     26.4609692
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Haziapur Block Drain",
+    "town": "Gopalganj",
+    "state": "Bihar",
+    "source_type": "Domestic",
+    "river": "Gandak",
+    "group": "Gandaki",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Bihar MPR July 2025, Annexure-10, row 299: Flowing, flow 6.79 MLD, BOD 60 mg/l, Domestic, catchment 'Ward No.- 10, 12, 13 and 26, Saryan, Badi Bazar, V.M. School area', traceable length 1 km, sampling point 'At confluence', recipient 'Gandaki Nala'. The Gandaki Nala is the Gandaki River (cGanga Bihar River Atlas 2023, Appendix 1 entry 162; see Sri Ram Nagar Drain row). Group 'Gandaki'. Plotted at the Gopalganj town place node (26.4609692, 84.4398292); no drain-mouth coordinate is published. Spelling 'Haziapur' as printed. No interception recorded.",
+    "flow_mld": 6.79,
+    "bod_load_tpd": 0.41,
+    "bod_mg_l": 60.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Bihar MPR July 2025 (NGT OA 673/2018), Annexure-10, 'Details of Drains (Flowing and Standing under ULBs in Bihar)'; transcription in work/drains/raw/bihar_mpr_jul2025_annexure10_gandak_rows.txt; recipient 'Gandaki Nala' = Gandaki River, a Gandak tributary (cGanga Bihar River Atlas 2023, Appendix 1 entry 162 and Gandak Basin mainstem network table p.44 entry 5; transcription in work/drains/raw/cganga_atlas_gandaki_notes.txt)",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.4398292,
+     26.4609692
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dargah Road Drain",
+    "town": "Gopalganj",
+    "state": "Bihar",
+    "source_type": "Domestic",
+    "river": "Gandak",
+    "group": "Gandaki",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Bihar MPR July 2025, Annexure-10, row 302: Flowing, flow 9.59 MLD, BOD 44 mg/l, Domestic, catchment 'Ward No.- 25 and 24, Rajendra Nagar, Khajuria', traceable length 2 km, sampling point 0.35 km from confluence, recipient 'Gandaki Nala'. The Gandaki Nala is the Gandaki River (cGanga Bihar River Atlas 2023, Appendix 1 entry 162; see Sri Ram Nagar Drain row). Group 'Gandaki'. Plotted at the Gopalganj town place node (26.4609692, 84.4398292); no drain-mouth coordinate is published. No interception recorded.",
+    "flow_mld": 9.59,
+    "bod_load_tpd": 0.42,
+    "bod_mg_l": 44.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Bihar MPR July 2025 (NGT OA 673/2018), Annexure-10, 'Details of Drains (Flowing and Standing under ULBs in Bihar)'; transcription in work/drains/raw/bihar_mpr_jul2025_annexure10_gandak_rows.txt; recipient 'Gandaki Nala' = Gandaki River, a Gandak tributary (cGanga Bihar River Atlas 2023, Appendix 1 entry 162 and Gandak Basin mainstem network table p.44 entry 5; transcription in work/drains/raw/cganga_atlas_gandaki_notes.txt)",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.4398292,
+     26.4609692
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 11381919,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 75.4893E/21.4131N) around the Tapi centreline: OSM relation 6048892 (Multai, Betul district, Madhya Pradesh to the Gulf of Khambhat near Hazira / Dumas, Surat district, Gujarat, 792.9 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 14283,
+  "centreline_length_km": 792.9,
+  "cells_in_buffer": 17904,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": 11216301,
+   "status": "computed",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": 1791450
+  }
+ },
+ "towns": [
+  {
+   "town": "Multai",
+   "state": "Madhya Pradesh",
+   "population_2011": 29976,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Athner",
+   "state": "Madhya Pradesh",
+   "population_2011": 11915,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Betul",
+   "state": "Madhya Pradesh",
+   "population_2011": 103330,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Shahpur",
+   "state": "Madhya Pradesh",
+   "population_2011": 19719,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Burhanpur",
+   "state": "Madhya Pradesh",
+   "population_2011": 210886,
+   "basis": "Census 2011 (M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nepanagar",
+   "state": "Madhya Pradesh",
+   "population_2011": 29682,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Raver",
+   "state": "Maharashtra",
+   "population_2011": 27039,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Yawal",
+   "state": "Maharashtra",
+   "population_2011": 36706,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Savda",
+   "state": "Maharashtra",
+   "population_2011": 20584,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bhusawal",
+   "state": "Maharashtra",
+   "population_2011": 187421,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kandari",
+   "state": "Maharashtra",
+   "population_2011": 16353,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Varangaon",
+   "state": "Maharashtra",
+   "population_2011": 35411,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nimbhore Budruk",
+   "state": "Maharashtra",
+   "population_2011": 7501,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jalgaon",
+   "state": "Maharashtra",
+   "population_2011": 460228,
+   "basis": "Census 2011 (M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Talode",
+   "state": "Maharashtra",
+   "population_2011": 26363,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Akkalkuwa",
+   "state": "Maharashtra",
+   "population_2011": 17840,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Khapar",
+   "state": "Maharashtra",
+   "population_2011": 7235,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Makranifali",
+   "state": "Maharashtra",
+   "population_2011": 4812,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nandurbar",
+   "state": "Maharashtra",
+   "population_2011": 111037,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Shirpur-Warwade",
+   "state": "Maharashtra",
+   "population_2011": 76905,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dondaicha-Warwade",
+   "state": "Maharashtra",
+   "population_2011": 46767,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nizar",
+   "state": "Gujarat",
+   "population_2011": 7416,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Songadh",
+   "state": "Gujarat",
+   "population_2011": 26515,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ukai",
+   "state": "Gujarat",
+   "population_2011": 7453,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bhurivel",
+   "state": "Gujarat",
+   "population_2011": 5730,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Vyara",
+   "state": "Gujarat",
+   "population_2011": 39789,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mandvi",
+   "state": "Gujarat",
+   "population_2011": 18214,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Amboli",
+   "state": "Gujarat",
+   "population_2011": 6137,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sayan",
+   "state": "Gujarat",
+   "population_2011": 15324,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Vareli",
+   "state": "Gujarat",
+   "population_2011": 9033,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kadodara",
+   "state": "Gujarat",
+   "population_2011": 27336,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Tarsadi",
+   "state": "Gujarat",
+   "population_2011": 29305,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bharthana Kosad",
+   "state": "Gujarat",
+   "population_2011": 5679,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ichchhapor",
+   "state": "Gujarat",
+   "population_2011": 12097,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Limla",
+   "state": "Gujarat",
+   "population_2011": 3683,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mora",
+   "state": "Gujarat",
+   "population_2011": 13924,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Surat",
+   "state": "Gujarat",
+   "population_2011": 4501610,
+   "basis": "Census 2011 (M Corp. + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Hajira",
+   "state": "Gujarat",
+   "population_2011": 5562,
+   "basis": "Census 2011 (INA)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns NOT filled yet: people.csv does not exist for the Tapi (the people worker builds it in ../towns/). Fill the towns array at assembly, row for row from people.csv (Census 2011 town-proper figures), as in the Subarnarekha population.json. No town populations are invented here."
+}

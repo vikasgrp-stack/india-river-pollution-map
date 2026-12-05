@@ -1,0 +1,286 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 7712448,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 82.5891E/24.2458N) around the Son centreline: OSM relation 12559166 plus 6 upstream Son ways (Sonmuda, near Amarkantak, Madhya Pradesh to the Ganga confluence near Maner/Danapur, Patna district, Bihar, 827.7 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 15166,
+  "centreline_length_km": 827.7,
+  "cells_in_buffer": 19404,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": 7904293,
+   "status": "computed",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": 1942237
+  }
+ },
+ "towns": [
+  {
+   "town": "Pasan",
+   "state": "Madhya Pradesh",
+   "population_2011": 28447,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jaithari",
+   "state": "Madhya Pradesh",
+   "population_2011": 8396,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bangawan",
+   "state": "Madhya Pradesh",
+   "population_2011": 20873,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Anuppur",
+   "state": "Madhya Pradesh",
+   "population_2011": 19899,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Deori",
+   "state": "Madhya Pradesh",
+   "population_2011": 5127,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kelhauri",
+   "state": "Madhya Pradesh",
+   "population_2011": 8796,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Deohra",
+   "state": "Madhya Pradesh",
+   "population_2011": 9686,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Amlai",
+   "state": "Madhya Pradesh",
+   "population_2011": 20677,
+   "basis": "Census 2011 (CT (Part))",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dhanpuri",
+   "state": "Madhya Pradesh",
+   "population_2011": 45156,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sabo",
+   "state": "Madhya Pradesh",
+   "population_2011": 4366,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Burhar",
+   "state": "Madhya Pradesh",
+   "population_2011": 19289,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Shahdol",
+   "state": "Madhya Pradesh",
+   "population_2011": 86681,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Deolond",
+   "state": "Madhya Pradesh",
+   "population_2011": 10653,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Rampur Naikin",
+   "state": "Madhya Pradesh",
+   "population_2011": 11936,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Churhat",
+   "state": "Madhya Pradesh",
+   "population_2011": 14962,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sidhi",
+   "state": "Madhya Pradesh",
+   "population_2011": 54331,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Singrauli",
+   "state": "Madhya Pradesh",
+   "population_2011": 220257,
+   "basis": "Census 2011 (M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Robertsganj",
+   "state": "Uttar Pradesh",
+   "population_2011": 36689,
+   "basis": "Census 2011 (NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chopan",
+   "state": "Uttar Pradesh",
+   "population_2011": 14302,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Obra",
+   "state": "Uttar Pradesh",
+   "population_2011": 46574,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kota",
+   "state": "Uttar Pradesh",
+   "population_2011": 13409,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Hussainabad",
+   "state": "Jharkhand",
+   "population_2011": 29241,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Aurangabad",
+   "state": "Bihar",
+   "population_2011": 102244,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sasaram",
+   "state": "Bihar",
+   "population_2011": 147408,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dehri-on-Sone",
+   "state": "Bihar",
+   "population_2011": 137231,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nasriganj",
+   "state": "Bihar",
+   "population_2011": 23819,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Daudnagar",
+   "state": "Bihar",
+   "population_2011": 52364,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bikram",
+   "state": "Bihar",
+   "population_2011": 22486,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Arrah",
+   "state": "Bihar",
+   "population_2011": 261430,
+   "basis": "Census 2011 (M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pareo",
+   "state": "Bihar",
+   "population_2011": 8435,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Koilwar",
+   "state": "Bihar",
+   "population_2011": 17725,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bihta",
+   "state": "Bihar",
+   "population_2011": 47549,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Maner",
+   "state": "Bihar",
+   "population_2011": 40068,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns NOT filled yet: people.csv does not exist for the Son (the towns worker builds it in ../towns/). Fill the towns array at assembly, row for row from people.csv (Census 2011 town-proper figures), as in the Subarnarekha population.json. No town populations are invented here."
+}

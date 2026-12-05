@@ -1,0 +1,2183 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Koliwad",
+    "town": "Koliwad",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.12 MLD (average). Outside SUDA - L, Sr. No. 1 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mori (same MPR group) — see notes.",
+    "flow_mld": "0.12",
+    "bod_load_tpd": "0.03",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.199531,
+     21.213162
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rataniya",
+    "town": "Rataniya",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.09 MLD (average). Outside SUDA - L, Sr. No. 2 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "0.09",
+    "bod_load_tpd": "0.02",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.317981,
+     21.216823
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tarsada",
+    "town": "Tarsada",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.47 MLD (average). Outside SUDA - L, Sr. No. 3 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mori (same MPR group) — see notes.",
+    "flow_mld": "0.47",
+    "bod_load_tpd": "0.12",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.199531,
+     21.213162
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Village near Tarsada",
+    "town": "Tarsada",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 2.44 MLD (average). Outside SUDA - L, Sr. No. 4 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mori (same MPR group) — see notes.",
+    "flow_mld": "2.44",
+    "bod_load_tpd": "0.61",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.199531,
+     21.213162
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mori",
+    "town": "Mori",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.07 MLD (average). Outside SUDA - L, Sr. No. 5 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "0.07",
+    "bod_load_tpd": "0.02",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.199531,
+     21.213162
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bhamaiya",
+    "town": "Bhamaiya",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.08 MLD (average). Outside SUDA - L, Sr. No. 6 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "0.08",
+    "bod_load_tpd": "0.02",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.1860407,
+     21.2021325
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Vaghechha",
+    "town": "Vaghechha",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.16 MLD (average). Outside SUDA - L, Sr. No. 7 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mori (same MPR group) — see notes.",
+    "flow_mld": "0.16",
+    "bod_load_tpd": "0.04",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.199531,
+     21.213162
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Timba",
+    "town": "Timba",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.4 MLD (average). Outside SUDA - L, Sr. No. 8 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mori (same MPR group) — see notes.",
+    "flow_mld": "0.4",
+    "bod_load_tpd": "0.1",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.199531,
+     21.213162
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Machhi",
+    "town": "Machhi",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.1 MLD (average). Outside SUDA - L, Sr. No. 9 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mori (same MPR group) — see notes.",
+    "flow_mld": "0.1",
+    "bod_load_tpd": "0.03",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.199531,
+     21.213162
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dhatva",
+    "town": "Dhatva",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.2 MLD (average). Outside SUDA - L, Sr. No. 10 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mori (same MPR group) — see notes.",
+    "flow_mld": "0.2",
+    "bod_load_tpd": "0.05",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.199531,
+     21.213162
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dungra",
+    "town": "Dungra",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.45 MLD (average). Outside SUDA - L, Sr. No. 11 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mori (same MPR group) — see notes.",
+    "flow_mld": "0.45",
+    "bod_load_tpd": "0.11",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.199531,
+     21.213162
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kholeshwar",
+    "town": "Kholeshwar",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.21 MLD (average). Outside SUDA - L, Sr. No. 12 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mori (same MPR group) — see notes.",
+    "flow_mld": "0.21",
+    "bod_load_tpd": "0.05",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.199531,
+     21.213162
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kamrej",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 6.58 MLD (average). SUDA - L, Sr. No. 13 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "6.58",
+    "bod_load_tpd": "1.65",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kholwad",
+    "town": "Kholwad",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 4.58 MLD (average). SUDA - L, Sr. No. 14 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Kathor (same MPR group) — see notes.",
+    "flow_mld": "4.58",
+    "bod_load_tpd": "1.15",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.94037,
+     21.2884575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Vav",
+    "town": "Vav",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 14.37 MLD (average). SUDA - L, Sr. No. 15 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "14.37",
+    "bod_load_tpd": "3.59",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.968677,
+     21.246366
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Laskana",
+    "town": "Laskana",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 4.75 MLD (average). SUDA - L, Sr. No. 16 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "4.75",
+    "bod_load_tpd": "1.19",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9265594,
+     21.2494172
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Koli Bharthana",
+    "town": "Bharthana",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 3.84 MLD (average). SUDA - L, Sr. No. 17 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "3.84",
+    "bod_load_tpd": "0.96",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.7921732,
+     21.1422065
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Valak Creek",
+    "town": "Valak",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 43.24 MLD (average). SUDA - L, Sr. No. 18 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "43.24",
+    "bod_load_tpd": "10.81",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9116084,
+     21.244081
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Varachha Creek",
+    "town": "Surat",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 51.72 MLD (average). SUDA - L, Sr. No. 19 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "51.72",
+    "bod_load_tpd": "12.93",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jat Bharthana",
+    "town": "Bharthana",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 5.19 MLD (average). SUDA - L, Sr. No. 20 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "5.19",
+    "bod_load_tpd": "1.3",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.7921732,
+     21.1422065
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pasodara",
+    "town": "Pasodara",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 4.09 MLD (average). SUDA - L, Sr. No. 21 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Kamrej (same MPR group) — see notes.",
+    "flow_mld": "4.09",
+    "bod_load_tpd": "1.02",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sevni",
+    "town": "Sevni",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 4.98 MLD (average). SUDA - L, Sr. No. 22 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "4.98",
+    "bod_load_tpd": "1.25",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.071849,
+     21.2235184
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kotar-7",
+    "town": "Surat",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 75.0 MLD (average). SMC - L, Sr. No. 23 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "75.0",
+    "bod_load_tpd": "18.75",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kotar-9",
+    "town": "Surat",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 5.0 MLD (average). SMC - L, Sr. No. 24 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "5.0",
+    "bod_load_tpd": "1.25",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Makkai Bridge",
+    "town": "Surat",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 9.0 MLD (average). SMC - L, Sr. No. 25 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "9.0",
+    "bod_load_tpd": "2.25",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sardar Bridge",
+    "town": "Surat",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 11.0 MLD (average). SMC - L, Sr. No. 26 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "11.0",
+    "bod_load_tpd": "2.75",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Umra Drain",
+    "town": "Surat",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 7.0 MLD (average). SMC - L, Sr. No. 27 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "7.0",
+    "bod_load_tpd": "1.75",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dimple Row House",
+    "town": "Surat",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 5.0 MLD (average). SMC - L, Sr. No. 28 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "5.0",
+    "bod_load_tpd": "1.25",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rundh Jakatnaka",
+    "town": "Surat",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 2.0 MLD (average). SMC - L, Sr. No. 29 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "2.0",
+    "bod_load_tpd": "0.5",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mandvi",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 22.28 MLD (average). Outside SUDA - R, Sr. No. 30 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "22.28",
+    "bod_load_tpd": "5.57",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gamtalav Bujrang",
+    "town": "Gamtalav Bujrang",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.23 MLD (average). Outside SUDA - R, Sr. No. 31 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mandvi (same MPR group) — see notes.",
+    "flow_mld": "0.23",
+    "bod_load_tpd": "0.06",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ushkhedkhurd",
+    "town": "Ushkhedkhurd",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.07 MLD (average). Outside SUDA - R, Sr. No. 32 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mandvi (same MPR group) — see notes.",
+    "flow_mld": "0.07",
+    "bod_load_tpd": "0.02",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Puna Gam",
+    "town": "Puna",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.26 MLD (average). Outside SUDA - R, Sr. No. 33 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "0.26",
+    "bod_load_tpd": "0.07",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8817327,
+     21.2113544
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Unn-Kosadi",
+    "town": "Unn",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.21 MLD (average). Outside SUDA - R, Sr. No. 34 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "0.21",
+    "bod_load_tpd": "0.05",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8621029,
+     21.1110125
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nandpore",
+    "town": "Nandpore",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1.23 MLD (average). Outside SUDA - R, Sr. No. 35 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mandvi (same MPR group) — see notes.",
+    "flow_mld": "1.23",
+    "bod_load_tpd": "0.31",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kharoli",
+    "town": "Kharoli",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1.07 MLD (average). Outside SUDA - R, Sr. No. 36 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mandvi (same MPR group) — see notes.",
+    "flow_mld": "1.07",
+    "bod_load_tpd": "0.27",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kevadiya-Vadod",
+    "town": "Kevadiya",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.2 MLD (average). Outside SUDA - R, Sr. No. 37 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "0.2",
+    "bod_load_tpd": "0.05",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.1472445,
+     21.2947722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bodhan",
+    "town": "Bodhan",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.88 MLD (average). Outside SUDA - R, Sr. No. 38 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "0.88",
+    "bod_load_tpd": "0.22",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.0892181,
+     21.2856259
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nogama",
+    "town": "Nogama",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1.3 MLD (average). Outside SUDA - R, Sr. No. 39 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mandvi (same MPR group) — see notes.",
+    "flow_mld": "1.3",
+    "bod_load_tpd": "0.33",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Karjan",
+    "town": "Karjan",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.46 MLD (average). Outside SUDA - R, Sr. No. 40 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mandvi (same MPR group) — see notes.",
+    "flow_mld": "0.46",
+    "bod_load_tpd": "0.12",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Virpore",
+    "town": "Virpore",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.2 MLD (average). Outside SUDA - R, Sr. No. 41 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mandvi (same MPR group) — see notes.",
+    "flow_mld": "0.2",
+    "bod_load_tpd": "0.05",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Limodara",
+    "town": "Limodara",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.67 MLD (average). Outside SUDA - R, Sr. No. 42 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mandvi (same MPR group) — see notes.",
+    "flow_mld": "0.67",
+    "bod_load_tpd": "0.17",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dhoran Pardi",
+    "town": "Dhoran Pardi",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 12.31 MLD (average). Outside SUDA - R, Sr. No. 43 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mandvi (same MPR group) — see notes.",
+    "flow_mld": "12.31",
+    "bod_load_tpd": "3.08",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khanjroli",
+    "town": "Khanjroli",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.14 MLD (average). Outside SUDA - R, Sr. No. 44 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C). Village coordinate not found in OSM/Nominatim; plotted at Mandvi (same MPR group) — see notes.",
+    "flow_mld": "0.14",
+    "bod_load_tpd": "0.04",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ghala",
+    "town": "Ghala",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.66 MLD (average). Outside SUDA - R, Sr. No. 45 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "0.66",
+    "bod_load_tpd": "0.17",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.0355459,
+     21.2968419
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kathor",
+    "town": "Kathor",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 13.56 MLD (average). SUDA - R, Sr. No. 46 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "13.56",
+    "bod_load_tpd": "3.39",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.94037,
+     21.2884575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bharthana",
+    "town": "Bharthana",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 17.29 MLD (average). SUDA - R, Sr. No. 47 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "17.29",
+    "bod_load_tpd": "4.32",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.7921732,
+     21.1422065
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Swaminarayan Temple",
+    "town": "Surat",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 7.5 MLD (average). SMC - R, Sr. No. 48 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "7.5",
+    "bod_load_tpd": "1.88",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pal Jakatnaka",
+    "town": "Surat",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 12.5 MLD (average). SMC - R, Sr. No. 49 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "12.5",
+    "bod_load_tpd": "3.12",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pal-Halpativas",
+    "town": "Surat",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 15.0 MLD (average). SMC - R, Sr. No. 50 in Gujarat MPR Feb 2022, Annexure-II (C), 'Drains Details with Flow'. No per-drain BOD is published for this drain; load estimated at 250 mg/l (see estimation_method). Cross-checked: identical value in Gujarat MPR Apr 2023, Annexure-II (C).",
+    "flow_mld": "15.0",
+    "bod_load_tpd": "3.75",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Gujarat Monthly Progress Report (MPR) February 2022 under NGT OA 673/2018 (NMCG), Annexure-II (C), 'Drains Details with Flow' (Tapi, Sr. Nos. 1-50)",
+    "as_of": "2022-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Masak Nalla",
+    "town": "Nepanagar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 2.0 MLD, BOD 2.0 mg/l, COD 18.62 mg/l, pH 7.96 (Table 4, survey 03-04.05.2019). Originates in the hills north of Nepa Nagar, meets the Tapti near Guru Mahal Farm after ~5 km; carries 70% of Nepa Nagar's sewage (section 2.1). No sewerage system in the town; septic-tank overflow drains to this nalla. In summer the wastewater does not reach the river (section 5.1.1).",
+    "flow_mld": "2.0",
+    "bod_load_tpd": "0.0",
+    "bod_mg_l": 2.0,
+    "cod_mg_l": 18.62,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPPCB, Action Plan for Tapti River Rejuvenation (Polluted Stretch Nepa Nagar to Burhanpur), Table 4 (section 5.2.2), 'Flow and Water characteristics of various Nallas joining River Tapti', field survey 03-04.05.2019 (via Scribd rendering of the 21-05-19 final plan; transcription in raw/mp_tapti_action_plan_TABLE4.txt)",
+    "as_of": "2019-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3968819,
+     21.4641072
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pandhar Nalla",
+    "town": "Nepanagar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.5 MLD, BOD 1.6 mg/l, COD 17.64 mg/l, pH 8.53 (Table 4, survey 03-04.05.2019). Originates in forest NW of Nepa Nagar, meets the Tapti d/s of Tapti Bridge after ~4 km; carries 30% of Nepa Nagar's sewage (section 2.1). Nepa Ltd paper-mill effluent used to reach the Tapti through this nalla; the mill has been closed since 2017 and no industrial effluent now joins the river (sections 1.3, 2.1) — hence the near-clean BOD. River BOD 100 m d/s of this confluence was 1.4 mg/l.",
+    "flow_mld": "1.5",
+    "bod_load_tpd": "0.0",
+    "bod_mg_l": 1.6,
+    "cod_mg_l": 17.64,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPPCB, Action Plan for Tapti River Rejuvenation (Polluted Stretch Nepa Nagar to Burhanpur), Table 4 (section 5.2.2), 'Flow and Water characteristics of various Nallas joining River Tapti', field survey 03-04.05.2019 (via Scribd rendering of the 21-05-19 final plan; transcription in raw/mp_tapti_action_plan_TABLE4.txt)",
+    "as_of": "2019-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3968819,
+     21.4641072
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jaweri Nalla",
+    "town": "Burhanpur",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "True",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "Flow 2.5 MLD, BOD 52 mg/l, COD 118.56 mg/l, pH 8.3 (Table 4, survey 03-04.05.2019). From Sindhipura gate, ~1.5 km, joins the Tapti u/s of Nagjhiri Ghat (section 2.1). NRCP (2008) Zone-1: intercepted by an iron moving gate and taken by 315 mm sewer line to Nagjhiri Nalla (section 5.1) — see notes on why this is 'Partially tapped', not 'Tapped'.",
+    "flow_mld": "2.5",
+    "bod_load_tpd": "0.13",
+    "bod_mg_l": 52.0,
+    "cod_mg_l": 118.56,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPPCB, Action Plan for Tapti River Rejuvenation (Polluted Stretch Nepa Nagar to Burhanpur), Table 4 (section 5.2.2), 'Flow and Water characteristics of various Nallas joining River Tapti', field survey 03-04.05.2019 (via Scribd rendering of the 21-05-19 final plan; transcription in raw/mp_tapti_action_plan_TABLE4.txt)",
+    "as_of": "2019-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3708803,
+     21.334867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nagjhiri Nalla",
+    "town": "Burhanpur",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "True",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "Flow 0.5 MLD, BOD 18 mg/l, COD 69.16 mg/l, pH 7.84 (Table 4, survey 03-04.05.2019). Section 2.1 narrative says 'about 0.6 MLD' — the tabulated 0.5 MLD is used; see notes. From Itwara Road (near Post Office), ~0.5 km, joins the Tapti u/s of Pipal Ghat. NRCP Zone-1: Kadi shutter intercepts the sewage to a sump well; pumped to Rajpura Nalla (section 5.1).",
+    "flow_mld": "0.5",
+    "bod_load_tpd": "0.01",
+    "bod_mg_l": 18.0,
+    "cod_mg_l": 69.16,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPPCB, Action Plan for Tapti River Rejuvenation (Polluted Stretch Nepa Nagar to Burhanpur), Table 4 (section 5.2.2), 'Flow and Water characteristics of various Nallas joining River Tapti', field survey 03-04.05.2019 (via Scribd rendering of the 21-05-19 final plan; transcription in raw/mp_tapti_action_plan_TABLE4.txt)",
+    "as_of": "2019-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3708803,
+     21.334867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gandha Nalla",
+    "town": "Burhanpur",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "True",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "Flow 1.0 MLD, BOD 68 mg/l, COD 167.96 mg/l, pH 8.42 (Table 4, survey 03-04.05.2019; Table 4 spells it 'Ganda Nalla'). Section 2.1 narrative says 'about 1.05 MLD' — the tabulated 1.0 MLD is used; see notes. From Beri Maidan School, ~1 km, joins the Tapti u/s of Raj Ghat. NRCP Zone-2: sump near Gandha Nalla at Kherati Bazar, flow pumped to Rajghat Nalla (section 5.1).",
+    "flow_mld": "1.0",
+    "bod_load_tpd": "0.07",
+    "bod_mg_l": 68.0,
+    "cod_mg_l": 167.96,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPPCB, Action Plan for Tapti River Rejuvenation (Polluted Stretch Nepa Nagar to Burhanpur), Table 4 (section 5.2.2), 'Flow and Water characteristics of various Nallas joining River Tapti', field survey 03-04.05.2019 (via Scribd rendering of the 21-05-19 final plan; transcription in raw/mp_tapti_action_plan_TABLE4.txt)",
+    "as_of": "2019-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3708803,
+     21.334867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rajghat Nalla",
+    "town": "Burhanpur",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "True",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "Flow 0.5 MLD, BOD 60 mg/l, COD 128.44 mg/l, pH 8.02 (Table 4, survey 03-04.05.2019). Section 2.1 narrative says 'about 0.57 MLD' — the tabulated 0.5 MLD is used; see notes. From Shah Bazar Road, ~1 km, joins the Tapti u/s of Raj Ghat. NRCP Zone-2: Kadi shutter at Rajghat, sump + pumping to Kadvissa Nalla (section 5.1).",
+    "flow_mld": "0.5",
+    "bod_load_tpd": "0.03",
+    "bod_mg_l": 60.0,
+    "cod_mg_l": 128.44,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPPCB, Action Plan for Tapti River Rejuvenation (Polluted Stretch Nepa Nagar to Burhanpur), Table 4 (section 5.2.2), 'Flow and Water characteristics of various Nallas joining River Tapti', field survey 03-04.05.2019 (via Scribd rendering of the 21-05-19 final plan; transcription in raw/mp_tapti_action_plan_TABLE4.txt)",
+    "as_of": "2019-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3708803,
+     21.334867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rajpura Nalla",
+    "town": "Burhanpur",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "True",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "Flow 1.0 MLD, BOD 72 mg/l, COD 177.84 mg/l, pH 8.36 (Table 4, survey 03-04.05.2019). NOTE: this nalla does NOT join the Tapti directly — it flows ~1.5 km from west of Beri Maidan and joins Pandarol Nalla near Rajpura (section 2.1). Its Table 4 flow is its own catchment allocation (the 7 Burhanpur flows sum to the 11.0 MLD town total), so it is counted once; see notes. Receives Zone-1 pumped flow from Nagjhiri Nalla.",
+    "flow_mld": "1.0",
+    "bod_load_tpd": "0.07",
+    "bod_mg_l": 72.0,
+    "cod_mg_l": 177.84,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPPCB, Action Plan for Tapti River Rejuvenation (Polluted Stretch Nepa Nagar to Burhanpur), Table 4 (section 5.2.2), 'Flow and Water characteristics of various Nallas joining River Tapti', field survey 03-04.05.2019 (via Scribd rendering of the 21-05-19 final plan; transcription in raw/mp_tapti_action_plan_TABLE4.txt)",
+    "as_of": "2019-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3708803,
+     21.334867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kadvissa Nalla",
+    "town": "Burhanpur",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "True",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "Flow 2.5 MLD, BOD 64 mg/l, COD 167.96 mg/l, pH 7.96 (Table 4, survey 03-04.05.2019). Section 2.1 narrative says the sewage flow is 'estimated about 3.5 MLD' — the tabulated 2.5 MLD is used; the 3.5 MLD appears to be the cumulative flow including Rajghat inflow, see notes. From Tilak Hall, ~1 km, joins Pandarol Nalla d/s of Renuka Bridge (not directly the Tapti). NRCP Zone-2/3: receives pumped Rajghat flow; stone-masonry weir + sump with screen and pumping near Renuka Bridge take sewage to the STP.",
+    "flow_mld": "2.5",
+    "bod_load_tpd": "0.16",
+    "bod_mg_l": 64.0,
+    "cod_mg_l": 167.96,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPPCB, Action Plan for Tapti River Rejuvenation (Polluted Stretch Nepa Nagar to Burhanpur), Table 4 (section 5.2.2), 'Flow and Water characteristics of various Nallas joining River Tapti', field survey 03-04.05.2019 (via Scribd rendering of the 21-05-19 final plan; transcription in raw/mp_tapti_action_plan_TABLE4.txt)",
+    "as_of": "2019-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3708803,
+     21.334867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pandarol Nalla",
+    "town": "Burhanpur",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "True",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "Flow 3.0 MLD, BOD 68 mg/l, COD 158.08 mg/l, pH 8.13 (Table 4, survey 03-04.05.2019). Section 2.1 narrative says the estimated sewage flow is 'about 4.0 MLD' — the tabulated 3.0 MLD is used; the 4.0 MLD appears to be the cumulative flow including Rajpura + Kadvissa inflows, see notes. From Chinchawa area through Lalbagh, Sindhi Basti and Renuka Bridge, drains into the Tapti d/s of Tapti Bridge. NRCP Zone-3 + CSETP: a weir near the flyover intercepts Pandarol Nalla and takes wastewater to the 4.5 MLD plant (section 5.1).",
+    "flow_mld": "3.0",
+    "bod_load_tpd": "0.2",
+    "bod_mg_l": 68.0,
+    "cod_mg_l": 158.08,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPPCB, Action Plan for Tapti River Rejuvenation (Polluted Stretch Nepa Nagar to Burhanpur), Table 4 (section 5.2.2), 'Flow and Water characteristics of various Nallas joining River Tapti', field survey 03-04.05.2019 (via Scribd rendering of the 21-05-19 final plan; transcription in raw/mp_tapti_action_plan_TABLE4.txt)",
+    "as_of": "2019-05"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3708803,
+     21.334867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Central City Nala (Main Nala)",
+    "town": "Bhusawal",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published for this nala. Table 2.2 flow path: From National highway no.6 to southern part of the city through the central part of the city. Meets River Tapi ahead of Satare Village. The study sampled a 'Bhusawal City Nalla' (BOD 101.07 mg/l, COD 246.4, Table 3.1) — NOT assigned to this row: the name does not match the Table 2.2 list and no concordance is published; see notes. The study states the sewage of the entire city is let into the nalas of Table 2.2 (text says eight nalas; the table lists seven — see notes). Flow apportioned from the published town sewage generation of 11.00 MLD (Maharashtra MPR Sep 2021); see estimation_method. Nala names are from the MPCB study (samples Dec 2013); generation figure is Sep 2021 vintage.",
+    "flow_mld": "1.57",
+    "bod_load_tpd": "0.39",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published town sewage generation 11.00 MLD (Maharashtra MPR Sep 2021, river-wise gap analysis, Sr. No. 47: Bhusawal, 'Local Nallas', treatment 0.00 MLD), apportioned equally across the town's 7 named unmeasured drains; BOD load at 250 mg/l typical domestic sewage. Population formula NOT used: Census 2011 population 187,421 x 185 lpcd x 0.8 would give 27.74 MLD, contradicting the published 11.00 MLD (Bhusawal's actual water supply is far below 185 lpcd) — published figure outranks the formula (Dasna precedent)",
+    "population_2011": "187421",
+    "population_source": "Census of India 2011 — Bhusawal Municipal Council (MPCB Tapi study, Table 2.1: population growth 1901-2011)",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPCB, Comprehensive Study on Polluted River Stretches and Preparation of Action plan of River Tapi - Madhya Pradesh Maharashtra Border to Bhusawal (consultant Ujwal Patil), Table 2.2 (nala names and flow paths), Table 2.1 (Census 2011 population), Table 3.1 (Dec 2013 nala water samples); sewage generation 11.00 MLD from Maharashtra MPR September 2021 under NGT OA 673/2018 (NMCG), river-wise gap analysis, Sr. No. 47 (Tapi, Raver to Shahada, Priority III: Bhusawal, major drains 'Local Nallas', treatment 0.00 MLD)",
+    "as_of": "2021-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8396297,
+     20.9946183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khadka Road Nala",
+    "town": "Bhusawal",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published for this nala. Table 2.2 flow path: From Khadka road highway, Chaufuly to main nala near Subhash police station. The study states the sewage of the entire city is let into the nalas of Table 2.2 (text says eight nalas; the table lists seven — see notes). Flow apportioned from the published town sewage generation of 11.00 MLD (Maharashtra MPR Sep 2021); see estimation_method. Nala names are from the MPCB study (samples Dec 2013); generation figure is Sep 2021 vintage.",
+    "flow_mld": "1.57",
+    "bod_load_tpd": "0.39",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published town sewage generation 11.00 MLD (Maharashtra MPR Sep 2021, river-wise gap analysis, Sr. No. 47: Bhusawal, 'Local Nallas', treatment 0.00 MLD), apportioned equally across the town's 7 named unmeasured drains; BOD load at 250 mg/l typical domestic sewage. Population formula NOT used: Census 2011 population 187,421 x 185 lpcd x 0.8 would give 27.74 MLD, contradicting the published 11.00 MLD (Bhusawal's actual water supply is far below 185 lpcd) — published figure outranks the formula (Dasna precedent)",
+    "population_2011": "187421",
+    "population_source": "Census of India 2011 — Bhusawal Municipal Council (MPCB Tapi study, Table 2.1: population growth 1901-2011)",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPCB, Comprehensive Study on Polluted River Stretches and Preparation of Action plan of River Tapi - Madhya Pradesh Maharashtra Border to Bhusawal (consultant Ujwal Patil), Table 2.2 (nala names and flow paths), Table 2.1 (Census 2011 population), Table 3.1 (Dec 2013 nala water samples); sewage generation 11.00 MLD from Maharashtra MPR September 2021 under NGT OA 673/2018 (NMCG), river-wise gap analysis, Sr. No. 47 (Tapi, Raver to Shahada, Priority III: Bhusawal, major drains 'Local Nallas', treatment 0.00 MLD)",
+    "as_of": "2021-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8396297,
+     20.9946183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Balbal Kashi Nala",
+    "town": "Bhusawal",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published for this nala. Table 2.2 flow path: From National highway no.6 to main nala near Kazi plot. The study states the sewage of the entire city is let into the nalas of Table 2.2 (text says eight nalas; the table lists seven — see notes). Flow apportioned from the published town sewage generation of 11.00 MLD (Maharashtra MPR Sep 2021); see estimation_method. Nala names are from the MPCB study (samples Dec 2013); generation figure is Sep 2021 vintage.",
+    "flow_mld": "1.57",
+    "bod_load_tpd": "0.39",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published town sewage generation 11.00 MLD (Maharashtra MPR Sep 2021, river-wise gap analysis, Sr. No. 47: Bhusawal, 'Local Nallas', treatment 0.00 MLD), apportioned equally across the town's 7 named unmeasured drains; BOD load at 250 mg/l typical domestic sewage. Population formula NOT used: Census 2011 population 187,421 x 185 lpcd x 0.8 would give 27.74 MLD, contradicting the published 11.00 MLD (Bhusawal's actual water supply is far below 185 lpcd) — published figure outranks the formula (Dasna precedent)",
+    "population_2011": "187421",
+    "population_source": "Census of India 2011 — Bhusawal Municipal Council (MPCB Tapi study, Table 2.1: population growth 1901-2011)",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPCB, Comprehensive Study on Polluted River Stretches and Preparation of Action plan of River Tapi - Madhya Pradesh Maharashtra Border to Bhusawal (consultant Ujwal Patil), Table 2.2 (nala names and flow paths), Table 2.1 (Census 2011 population), Table 3.1 (Dec 2013 nala water samples); sewage generation 11.00 MLD from Maharashtra MPR September 2021 under NGT OA 673/2018 (NMCG), river-wise gap analysis, Sr. No. 47 (Tapi, Raver to Shahada, Priority III: Bhusawal, major drains 'Local Nallas', treatment 0.00 MLD)",
+    "as_of": "2021-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8396297,
+     20.9946183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Panchsheel Nager Nala",
+    "town": "Bhusawal",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published for this nala. Table 2.2 flow path: From Idgah ground, Jamner road to main nala through Shani temple. The study states the sewage of the entire city is let into the nalas of Table 2.2 (text says eight nalas; the table lists seven — see notes). Flow apportioned from the published town sewage generation of 11.00 MLD (Maharashtra MPR Sep 2021); see estimation_method. Nala names are from the MPCB study (samples Dec 2013); generation figure is Sep 2021 vintage.",
+    "flow_mld": "1.57",
+    "bod_load_tpd": "0.39",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published town sewage generation 11.00 MLD (Maharashtra MPR Sep 2021, river-wise gap analysis, Sr. No. 47: Bhusawal, 'Local Nallas', treatment 0.00 MLD), apportioned equally across the town's 7 named unmeasured drains; BOD load at 250 mg/l typical domestic sewage. Population formula NOT used: Census 2011 population 187,421 x 185 lpcd x 0.8 would give 27.74 MLD, contradicting the published 11.00 MLD (Bhusawal's actual water supply is far below 185 lpcd) — published figure outranks the formula (Dasna precedent)",
+    "population_2011": "187421",
+    "population_source": "Census of India 2011 — Bhusawal Municipal Council (MPCB Tapi study, Table 2.1: population growth 1901-2011)",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPCB, Comprehensive Study on Polluted River Stretches and Preparation of Action plan of River Tapi - Madhya Pradesh Maharashtra Border to Bhusawal (consultant Ujwal Patil), Table 2.2 (nala names and flow paths), Table 2.1 (Census 2011 population), Table 3.1 (Dec 2013 nala water samples); sewage generation 11.00 MLD from Maharashtra MPR September 2021 under NGT OA 673/2018 (NMCG), river-wise gap analysis, Sr. No. 47 (Tapi, Raver to Shahada, Priority III: Bhusawal, major drains 'Local Nallas', treatment 0.00 MLD)",
+    "as_of": "2021-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8396297,
+     20.9946183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Vanjola Nala",
+    "town": "Bhusawal",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published for this nala. Table 2.2 flow path: From National highway no.6 to daily market. The study states the sewage of the entire city is let into the nalas of Table 2.2 (text says eight nalas; the table lists seven — see notes). Flow apportioned from the published town sewage generation of 11.00 MLD (Maharashtra MPR Sep 2021); see estimation_method. Nala names are from the MPCB study (samples Dec 2013); generation figure is Sep 2021 vintage.",
+    "flow_mld": "1.57",
+    "bod_load_tpd": "0.39",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published town sewage generation 11.00 MLD (Maharashtra MPR Sep 2021, river-wise gap analysis, Sr. No. 47: Bhusawal, 'Local Nallas', treatment 0.00 MLD), apportioned equally across the town's 7 named unmeasured drains; BOD load at 250 mg/l typical domestic sewage. Population formula NOT used: Census 2011 population 187,421 x 185 lpcd x 0.8 would give 27.74 MLD, contradicting the published 11.00 MLD (Bhusawal's actual water supply is far below 185 lpcd) — published figure outranks the formula (Dasna precedent)",
+    "population_2011": "187421",
+    "population_source": "Census of India 2011 — Bhusawal Municipal Council (MPCB Tapi study, Table 2.1: population growth 1901-2011)",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPCB, Comprehensive Study on Polluted River Stretches and Preparation of Action plan of River Tapi - Madhya Pradesh Maharashtra Border to Bhusawal (consultant Ujwal Patil), Table 2.2 (nala names and flow paths), Table 2.1 (Census 2011 population), Table 3.1 (Dec 2013 nala water samples); sewage generation 11.00 MLD from Maharashtra MPR September 2021 under NGT OA 673/2018 (NMCG), river-wise gap analysis, Sr. No. 47 (Tapi, Raver to Shahada, Priority III: Bhusawal, major drains 'Local Nallas', treatment 0.00 MLD)",
+    "as_of": "2021-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8396297,
+     20.9946183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "15 Bunglow Nala",
+    "town": "Bhusawal",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published for this nala. Table 2.2 flow path: From railway guard line, meets the main nala behind oil mill. The study states the sewage of the entire city is let into the nalas of Table 2.2 (text says eight nalas; the table lists seven — see notes). Flow apportioned from the published town sewage generation of 11.00 MLD (Maharashtra MPR Sep 2021); see estimation_method. Nala names are from the MPCB study (samples Dec 2013); generation figure is Sep 2021 vintage.",
+    "flow_mld": "1.57",
+    "bod_load_tpd": "0.39",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published town sewage generation 11.00 MLD (Maharashtra MPR Sep 2021, river-wise gap analysis, Sr. No. 47: Bhusawal, 'Local Nallas', treatment 0.00 MLD), apportioned equally across the town's 7 named unmeasured drains; BOD load at 250 mg/l typical domestic sewage. Population formula NOT used: Census 2011 population 187,421 x 185 lpcd x 0.8 would give 27.74 MLD, contradicting the published 11.00 MLD (Bhusawal's actual water supply is far below 185 lpcd) — published figure outranks the formula (Dasna precedent)",
+    "population_2011": "187421",
+    "population_source": "Census of India 2011 — Bhusawal Municipal Council (MPCB Tapi study, Table 2.1: population growth 1901-2011)",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPCB, Comprehensive Study on Polluted River Stretches and Preparation of Action plan of River Tapi - Madhya Pradesh Maharashtra Border to Bhusawal (consultant Ujwal Patil), Table 2.2 (nala names and flow paths), Table 2.1 (Census 2011 population), Table 3.1 (Dec 2013 nala water samples); sewage generation 11.00 MLD from Maharashtra MPR September 2021 under NGT OA 673/2018 (NMCG), river-wise gap analysis, Sr. No. 47 (Tapi, Raver to Shahada, Priority III: Bhusawal, major drains 'Local Nallas', treatment 0.00 MLD)",
+    "as_of": "2021-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8396297,
+     20.9946183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bhoi Nagar Nala",
+    "town": "Bhusawal",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Tapi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published for this nala. Table 2.2 flow path: From railway line to main nala near Kanch Bunglow. The study states the sewage of the entire city is let into the nalas of Table 2.2 (text says eight nalas; the table lists seven — see notes). Flow apportioned from the published town sewage generation of 11.00 MLD (Maharashtra MPR Sep 2021); see estimation_method. Nala names are from the MPCB study (samples Dec 2013); generation figure is Sep 2021 vintage.",
+    "flow_mld": "1.57",
+    "bod_load_tpd": "0.39",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published town sewage generation 11.00 MLD (Maharashtra MPR Sep 2021, river-wise gap analysis, Sr. No. 47: Bhusawal, 'Local Nallas', treatment 0.00 MLD), apportioned equally across the town's 7 named unmeasured drains; BOD load at 250 mg/l typical domestic sewage. Population formula NOT used: Census 2011 population 187,421 x 185 lpcd x 0.8 would give 27.74 MLD, contradicting the published 11.00 MLD (Bhusawal's actual water supply is far below 185 lpcd) — published figure outranks the formula (Dasna precedent)",
+    "population_2011": "187421",
+    "population_source": "Census of India 2011 — Bhusawal Municipal Council (MPCB Tapi study, Table 2.1: population growth 1901-2011)",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "MPCB, Comprehensive Study on Polluted River Stretches and Preparation of Action plan of River Tapi - Madhya Pradesh Maharashtra Border to Bhusawal (consultant Ujwal Patil), Table 2.2 (nala names and flow paths), Table 2.1 (Census 2011 population), Table 3.1 (Dec 2013 nala water samples); sewage generation 11.00 MLD from Maharashtra MPR September 2021 under NGT OA 673/2018 (NMCG), river-wise gap analysis, Sr. No. 47 (Tapi, Raver to Shahada, Priority III: Bhusawal, major drains 'Local Nallas', treatment 0.00 MLD)",
+    "as_of": "2021-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8396297,
+     20.9946183
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "river": {
+  "name": "Mahi",
+  "osm_relation": 11891250,
+  "centreline_length_km": 555.3,
+  "published_length_km": 583,
+  "length_note": "OSM centreline 555.3 km vs published 583 km (-27.7 km, -4.7%). Published 583 km is the Central Water Commission figure (167 km in Madhya Pradesh, 174 km in Rajasthan, 242 km in Gujarat). The Wikipedia infobox says 580 km approx. — see river_NOTES.md.",
+  "from": {
+   "place": "Near Minda village, south of Sardarpur, Dhar district, Madhya Pradesh (source)",
+   "coordinates": [
+    75.0254256,
+    22.6349968
+   ]
+  },
+  "to": {
+   "place": "Gulf of Khambhat near Kathana, Anand district, Gujarat (mouth)",
+   "coordinates": [
+    72.7661095,
+    22.2129244
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 10215
+ },
+ "drains": {
+  "count": 1,
+  "by_data_status": {
+   "measured": 1,
+   "estimated": 0,
+   "unmeasured": 0
+  },
+  "measured": {
+   "count": 1,
+   "flow_mld": 52.5,
+   "bod_tpd": 4.1,
+   "note": "1 measured drain: the VECL Effluent Channel outfall at J-Point, Sarod — 52.5 MLD (midpoint of the published 50–55 MLD receipt, NGT Joint Committee OA 276/2022, Sept 2022) at BOD 78 mg/l (GPCB monthly sampling, Sept 2022) = 4.10 TPD. A one-month snapshot, not a flow series; Sept 2022 came after a sharp improvement (BOD was 163–343 mg/l in 2008/10 and 2.44–5.56x the standard in 2015–18)."
+  },
+  "estimated": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No estimated drains. The Ganga v1.1 estimation method was never invoked: no town total or per-drain flow exists anywhere on the Mahi to apportion, and there is no named municipal drain to attach an estimate to."
+  },
+  "unmeasured": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No unmeasured drains — the file has a single row."
+  },
+  "note": "There is NO drain inventory for the Mahi. The May 2026 Gujarat MPR Mahi section is river water quality at Sevalia only — no drain/STP/CETP sub-sections at all. Sevalia and Vasad municipal drains are named in the PRS definition but no drain name, count or flow is published for either town. Upper Mahi (Ratlam, Jaora, Banswara, Godhra, Dahod) has no named drains or flows. The Mini river is documented by CPCB 2010 as carrying industrial + domestic wastewater into the Mahi, but no named drain or flow. This is a one-outfall river for map purposes: the VECL channel + J-Point.",
+  "tapped_status": {
+   "Partially tapped": 1
+  },
+  "top_10_by_bod_mg_l": [
+   {
+    "drain": "VECL Effluent Channel Outfall (J-Point)",
+    "town": "Sarod",
+    "bod_mg_l": 78.0,
+    "data_status": "measured"
+   }
+  ]
+ },
+ "stps": {
+  "count": 54,
+  "physical_plants": 54,
+  "grouped_rows": 0,
+  "by_state": {
+   "Gujarat": 39,
+   "Madhya Pradesh": 10,
+   "Rajasthan": 5
+  },
+  "capacity_mld_total": 1253.47,
+  "operational_status": {
+   "operational": 33,
+   "under construction": 10,
+   "proposed": 11
+  },
+  "utilised_mld_known_plants": 33,
+  "utilised_mld_total": 603.49,
+  "utilised_mld_unknown_plants": 0,
+  "utilised_mld_assessed_capacity": 848.52,
+  "utilisation_pct_of_assessed": 71.1,
+  "ngt_compliant": 9,
+  "ngt_non_compliant": 7,
+  "ngt_compliance_null": 38,
+  "moefcc_compliant": 13,
+  "moefcc_non_compliant": 3,
+  "moefcc_compliance_null": 38,
+  "budgets": {
+   "undisclosed": 51,
+   "disclosed": 3,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 242.31,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "3 of 54 rows disclose a sanctioned cost (Undera 21 MLD Rs 39.81 cr, Tarsali Rs 101.25 cr, Sherkhi Rs 101.25 cr — all AMRUT portal, all whole-scheme figures). Zero rows disclose funds released/utilised or a contractor.",
+  "note": "Vadodara is 80% of operating capacity (683 of 848.52 MLD) but does NOT discharge to the Mahi — its STPs drain to the Vishwamitri, which joins the Dhadhar, an independent catchment outside the Mahi basin (CPCB). The 18 Vadodara rows are included per the build brief and flagged on every row; they can move as a block if wiring decides otherwise. The Mahi main stem in Gujarat has no STP at all (MPR Mahi action plan: \"---\"). Lunawada does have a 5.6 MLD plant; Kadana and Sevalia have none. Nadiad/Kheda/Kapadvanj/Umreth/Mehemdabad/Kanjari and proposed Mahudha/Dakor/Nadiad are excluded — they are on the Shedhi, a Sabarmati tributary, with full figures handed over in stps_NOTES.md. Grades use the Dhadhar results table as primary where the two August-2026 lab tables conflict; single-month grades are volatile."
+ },
+ "water_quality": {
+  "stations": 25,
+  "bod_trend": null,
+  "series_years": "2024 snapshots only. One station, Sevalia, has a GPCB monthly series Jun 2021–Nov 2025 (54 months) recorded in its source string and NOTES, not in per-year cells — NWMP 2024 reports Gujarat BOD at a 1.0 mg/l floor, so a 0.74→1.0 \"rise\" would be a floor artefact.",
+  "worst_station": {
+   "station_code": "MHI-05",
+   "station": "Mahi at Mahi Dam, village Bhor Khera, Banswara, Rajasthan",
+   "bod_latest_mg_l": 2.9
+  },
+  "worst_stretch": "Kotna to Mujpur, max BOD 12.0 mg/l at Umeta Bridge, Priority III (CPCB PRS 2022); redefined in PRS 2025 as Sevalia to Bahadarpur, BOD 4.5–7, Priority IV. MP/Rajasthan stretch Bajna village to D/S Kadana Dam, max BOD 6, Priority V.",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "do_minimum_mg_l": {
+   "station_code": "MHI-05",
+   "station": "Mahi at Mahi Dam, village Bhor Khera, Banswara, Rajasthan",
+   "value": 5.1
+  },
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "MHI-05"
+   ],
+   "value": 77.0
+  },
+  "fc_latest_max_note": "All 2024 FC medians are far below the 500 MPN/100 ml bathing criterion.",
+  "priority_class": "Priority IV (PRS 2025, Sevalia to Bahadarpur); Priority III (PRS 2022, Kotna to Mujpur). The brief's \"Priority II (Vadodara–Anand)\" could not be verified in any CPCB source and is contradicted by the record — Priority II in Gujarat is the Vishwamitri, not the Mahi.",
+  "note": "25 stations: 17 main-stem NWMP + J-Point (MHI-18, VECL effluent outfall — all numeric cells blank, effluent figures only in its source string) + 7 tributary NWMP stations. Anchor year 2024; every NWMP row is a snapshot. Gujarat NWMP 2024 BOD is unreadable below 1.0 mg/l (reporting floor: min=max=mean=1.0, std 0.0 at 11 of 12 Gujarat stations). No river-water station exists between Mujpur and the Gulf — the whole tidal reach around J-Point is unmeasured. J-Point record (dated, in the MHI-18 source string): CPCB letter 17 Dec 2019, 2015–18 multiples, PSS 28 May 2020 (COD 1,065 vs 250, chloride 7,497 vs 600), NGT Joint Committee monthly 2022."
+ },
+ "people": {
+  "towns": 10,
+  "towns_with_population_2011": 10,
+  "towns_with_mla": 10,
+  "summed_town_population_2011": 2177318,
+  "note": "10 towns. Vadodara (20.9 km) and Anand (16.2 km) are flagged basin towns, included on the Mahanadi Raipur precedent — never presented as river towns. Excluded after distance checks: Petlad (16.4 km), Dabhoi (~50 km), Sankheda (~60 km, Orsang tributary), Karjan (~40 km, Karjan tributary). MLA corrections: Borsad is Ramanbhai Solanki (BJP) — Rajendrasinh Parmar was runner-up; Vasad is in Anklav AC (Amit Chavda, INC), not Anand AC."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 4842584,
+  "corridor_10km_worldpop_2020": 5094746,
+  "worldpop_status": "computed",
+  "buffer_area_km2": 10215,
+  "cells_in_buffer_ghsl": 12966
+ },
+ "industries": {
+  "rows": 13,
+  "rows_with_effluent_figure": 13,
+  "effluent_mld_total": null,
+  "note": "13 rows, all 13 carry a figure — but the bases are mixed (VECL design average flow 145 MLD; committed quantities; actual discharges) and must NEVER be summed (the 193.67 MLD arithmetic total is meaningless). No measured daily VECL discharge exists in any published source — only the 145 MLD design flow and the 54.02 MLD committed total (both 2010-vintage). All per-industry figures are Feb 2010. Makarpura/Ranoli/Savli could not be rowed — no Mahi-linked published figure. Pipeline leaks (Kareli/Dabka/Mujpur/Umaraya etc.) are dated events in the NOTES, not rows."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "0 courses. Two Overpass API queries for an OSM way named \"Effluent Channel\" were both rejected upstream (HTTP 406) via the text-fetch route, and the CPCB 2010 Annexure-II location map is a printed image, not geometry — so 0 courses rather than fabricated geometry. Waypoints for a future worker with live Overpass access are listed in drains_NOTES.md."
+ }
+}

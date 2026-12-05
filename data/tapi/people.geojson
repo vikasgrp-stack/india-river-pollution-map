@@ -1,0 +1,1259 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Multai",
+    "state": "Madhya Pradesh",
+    "population_2011": 29976,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 10.59,
+    "population_density_per_sqkm": 2830.6,
+    "literacy_pct": 88.1,
+    "sex_ratio": 952,
+    "urban_pct": 19.62,
+    "rural_pct": 80.38,
+    "urban_rural_basis": "Betul district, Census 2011 (urban 19.62%)",
+    "livelihoods": "{\"cultivators_pct\": 32.2, \"agricultural_labourers_pct\": 45.5, \"household_industry_pct\": 1.5, \"other_workers_pct\": 20.8, \"basis\": \"Betul district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators a third; other work about a fifth.\"}",
+    "mla_name": "Chandrashekhar Deshmukh",
+    "mla_party": "BJP",
+    "constituency": "Multai",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta Madhya Pradesh Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Madhya Pradesh Assembly Election 2023)",
+    "coord_source": "Wikipedia coordinate (21.77, 78.25); Nominatim town point (21.7746, 78.2635) agrees",
+    "notes": "Multai — Census town code 802339, Betul district, on the main stem (river origin). Population 29,976 (M 15,356 / F 14,620); effective literacy 88.10% (literates 23,461). Area 10.59 km2 (DCHB Part B). MLA: Multai — Chandrashekhar Deshmukh (BJP), 2023. Multai (M), Census town code 802339. Origin town of the Tapi; 9.38 km from the centreline (town centre to river bend).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.25,
+     21.77
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Athner",
+    "state": "Madhya Pradesh",
+    "population_2011": 11915,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": 3.5,
+    "population_density_per_sqkm": 3404.3,
+    "literacy_pct": 85.64,
+    "sex_ratio": 989,
+    "urban_pct": 19.62,
+    "rural_pct": 80.38,
+    "urban_rural_basis": "Betul district, Census 2011 (urban 19.62%)",
+    "livelihoods": "{\"cultivators_pct\": 32.2, \"agricultural_labourers_pct\": 45.5, \"household_industry_pct\": 1.5, \"other_workers_pct\": 20.8, \"basis\": \"Betul district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators a third; other work about a fifth.\"}",
+    "mla_name": "Hemant Vijay Khandelwal",
+    "mla_party": "BJP",
+    "constituency": "Betul",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta Madhya Pradesh Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Madhya Pradesh Assembly Election 2023)",
+    "coord_source": "Nominatim village point (21.6234, 77.9155); Wikipedia (21.62, 77.92) agrees",
+    "notes": "Athner — Census town code 802334, Betul district, on the main stem. Population 11,915 (M 5,991 / F 5,924); effective literacy 85.64% (literates 8,944). Area 3.50 km2 (DCHB Part B). MLA: Betul — Hemant Vijay Khandelwal (BJP), 2023. Athner (NP), Census town code 802334. AC mapping is delimitation-order reasoning, not a town-level list: Multai AC is Multai Tehsil only, and Betul AC (ECI Delimitation Order 2008, Table-A) includes patwari circle 60.Athner of Athner RI Circle, Bhainsdehi Tehsil — the town shares the circle's name. 9.04 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.9155,
+     21.6234
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Betul",
+    "state": "Madhya Pradesh",
+    "population_2011": 103330,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 17.1,
+    "population_density_per_sqkm": 6042.7,
+    "literacy_pct": 89.28,
+    "sex_ratio": 956,
+    "urban_pct": 19.62,
+    "rural_pct": 80.38,
+    "urban_rural_basis": "Betul district, Census 2011 (urban 19.62%)",
+    "livelihoods": "{\"cultivators_pct\": 32.2, \"agricultural_labourers_pct\": 45.5, \"household_industry_pct\": 1.5, \"other_workers_pct\": 20.8, \"basis\": \"Betul district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators a third; other work about a fifth.\"}",
+    "mla_name": "Hemant Vijay Khandelwal",
+    "mla_party": "BJP",
+    "constituency": "Betul",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta Madhya Pradesh Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Madhya Pradesh Assembly Election 2023)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Betul — Census town code 802335, Betul district, district headquarters — FLAGGED basin town (15.71 km from main stem). Population 103,330 (M 52,823 / F 50,507); effective literacy 89.28% (literates 82,268). Area 17.10 km2 (DCHB Part B). MLA: Betul — Hemant Vijay Khandelwal (BJP), 2023. Betul (M + OG), Census town code 802335; town-proper excl. OG 102,330 (populationindia). FLAGGED basin town: district HQ, 15.71 km from the Tapi main stem — it FAILS the 10 km corridor test and is included only as the district HQ the drains/STPs/WQ layers need, flagged, not as a river town.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.902,
+     21.905
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Shahpur",
+    "state": "Madhya Pradesh",
+    "population_2011": 19719,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": 38.82,
+    "population_density_per_sqkm": 508.0,
+    "literacy_pct": 70.21,
+    "sex_ratio": 938,
+    "urban_pct": 34.35,
+    "rural_pct": 65.65,
+    "urban_rural_basis": "Burhanpur district, Census 2011 (urban 34.35%)",
+    "livelihoods": "{\"cultivators_pct\": 20.6, \"agricultural_labourers_pct\": 47.6, \"household_industry_pct\": 2.5, \"other_workers_pct\": 29.3, \"basis\": \"Burhanpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is nearly half of work, cultivators a fifth; other work just under a third.\"}",
+    "mla_name": "Archana Chitnis",
+    "mla_party": "BJP",
+    "constituency": "Burhanpur",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta Madhya Pradesh Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Madhya Pradesh Assembly Election 2023)",
+    "coord_source": "Nominatim boundary point (21.2367, 76.2164); Wikipedia first hit is the Burhanpur district coordinate (21.31, 76.23) — wrong for the town",
+    "notes": "Shahpur — Census town code 802440, Burhanpur district, on the main stem. Population 19,719 (M 10,174 / F 9,545); effective literacy 70.21% (literates 11,967). Area 38.82 km2 (DCHB Town Release 2300; Burhanpur Part B is a ZIP of .xls tables — PCA from populationindia, cross-checked against Town Release pop). MLA: Burhanpur — Archana Chitnis (BJP), 2023. Shahpur (NP), Census town code 802440, in Burhanpur tehsil, so in Burhanpur AC. 2.26 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2164,
+     21.2367
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Burhanpur",
+    "state": "Madhya Pradesh",
+    "population_2011": 210886,
+    "population_basis": "Census 2011 (M Corp.)",
+    "area_km2": 12.67,
+    "population_density_per_sqkm": 16644.5,
+    "literacy_pct": 80.82,
+    "sex_ratio": 949,
+    "urban_pct": 34.35,
+    "rural_pct": 65.65,
+    "urban_rural_basis": "Burhanpur district, Census 2011 (urban 34.35%)",
+    "livelihoods": "{\"cultivators_pct\": 20.6, \"agricultural_labourers_pct\": 47.6, \"household_industry_pct\": 2.5, \"other_workers_pct\": 29.3, \"basis\": \"Burhanpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is nearly half of work, cultivators a fifth; other work just under a third.\"}",
+    "mla_name": "Archana Chitnis",
+    "mla_party": "BJP",
+    "constituency": "Burhanpur",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta Madhya Pradesh Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Madhya Pradesh Assembly Election 2023)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Burhanpur — Census town code 802439, Burhanpur district, on the main stem. Population 210,886 (M 108,187 / F 102,699); effective literacy 80.82% (literates 147,056). Area 12.67 km2 (DCHB Town Release 2300; Burhanpur Part B is a ZIP of .xls tables — PCA from populationindia, cross-checked against Town Release pop). MLA: Burhanpur — Archana Chitnis (BJP), 2023. Burhanpur (M Corp.), Census town code 802439. Wikipedia infobox population 210,891 is WRONG (+5 vs Census). 1.02 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2289,
+     21.3114
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Nepanagar",
+    "state": "Madhya Pradesh",
+    "population_2011": 29682,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 29.69,
+    "population_density_per_sqkm": 999.7,
+    "literacy_pct": 77.71,
+    "sex_ratio": 957,
+    "urban_pct": 34.35,
+    "rural_pct": 65.65,
+    "urban_rural_basis": "Burhanpur district, Census 2011 (urban 34.35%)",
+    "livelihoods": "{\"cultivators_pct\": 20.6, \"agricultural_labourers_pct\": 47.6, \"household_industry_pct\": 2.5, \"other_workers_pct\": 29.3, \"basis\": \"Burhanpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is nearly half of work, cultivators a fifth; other work just under a third.\"}",
+    "mla_name": "Manju Rajendra Dadu",
+    "mla_party": "BJP",
+    "constituency": "Nepanagar (ST)",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta Madhya Pradesh Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Madhya Pradesh Assembly Election 2023)",
+    "coord_source": "Nominatim town point (21.4526, 76.3912); Wikipedia constituency-page coordinate (21.45, 76.43) is the constituency point, close but not the town",
+    "notes": "Nepanagar — Census town code 802441, Burhanpur district, on the main stem (paper-mill town). Population 29,682 (M 15,165 / F 14,517); effective literacy 77.71% (literates 20,472). Area 29.69 km2 (DCHB Town Release 2300; Burhanpur Part B is a ZIP of .xls tables — PCA from populationindia, cross-checked against Town Release pop). MLA: Nepanagar (ST) — Manju Rajendra Dadu (BJP), 2023. Nepanagar (M), Census town code 802441. 2.48 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3912,
+     21.4526
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Raver",
+    "state": "Maharashtra",
+    "population_2011": 27039,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": 2.2,
+    "population_density_per_sqkm": 12290.5,
+    "literacy_pct": 80.21,
+    "sex_ratio": 953,
+    "urban_pct": 31.74,
+    "rural_pct": 68.26,
+    "urban_rural_basis": "Jalgaon district, Census 2011 (urban 31.74%)",
+    "livelihoods": "{\"cultivators_pct\": 20.6, \"agricultural_labourers_pct\": 50.3, \"household_industry_pct\": 2.1, \"other_workers_pct\": 27.0, \"basis\": \"Jalgaon district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about seven-tenths of work — agricultural labourers half, cultivators a fifth; other work just over a quarter.\"}",
+    "mla_name": "Amol Haribhau Jawale",
+    "mla_party": "BJP",
+    "constituency": "Raver",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate (21.2431, 76.0333); Nominatim town point (21.2469, 76.036) agrees",
+    "notes": "Raver — Census town code 802651, Jalgaon district, on the main stem. Population 27,039 (M 13,843 / F 13,196); effective literacy 80.21% (literates 18,747). Area 2.20 km2 (DCHB Part B). MLA: Raver — Amol Haribhau Jawale (BJP), 2024. Raver (M Cl), Census town code 802651. Raver AC comprises Yawal + Raver tehsils (CEO Maharashtra Delimitation Notification Order No. 21, 2006, Table-A). 8.68 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.036,
+     21.2469
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Yawal",
+    "state": "Maharashtra",
+    "population_2011": 36706,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": 53.79,
+    "population_density_per_sqkm": 682.4,
+    "literacy_pct": 79.17,
+    "sex_ratio": 935,
+    "urban_pct": 31.74,
+    "rural_pct": 68.26,
+    "urban_rural_basis": "Jalgaon district, Census 2011 (urban 31.74%)",
+    "livelihoods": "{\"cultivators_pct\": 20.6, \"agricultural_labourers_pct\": 50.3, \"household_industry_pct\": 2.1, \"other_workers_pct\": 27.0, \"basis\": \"Jalgaon district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about seven-tenths of work — agricultural labourers half, cultivators a fifth; other work just over a quarter.\"}",
+    "mla_name": "Amol Haribhau Jawale",
+    "mla_party": "BJP",
+    "constituency": "Raver",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate (21.1667, 75.7); Nominatim town point (21.1691, 75.6994) agrees",
+    "notes": "Yawal — Census town code 802648, Jalgaon district, on the main stem. Population 36,706 (M 18,965 / F 17,741); effective literacy 79.17% (literates 25,297). Area 53.79 km2 (DCHB Part B). MLA: Raver — Amol Haribhau Jawale (BJP), 2024. Yawal (M Cl), Census town code 802648. Yawal Assembly constituency was ABOLISHED in the 2008 delimitation; the town is now in Raver AC (Jawale calls himself MLA of 'Raver–Yawal constituency'). 6.58 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.6994,
+     21.1691
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Savda",
+    "state": "Maharashtra",
+    "population_2011": 20584,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": 2.07,
+    "population_density_per_sqkm": 9944.0,
+    "literacy_pct": 83.14,
+    "sex_ratio": 935,
+    "urban_pct": 31.74,
+    "rural_pct": 68.26,
+    "urban_rural_basis": "Jalgaon district, Census 2011 (urban 31.74%)",
+    "livelihoods": "{\"cultivators_pct\": 20.6, \"agricultural_labourers_pct\": 50.3, \"household_industry_pct\": 2.1, \"other_workers_pct\": 27.0, \"basis\": \"Jalgaon district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about seven-tenths of work — agricultural labourers half, cultivators a fifth; other work just over a quarter.\"}",
+    "mla_name": "Chandrakant Nimba Patil",
+    "mla_party": "Shiv Sena",
+    "constituency": "Muktainagar",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate (21.15, 75.88); Nominatim town point (21.1508, 75.8885) agrees",
+    "notes": "Savda — Census town code 802650, Jalgaon district, on the main stem. Population 20,584 (M 10,637 / F 9,947); effective literacy 83.14% (literates 14,949). Area 2.07 km2 (DCHB Part B). MLA: Muktainagar — Chandrakant Nimba Patil (Shiv Sena), 2024. Savda (M Cl), Census town code 802650. Savda is NOT in Raver AC: Muktainagar AC (CEO Maharashtra Delimitation Table-A) comprises Raver Tehsil (Part) RC Khiradi, Savda and Savda (MC) + Muktainagar + Bodwad tehsils. 9.16 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8885,
+     21.1508
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bhusawal",
+    "state": "Maharashtra",
+    "population_2011": 187421,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": 13.38,
+    "population_density_per_sqkm": 14007.5,
+    "literacy_pct": 88.38,
+    "sex_ratio": 949,
+    "urban_pct": 31.74,
+    "rural_pct": 68.26,
+    "urban_rural_basis": "Jalgaon district, Census 2011 (urban 31.74%)",
+    "livelihoods": "{\"cultivators_pct\": 20.6, \"agricultural_labourers_pct\": 50.3, \"household_industry_pct\": 2.1, \"other_workers_pct\": 27.0, \"basis\": \"Jalgaon district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about seven-tenths of work — agricultural labourers half, cultivators a fifth; other work just over a quarter.\"}",
+    "mla_name": "Savkare Sanjay Waman",
+    "mla_party": "BJP",
+    "constituency": "Bhusawal (SC)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate (21.05, 75.77); Nominatim first hit is the Bhusawal taluka relation centroid (20.9946, 75.8396), ~7 km off — not used",
+    "notes": "Bhusawal — Census town code 802652, Jalgaon district, on the main stem. Population 187,421 (M 96,147 / F 91,274); effective literacy 88.38% (literates 148,137). Area 13.38 km2 (DCHB Part B). MLA: Bhusawal (SC) — Savkare Sanjay Waman (BJP), 2024. Bhusawal (M Cl), Census town code 802652. Bhusawal (SC) AC comprises Bhusawal Tehsil (CEO Maharashtra Delimitation Table-A). 2.19 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.77,
+     21.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kandari",
+    "state": "Maharashtra",
+    "population_2011": 16353,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 11.42,
+    "population_density_per_sqkm": 1432.0,
+    "literacy_pct": 89.39,
+    "sex_ratio": 908,
+    "urban_pct": 31.74,
+    "rural_pct": 68.26,
+    "urban_rural_basis": "Jalgaon district, Census 2011 (urban 31.74%)",
+    "livelihoods": "{\"cultivators_pct\": 20.6, \"agricultural_labourers_pct\": 50.3, \"household_industry_pct\": 2.1, \"other_workers_pct\": 27.0, \"basis\": \"Jalgaon district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about seven-tenths of work — agricultural labourers half, cultivators a fifth; other work just over a quarter.\"}",
+    "mla_name": "Savkare Sanjay Waman",
+    "mla_party": "BJP",
+    "constituency": "Bhusawal (SC)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "Nominatim PHC point on NH53 in Kandari, Bhusawal (21.0591, 75.8094); no town-centroid point available — amenity point, flagged",
+    "notes": "Kandari — Census town code 527149, Jalgaon district, on the main stem. Population 16,353 (M 8,570 / F 7,783); effective literacy 89.39% (literates 12,968). Area 11.42 km2 (DCHB Part B). MLA: Bhusawal (SC) — Savkare Sanjay Waman (BJP), 2024. Kandari (CT), Census town code 527149, in Bhusawal tehsil. Coordinate is a PHC amenity point, not a town centroid — the other Nominatim 'Kandari' hit (20.9174, 75.6916) is a different village ~18 km away and was rejected. 0.64 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8094,
+     21.0591
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Varangaon",
+    "state": "Maharashtra",
+    "population_2011": 35411,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 23.32,
+    "population_density_per_sqkm": 1518.5,
+    "literacy_pct": 86.41,
+    "sex_ratio": 926,
+    "urban_pct": 31.74,
+    "rural_pct": 68.26,
+    "urban_rural_basis": "Jalgaon district, Census 2011 (urban 31.74%)",
+    "livelihoods": "{\"cultivators_pct\": 20.6, \"agricultural_labourers_pct\": 50.3, \"household_industry_pct\": 2.1, \"other_workers_pct\": 27.0, \"basis\": \"Jalgaon district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about seven-tenths of work — agricultural labourers half, cultivators a fifth; other work just over a quarter.\"}",
+    "mla_name": "Savkare Sanjay Waman",
+    "mla_party": "BJP",
+    "constituency": "Bhusawal (SC)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate (21.0167, 75.9); Nominatim suburb point (21.0143, 75.9056) agrees",
+    "notes": "Varangaon — Census town code 527150, Jalgaon district, on the main stem. Population 35,411 (M 18,385 / F 17,026); effective literacy 86.41% (literates 26,987). Area 23.32 km2 (DCHB Part B). MLA: Bhusawal (SC) — Savkare Sanjay Waman (BJP), 2024. Varangaon (CT), Census town code 527150, in Bhusawal tehsil. 5.58 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.9056,
+     21.0143
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Nimbhore Budruk",
+    "state": "Maharashtra",
+    "population_2011": 7501,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 3.77,
+    "population_density_per_sqkm": 1989.7,
+    "literacy_pct": 87.48,
+    "sex_ratio": 872,
+    "urban_pct": 31.74,
+    "rural_pct": 68.26,
+    "urban_rural_basis": "Jalgaon district, Census 2011 (urban 31.74%)",
+    "livelihoods": "{\"cultivators_pct\": 20.6, \"agricultural_labourers_pct\": 50.3, \"household_industry_pct\": 2.1, \"other_workers_pct\": 27.0, \"basis\": \"Jalgaon district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about seven-tenths of work — agricultural labourers half, cultivators a fifth; other work just over a quarter.\"}",
+    "mla_name": "Savkare Sanjay Waman",
+    "mla_party": "BJP",
+    "constituency": "Bhusawal (SC)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Nimbhore Budruk — Census town code 527148, Jalgaon district, on the main stem. Population 7,501 (M 4,006 / F 3,495); effective literacy 87.48% (literates 5,920). Area 3.77 km2 (DCHB Part B). MLA: Bhusawal (SC) — Savkare Sanjay Waman (BJP), 2024. Nimbhore Budruk (CT), Census town code 527148, in Bhusawal tehsil. 7.37 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.9667,
+     21.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Jalgaon",
+    "state": "Maharashtra",
+    "population_2011": 460228,
+    "population_basis": "Census 2011 (M Corp.)",
+    "area_km2": 68.24,
+    "population_density_per_sqkm": 6744.3,
+    "literacy_pct": 87.28,
+    "sex_ratio": 913,
+    "urban_pct": 31.74,
+    "rural_pct": 68.26,
+    "urban_rural_basis": "Jalgaon district, Census 2011 (urban 31.74%)",
+    "livelihoods": "{\"cultivators_pct\": 20.6, \"agricultural_labourers_pct\": 50.3, \"household_industry_pct\": 2.1, \"other_workers_pct\": 27.0, \"basis\": \"Jalgaon district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about seven-tenths of work — agricultural labourers half, cultivators a fifth; other work just over a quarter.\"}",
+    "mla_name": "Suresh Damu Bhole",
+    "mla_party": "BJP",
+    "constituency": "Jalgaon City",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate (21.004, 75.568); Nominatim city point (21.0101, 75.5696) agrees",
+    "notes": "Jalgaon — Census town code 802653, Jalgaon district, district headquarters — FLAGGED basin town (12.16 km from main stem). Population 460,228 (M 240,590 / F 219,638); effective literacy 87.28% (literates 355,368). Area 68.24 km2 (DCHB Part B). MLA: Jalgaon City — Suresh Damu Bhole (BJP), 2024 (MyNeta lists him as 'Suresh Damu Bhole (Raju Mama)'). Jalgaon (M Corp.), Census town code 802653. FLAGGED basin town: district HQ on the Girna, 12.16 km from the Tapi main stem — it FAILS the 10 km corridor test and is included only as the district HQ the drains/STPs/WQ layers need, flagged, not as a river town.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.5696,
+     21.0101
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Talode",
+    "state": "Maharashtra",
+    "population_2011": 26363,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": 2.16,
+    "population_density_per_sqkm": 12205.1,
+    "literacy_pct": 79.81,
+    "sex_ratio": 982,
+    "urban_pct": 16.71,
+    "rural_pct": 83.29,
+    "urban_rural_basis": "Nandurbar district, Census 2011 (urban 16.71%)",
+    "livelihoods": "{\"cultivators_pct\": 26.7, \"agricultural_labourers_pct\": 55.3, \"household_industry_pct\": 1.8, \"other_workers_pct\": 16.1, \"basis\": \"Nandurbar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm work is over four-fifths — agricultural labourers more than half, cultivators over a quarter; other work about a sixth.\"}",
+    "mla_name": "Rajesh Udesing Padvi",
+    "mla_party": "BJP",
+    "constituency": "Shahada (ST)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Talode — Census town code 802640, Nandurbar district, on the main stem (Census spelling 'Talode'; also written Taloda). Population 26,363 (M 13,303 / F 13,060); effective literacy 79.81% (literates 18,554). Area 2.16 km2 (DCHB Part B). MLA: Shahada (ST) — Rajesh Udesing Padvi (BJP), 2024. Talode (M Cl), Census town code 802640. Shahada (ST) AC comprises Taloda Tehsil + Shahada Tehsil (Part) (CEO Maharashtra Delimitation Table-A). 4.00 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.22,
+     21.5607
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Akkalkuwa",
+    "state": "Maharashtra",
+    "population_2011": 17840,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 2.28,
+    "population_density_per_sqkm": 7824.6,
+    "literacy_pct": 94.99,
+    "sex_ratio": 344,
+    "urban_pct": 16.71,
+    "rural_pct": 83.29,
+    "urban_rural_basis": "Nandurbar district, Census 2011 (urban 16.71%)",
+    "livelihoods": "{\"cultivators_pct\": 26.7, \"agricultural_labourers_pct\": 55.3, \"household_industry_pct\": 1.8, \"other_workers_pct\": 16.1, \"basis\": \"Nandurbar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm work is over four-fifths — agricultural labourers more than half, cultivators over a quarter; other work about a sixth.\"}",
+    "mla_name": "Amshya Fulji Padvi",
+    "mla_party": "Shiv Sena",
+    "constituency": "Akkalkuwa (ST)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "Wikipedia constituency point (21.56, 74.02); citypopulation.de map centre (21.555, 74.016) agrees",
+    "notes": "Akkalkuwa — Census town code 525193, Nandurbar district, on the main stem. Population 17,840 (M 13,273 / F 4,567); effective literacy 94.99% (literates 15,722). Area 2.28 km2 (DCHB Part B). MLA: Akkalkuwa (ST) — Amshya Fulji Padvi (Shiv Sena), 2024. Akkalkuwa (CT), Census town code 525193. Sex ratio 344 and literacy 94.99% are both extreme but DCHB-verified (same values in all three Part B repeats; male literacy 97.1%, female 88.2%) — a male-migrant-worker town. Coordinate is a constituency/map-centre point, not a surveyed town centroid. 6.76 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.016,
+     21.555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Khapar",
+    "state": "Maharashtra",
+    "population_2011": 7235,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 3.83,
+    "population_density_per_sqkm": 1889.0,
+    "literacy_pct": 83.35,
+    "sex_ratio": 957,
+    "urban_pct": 16.71,
+    "rural_pct": 83.29,
+    "urban_rural_basis": "Nandurbar district, Census 2011 (urban 16.71%)",
+    "livelihoods": "{\"cultivators_pct\": 26.7, \"agricultural_labourers_pct\": 55.3, \"household_industry_pct\": 1.8, \"other_workers_pct\": 16.1, \"basis\": \"Nandurbar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm work is over four-fifths — agricultural labourers more than half, cultivators over a quarter; other work about a sixth.\"}",
+    "mla_name": "Amshya Fulji Padvi",
+    "mla_party": "Shiv Sena",
+    "constituency": "Akkalkuwa (ST)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "citypopulation.de map centre (21.533, 73.931); Nominatim village point (21.5344, 73.9310) agrees",
+    "notes": "Khapar — Census town code 525192, Nandurbar district, on the main stem. Population 7,235 (M 3,697 / F 3,538); effective literacy 83.35% (literates 5,343). Area 3.83 km2 (DCHB Part B). MLA: Akkalkuwa (ST) — Amshya Fulji Padvi (Shiv Sena), 2024. Khapar (CT), Census town code 525192, in Akkalkuwa tehsil. 7.73 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.931,
+     21.533
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Makranifali",
+    "state": "Maharashtra",
+    "population_2011": 4812,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 1.18,
+    "population_density_per_sqkm": 4078.0,
+    "literacy_pct": 83.12,
+    "sex_ratio": 995,
+    "urban_pct": 16.71,
+    "rural_pct": 83.29,
+    "urban_rural_basis": "Nandurbar district, Census 2011 (urban 16.71%)",
+    "livelihoods": "{\"cultivators_pct\": 26.7, \"agricultural_labourers_pct\": 55.3, \"household_industry_pct\": 1.8, \"other_workers_pct\": 16.1, \"basis\": \"Nandurbar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm work is over four-fifths — agricultural labourers more than half, cultivators over a quarter; other work about a sixth.\"}",
+    "mla_name": "Amshya Fulji Padvi",
+    "mla_party": "Shiv Sena",
+    "constituency": "Akkalkuwa (ST)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "citypopulation.de map centre (21.552, 74.024); Nominatim village point (21.5520, 74.0000) agrees",
+    "notes": "Makranifali — Census town code 525194, Nandurbar district, on the main stem. Population 4,812 (M 2,412 / F 2,400); effective literacy 83.12% (literates 3,315). Area 1.18 km2 (DCHB Part B). MLA: Akkalkuwa (ST) — Amshya Fulji Padvi (Shiv Sena), 2024. Makranifali (CT), Census town code 525194, in Akkalkuwa tehsil. 6.33 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.024,
+     21.552
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Nandurbar",
+    "state": "Maharashtra",
+    "population_2011": 111037,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": 31.41,
+    "population_density_per_sqkm": 3535.1,
+    "literacy_pct": 88.09,
+    "sex_ratio": 934,
+    "urban_pct": 16.71,
+    "rural_pct": 83.29,
+    "urban_rural_basis": "Nandurbar district, Census 2011 (urban 16.71%)",
+    "livelihoods": "{\"cultivators_pct\": 26.7, \"agricultural_labourers_pct\": 55.3, \"household_industry_pct\": 1.8, \"other_workers_pct\": 16.1, \"basis\": \"Nandurbar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm work is over four-fifths — agricultural labourers more than half, cultivators over a quarter; other work about a sixth.\"}",
+    "mla_name": "Dr. Vijaykumar Krushanrao Gavit",
+    "mla_party": "BJP",
+    "constituency": "Nandurbar (ST)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "Nominatim city point (21.3638, 74.2411); Wikipedia district coordinate (21.3833, 74.3667) is ~13 km off — wrong for the town",
+    "notes": "Nandurbar — Census town code 802642, Nandurbar district, district headquarters — FLAGGED basin town (16.19 km from main stem). Population 111,037 (M 57,412 / F 53,625); effective literacy 88.09% (literates 86,231). Area 31.41 km2 (DCHB Part B). MLA: Nandurbar (ST) — Dr. Vijaykumar Krushanrao Gavit (BJP), 2024 (MyNeta spelling 'Dr.Vijaykumar Krushanrao Gavit'). Nandurbar (M Cl), Census town code 802642. FLAGGED basin town: district HQ south of the river, 16.19 km from the Tapi main stem — it FAILS the 10 km corridor test and is included only as the district HQ the drains/STPs/WQ layers need, flagged, not as a river town.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2411,
+     21.3638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Shirpur-Warwade",
+    "state": "Maharashtra",
+    "population_2011": 76905,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": 6.0,
+    "population_density_per_sqkm": 12817.5,
+    "literacy_pct": 84.8,
+    "sex_ratio": 911,
+    "urban_pct": 27.84,
+    "rural_pct": 72.16,
+    "urban_rural_basis": "Dhule district, Census 2011 (urban 27.84%)",
+    "livelihoods": "{\"cultivators_pct\": 25.5, \"agricultural_labourers_pct\": 45.9, \"household_industry_pct\": 2.2, \"other_workers_pct\": 26.4, \"basis\": \"Dhule district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about seven-tenths of work — agricultural labourers nearly half, cultivators a quarter; other work about a quarter.\"}",
+    "mla_name": "Kashiram Vechan Pawara",
+    "mla_party": "BJP",
+    "constituency": "Shirpur (ST)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate (21.3503, 74.8786)",
+    "notes": "Shirpur-Warwade — Census town code 802644, Dhule district, on the main stem. Population 76,905 (M 40,235 / F 36,670); effective literacy 84.80% (literates 57,600). Area 6.00 km2 (DCHB Part B). MLA: Shirpur (ST) — Kashiram Vechan Pawara (BJP), 2024. Shirpur-Warwade (M Cl), Census town code 802644. In Dhule Part B the town name wraps across lines ('Shirpur-Warwade (M Cl)'), so literates were read manually from the SC/ST/Literates table (57,600; M 31,294 / F 26,306). Shirpur (ST) AC comprises Shirpur tehsil. 8.09 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.8842,
+     21.3528
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dondaicha-Warwade",
+    "state": "Maharashtra",
+    "population_2011": 46767,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": 32.5,
+    "population_density_per_sqkm": 1439.0,
+    "literacy_pct": 81.87,
+    "sex_ratio": 948,
+    "urban_pct": 27.84,
+    "rural_pct": 72.16,
+    "urban_rural_basis": "Dhule district, Census 2011 (urban 27.84%)",
+    "livelihoods": "{\"cultivators_pct\": 25.5, \"agricultural_labourers_pct\": 45.9, \"household_industry_pct\": 2.2, \"other_workers_pct\": 26.4, \"basis\": \"Dhule district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about seven-tenths of work — agricultural labourers nearly half, cultivators a quarter; other work about a quarter.\"}",
+    "mla_name": "Jaykumar Jitendrasinh Rawal",
+    "mla_party": "BJP",
+    "constituency": "Sindkheda",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Maharashtra Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Maharashtra Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate (21.3333, 74.5667); Nominatim town point (21.3256, 74.5612) agrees",
+    "notes": "Dondaicha-Warwade — Census town code 802645, Dhule district, on the main stem. Population 46,767 (M 24,011 / F 22,756); effective literacy 81.87% (literates 33,837). Area 32.50 km2 (DCHB Part B). MLA: Sindkheda — Jaykumar Jitendrasinh Rawal (BJP), 2024. Dondaicha-Warwade (M Cl), Census town code 802645. In Dhule Part B the town name wraps across lines, so literates were read manually from the SC/ST/Literates table (33,837; M 18,422 / F 15,415). Dondaicha-Warwade is in Sindkheda tehsil (shown on the Sindkhede taluka map in the Datanet Sindkheda factbook), so it is in Sindkheda AC. 8.55 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.5612,
+     21.3256
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Nizar",
+    "state": "Gujarat",
+    "population_2011": 7416,
+    "population_basis": "Census 2011 (village)",
+    "area_km2": 13.67,
+    "population_density_per_sqkm": 542.5,
+    "literacy_pct": 47.29,
+    "sex_ratio": 1000,
+    "urban_pct": 9.85,
+    "rural_pct": 90.15,
+    "urban_rural_basis": "Tapi district, Census 2011 (urban 9.85%)",
+    "livelihoods": "{\"cultivators_pct\": 23.4, \"agricultural_labourers_pct\": 56.5, \"household_industry_pct\": 2.1, \"other_workers_pct\": 17.9, \"basis\": \"Tapi district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm work is four-fifths — agricultural labourers well over half, cultivators nearly a quarter; other work under a fifth.\"}",
+    "mla_name": "Dr. Jayrambhai Chemabhai Gamit",
+    "mla_party": "BJP",
+    "constituency": "Nizar (ST)",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "Nominatim village point (21.477, 74.1958); no Wikipedia coordinate",
+    "notes": "Nizar — Census village code 524483, Tapi district, on the main stem. Population 7,416 (M 3,708 / F 3,708); effective literacy 47.29% (literates 3,105). Area 13.67 km2 (1,366.87 ha, DCHB Village Release 2400). MLA: Nizar (ST) — Dr. Jayrambhai Chemabhai Gamit (BJP), 2022. Nizar village, Tapi district, Nizar taluka. Nizar (ST) AC comprises Nizar + Uchchhal talukas and Songadh Taluka (Part) (ECI Delimitation Order No. 33, Gujarat 2008). 3.96 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1958,
+     21.477
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Songadh",
+    "state": "Gujarat",
+    "population_2011": 26515,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 15.97,
+    "population_density_per_sqkm": 1660.3,
+    "literacy_pct": 80.92,
+    "sex_ratio": 961,
+    "urban_pct": 9.85,
+    "rural_pct": 90.15,
+    "urban_rural_basis": "Tapi district, Census 2011 (urban 9.85%)",
+    "livelihoods": "{\"cultivators_pct\": 23.4, \"agricultural_labourers_pct\": 56.5, \"household_industry_pct\": 2.1, \"other_workers_pct\": 17.9, \"basis\": \"Tapi district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm work is four-fifths — agricultural labourers well over half, cultivators nearly a quarter; other work under a fifth.\"}",
+    "mla_name": "Dr. Jayrambhai Chemabhai Gamit",
+    "mla_party": "BJP",
+    "constituency": "Nizar (ST)",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "Wikipedia coordinate (21.167, 73.564); Nominatim town point (21.1702, 73.5623) agrees",
+    "notes": "Songadh — Census town code 802635, Tapi district, on the main stem. Population 26,515 (M 13,518 / F 12,997); effective literacy 80.92% (literates 18,586). Area 15.97 km2 (DCHB Part B). MLA: Nizar (ST) — Dr. Jayrambhai Chemabhai Gamit (BJP), 2022. Songadh (M), Census town code 802635. Songadh Assembly constituency was ABOLISHED in the 2008 delimitation (existed 1962–2007, last winner 2007 Vasava Prabubhai Nagarbhai, INC); the town is in Nizar (ST) AC per ECI Delimitation Order No. 33 (Gujarat) 2008 — Nizar (ST) comprises Nizar Taluka, Uchchhal Taluka and Songadh Taluka (Part) villages ending with 'Songadh (M)'. Do NOT record a 'Songadh (ST)' MLA. 9.41 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.5623,
+     21.1702
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Ukai",
+    "state": "Gujarat",
+    "population_2011": 7453,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 9.37,
+    "population_density_per_sqkm": 795.4,
+    "literacy_pct": 82.83,
+    "sex_ratio": 872,
+    "urban_pct": 9.85,
+    "rural_pct": 90.15,
+    "urban_rural_basis": "Tapi district, Census 2011 (urban 9.85%)",
+    "livelihoods": "{\"cultivators_pct\": 23.4, \"agricultural_labourers_pct\": 56.5, \"household_industry_pct\": 2.1, \"other_workers_pct\": 17.9, \"basis\": \"Tapi district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm work is four-fifths — agricultural labourers well over half, cultivators nearly a quarter; other work under a fifth.\"}",
+    "mla_name": "Kunvarjibhai Narsinhbhai Halpati",
+    "mla_party": "BJP",
+    "constituency": "Mandvi (ST)",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Ukai — Census town code 524716, Tapi district, at the Ukai Dam on the main stem. Population 7,453 (M 3,982 / F 3,471); effective literacy 82.83% (literates 5,542). Area 9.37 km2 (DCHB Part B). MLA: Mandvi (ST) — Kunvarjibhai Narsinhbhai Halpati (BJP), 2022. Ukai (CT), Census town code 524716. Mandvi (ST) AC comprises Mandvi Taluka + Songadh Taluka (Part) villages including Ukai (CT) (ECI Delimitation Order No. 33, Gujarat 2008). 3.82 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.5833,
+     21.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bhurivel",
+    "state": "Gujarat",
+    "population_2011": 5730,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 1.53,
+    "population_density_per_sqkm": 3745.1,
+    "literacy_pct": 91.66,
+    "sex_ratio": 913,
+    "urban_pct": 9.85,
+    "rural_pct": 90.15,
+    "urban_rural_basis": "Tapi district, Census 2011 (urban 9.85%)",
+    "livelihoods": "{\"cultivators_pct\": 23.4, \"agricultural_labourers_pct\": 56.5, \"household_industry_pct\": 2.1, \"other_workers_pct\": 17.9, \"basis\": \"Tapi district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm work is four-fifths — agricultural labourers well over half, cultivators nearly a quarter; other work under a fifth.\"}",
+    "mla_name": "Kunvarjibhai Narsinhbhai Halpati",
+    "mla_party": "BJP",
+    "constituency": "Mandvi (ST)",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "citypopulation.de map centre (21.226, 73.585); Nominatim residential point (21.2225, 73.5782) agrees",
+    "notes": "Bhurivel — Census town code 524717, Tapi district, on the main stem (Ukai Dam area). Population 5,730 (M 2,996 / F 2,734); effective literacy 91.66% (literates 4,695). Area 1.53 km2 (DCHB Part B). MLA: Mandvi (ST) — Kunvarjibhai Narsinhbhai Halpati (BJP), 2022. Bhurivel (CT), Census town code 524717. Mandvi (ST) AC comprises Mandvi Taluka + Songadh Taluka (Part) villages including Bhurivel (ECI Delimitation Order No. 33, Gujarat 2008). 2.78 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.585,
+     21.226
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Vyara",
+    "state": "Gujarat",
+    "population_2011": 39789,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 7.92,
+    "population_density_per_sqkm": 5023.9,
+    "literacy_pct": 86.43,
+    "sex_ratio": 975,
+    "urban_pct": 9.85,
+    "rural_pct": 90.15,
+    "urban_rural_basis": "Tapi district, Census 2011 (urban 9.85%)",
+    "livelihoods": "{\"cultivators_pct\": 23.4, \"agricultural_labourers_pct\": 56.5, \"household_industry_pct\": 2.1, \"other_workers_pct\": 17.9, \"basis\": \"Tapi district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm work is four-fifths — agricultural labourers well over half, cultivators nearly a quarter; other work under a fifth.\"}",
+    "mla_name": "Kokani Mohanbhai Dhedabhai",
+    "mla_party": "BJP",
+    "constituency": "Vyara (ST)",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "Wikipedia coordinate (21.12, 73.4); Nominatim town point (21.1122, 73.3960) agrees",
+    "notes": "Vyara — Census town code 802636, Tapi district, district headquarters — FLAGGED basin town (16.21 km from main stem). Population 39,789 (M 20,144 / F 19,645); effective literacy 86.43% (literates 30,837). Area 7.92 km2 (DCHB Part B). MLA: Vyara (ST) — Kokani Mohanbhai Dhedabhai (BJP), 2022. Vyara (M), Census town code 802636. FLAGGED basin town: district HQ on the Mindhola, 16.21 km from the Tapi main stem — it FAILS the 10 km corridor test and is included only as the district HQ the drains/STPs/WQ layers need, flagged, not as a river town. Vyara (ST) AC comprises Vyara Taluka only (ECI Delimitation Order No. 33, Gujarat 2008).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.396,
+     21.1122
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "population_2011": 18214,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 7.56,
+    "population_density_per_sqkm": 2409.3,
+    "literacy_pct": 85.37,
+    "sex_ratio": 964,
+    "urban_pct": 79.74,
+    "rural_pct": 20.26,
+    "urban_rural_basis": "Surat district, Census 2011 (urban 79.74%)",
+    "livelihoods": "{\"cultivators_pct\": 4.3, \"agricultural_labourers_pct\": 12.8, \"household_industry_pct\": 1.6, \"other_workers_pct\": 81.3, \"basis\": \"Surat district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over four-fifths; farm work is under a fifth, mostly agricultural labourers.\"}",
+    "mla_name": "Kunvarjibhai Narsinhbhai Halpati",
+    "mla_party": "BJP",
+    "constituency": "Mandvi (ST)",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "Wikipedia coordinate (21.15, 73.18) for Mandvi, Surat district — the plain 'Mandvi' page is Mandvi, Kutch (22.8333, 69.3556), which is wrong",
+    "notes": "Mandvi — Census town code 802628, Surat district, on the main stem. Population 18,214 (M 9,275 / F 8,939); effective literacy 85.37% (literates 14,003). Area 7.56 km2 (DCHB Part B). MLA: Mandvi (ST) — Kunvarjibhai Narsinhbhai Halpati (BJP), 2022. Mandvi (M), Census town code 802628, in Mandvi taluka, Surat district — NOT Mandvi, Kutch (town code 802446). 8.02 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.18,
+     21.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Amboli",
+    "state": "Gujarat",
+    "population_2011": 6137,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 3.75,
+    "population_density_per_sqkm": 1636.5,
+    "literacy_pct": 81.12,
+    "sex_ratio": 874,
+    "urban_pct": 79.74,
+    "rural_pct": 20.26,
+    "urban_rural_basis": "Surat district, Census 2011 (urban 79.74%)",
+    "livelihoods": "{\"cultivators_pct\": 4.3, \"agricultural_labourers_pct\": 12.8, \"household_industry_pct\": 1.6, \"other_workers_pct\": 81.3, \"basis\": \"Surat district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over four-fifths; farm work is under a fifth, mostly agricultural labourers.\"}",
+    "mla_name": "Praful Pansheriya",
+    "mla_party": "BJP",
+    "constituency": "Kamrej",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "mapsofindia.com (21.2923, 72.9623); citypopulation.de map centre (21.289, 72.951) agrees",
+    "notes": "Amboli — Census town code 524162, Surat district, on the main stem. Population 6,137 (M 3,274 / F 2,863); effective literacy 81.12% (literates 4,201). Area 3.75 km2 (DCHB Part B). MLA: Kamrej — Praful Pansheriya (BJP), 2022. Amboli (CT), Census town code 524162, in Kamrej taluka per Surat Part B town list, so in Kamrej AC. 0.64 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9623,
+     21.2923
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sayan",
+    "state": "Gujarat",
+    "population_2011": 15324,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 7.02,
+    "population_density_per_sqkm": 2182.9,
+    "literacy_pct": 85.33,
+    "sex_ratio": 795,
+    "urban_pct": 79.74,
+    "rural_pct": 20.26,
+    "urban_rural_basis": "Surat district, Census 2011 (urban 79.74%)",
+    "livelihoods": "{\"cultivators_pct\": 4.3, \"agricultural_labourers_pct\": 12.8, \"household_industry_pct\": 1.6, \"other_workers_pct\": 81.3, \"basis\": \"Surat district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over four-fifths; farm work is under a fifth, mostly agricultural labourers.\"}",
+    "mla_name": "Mukeshbhai Zinabhai Patel",
+    "mla_party": "BJP",
+    "constituency": "Olpad",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "Wikipedia coordinate (21.3169, 72.8778); Nominatim village point (21.3182, 72.8857) agrees",
+    "notes": "Sayan — Census town code 523789, Surat district, on the main stem. Population 15,324 (M 8,539 / F 6,785); effective literacy 85.33% (literates 11,484). Area 7.02 km2 (DCHB Part B). MLA: Olpad — Mukeshbhai Zinabhai Patel (BJP), 2022. Sayan (CT), Census town code 523789, in Olpad taluka, so in Olpad AC. 5.74 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8857,
+     21.3182
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Vareli",
+    "state": "Gujarat",
+    "population_2011": 9033,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 2.82,
+    "population_density_per_sqkm": 3203.2,
+    "literacy_pct": 86.06,
+    "sex_ratio": 741,
+    "urban_pct": 79.74,
+    "rural_pct": 20.26,
+    "urban_rural_basis": "Surat district, Census 2011 (urban 79.74%)",
+    "livelihoods": "{\"cultivators_pct\": 4.3, \"agricultural_labourers_pct\": 12.8, \"household_industry_pct\": 1.6, \"other_workers_pct\": 81.3, \"basis\": \"Surat district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over four-fifths; farm work is under a fifth, mostly agricultural labourers.\"}",
+    "mla_name": "Ishvarbhai Alias Anilbhai Ramanbhai Parmar",
+    "mla_party": "BJP",
+    "constituency": "Bardoli (SC)",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "mapsofindia.com (21.1772, 72.9517); citypopulation.de map centre (21.177, 72.951) agrees",
+    "notes": "Vareli — Census town code 524260, Surat district, on the main stem. Population 9,033 (M 5,188 / F 3,845); effective literacy 86.06% (literates 6,283). Area 2.82 km2 (DCHB Part B). MLA: Bardoli (SC) — Ishvarbhai Alias Anilbhai Ramanbhai Parmar (BJP), 2022. Vareli (CT), Census town code 524260, in Palsana taluka; Bardoli (SC) AC comprises Bardoli Taluka (Part) + Palsana Taluka (ECI Delimitation Order No. 33, Gujarat 2008). 9.02 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9517,
+     21.1772
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kadodara",
+    "state": "Gujarat",
+    "population_2011": 27336,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 4.19,
+    "population_density_per_sqkm": 6524.1,
+    "literacy_pct": 85.18,
+    "sex_ratio": 612,
+    "urban_pct": 79.74,
+    "rural_pct": 20.26,
+    "urban_rural_basis": "Surat district, Census 2011 (urban 79.74%)",
+    "livelihoods": "{\"cultivators_pct\": 4.3, \"agricultural_labourers_pct\": 12.8, \"household_industry_pct\": 1.6, \"other_workers_pct\": 81.3, \"basis\": \"Surat district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over four-fifths; farm work is under a fifth, mostly agricultural labourers.\"}",
+    "mla_name": "Ishvarbhai Alias Anilbhai Ramanbhai Parmar",
+    "mla_party": "BJP",
+    "constituency": "Bardoli (SC)",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "Wikipedia coordinate (21.172, 72.96); Nominatim PHC/hospital points nearby (21.1701, 72.9651; 21.1737, 72.9581) agree",
+    "notes": "Kadodara — Census town code 524261, Surat district, on the main stem. Population 27,336 (M 16,955 / F 10,381); effective literacy 85.18% (literates 19,800). Area 4.19 km2 (DCHB Part B). MLA: Bardoli (SC) — Ishvarbhai Alias Anilbhai Ramanbhai Parmar (BJP), 2022. Kadodara (CT), Census town code 524261, in Palsana taluka; Bardoli (SC) AC comprises Bardoli Taluka (Part) + Palsana Taluka (ECI Delimitation Order No. 33, Gujarat 2008). 9.71 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9581,
+     21.1737
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Tarsadi",
+    "state": "Gujarat",
+    "population_2011": 29305,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 6.57,
+    "population_density_per_sqkm": 4460.4,
+    "literacy_pct": 87.9,
+    "sex_ratio": 894,
+    "urban_pct": 79.74,
+    "rural_pct": 20.26,
+    "urban_rural_basis": "Surat district, Census 2011 (urban 79.74%)",
+    "livelihoods": "{\"cultivators_pct\": 4.3, \"agricultural_labourers_pct\": 12.8, \"household_industry_pct\": 1.6, \"other_workers_pct\": 81.3, \"basis\": \"Surat district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over four-fifths; farm work is under a fifth, mostly agricultural labourers.\"}",
+    "mla_name": "Ganpatsinh Vestabhai Vasava",
+    "mla_party": "BJP",
+    "constituency": "Mangrol (ST)",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "Wikipedia 'Tarasadi' coordinate (21.0957, 72.8225); citypopulation.de map centre (21.47, 72.952) is ~40 km off — wrong, not used",
+    "notes": "Tarsadi — Census town code 802627, Surat district, on the main stem. Population 29,305 (M 15,475 / F 13,830); effective literacy 87.90% (literates 22,639). Area 6.57 km2 (DCHB Part B). MLA: Mangrol (ST) — Ganpatsinh Vestabhai Vasava (BJP), 2022. Tarsadi (M), Census town code 802627 (Census spelling 'Tarsadi'; Wikipedia 'Tarasadi' — same town), in Mangrol taluka per Surat Part B town list, so in Mangrol (ST) AC. 9.44 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8225,
+     21.0957
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bharthana Kosad",
+    "state": "Gujarat",
+    "population_2011": 5679,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 4.31,
+    "population_density_per_sqkm": 1317.6,
+    "literacy_pct": 67.22,
+    "sex_ratio": 935,
+    "urban_pct": 79.74,
+    "rural_pct": 20.26,
+    "urban_rural_basis": "Surat district, Census 2011 (urban 79.74%)",
+    "livelihoods": "{\"cultivators_pct\": 4.3, \"agricultural_labourers_pct\": 12.8, \"household_industry_pct\": 1.6, \"other_workers_pct\": 81.3, \"basis\": \"Surat district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over four-fifths; farm work is under a fifth, mostly agricultural labourers.\"}",
+    "mla_name": "Mukeshbhai Zinabhai Patel",
+    "mla_party": "BJP",
+    "constituency": "Olpad",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "citypopulation.de map centre (21.267, 72.871); no Wikipedia/Nominatim town point",
+    "notes": "Bharthana Kosad — Census town code 524203, Surat district, on the main stem. Population 5,679 (M 2,935 / F 2,744); effective literacy 67.22% (literates 3,135). Area 4.31 km2 (DCHB Part B). MLA: Olpad — Mukeshbhai Zinabhai Patel (BJP), 2022. Bharthana Kosad (CT), Census town code 524203. Olpad AC comprises Olpad Taluka + Choryasi (Part) villages including Bharthana Kosad (ECI Delimitation Order No. 33, Gujarat 2008). 4.01 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.871,
+     21.267
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Ichchhapor",
+    "state": "Gujarat",
+    "population_2011": 12097,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 3.17,
+    "population_density_per_sqkm": 3816.1,
+    "literacy_pct": 89.95,
+    "sex_ratio": 733,
+    "urban_pct": 79.74,
+    "rural_pct": 20.26,
+    "urban_rural_basis": "Surat district, Census 2011 (urban 79.74%)",
+    "livelihoods": "{\"cultivators_pct\": 4.3, \"agricultural_labourers_pct\": 12.8, \"household_industry_pct\": 1.6, \"other_workers_pct\": 81.3, \"basis\": \"Surat district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over four-fifths; farm work is under a fifth, mostly agricultural labourers.\"}",
+    "mla_name": "Sandip Desai",
+    "mla_party": "BJP",
+    "constituency": "Choryasi",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Ichchhapor — Census town code 524204, Surat district, on the main stem. Population 12,097 (M 6,980 / F 5,117); effective literacy 89.95% (literates 9,574). Area 3.17 km2 (DCHB Part B). MLA: Choryasi — Sandip Desai (BJP), 2022. Ichchhapor (CT), Census town code 524204, in Choryasi taluka, so in Choryasi AC. 4.75 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.7327,
+     21.1946
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Limla",
+    "state": "Gujarat",
+    "population_2011": 3683,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 0.25,
+    "population_density_per_sqkm": 14732.0,
+    "literacy_pct": 97.61,
+    "sex_ratio": 916,
+    "urban_pct": 79.74,
+    "rural_pct": 20.26,
+    "urban_rural_basis": "Surat district, Census 2011 (urban 79.74%)",
+    "livelihoods": "{\"cultivators_pct\": 4.3, \"agricultural_labourers_pct\": 12.8, \"household_industry_pct\": 1.6, \"other_workers_pct\": 81.3, \"basis\": \"Surat district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over four-fifths; farm work is under a fifth, mostly agricultural labourers.\"}",
+    "mla_name": "Sandip Desai",
+    "mla_party": "BJP",
+    "constituency": "Choryasi",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Limla — Census town code 524205, Surat district, on the main stem. Population 3,683 (M 1,922 / F 1,761); effective literacy 97.61% (literates 3,425). Area 0.25 km2 (DCHB Part B). MLA: Choryasi — Sandip Desai (BJP), 2022. Limla (CT), Census town code 524205, in Choryasi taluka, so in Choryasi AC. Literacy 97.61% is very high but DCHB-verified (same values in all three Part B repeats). 2.78 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.7079,
+     21.1737
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Mora",
+    "state": "Gujarat",
+    "population_2011": 13924,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 7.45,
+    "population_density_per_sqkm": 1869.0,
+    "literacy_pct": 96.1,
+    "sex_ratio": 253,
+    "urban_pct": 79.74,
+    "rural_pct": 20.26,
+    "urban_rural_basis": "Surat district, Census 2011 (urban 79.74%)",
+    "livelihoods": "{\"cultivators_pct\": 4.3, \"agricultural_labourers_pct\": 12.8, \"household_industry_pct\": 1.6, \"other_workers_pct\": 81.3, \"basis\": \"Surat district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over four-fifths; farm work is under a fifth, mostly agricultural labourers.\"}",
+    "mla_name": "Sandip Desai",
+    "mla_party": "BJP",
+    "constituency": "Choryasi",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "mapsofindia.com (21.1717, 72.6712); wikiedit coordinate (21.1668, 72.6802) is close",
+    "notes": "Mora — Census town code 524206, Surat district, on the main stem (port town). Population 13,924 (M 11,115 / F 2,809); effective literacy 96.10% (literates 12,481). Area 7.45 km2 (DCHB Part B). MLA: Choryasi — Sandip Desai (BJP), 2022. Mora (CT), Census town code 524206, in Choryasi taluka, so in Choryasi AC. Sex ratio 253 and literacy 96.10% are both extreme but DCHB-verified (same values in all three Part B repeats; male literacy 97.0%, female 92.0%) — a male-migrant-worker port town. 1.67 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.6712,
+     21.1717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Surat",
+    "state": "Gujarat",
+    "population_2011": 4501610,
+    "population_basis": "Census 2011 (M Corp. + OG)",
+    "area_km2": 375.3,
+    "population_density_per_sqkm": 11994.7,
+    "literacy_pct": 87.86,
+    "sex_ratio": 754,
+    "urban_pct": 79.74,
+    "rural_pct": 20.26,
+    "urban_rural_basis": "Surat district, Census 2011 (urban 79.74%)",
+    "livelihoods": "{\"cultivators_pct\": 4.3, \"agricultural_labourers_pct\": 12.8, \"household_industry_pct\": 1.6, \"other_workers_pct\": 81.3, \"basis\": \"Surat district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over four-fifths; farm work is under a fifth, mostly agricultural labourers.\"}",
+    "mla_name": "Purnesh Modi",
+    "mla_party": "BJP",
+    "constituency": "Surat West",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "Wikipedia coordinate (21.205, 72.84); Nominatim city point (21.2095, 72.8317) agrees; older infobox figure 21.1702, 72.8311 (2020 mirror) not used",
+    "notes": "Surat — Census town code 802629, Surat district, on the main stem. Population 4,501,610 (M 2,565,803 / F 1,935,807); effective literacy 87.86% (literates 3,468,559). Area 375.30 km2 (DCHB Part B town row, paired with the +OG population). MLA: Surat West — Purnesh Modi (BJP), 2022. Surat (M Corp. + OG), Census town code 802629: Surat (M Corp.) 4,467,797 + Surat (M Corp. + OG) (Part) 33,813. Traps: Wikipedia infobox 4,467,797 is the M Corp. alone; Surat Municipal Corporation's own site gives 4,466,826 (971 fewer); Urban Agglomeration 4,591,246 must NOT be used. Area variant: Town Release xlsx gives 335.82 km2 paired with the 4,467,797 M Corp.-alone population; 375.30 km2 (Part B town row) is used with the +OG total. The city spans 7 Assembly seats (Surat East/West/North, Majura, Karanj, Olpad, Choryasi); Surat West is recorded (riverfront west bank / Adajan side). 1.44 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317,
+     21.2095
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Hajira",
+    "state": "Gujarat",
+    "population_2011": 5562,
+    "population_basis": "Census 2011 (INA)",
+    "area_km2": 52.67,
+    "population_density_per_sqkm": 105.6,
+    "literacy_pct": 88.53,
+    "sex_ratio": 648,
+    "urban_pct": 79.74,
+    "rural_pct": 20.26,
+    "urban_rural_basis": "Surat district, Census 2011 (urban 79.74%)",
+    "livelihoods": "{\"cultivators_pct\": 4.3, \"agricultural_labourers_pct\": 12.8, \"household_industry_pct\": 1.6, \"other_workers_pct\": 81.3, \"basis\": \"Surat district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over four-fifths; farm work is under a fifth, mostly agricultural labourers.\"}",
+    "mla_name": "Sandip Desai",
+    "mla_party": "BJP",
+    "constituency": "Choryasi",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Gujarat Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Gujarat Assembly Election 2022)",
+    "coord_source": "Wikipedia coordinate (21.161, 72.664); Nominatim village point (21.0956, 72.6466) is ~7 km off — that is the revenue village, not the INA/port",
+    "notes": "Hajira — Census town code 802630, Surat district, at the mouth of the Tapi (Hazira port). Population 5,562 (M 3,375 / F 2,187); effective literacy 88.53% (literates 4,417). Area 52.67 km2 (DCHB Part B). MLA: Choryasi — Sandip Desai (BJP), 2022. Hajira (INA — Industrial Notified Area), Census town code 802630; the town is spelled 'Hajira' in the Census and 'Hazira' in common use. TRAP: the 16,724 figure from village-listing sites is the REVENUE VILLAGE Hajira (village code 524181, area 2,012.5 ha, Chorasi taluka) — a different Census unit; the town row uses the INA figure 5,562. 0.85 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.664,
+     21.161
+    ]
+   }
+  }
+ ]
+}

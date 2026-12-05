@@ -1,0 +1,102 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 4842584,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 74.0576E/23.1455N) around the Mahi centreline: OSM relation 11891250 (near Minda village, south of Sardarpur, Dhar district, Madhya Pradesh to the Gulf of Khambhat near Kathana, Anand district, Gujarat, 555.3 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 10215,
+  "centreline_length_km": 555.3,
+  "cells_in_buffer": 12966,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": 5094746,
+   "status": "computed",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": 1296724
+  }
+ },
+ "towns": [
+  {
+   "town": "Banswara",
+   "state": "Rajasthan",
+   "population_2011": 99969,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kadana",
+   "state": "Gujarat",
+   "population_2011": 1520,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Lunawada",
+   "state": "Gujarat",
+   "population_2011": 36954,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sevalia",
+   "state": "Gujarat",
+   "population_2011": 457,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Vasad",
+   "state": "Gujarat",
+   "population_2011": 14384,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Borsad",
+   "state": "Gujarat",
+   "population_2011": 63377,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Vadodara",
+   "state": "Gujarat",
+   "population_2011": 1670806,
+   "basis": "Census 2011 (M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Anand",
+   "state": "Gujarat",
+   "population_2011": 198282,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Khambhat",
+   "state": "Gujarat",
+   "population_2011": 83715,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sarod",
+   "state": "Gujarat",
+   "population_2011": 7854,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled row for row from people.csv (Census 2011 town-proper figures), as in the Subarnarekha population.json. No town populations are invented here. Vadodara (20.9 km) and Anand (16.2 km) are flagged basin towns — included in people.csv on the Mahanadi Raipur precedent, never presented as river towns."
+}

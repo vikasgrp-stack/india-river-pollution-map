@@ -1,0 +1,317 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vadodara Enviro Channel (VECL)",
+        "industry_type": "effluent conveyance channel (industrial)",
+        "town": "Sarod",
+        "state": "Gujarat",
+        "drain_name": "Mahi estuary (J-Point)",
+        "effluent_mld": 145,
+        "effluent_source": "Design average flow \u2014 CPCB ECPL report, Feb 2010 (NOT a measured discharge). The same report also prints design capacity 295 MLD (incl. free board) and a contradictory 'peak 145 / average 218 MLD' pairing; the NGT joint committee report in OA 276/2022 independently states the channel was 'designed for an average flow of 145 MLD'. No published measured daily discharge found.",
+        "coord_status": "Discharge point J-Point plotted at Sarod village point (22.1644, 72.7404); ECPL report: J-Point is downstream of Sarod village, Jambusar taluka, Bharuch district; no published GPS coordinates for J-Point itself",
+        "source_name": "Central Pollution Control Board \u2014 Report on Effluent Conveyance System (M/s ECPL) for Nandesari Industrial Area and industries located near Vadodara, Gujarat (Feb 2010)",
+        "source_url": "https://www.indiaenvironmentportal.org.in/reports-and-documents/report-on-effluent-conveyance-system-ms-ecpl-for-nandesari-industrial-area-and-industries-located-near-vadodara-gujarat/",
+        "as_of": "Feb 2010",
+        "notes": "55.30 km U-shaped brick-masonry channel (RCC slab cover), commissioned 1983, gravity flow, from the Dhanora take-off point near Nandesari to J-Point in the Mahi estuary. 46 member industries, 34 discharging (Feb 2010); 250+ units per VECL's own site; 37 direct members incl. 2 CETPs serving 300+ MSME units per the NGT joint committee report (2022). Two holding lagoons, 18.12 MLD each (one standby). Committed total across members 11.882 MGD, about 54.02 MLD (Annexure-III B). VECL's site also claims potential to recycle about 20-30 MLD \u2014 a recycling POTENTIAL, not a discharge figure."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.7404,
+          22.1644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nandesari CETP (Nandesari Industries Association)",
+        "industry_type": "common effluent treatment plant (CETP)",
+        "town": "Nandesari",
+        "state": "Gujarat",
+        "drain_name": "Mahi (via VECL channel)",
+        "effluent_mld": 2.25,
+        "effluent_source": "Treated effluent discharged to Pumping Station-I, Dhanora \u2014 CPCB ECPL report, Feb 2010 (\u00a73.1.1). Design capacity 5.5 MLD and average inflow about 2.0 MLD in the same report; a later NIA training report gives design capacity 12.5 MLD; an EIA application (2019) seeks expansion 12 to 20 MLD.",
+        "coord_status": "Plant-gate coordinates published in EIA Form 1 (bounded polygon 22.409262-22.411465 N, 73.097683-73.098770 E; centre used)",
+        "source_name": "Central Pollution Control Board \u2014 Report on Effluent Conveyance System (M/s ECPL) for Nandesari Industrial Area and industries located near Vadodara, Gujarat (Feb 2010)",
+        "source_url": "https://www.indiaenvironmentportal.org.in/reports-and-documents/report-on-effluent-conveyance-system-ms-ecpl-for-nandesari-industrial-area-and-industries-located-near-vadodara-gujarat/",
+        "as_of": "Feb 2010",
+        "notes": "GIDC Nandesari estate (est. 1969, about 17 km NW of Vadodara, about 2.5 sq km, about 170 industries, mostly chemical). CETP est. 1984; Nandesari Industries Association took over O&M Nov 1994. Receives effluent by tanker from about 170 member industries; domestic wastewater about 150 KLD from the colony is added. Committed quantity 0.750 MGD, about 3.41 MLD (Annexure-III B). EIA expansion proposal: environmentclearance.nic.in (proposal SIA/GJ/MIS/38624/2012)."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0982,
+          22.4104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Deepak Nitrite Ltd",
+        "industry_type": "chemicals (nitrites / intermediates)",
+        "town": "Nandesari",
+        "state": "Gujarat",
+        "drain_name": "Mahi (via VECL channel)",
+        "effluent_mld": 1.3,
+        "effluent_source": "Treated effluent discharged to Pumping Station-I, Dhanora \u2014 CPCB ECPL report, Feb 2010 (\u00a73.1.1). Note: Deepak Nitrite does not appear in the report's Annexure-III A/B member lists.",
+        "coord_status": "Nandesari GIDC estate reference point (CETP coordinates 22.4104, 73.0982); no plant-gate coordinates published for this unit",
+        "source_name": "Central Pollution Control Board \u2014 Report on Effluent Conveyance System (M/s ECPL) for Nandesari Industrial Area and industries located near Vadodara, Gujarat (Feb 2010)",
+        "source_url": "https://www.indiaenvironmentportal.org.in/reports-and-documents/report-on-effluent-conveyance-system-ms-ecpl-for-nandesari-industrial-area-and-industries-located-near-vadodara-gujarat/",
+        "as_of": "Feb 2010",
+        "notes": "Discharges with the Nandesari CETP effluent into Pumping Station-I at the Dhanora take-off point. No committed quantity listed for this unit in Annexure-III B."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0982,
+          22.4104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ineos ABS Ltd",
+        "industry_type": "plastics / resins (ABS)",
+        "town": "Nandesari",
+        "state": "Gujarat",
+        "drain_name": "Mahi (via VECL channel)",
+        "effluent_mld": 1.0,
+        "effluent_source": "Treated effluent discharged to Pumping Station-I, Dhanora \u2014 CPCB ECPL report, Feb 2010 (\u00a73.1.1). Committed quantity 0.138 MGD, about 0.63 MLD (Annexure-III B) \u2014 lower than the 1.0 MLD discharge figure in the report body; both figures are recorded.",
+        "coord_status": "Nandesari GIDC estate reference point (CETP coordinates 22.4104, 73.0982); no plant-gate coordinates published for this unit",
+        "source_name": "Central Pollution Control Board \u2014 Report on Effluent Conveyance System (M/s ECPL) for Nandesari Industrial Area and industries located near Vadodara, Gujarat (Feb 2010)",
+        "source_url": "https://www.indiaenvironmentportal.org.in/reports-and-documents/report-on-effluent-conveyance-system-ms-ecpl-for-nandesari-industrial-area-and-industries-located-near-vadodara-gujarat/",
+        "as_of": "Feb 2010",
+        "notes": "Spelled 'Ineous ABS' in the CPCB report body. Discharges with the Nandesari CETP effluent into Pumping Station-I at Dhanora."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0982,
+          22.4104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Indo Nippon Chemicals",
+        "industry_type": "chemicals",
+        "town": "Nandesari",
+        "state": "Gujarat",
+        "drain_name": "Mahi (via VECL channel)",
+        "effluent_mld": 0.05,
+        "effluent_source": "Treated effluent discharged to Pumping Station-I, Dhanora \u2014 CPCB ECPL report, Feb 2010 (\u00a73.1.1). Note: Indo Nippon does not appear in the report's Annexure-III A/B member lists.",
+        "coord_status": "Nandesari GIDC estate reference point (CETP coordinates 22.4104, 73.0982); no plant-gate coordinates published for this unit",
+        "source_name": "Central Pollution Control Board \u2014 Report on Effluent Conveyance System (M/s ECPL) for Nandesari Industrial Area and industries located near Vadodara, Gujarat (Feb 2010)",
+        "source_url": "https://www.indiaenvironmentportal.org.in/reports-and-documents/report-on-effluent-conveyance-system-ms-ecpl-for-nandesari-industrial-area-and-industries-located-near-vadodara-gujarat/",
+        "as_of": "Feb 2010",
+        "notes": "Smallest of the four PS-I contributors (50 KLD). No committed quantity listed for this unit in Annexure-III B."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0982,
+          22.4104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Reliance Industries Ltd (IPCL petrochemical complex)",
+        "industry_type": "petrochemicals",
+        "town": "Vadodara",
+        "state": "Gujarat",
+        "drain_name": "Mahi (via VECL channel)",
+        "effluent_mld": 15.91,
+        "effluent_source": "Committed treated effluent quantity 3.500 MGD. Committed treated effluent quantity per CPCB ECPL report, Feb 2010 (Annexure-III B); converted at 4.546 L per Imperial gallon (1 MGD = 4.546 MLD). Committed quantity, NOT a measured discharge \u2014 see industries_NOTES.md \u00a72.",
+        "coord_status": "Vadodara town point (22.30, 73.19); no plant-gate coordinates published",
+        "source_name": "Central Pollution Control Board \u2014 Report on Effluent Conveyance System (M/s ECPL) for Nandesari Industrial Area and industries located near Vadodara, Gujarat (Feb 2010)",
+        "source_url": "https://www.indiaenvironmentportal.org.in/reports-and-documents/report-on-effluent-conveyance-system-ms-ecpl-for-nandesari-industrial-area-and-industries-located-near-vadodara-gujarat/",
+        "as_of": "Feb 2010",
+        "notes": "Formerly Indian Petrochemicals Corporation Ltd (IPCL). Largest single committed quantity in Annexure-III B. Discharges through its own inlet sump (RIL/IPCL) at the Dhanora take-off point."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19,
+          22.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gujarat State Fertilizers & Chemicals Ltd (GSFC)",
+        "industry_type": "fertilizers & chemicals",
+        "town": "Vadodara",
+        "state": "Gujarat",
+        "drain_name": "Mahi (via VECL channel)",
+        "effluent_mld": 13.64,
+        "effluent_source": "Committed treated effluent quantity 3.000 MGD. Committed treated effluent quantity per CPCB ECPL report, Feb 2010 (Annexure-III B); converted at 4.546 L per Imperial gallon (1 MGD = 4.546 MLD). Committed quantity, NOT a measured discharge \u2014 see industries_NOTES.md \u00a72.",
+        "coord_status": "Vadodara town point (22.30, 73.19); no plant-gate coordinates published",
+        "source_name": "Central Pollution Control Board \u2014 Report on Effluent Conveyance System (M/s ECPL) for Nandesari Industrial Area and industries located near Vadodara, Gujarat (Feb 2010)",
+        "source_url": "https://www.indiaenvironmentportal.org.in/reports-and-documents/report-on-effluent-conveyance-system-ms-ecpl-for-nandesari-industrial-area-and-industries-located-near-vadodara-gujarat/",
+        "as_of": "Feb 2010",
+        "notes": "Second-largest committed quantity in Annexure-III B. Receives at the Koyali Point inlet sump, about 2.5 km from Dhanora. The GSFC Polymers Unit is a separate committed member (0.175 MGD) \u2014 see its own row."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19,
+          22.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sterling Gelatin",
+        "industry_type": "gelatin (food / pharma)",
+        "town": "Vadodara",
+        "state": "Gujarat",
+        "drain_name": "Mahi (via VECL channel)",
+        "effluent_mld": 5.17,
+        "effluent_source": "Committed treated effluent quantity 1.138 MGD. Committed treated effluent quantity per CPCB ECPL report, Feb 2010 (Annexure-III B); converted at 4.546 L per Imperial gallon (1 MGD = 4.546 MLD). Committed quantity, NOT a measured discharge \u2014 see industries_NOTES.md \u00a72.",
+        "coord_status": "Vadodara town point (22.30, 73.19); no plant-gate coordinates published",
+        "source_name": "Central Pollution Control Board \u2014 Report on Effluent Conveyance System (M/s ECPL) for Nandesari Industrial Area and industries located near Vadodara, Gujarat (Feb 2010)",
+        "source_url": "https://www.indiaenvironmentportal.org.in/reports-and-documents/report-on-effluent-conveyance-system-ms-ecpl-for-nandesari-industrial-area-and-industries-located-near-vadodara-gujarat/",
+        "as_of": "Feb 2010",
+        "notes": "Third-largest committed quantity in Annexure-III B. Distinct from Sterling Biotech Ltd (0.132 MGD committed), which is not rowed separately \u2014 see NOTES \u00a72."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19,
+          22.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gujarat Alkalies and Chemicals Ltd (GACL)",
+        "industry_type": "chemicals (chlor-alkali)",
+        "town": "Vadodara",
+        "state": "Gujarat",
+        "drain_name": "Mahi (via VECL channel)",
+        "effluent_mld": 3.33,
+        "effluent_source": "Committed treated effluent quantity 0.733 MGD. Committed treated effluent quantity per CPCB ECPL report, Feb 2010 (Annexure-III B); converted at 4.546 L per Imperial gallon (1 MGD = 4.546 MLD). Committed quantity, NOT a measured discharge \u2014 see industries_NOTES.md \u00a72.",
+        "coord_status": "Vadodara town point (22.30, 73.19); no plant-gate coordinates published",
+        "source_name": "Central Pollution Control Board \u2014 Report on Effluent Conveyance System (M/s ECPL) for Nandesari Industrial Area and industries located near Vadodara, Gujarat (Feb 2010)",
+        "source_url": "https://www.indiaenvironmentportal.org.in/reports-and-documents/report-on-effluent-conveyance-system-ms-ecpl-for-nandesari-industrial-area-and-industries-located-near-vadodara-gujarat/",
+        "as_of": "Feb 2010",
+        "notes": "Discharges through Pumping Station-II at the Dhanora take-off point (with GPPL, Jayant Agro-Organic, GSFC Polymers Unit, DACL)."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19,
+          22.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Indian Oil Corporation Ltd \u2014 Gujarat Refinery (IOCL)",
+        "industry_type": "oil refinery",
+        "town": "Vadodara",
+        "state": "Gujarat",
+        "drain_name": "Mahi (via VECL channel)",
+        "effluent_mld": 3.18,
+        "effluent_source": "Committed treated effluent quantity 0.700 MGD. Committed treated effluent quantity per CPCB ECPL report, Feb 2010 (Annexure-III B); converted at 4.546 L per Imperial gallon (1 MGD = 4.546 MLD). Committed quantity, NOT a measured discharge \u2014 see industries_NOTES.md \u00a72.",
+        "coord_status": "Vadodara town point (22.30, 73.19); no plant-gate coordinates published",
+        "source_name": "Central Pollution Control Board \u2014 Report on Effluent Conveyance System (M/s ECPL) for Nandesari Industrial Area and industries located near Vadodara, Gujarat (Feb 2010)",
+        "source_url": "https://www.indiaenvironmentportal.org.in/reports-and-documents/report-on-effluent-conveyance-system-ms-ecpl-for-nandesari-industrial-area-and-industries-located-near-vadodara-gujarat/",
+        "as_of": "Feb 2010",
+        "notes": "Receives at the Koyali Point inlet sump, about 2.5 km from Dhanora (with GSFC). The Mini river passes between Nandesari and the refinery complex and receives industrial and domestic wastewater downstream, mostly storm-water drain passed through IOCL \u2014 see NOTES \u00a75."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19,
+          22.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gujarat Industries Power Company Ltd (GIPCL)",
+        "industry_type": "power project",
+        "town": "Vadodara",
+        "state": "Gujarat",
+        "drain_name": "Mahi (via VECL channel)",
+        "effluent_mld": 1.59,
+        "effluent_source": "Committed treated effluent quantity 0.350 MGD. Committed treated effluent quantity per CPCB ECPL report, Feb 2010 (Annexure-III B); converted at 4.546 L per Imperial gallon (1 MGD = 4.546 MLD). Committed quantity, NOT a measured discharge \u2014 see industries_NOTES.md \u00a72.",
+        "coord_status": "Vadodara town point (22.30, 73.19); no plant-gate coordinates published",
+        "source_name": "Central Pollution Control Board \u2014 Report on Effluent Conveyance System (M/s ECPL) for Nandesari Industrial Area and industries located near Vadodara, Gujarat (Feb 2010)",
+        "source_url": "https://www.indiaenvironmentportal.org.in/reports-and-documents/report-on-effluent-conveyance-system-ms-ecpl-for-nandesari-industrial-area-and-industries-located-near-vadodara-gujarat/",
+        "as_of": "Feb 2010",
+        "notes": "Gas-based power project in the industrial complex between Vadodara and Nandesari."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19,
+          22.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "GSFC Polymers Unit",
+        "industry_type": "polymers",
+        "town": "Vadodara",
+        "state": "Gujarat",
+        "drain_name": "Mahi (via VECL channel)",
+        "effluent_mld": 0.8,
+        "effluent_source": "Committed treated effluent quantity 0.175 MGD. Committed treated effluent quantity per CPCB ECPL report, Feb 2010 (Annexure-III B); converted at 4.546 L per Imperial gallon (1 MGD = 4.546 MLD). Committed quantity, NOT a measured discharge \u2014 see industries_NOTES.md \u00a72.",
+        "coord_status": "Vadodara town point (22.30, 73.19); no plant-gate coordinates published",
+        "source_name": "Central Pollution Control Board \u2014 Report on Effluent Conveyance System (M/s ECPL) for Nandesari Industrial Area and industries located near Vadodara, Gujarat (Feb 2010)",
+        "source_url": "https://www.indiaenvironmentportal.org.in/reports-and-documents/report-on-effluent-conveyance-system-ms-ecpl-for-nandesari-industrial-area-and-industries-located-near-vadodara-gujarat/",
+        "as_of": "Feb 2010",
+        "notes": "Separate committed member from GSFC (fertilizers & chemicals). Discharges through Pumping Station-II at Dhanora."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19,
+          22.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Enviro Infrastructure Co. Ltd (EICL)",
+        "industry_type": "common effluent treatment plant (CETP)",
+        "town": "Vadodara",
+        "state": "Gujarat",
+        "drain_name": "Mahi (via VECL channel)",
+        "effluent_mld": 0.45,
+        "effluent_source": "Committed treated effluent quantity 0.100 MGD. Committed treated effluent quantity per CPCB ECPL report, Feb 2010 (Annexure-III B); converted at 4.546 L per Imperial gallon (1 MGD = 4.546 MLD). Committed quantity, NOT a measured discharge \u2014 see industries_NOTES.md \u00a72.",
+        "coord_status": "Vadodara town point (22.30, 73.19); plant location within the channel corridor not published",
+        "source_name": "Central Pollution Control Board \u2014 Report on Effluent Conveyance System (M/s ECPL) for Nandesari Industrial Area and industries located near Vadodara, Gujarat (Feb 2010)",
+        "source_url": "https://www.indiaenvironmentportal.org.in/reports-and-documents/report-on-effluent-conveyance-system-ms-ecpl-for-nandesari-industrial-area-and-industries-located-near-vadodara-gujarat/",
+        "as_of": "Feb 2010",
+        "notes": "Second 'Common ETP' in the Annexure-III B member list (the other is the Nandesari CETP). Plant location not published \u2014 it serves units along the channel, most likely in the Padra/Jambusar belt. A Govt of Gujarat project concept note for a final polishing CETP at Vadodara also refers to '2 Major CETPs' on the channel, consistent with NIA CETP + EICL."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19,
+          22.3
+        ]
+      }
+    }
+  ]
+}

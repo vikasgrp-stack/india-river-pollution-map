@@ -1,0 +1,182 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 8820663,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 84.5111E/26.5763N) around the Gandak centreline, INDIAN STRETCH ONLY: OSM relation 4839382 main_stream ways, India-Nepal border at Triveni to the Ganga confluence at Sonepur/Hajipur, 298.6 km. GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 5810,
+  "centreline_length_km": 298.6,
+  "cells_in_buffer": 7583,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": 8424919,
+   "status": "computed",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": 757914
+  }
+ },
+ "towns": [
+  {
+   "town": "Maharajganj",
+   "state": "Uttar Pradesh",
+   "population_2011": 33930,
+   "basis": "Census 2011 (NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Gorakhpur",
+   "state": "Uttar Pradesh",
+   "population_2011": 673446,
+   "basis": "Census 2011 (M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Khadda",
+   "state": "Uttar Pradesh",
+   "population_2011": 16117,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bagaha",
+   "state": "Bihar",
+   "population_2011": 112634,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Padrauna",
+   "state": "Uttar Pradesh",
+   "population_2011": 49723,
+   "basis": "Census 2011 (NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sewarhi",
+   "state": "Uttar Pradesh",
+   "population_2011": 23077,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bettiah",
+   "state": "Bihar",
+   "population_2011": 132209,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Deoria",
+   "state": "Uttar Pradesh",
+   "population_2011": 129479,
+   "basis": "Census 2011 (NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Gopalganj",
+   "state": "Bihar",
+   "population_2011": 67339,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Siwan",
+   "state": "Bihar",
+   "population_2011": 135066,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Barauli",
+   "state": "Bihar",
+   "population_2011": 41877,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Areraj",
+   "state": "Bihar",
+   "population_2011": 26014,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Motihari",
+   "state": "Bihar",
+   "population_2011": 126158,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kesaria",
+   "state": "Bihar",
+   "population_2011": 18984,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sahebganj",
+   "state": "Bihar",
+   "population_2011": 23224,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chapra",
+   "state": "Bihar",
+   "population_2011": 202352,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Muzaffarpur",
+   "state": "Bihar",
+   "population_2011": 354462,
+   "basis": "Census 2011 (M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Lalganj",
+   "state": "Bihar",
+   "population_2011": 37098,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sonepur",
+   "state": "Bihar",
+   "population_2011": 37776,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Hajipur",
+   "state": "Bihar",
+   "population_2011": 147688,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled at assembly (2026-11-28) row for row from people.csv (Census 2011 town-proper figures); the 7 provisional brief-town rows with null populations were deleted. 11 in-corridor towns (<=10 km) + 9 flagged basin towns; the furthest is Gorakhpur at 69.99 km (division HQ, largest city in the basin's UP reach; distance stated on the row). No town populations are invented here."
+}

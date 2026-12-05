@@ -1,0 +1,2525 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-001",
+    "plant_name": "Boharda STP 21 MLD",
+    "town": "Burhanpur",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "21",
+    "operational_status": "operational",
+    "utilised_mld": "9",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.3118839",
+    "longitude": "76.2291992",
+    "geocode_display_name": "Burhanpur, Burhanpur Nagar Tahsil, Burhanpur, Madhya Pradesh, 450331, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-I 'Details of Operational STPs in the State' #30 (Burhanpur (M Corp.)-Boharda, 21 MLD, utilised 9 MLD, reuse 5.5 MLD, Amrut 1.0, Operational, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Madhya Pradesh annexure #35 (Burhanpur 21 MLD, Work in progress, utilised 0 — superseded status and utilisation, see NOTES)",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2291992,
+     21.3118839
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-002",
+    "plant_name": "Burhanpur STP 4.5 MLD",
+    "town": "Burhanpur",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "4.5",
+    "operational_status": "operational",
+    "utilised_mld": "2.3",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.3118839",
+    "longitude": "76.2291992",
+    "geocode_display_name": "Burhanpur, Burhanpur Nagar Tahsil, Burhanpur, Madhya Pradesh, 450331, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-I #31 (Burhanpur (M Corp.), 4.5 MLD, utilised 2.3 MLD, reuse 0.46 MLD, European Union, operational, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Madhya Pradesh annexure #20 (Burhanpur 4.5 MLD, Non-Operational, utilised 0 — superseded status and utilisation, see NOTES)",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2291992,
+     21.3118839
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-003",
+    "plant_name": "Burhanpur STP 18 MLD",
+    "town": "Burhanpur",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "18",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.3118839",
+    "longitude": "76.2291992",
+    "geocode_display_name": "Burhanpur, Burhanpur Nagar Tahsil, Burhanpur, Madhya Pradesh, 450331, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II 'Details of Under Construction STPs in the State' #22 (Burhanpur, 18 MLD, 1 STP, 5% physical progress in July, Work in progress, completion Aug-27, Amrut 2.0)",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2291992,
+     21.3118839
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-004",
+    "plant_name": "Nepanagar STP 3 MLD",
+    "town": "Nepanagar",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "3",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.4641072",
+    "longitude": "76.3968819",
+    "geocode_display_name": "Nepanagar, MD5106, Nepanagar, Nepanagar Tahsil, Burhanpur, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II 'Details of Proposed STPs in the State' #99 (NEPANAGAR, 3 MLD, 1 STP, 25% physical progress, Work Started, completion Sep-27, SBM 2.0); classified 'proposed' — it sits in the MPR's Proposed table, see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3968819,
+     21.4641072
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-005",
+    "plant_name": "Nepanagar STP 0.7 MLD",
+    "town": "Nepanagar",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "0.7",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.4641072",
+    "longitude": "76.3968819",
+    "geocode_display_name": "Nepanagar, MD5106, Nepanagar, Nepanagar Tahsil, Burhanpur, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II 'Details of Proposed STPs in the State' #100 (NEPANAGAR, 0.7 MLD, 1 STP, 0% physical progress, Work Started, completion Sep-27, SBM 2.0); classified 'proposed' — it sits in the MPR's Proposed table, see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3968819,
+     21.4641072
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-006",
+    "plant_name": "Multai STP 0.85 MLD",
+    "town": "Multai",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "0.85",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.7828449",
+    "longitude": "78.2635080",
+    "geocode_display_name": "Multai, SH41, Multai, Chandora Khurd, Multai Tahsil, Betul, Madhya Pradesh, 460661, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II 'Details of Proposed STPs in the State' #231 (MULTAI, 0.85 MLD, 1 STP, 0% physical progress, Work Order Issued, completion Dec-27, SBM 2.0); Multai is the origin town of the Tapi, see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.263508,
+     21.7828449
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-007",
+    "plant_name": "Shivajinagar STP 48 MLD",
+    "town": "Jalgaon",
+    "state": "Maharashtra",
+    "technology": "",
+    "capacity_mld": "48",
+    "operational_status": "operational",
+    "utilised_mld": "12",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.0100695",
+    "longitude": "75.5696003",
+    "geocode_display_name": "Jalgaon, Maharashtra, 425001, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Jul 2025 (NMCG) — Annexure-II 'Details of 171 existing STP in the State' #79 (Jalgoan City Municipal Corporation, Shivajinagar, Jalgaon, 48 MLD, Operational, utilised 12 MLD, Non-Comply); river-wise gap-analysis table (Girna, Malegaon to Jalgaon: Jalgaon 48 MLD STP, 100% civil + mechanical work, 95% sewer network, 'STP will be operational by June 2024' — stale wording, see NOTES); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row — the Jalgaon STP postdates the inventory",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.5696003,
+     21.0100695
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-008",
+    "plant_name": "Nandurbar STP 17.5 MLD",
+    "town": "Nandurbar",
+    "state": "Maharashtra",
+    "technology": "SBR",
+    "capacity_mld": "17.5",
+    "operational_status": "operational",
+    "utilised_mld": "9.3",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.3637780",
+    "longitude": "74.2411418",
+    "geocode_display_name": "Nandurbar, Nandurbar Taluka, Nandurbar, Maharashtra, 425412, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Jul 2025 (NMCG) — Annexure-II #81 (Nandurbar Municipal Council, Nandurbar, 17.5 MLD, Operational, utilised 9.3 MLD, Non-Comply); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Maharashtra annexure #92 (Nandurbar 17.5 MLD SBR, Nov-2018, Operational, utilised 9.3, Comply — compliance flag superseded by the Jul 2025 MPR flag; both flags are artefacts, not grades, see NOTES)",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2411418,
+     21.363778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-009",
+    "plant_name": "Shirpur STP 12.5 MLD",
+    "town": "Shirpur",
+    "state": "Maharashtra",
+    "technology": "SBR",
+    "capacity_mld": "12.5",
+    "operational_status": "operational",
+    "utilised_mld": "6",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.3527715",
+    "longitude": "74.8841836",
+    "geocode_display_name": "Shirpur, Shirpur Taluka, Dhule, Maharashtra, 425405, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Jul 2025 (NMCG) — Annexure-II #80 (Shirpur Municipal Council, Shirpur, 12.5 MLD, Operational, utilised 6 MLD, Comply); river-wise gap-analysis table (Tapi, Raver to Shahada: Shirpur 12.50 MLD STP in working condition, SBR, aeration and chlorination, sewage generation 5 MLD); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Maharashtra annexure #91 (Shirpur 12.5 MLD SBR, 2017, Operational, utilised 8.64, Comply — superseded utilisation, see NOTES)",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.8841836,
+     21.3527715
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-010",
+    "plant_name": "Dhule STP 17 MLD",
+    "town": "Dhule",
+    "state": "Maharashtra",
+    "technology": "",
+    "capacity_mld": "17",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "20.8980000",
+    "longitude": "74.7732000",
+    "geocode_display_name": "Dhule, Dhule Taluka, Dhule, Maharashtra, 424001, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Jul 2025 (NMCG) — 'Details of under construction STPs' table #11 (Dhule Municipal Corporation STP, 17 MLD, 88% of underground drainage work completed, 92% construction work of 40 MLD STP completed and 90% construction work of 17 MLD STP completed, sewer network 130 km completed + 16 km under progress, completion Apr 2026); river-wise gap-analysis table (Panzara, Varkhede to Dhule: Dhule Municipal Corporation, sewage generation 36 MLD, treatment 0, proposed STP 57 MLD — 17 + 40, see NOTES)",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.7732,
+     20.898
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-011",
+    "plant_name": "Dhule STP 40 MLD",
+    "town": "Dhule",
+    "state": "Maharashtra",
+    "technology": "",
+    "capacity_mld": "40",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "20.8980000",
+    "longitude": "74.7732000",
+    "geocode_display_name": "Dhule, Dhule Taluka, Dhule, Maharashtra, 424001, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Jul 2025 (NMCG) — 'Details of under construction STPs' table #12 (Dhule Municipal Corporation STP, 40 MLD — same entry as the 17 MLD plant: 92% construction work of the 40 MLD STP completed, completion Apr 2026); river-wise gap-analysis table (Panzara: Dhule proposed STP 57 MLD — 17 + 40, see NOTES)",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.7732,
+     20.898
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-012",
+    "plant_name": "Amalner STP 12.6 MLD",
+    "town": "Amalner",
+    "state": "Maharashtra",
+    "technology": "",
+    "capacity_mld": "12.6",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.0493189",
+    "longitude": "75.0573385",
+    "geocode_display_name": "Amalner, Railway Corters Road, Amalner, Jalgaon, Maharashtra, 425400, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Jul 2025 (NMCG) — 'Details of under construction STPs' table #10 (Amalner Municipal Council STP, 12.6 MLD, 15% work completed, sewer network 21 km of 80 km completed, completion Dec 2025); river-wise gap-analysis table (Bori, Along Amalner: Amalner 12.6 MLD STP under construction, 95% civil work completed, machinery installation pending)",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.0573385,
+     21.0493189
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-013",
+    "plant_name": "Pachora STP 9 MLD",
+    "town": "Pachora",
+    "state": "Maharashtra",
+    "technology": "",
+    "capacity_mld": "9",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "20.6562576",
+    "longitude": "75.4011092",
+    "geocode_display_name": "Pachora, Jalgaon, Maharashtra, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Jul 2025 (NMCG) — 'Details of under construction STPs' table #3 (Pachora Municipal Council STP, 9 MLD, civil work completed, machinery yet not installed, drainage network work under progress, completion Dec 2025); river-wise gap-analysis table (Hiwara, Pachora to Nimbora: Pachora 9 MLD STP under construction, civil work completed, machinery yet not installed)",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.4011092,
+     20.6562576
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-014",
+    "plant_name": "Bhusawal STP 11 MLD",
+    "town": "Bhusawal",
+    "state": "Maharashtra",
+    "technology": "",
+    "capacity_mld": "11",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "20.9946183",
+    "longitude": "75.8396297",
+    "geocode_display_name": "Bhusawal, Jalgaon, Maharashtra, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Jul 2025 (NMCG) — river-wise gap-analysis table (Tapi, Raver to Shahada: Bhusawal Municipal Council, sewage generation 11 MLD, treatment 0, gap 11 MLD, proposed STP 11 MLD, 'Proposal for closed drain system and STP is submitted to Government for approval', 'At present no treatment facility at Bhusawal', timeline not provided)",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8396297,
+     20.9946183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-015",
+    "plant_name": "Chopda STP 15 MLD",
+    "town": "Chopda",
+    "state": "Maharashtra",
+    "technology": "",
+    "capacity_mld": "15",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2471857",
+    "longitude": "75.2989555",
+    "geocode_display_name": "Chopda, Jalgaon, Maharashtra, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Jul 2025 (NMCG) — 'Details of proposed STPs' table #34 (Chopda Council, District Jalgaon, 15 MLD, SBM 2.0 STP, ground levelling work started, work order issued to Surjit Construction on 04.10.2024, completion 2026); Chopda is on the Ratnavati River, ~10 km from the Tapi — basin basis, see NOTES",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.2989555,
+     21.2471857
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-016",
+    "plant_name": "Singanpore STP 255 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "SBR",
+    "capacity_mld": "255",
+    "operational_status": "operational",
+    "utilised_mld": "177.06",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #178 (Surat Singanpore 2003/2014/2021, 255 MLD, utilised 177.06 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #174 (same capacity, utilised 183.90 MLD — Jul vintage, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure #19 (Surat Singanpore 155 MLD SBR, 2003/2014, Operational, utilised 147.58 — superseded capacity and utilisation: +100 MLD upgradation and expansion, see NOTES); Gujarat MPR Aug 2026 Table-1 (Tapi Suddhikaran) #2 (Singanpore STP Upgradation & expansion 100 MLD, SMC, total capacity 255 MLD, Operational)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-017",
+    "plant_name": "Karanj STP 211 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "IFAS",
+    "capacity_mld": "211",
+    "operational_status": "operational",
+    "utilised_mld": "179.97",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #179 (Surat Karanj 1999/2015, 211 MLD, utilised 179.97 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #175 (same capacity, utilised 159.15 MLD — Jul vintage, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure #20 (Surat Karanj 140 MLD IFAS, 1999/2015, Operational, utilised 136.59 — superseded capacity and utilisation)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-018",
+    "plant_name": "Bhatar STP 277 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "CASP+SBR",
+    "capacity_mld": "277",
+    "operational_status": "operational",
+    "utilised_mld": "156.51",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #180 (Surat Bhatar 1999/2014/2017/2022, 277 MLD, utilised 156.51 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #176 (same capacity, utilised 171.40 MLD — Jul vintage, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure #21 (Surat Bhatar 162 MLD CASP+SBR, 1999/2014/2017, Operational, utilised 165.25 — superseded capacity); Gujarat MPR Aug 2026 Table-1 #3 (Bhatar STP Augmentation 115 MLD, SMC, total capacity 277 MLD, Operational)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-019",
+    "plant_name": "Anjana STP 122 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "IFAS",
+    "capacity_mld": "122",
+    "operational_status": "operational",
+    "utilised_mld": "112.81",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #181 (Surat Anjana 1995/2007/2019, 122 MLD, utilised 112.81 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #177 (same capacity, utilised 119.51 MLD — Jul vintage, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure #22 (Surat Anjana 122 MLD IFAS, 1995/2007/2019, Operational, utilised 88.51 — superseded utilisation)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-020",
+    "plant_name": "Bamroli STP 215 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "UASB+EA+IFAS",
+    "capacity_mld": "215",
+    "operational_status": "operational",
+    "utilised_mld": "86.40",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #182 (Surat Bamroli 2008/2019/2022, 215 MLD, utilised 86.40 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #178 (same capacity, utilised 96.01 MLD — Jul vintage, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure #23 (Surat Bamroli 100 MLD UASB + Extended Aeration + IFAS, 2008/2019, Operational, utilised 77.90 — superseded capacity and utilisation)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-021",
+    "plant_name": "Bhesan STP 200 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "ASP",
+    "capacity_mld": "200",
+    "operational_status": "operational",
+    "utilised_mld": "149.96",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #183 (Surat Bhesan 1995/2009/2020, 200 MLD, utilised 149.96 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #179 (same capacity, utilised 149.61 MLD — Jul vintage, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure #24 (Surat Bhesan 100 MLD Conventional Activated Sludge Process, 1995/2009, Operational, utilised 113.08 — superseded capacity and utilisation); Gujarat MPR Aug 2026 Table-1 #1 (Bhesan STP Augmentation 100 MLD, SMC, total capacity 200 MLD, Operational)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-022",
+    "plant_name": "Khajod STP 55 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "MBBR",
+    "capacity_mld": "55",
+    "operational_status": "operational",
+    "utilised_mld": "43.57",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #184 (Surat Khajod 2011/2022, 55 MLD, utilised 43.57 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #180 (same capacity, utilised 51.13 MLD — Jul vintage, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure #25 (Surat Khajod 25 MLD MBBR, 2011, Operational, utilised 21.36 — superseded capacity and utilisation)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-023",
+    "plant_name": "Asarama STP 37.5 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "MBBR",
+    "capacity_mld": "37.5",
+    "operational_status": "operational",
+    "utilised_mld": "19.00",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #185 (Surat Asarama 2011/2022, 37.5 MLD, utilised 19.00 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #181 (same capacity, utilised 32.45 MLD — Jul vintage, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure #26 (Surat Asarama 15 MLD MBBR, 2011, Operational, utilised 19.23 — superseded capacity)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-024",
+    "plant_name": "Dindoli STP 167 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "CASP+SBR",
+    "capacity_mld": "167",
+    "operational_status": "operational",
+    "utilised_mld": "111.69",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #186 (Surat Dindoli 2012/2019, 167 MLD, utilised 111.69 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #182 (same capacity, utilised 97.49 MLD — Jul vintage, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure #27 (Surat Dindoli 167 MLD CASP+SBR, 2012/2020, Operational, utilised 33.39 — superseded utilisation)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-025",
+    "plant_name": "Variav-Kosad STP 220 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "MBBR+SBR",
+    "capacity_mld": "220",
+    "operational_status": "operational",
+    "utilised_mld": "180.90",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #187 (Surat Variav-Kosad 2012/2017, 220 MLD, utilised 180.90 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #183 (same capacity, utilised 158.68 MLD — Jul vintage, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure #28 (Surat Variav-Kosad 134 MLD MBBR+SBR, 2012/2017, Operational, utilised 119.64 — superseded capacity and utilisation)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-026",
+    "plant_name": "Gavier STP 53 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "SBR",
+    "capacity_mld": "53",
+    "operational_status": "operational",
+    "utilised_mld": "25.61",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #188 (Surat Gavier 2016, 53 MLD, utilised 25.61 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #184 (same capacity, utilised 31.38 MLD — Jul vintage, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure #29 (Surat Gavier 53 MLD SBR, 2016, Operational, utilised 5.37 — superseded utilisation); Gujarat MPR Aug 2026 Table-1 #4 (Gavier 53 MLD, expansion completed, Operational)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-027",
+    "plant_name": "Valak STP 43.24 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "43.24",
+    "operational_status": "operational",
+    "utilised_mld": "27.59",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #189 (Surat Valak, 43.24 MLD, utilised 27.59 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #185 (same capacity, utilised 22.53 MLD — Jul vintage, see NOTES); Gujarat MPR Aug 2026 Table-1 #5 (Kamrej- Valak creek 43.24 MLD, SUDA, Operational); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row — the Valak plant postdates the inventory; town is Kamrej (Valak creek, SUDA), not Surat city — see NOTES. Not the proposed Surat Valak 100 MLD plant (STP-TAP-076), which is a separate SMC proposal.",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-028",
+    "plant_name": "Kamrej STP 50.09 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "50.09",
+    "operational_status": "operational",
+    "utilised_mld": "21.90",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #194 (Kamrej, 50.09 MLD, utilised 21.90 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #190 (same capacity, utilised 24.40 MLD — Jul vintage, see NOTES); Gujarat MPR Aug 2026 Table-1 #8 (Kamrej- 50.09 MLD, SUDA: Kamrej 1 18.5 MLD + Kolvad (Vav-1) 16.09 MLD + 15.5 MLD for future — grouped row, 2 physical plants + a 15.5 MLD future component counted in the 50.09 total, see NOTES)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-029",
+    "plant_name": "Dungra STP 0.52 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.52",
+    "operational_status": "operational",
+    "utilised_mld": "0.47",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #192 (Dungra, 0.52 MLD, utilised 0.47 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #188 (same capacity, utilised 0.43 MLD — Jul vintage); Gujarat MPR Aug 2026 Table-1 #9 (Kamrej- Dungra 0.52 MLD, SUDA, Operational); town is Kamrej (SUDA cluster plant at Dungra village), see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-030",
+    "plant_name": "Kolibharthana STP 0.36 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.36",
+    "operational_status": "operational",
+    "utilised_mld": "0.32",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #193 (Kolibharthana, 0.36 MLD, utilised 0.32 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #189 (same capacity, utilised 0.30 MLD — Jul vintage); Gujarat MPR Aug 2026 Table-1 #11 (Kamrej- Kolibharthana 4.3 MLD, SUDA, Operational — conflicts with the 0.36 MLD in Annexure-I(A); the Annexure figure is used, see NOTES)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-031",
+    "plant_name": "Pasodara STP 10.02 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "10.02",
+    "operational_status": "operational",
+    "utilised_mld": "9.87",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #195 (Pasodra, 10.02 MLD, utilised 9.87 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #191 (same capacity, utilised 9.96 MLD — Jul vintage); Gujarat MPR Aug 2026 Table-1 #12 (Kamrej- Pasodara 10.02 MLD, SUDA: Pasodara 4.45 MLD + Laskana 5.57 MLD — grouped row, 2 physical plants, see NOTES)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-032",
+    "plant_name": "Kathor STP 16 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "16",
+    "operational_status": "operational",
+    "utilised_mld": "12.33",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #196 (Kathor, 16 MLD, utilised 12.33 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #192 (same capacity, utilised 15.70 MLD — Jul vintage, see NOTES); Gujarat MPR Aug 2026 Table-1 #15 (Kamrej- Kathor 16 MLD, SUDA, Operational)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-033",
+    "plant_name": "Bhartana STP 22.7 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "22.7",
+    "operational_status": "operational",
+    "utilised_mld": "15.32",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #197 (Bhartana, 22.7 MLD, utilised 15.32 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #193 (same capacity, utilised 19.77 MLD — Jul vintage, see NOTES); Gujarat MPR Aug 2026 Table-1 #7 (Bharthana SPS 1 at TPS-83, 22.7 MLD, SUDA, Operational — the Table-1 entry calls it an SPS; the Annexure-I(A) entry is an STP row, see NOTES)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-034",
+    "plant_name": "Kholeshwar STP 0.38 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.38",
+    "operational_status": "operational",
+    "utilised_mld": "0.26",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #198 (Kholeshvar, 0.38 MLD, utilised 0.26 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #194 (same capacity, utilised 0.26 MLD); Gujarat MPR Aug 2026 Table-1 #14 (Kamrej- Kholeshwar 0.33 MLD, SUDA, Under Trial Run — conflicts with Annexure-I(A) on both capacity and status; the Annexure figure is used, see NOTES)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-035",
+    "plant_name": "Karjan STP 0.76 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.76",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 (Tapi Suddhikaran) #13 (Kamrej- Karjan 0.76 MLD, SUDA, Operational); no Annexure-I(A) row and no utilisation published for this plant — capacity and status only, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-036",
+    "plant_name": "Dhoran Pardi STP 13.18 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "13.18",
+    "operational_status": "operational",
+    "utilised_mld": "0.19",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #200 (Dhoran Pardi, 13.18 MLD, utilised 0.19 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #196 (same capacity, utilised 10.42 MLD, Operational — Jul utilisation conflicts sharply with the Aug 0.19 MLD; the Aug figure is used, see NOTES); Gujarat MPR Aug 2026 Table-1 #10 (Kamrej- Dhoran Pardi 13.18 MLD, SUDA: Dhoran Pardi-2 12.5 MLD + Dhoran Creek 1.18 MLD — components sum to 13.68, not 13.18; grouped row, 2 physical plants, see NOTES)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-037",
+    "plant_name": "Bardoli STP 11.3 MLD",
+    "town": "Bardoli",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "11.3",
+    "operational_status": "operational",
+    "utilised_mld": "8.00",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.1338291",
+    "longitude": "73.1053896",
+    "geocode_display_name": "Bardoli, SH165, Bardoli, Bardoli Taluka, Surat, Gujarat, 394601, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #190 (Bardoli, 11.3 MLD, utilised 8.00 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #186 (same capacity, utilised 7.63 MLD — Jul vintage, see NOTES); Bardoli is on the Mindhola River, a Tapi tributary — basin basis, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.1053896,
+     21.1338291
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-038",
+    "plant_name": "Mandvi STP 3.5 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "3.5",
+    "operational_status": "operational",
+    "utilised_mld": "1.75",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #191 (Mandvi_S, 3.5 MLD, utilised 1.75 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #187 (same capacity, same utilisation); Gujarat MPR Aug 2026 Table-1 #30 (Mandvi STP 3.5 MLD, Operational); Mandvi here is Mandvi in Surat district on the Tapi — NOT the Kutch Mandvi plants (Mandvi-1 5.3 MLD, Mandvi-2 3.2 MLD, Annexure-I(A) #123-124), which are excluded, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-039",
+    "plant_name": "Vyara STP 6.5 MLD",
+    "town": "Vyara",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "6.5",
+    "operational_status": "operational",
+    "utilised_mld": "4.80",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.1176744",
+    "longitude": "73.3857702",
+    "geocode_display_name": "Vyara, Vyara Bypass Road, Vyara, Vyara Taluka, Tapi, Gujarat, 394650, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #145 (Vyara, 6.5 MLD, utilised 4.80 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #145 (same capacity, same utilisation); Vyara is on the Mindhola River, a Tapi tributary — basin basis, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3857702,
+     21.1176744
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-040",
+    "plant_name": "Songadh STP 4.5 MLD",
+    "town": "Songadh",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "4.5",
+    "operational_status": "operational",
+    "utilised_mld": "2.21",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.1702124",
+    "longitude": "73.5622874",
+    "geocode_display_name": "Songadh, Songadh Taluka, Tapi, Gujarat, 394670, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #148 (Songadh, 4.5 MLD, utilised 2.21 MLD, Operational, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #148 (same capacity, utilised 3.50 MLD — Jul vintage, see NOTES); Songadh is in Tapi district on the Tapi/Mindhola drainage — basin basis, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.5622874,
+     21.1702124
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-041",
+    "plant_name": "Timba STP 0.75 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.75",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 (Tapi Suddhikaran) Cluster-1 #16 (Kamrej- Timba 0.75 MLD, Operational); no Annexure-I(A) row, no utilisation published, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-042",
+    "plant_name": "Sevni STP 5.18 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "5.18",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-1 #17 (Kamrej- Sevni 5.18 MLD, Operational); no Annexure-I(A) row, no utilisation published, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-043",
+    "plant_name": "Jat Bharthana STP 0.17 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.17",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-1 #18 (Kamrej- Jat Bharthana 0.17 MLD, Operational); no Annexure-I(A) row, no utilisation published. Not the Bharthana 22.7 MLD plant (STP-TAP-033), see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-044",
+    "plant_name": "Maachi STP 0.16 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.16",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-1 #19 (Kamrej- Maachi 0.16 MLD, Operational); no Annexure-I(A) row, no utilisation published, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-045",
+    "plant_name": "Dhatva STP 0.34 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.34",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-1 #20 (Kamrej- Dhatva 0.34 MLD, Operational); no Annexure-I(A) row, no utilisation published, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-046",
+    "plant_name": "Ghala STP 1.39 MLD",
+    "town": "Kamrej",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "1.39",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2797773",
+    "longitude": "72.9482690",
+    "geocode_display_name": "Kamrej, Kamrej Taluka, Surat, Gujarat, 394180, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-2 #21 (Kamrej- Ghala 1.39 MLD, Operational); no Annexure-I(A) row, no utilisation published, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.948269,
+     21.2797773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-047",
+    "plant_name": "Bodhan STP 1.3 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "1.3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-2 #22 (Mandvi- Bodhan Village 1.3 MLD, Operational); no Annexure-I(A) row, no utilisation published, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-048",
+    "plant_name": "Khanjroli STP 0.29 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.29",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-2 #23 (Mandvi- Khanjroli 0.29 MLD, Operational); no Annexure-I(A) row, no utilisation published, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-049",
+    "plant_name": "Vaghecha STP 0.28 MLD",
+    "town": "Bardoli",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.28",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.1338291",
+    "longitude": "73.1053896",
+    "geocode_display_name": "Bardoli, SH165, Bardoli, Bardoli Taluka, Surat, Gujarat, 394601, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-3 #24 (Bardoli- Vaghecha 0.28 MLD, Operational); no Annexure-I(A) row, no utilisation published, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.1053896,
+     21.1338291
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-050",
+    "plant_name": "Bhamaiya STP 0.17 MLD",
+    "town": "Bardoli",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.17",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.1338291",
+    "longitude": "73.1053896",
+    "geocode_display_name": "Bardoli, SH165, Bardoli, Bardoli Taluka, Surat, Gujarat, 394601, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-3 #25 (Bardoli- Bhamaiya 0.17 MLD, Operational); no Annexure-I(A) row, no utilisation published, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.1053896,
+     21.1338291
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-051",
+    "plant_name": "Mori STP 0.15 MLD",
+    "town": "Bardoli",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.15",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.1338291",
+    "longitude": "73.1053896",
+    "geocode_display_name": "Bardoli, SH165, Bardoli, Bardoli Taluka, Surat, Gujarat, 394601, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-3 #26 (Bardoli- Mori 0.15 MLD, Operational); no Annexure-I(A) row, no utilisation published, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.1053896,
+     21.1338291
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-052",
+    "plant_name": "Tarsada STP 0.82 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.82",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-3 #27 (Mandvi- Tarsada 0.82 MLD, Operational); no Annexure-I(A) row, no utilisation published. Not the Tarsadi 9 MLD under-construction plant (excluded, see NOTES)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-053",
+    "plant_name": "Punagam and Unn Kosadi STP 0.65 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.65",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-4 #28 (Mandvi- Punagam + Unn Kosadi 0.65 MLD, Operational); one scheme covering two villages, counted as 1 physical plant, see NOTES; no Annexure-I(A) row, no utilisation published",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-054",
+    "plant_name": "Gamtalav Bujrang and Uskhed Khurd STP 0.45 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.45",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-4 #29 (Mandvi- Gamtalav Bujrang + Uskhed Khurd 0.45 MLD, Operational); one scheme covering two villages, counted as 1 physical plant, see NOTES; no Annexure-I(A) row, no utilisation published",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-055",
+    "plant_name": "Varachha STP 51.72 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "51.72",
+    "operational_status": "under trial run",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(A) #199 (Varachha, 51.72 MLD, utilised —, Under Trial Run, Compliance); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(A) #195 (same capacity, Under Trial Run); Gujarat MPR Aug 2026 Table-1 #6 (Kamrej- Varachha Creek 51.72 MLD, SUDA, Work 100% Completed, Non-Operational — raw sewage intake line ~50 m pending on a private-land issue; status follows Annexure-I(A), see NOTES); town is Surat (Varachha is a Surat suburb; the plant is also listed under Kamrej in Table-1)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-056",
+    "plant_name": "Koliwad STP 0.23 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.23",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-5 #31 (Mandvi- Koliwad 0.23 MLD, 0% Completed, technical sanction given in 165th TSC Committee of GWSSB, tender to be invited after revised administrative approval, land allotment proposal with Collector, Surat)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-057",
+    "plant_name": "Ratania STP 0.18 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.18",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-5 #32 (Mandvi- Ratania 0.18 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval, land allotment proposal with Revenue Department)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-058",
+    "plant_name": "Vadod STP 0.14 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.14",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-6 #33 (Mandvi- Vadod 0.14 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-059",
+    "plant_name": "Munjalav STP 0.44 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.44",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-6 #34 (Mandvi- Munjalav 0.44 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-060",
+    "plant_name": "Dharmapur STP 0.52 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.52",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-6 #35 (Mandvi- Dharmapur 0.52 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-061",
+    "plant_name": "Nogama STP 0.32 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.32",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-6 #36 (Mandvi- Nogama 0.32 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-062",
+    "plant_name": "Kolakui STP 0.15 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.15",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-6 #37 (Mandvi- Kolakui 0.15 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-063",
+    "plant_name": "Ushker and Togapur STP 0.15 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.15",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-6 #38 (Mandvi- Ushker & Togapur 0.15 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval); one scheme covering two villages, counted as 1 physical plant, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-064",
+    "plant_name": "Kharoli STP 0.54 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.54",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-7 #39 (Mandvi- Kharoli 0.54 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-065",
+    "plant_name": "Gavachhi STP 0.45 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.45",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-7 #40 (Mandvi- Gavachhi 0.45 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-066",
+    "plant_name": "Kudashi STP 0.08 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.08",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-7 #41 (Mandvi- Kudashi 0.08 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-067",
+    "plant_name": "Naren STP 0.46 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.46",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-7 #42 (Mandvi- Naren 0.46 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-068",
+    "plant_name": "Pipariya STP 0.25 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.25",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-7 #43 (Mandvi- Pipariya 0.25 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-069",
+    "plant_name": "Kevadia STP 0.21 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.21",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-7 #44 (Mandvi- Kevadia 0.21 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-070",
+    "plant_name": "Godavadi STP 0.82 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.82",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-8 #45 (Mandvi- Godavadi 0.82 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval, land is available)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-071",
+    "plant_name": "Kamlapor STP 0.33 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.33",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-8 #46 (Mandvi- Kamlapor 0.33 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval, land is available)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-072",
+    "plant_name": "Nanadpor STP 0.34 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.34",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-8 #47 (Mandvi- Nanadpor 0.34 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-073",
+    "plant_name": "Umarsadi STP 0.4 MLD",
+    "town": "Mandvi",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.4",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2549260",
+    "longitude": "73.3046407",
+    "geocode_display_name": "Mandvi, Mandvi Taluka, Surat, Gujarat, 394160, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-8 #48 (Mandvi- Umarsadi 0.4 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3046407,
+     21.254926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-074",
+    "plant_name": "Kadod-Haripura STP 2.64 MLD",
+    "town": "Bardoli",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "2.64",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.1338291",
+    "longitude": "73.1053896",
+    "geocode_display_name": "Bardoli, SH165, Bardoli, Bardoli Taluka, Surat, Gujarat, 394601, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-9 #49 (Bardoli- Kadod-Haripura 2.64 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.1053896,
+     21.1338291
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-075",
+    "plant_name": "Jakhala STP 0.18 MLD",
+    "town": "Bardoli",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.18",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.1338291",
+    "longitude": "73.1053896",
+    "geocode_display_name": "Bardoli, SH165, Bardoli, Bardoli Taluka, Surat, Gujarat, 394601, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-9 #50 (Bardoli- Jakhala 0.18 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.1053896,
+     21.1338291
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-076",
+    "plant_name": "Miyawadi STP 0.08 MLD",
+    "town": "Bardoli",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.08",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.1338291",
+    "longitude": "73.1053896",
+    "geocode_display_name": "Bardoli, SH165, Bardoli, Bardoli Taluka, Surat, Gujarat, 394601, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-9 #51 (Bardoli- Miyawadi 0.08 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.1053896,
+     21.1338291
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-077",
+    "plant_name": "Masad STP 0.46 MLD",
+    "town": "Bardoli",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "0.46",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.1338291",
+    "longitude": "73.1053896",
+    "geocode_display_name": "Bardoli, SH165, Bardoli, Bardoli Taluka, Surat, Gujarat, 394601, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Table-1 Cluster-9 #52 (Bardoli- Masad 0.46 MLD, 0% Completed, technical sanction given, tender to be invited after revised administrative approval)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.1053896,
+     21.1338291
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-078",
+    "plant_name": "Valak STP 100 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "100",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(C) 'Details of proposed STPs in the State' #5 (Surat Valak, 100 MLD, Tender online); NEW in the Aug 2026 MPR — absent from the Jul 2026 Annexure-I(C), see NOTES. Not the operational Valak 43.24 MLD plant at Kamrej (STP-TAP-027).",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-079",
+    "plant_name": "Kosad STP 90 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "90",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(C) #6 (Surat Kosad, 90 MLD, DPR under preparation, Land Issue); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(C) #7 (Surat Kosad, 75 MLD, DPR under preparation, Land Issue — superseded capacity, see NOTES)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-080",
+    "plant_name": "Gothan STP 42 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "42",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(C) #7 (Surat Gothan, 42 MLD, DPR under approval, Land Not Available); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(C) #8 (same capacity and status)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-081",
+    "plant_name": "Kanakpur-Kansad STP 53 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "53",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(C) #8 (Surat Kanakpur – Kansad, 53 MLD, Tender online); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(C) #9 (Surat Kanak – Kansad, 53 MLD, Tender to be Re-Invited)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-082",
+    "plant_name": "Saniya Hemad STP 42 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "42",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(C) #9 (Surat Saniya Hemad, 42 MLD, Tender online, Land possession awaited); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(C) #10 (same capacity, Tender to be Re-Invited); SMC tender document, Tender Notice No. DMC/Drainage/03/2026-27 (Aug 2026) — 42 MLD STP at Saniya Hemad, New East Drainage Zone-A (Varachha), estimated contract value Rs 69.43 crore, see stp_budgets_NOTES.md",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-083",
+    "plant_name": "Mota Varachha STP 143 MLD",
+    "town": "Surat",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "143",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.2094892",
+    "longitude": "72.8317058",
+    "geocode_display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395003, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(C) #10 (Surat TP-84 Mota Varachha, 143 MLD, Tender online); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(C) #11 (same capacity, Tender to be Re-Invited)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8317058,
+     21.2094892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-TAP-084",
+    "plant_name": "Kadodara STP 8 MLD",
+    "town": "Kadodara",
+    "state": "Gujarat",
+    "technology": "",
+    "capacity_mld": "8",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "21.1701180",
+    "longitude": "72.9650790",
+    "geocode_display_name": "PHC, Kadodara, NH48, Chalthan, Palsana Taluka, Surat, Gujarat, 394327, India",
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I(C) #15 (RCM Surat, Kadodara, 8 MLD, DPR under preparation); Gujarat MPR in NGT OA 673/2018, Jul 2026 (NMCG) Annexure-I(C) #16 (same capacity and status); Kadodara is in Surat district on the Mindhola drainage — basin basis, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.965079,
+     21.170118
+    ]
+   }
+  }
+ ]
+}

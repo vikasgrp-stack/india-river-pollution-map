@@ -1,0 +1,1475 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-001",
+    "plant_name": "Kotma STP 3.4 MLD",
+    "town": "Kotma",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "3.4",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.2084384",
+    "longitude": "81.9729040",
+    "geocode_display_name": "Kotma, Kotma Tehsil, Anuppur, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III 'Details of Proposed STPs in the State' #158 (KOTMA, 1 STP, 3.4 MLD, DPR Approved By SLTC, SBM 2.0); the Kewai River flows from Kotma town and joins the Sone at Cholna (MPPCB Proposed Action Plan for Rejuvenation of Sone River (Regional Office Shahdol, NGT OA 673/2018)) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.972904,
+     23.2084384
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-002",
+    "plant_name": "Jaithari STP 0.89 MLD",
+    "town": "Jaithari",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "0.89",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.0431285",
+    "longitude": "81.7956590",
+    "geocode_display_name": "Jaithari, Jaithari Tehsil, Anuppur, Madhya Pradesh, 484330, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #45 (Jaithari (NP), 1 STP, 0.89 MLD, DPR Approved By SLTC, SBM 2.0); the Son flows through Jaithari (M.B. Power dam at Jaithari) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.795659,
+     23.0431285
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-003",
+    "plant_name": "Pasan STP 1.75 MLD",
+    "town": "Pasan",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "1.75",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.1617711",
+    "longitude": "81.9510899",
+    "geocode_display_name": "Nagar Palika Parishad Pasan, Jamuna Road, Pasari, Kadam Tola, Anuppur Tehsil, Anuppur, Madhya Pradesh, 484336, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #17 (Pasan (M), 1 STP, 1.75 MLD, DPR Approved By SLTC, SBM 2.0); Pasan is in Anuppur district, which the CGWB district profile says drains to the Son except for a small Narmada belt in Pushprajgarh tehsil — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.9510899,
+     23.1617711
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-004",
+    "plant_name": "Bargaon (Amlai) STP 2.2 MLD",
+    "town": "Amlai",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "2.2",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.1756232",
+    "longitude": "81.5740653",
+    "geocode_display_name": "Amlai, Budar Tahsil, Shahdol, Madhya Pradesh, 484117, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #90 (Bargaon (Amlai), 1 STP, 2.2 MLD, DPR Approved By SLTC, SBM 2.0); Amlai is on the Son (Orient Paper Mill intake on the river) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.5740653,
+     23.1756232
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-005",
+    "plant_name": "Anuppur STP 1.35 MLD",
+    "town": "Anuppur",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "1.35",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.1184595",
+    "longitude": "81.6992038",
+    "geocode_display_name": "Anuppur, Anuppur Tehsil, Anuppur, Madhya Pradesh, 484224, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II 'Details of Under Construction STPs in the State' #256 (Anuppur (M), 1.35 MLD, 1 STP, 0% physical progress, Work Order Issued, completion Jul-27, SBM 2.0); classified 'proposed' — SBM 2.0 Work Order Issued entry, see NOTES; the Son flows through Anuppur (Tipan joins the Sone behind the Collector's office) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.6992038,
+     23.1184595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-006",
+    "plant_name": "Anuppur STP 0.6 MLD",
+    "town": "Anuppur",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "0.6",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.1184595",
+    "longitude": "81.6992038",
+    "geocode_display_name": "Anuppur, Anuppur Tehsil, Anuppur, Madhya Pradesh, 484224, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #257 (Anuppur (M), 0.6 MLD, 1 STP, 0%, Work Order Issued, no completion date in the MPR, SBM 2.0); classified 'proposed', see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.6992038,
+     23.1184595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-007",
+    "plant_name": "Dumarkachar STP 1 MLD",
+    "town": "Dumarkachar",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "1",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.1733404",
+    "longitude": "81.9104396",
+    "geocode_display_name": "Jamuna Colliery, Anuppur, Madhya Pradesh, India (proxy for Dumarkachar — Nominatim/Photon have no Dumarkachar entry; see NOTES)",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #98 (Dumarkachar, 1 STP, 1 MLD, DPR Approved By SLTC, SBM 2.0 — the table's cumulative-capacity column shows 0.4 for this row, an apparent error; the 1 MLD plant capacity is used, see NOTES); Dumarkachar is a municipal council in Anuppur district (Jamuna–Kotma coalfield), which drains to the Son — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.9104396,
+     23.1733404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-008",
+    "plant_name": "Dola STP 1 MLD",
+    "town": "Dola",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "1",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.2125444",
+    "longitude": "82.1429494",
+    "geocode_display_name": "Dola, Kotma Tehsil, Anuppur, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #99 (Dola, 1 STP, 1 MLD, DPR Approved By SLTC, SBM 2.0 — cumulative-capacity column shows 0.4, as for Dumarkachar, see NOTES); Dola is a census town in Anuppur district, which drains to the Son — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.1429494,
+     23.2125444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-009",
+    "plant_name": "Burhar STP 2.5 MLD",
+    "town": "Burhar",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "2.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.2134508",
+    "longitude": "81.5433300",
+    "geocode_display_name": "Burhar, Budar Tahsil, Shahdol, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #92 (Burhar (NP), 1 STP, 2.5 MLD, DPR Prepared, SBM 2.0); Burhar is listed among the Sone local bodies in the MPPCB Proposed Action Plan for Rejuvenation of Sone River (Regional Office Shahdol, NGT OA 673/2018) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.54333,
+     23.2134508
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-010",
+    "plant_name": "Dhanpuri STP 0.7 MLD",
+    "town": "Dhanpuri",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "0.7",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.1861974",
+    "longitude": "81.5546669",
+    "geocode_display_name": "Dhanpuri, Budar Tahsil, Shahdol, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #212 (DHANPURI, 0.7 MLD, 1 STP, 0%, Work Order Issued, completion Dec-27, SBM 2.0); classified 'proposed', see NOTES; Dhanpuri's two main sewer drains flow via Nargadha nalla to the Sone at Saboo village (MPPCB Proposed Action Plan for Rejuvenation of Sone River (Regional Office Shahdol, NGT OA 673/2018)) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.5546669,
+     23.1861974
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-011",
+    "plant_name": "Dhanpuri STP 0.5 MLD",
+    "town": "Dhanpuri",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "0.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.1861974",
+    "longitude": "81.5546669",
+    "geocode_display_name": "Dhanpuri, Budar Tahsil, Shahdol, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #213 (DHANPURI, 0.5 MLD, 1 STP, 0%, Work Order Issued, completion Dec-27, SBM 2.0); classified 'proposed', see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.5546669,
+     23.1861974
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-012",
+    "plant_name": "Dhanpuri STP 0.5 MLD",
+    "town": "Dhanpuri",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "0.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.1861974",
+    "longitude": "81.5546669",
+    "geocode_display_name": "Dhanpuri, Budar Tahsil, Shahdol, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #214 (DHANPURI, 0.5 MLD, 1 STP, 0%, Work Order Issued, completion Dec-27, SBM 2.0); classified 'proposed', see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.5546669,
+     23.1861974
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-013",
+    "plant_name": "Sohagpur STP 2.5 MLD (2 plants)",
+    "town": "Sohagpur",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "2.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.3132384",
+    "longitude": "81.3555099",
+    "geocode_display_name": "Sohagpur, Sohagpur Tahsil, Shahdol, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #24 (Sohagpur, 2 STPs of 2.15 and 0.35 MLD, 2.5 MLD total, DPR Approved By SLTC, SBM 2.0); one row covering 2 physical plants — see NOTES; the Son is the local river at Sohagpur — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.3555099,
+     23.3132384
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-014",
+    "plant_name": "Shahdol STP 17 MLD",
+    "town": "Shahdol",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "17",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.3002343",
+    "longitude": "81.3647710",
+    "geocode_display_name": "Shahdol, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #38 (Shahdol, Near Murna Nalla, 17 MLD, 1 STP, 85% physical progress, Work in progress, completion Mar-27, World Bank); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 listed the same plant as Proposed 17 MLD — superseded, see NOTES; Shahdol drains via Tanki nalla → Mudna river → Sone at Ksheersagar (MPPCB Proposed Action Plan for Rejuvenation of Sone River (Regional Office Shahdol, NGT OA 673/2018)) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.364771,
+     23.3002343
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-015",
+    "plant_name": "Umaria STP 0.6 MLD (#215)",
+    "town": "Umaria",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "0.6",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.5246558",
+    "longitude": "80.8361408",
+    "geocode_display_name": "Umaria, Bandhogarh Umaria Tahsil, Umaria, Madhya Pradesh, 484661, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #215 (UMARIYA, 0.6 MLD, 1 STP, 0%, Work Order Issued, completion Dec-27, SBM 2.0 — the MPR spells the town 'UMARIYA'); classified 'proposed', see NOTES; Umaria town is on the Johila River (Johila → Son) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.8361408,
+     23.5246558
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-016",
+    "plant_name": "Umaria STP 0.6 MLD (#216)",
+    "town": "Umaria",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "0.6",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.5246558",
+    "longitude": "80.8361408",
+    "geocode_display_name": "Umaria, Bandhogarh Umaria Tahsil, Umaria, Madhya Pradesh, 484661, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #216 (UMARIYA, 0.6 MLD, 1 STP, 0%, Work Order Issued, completion Dec-27, SBM 2.0); classified 'proposed', see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.8361408,
+     23.5246558
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-017",
+    "plant_name": "Manpur STP 1 MLD",
+    "town": "Manpur",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "1",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.9053320",
+    "longitude": "80.8856585",
+    "geocode_display_name": "Manpur, Manpur Tahsil, Umaria, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #220 (Manpur, 1 MLD, 1 STP, 5% physical progress, Work Started, completion Dec-27, SBM 2.0); classified 'proposed', see NOTES; Manpur is the Umaria-district town, draining to the Johila (→ Son) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.8856585,
+     23.905332
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-018",
+    "plant_name": "Manpur STP 0.5 MLD",
+    "town": "Manpur",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "0.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.9053320",
+    "longitude": "80.8856585",
+    "geocode_display_name": "Manpur, Manpur Tahsil, Umaria, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #246 (Manpur (NP), 0.5 MLD, 1 STP, 10% physical progress, Work Started, completion Aug-26, SBM 2.0); classified 'proposed', see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.8856585,
+     23.905332
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-019",
+    "plant_name": "Chandia STP 0.8 MLD",
+    "town": "Chandia",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "0.8",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.6538137",
+    "longitude": "80.7092647",
+    "geocode_display_name": "Chandia, Chandiya, Chandia Tahsil, Umaria, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #217 (Chandia (NP), 0.8 MLD, 1 STP, 0%, Work Order Issued, completion Dec-27, SBM 2.0); classified 'proposed', see NOTES; Chandia is in Umaria district, in the Johila/Son basin — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.7092647,
+     23.6538137
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-020",
+    "plant_name": "Khand (Bansagar) STP 0.7 MLD",
+    "town": "Khand (Bansagar)",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "0.7",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.6355033",
+    "longitude": "81.3453074",
+    "geocode_display_name": "Khand, Gohparu Tahsil, Shahdol, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #252 (Khand(Bansagar) (NP), 0.7 MLD, 1 STP, 0%, Work Order Issued, completion Jul-27, SBM 2.0); classified 'proposed', see NOTES; Khad (Bansagar) is listed among the Sone local bodies in the MPPCB Proposed Action Plan for Rejuvenation of Sone River (Regional Office Shahdol, NGT OA 673/2018) and sits at the Bansagar dam on the Son — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.3453074,
+     23.6355033
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-021",
+    "plant_name": "Jaisinghnagar STP 0.6 MLD",
+    "town": "Jaisinghnagar",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "0.6",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.6892770",
+    "longitude": "81.3831028",
+    "geocode_display_name": "Jaisinghnagar, Jaisinghnagar Tahsil, Shahdol, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #219 (Jaisinghnagar (NP), 0.6 MLD, 1 STP, 0%, Work Order Issued, completion Dec-27, SBM 2.0); classified 'proposed', see NOTES; Jaisinghnagar is in Shahdol district, which the CGWB district profile says is drained entirely by the Son and its tributaries — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.3831028,
+     23.689277
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-022",
+    "plant_name": "Majhauli STP 1.5 MLD",
+    "town": "Majhauli",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "1.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.1690970",
+    "longitude": "81.5790917",
+    "geocode_display_name": "Majhauli, Majhauli Tahsil, Sidhi, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #88 (Majhauli (NP), 1 STP, 1.5 MLD, DPR Approved By SLTC, SBM 2.0); Majhauli is on the banks of the Banas River (Banas → Son) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.5790917,
+     24.169097
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-023",
+    "plant_name": "Churhat STP 2 MLD",
+    "town": "Churhat",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "2",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.4279649",
+    "longitude": "81.6703044",
+    "geocode_display_name": "Churhat, Churhat Tahsil, Sidhi, Madhya Pradesh, 486771, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #102 (Churhat (NP), 1 STP, 2 MLD, DPR Under Preparation, SBM 2.0); Churhat is on the Son (British-era bridge over the Son at Churhat) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.6703044,
+     24.4279649
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-024",
+    "plant_name": "Rampur Naikin STP 1 MLD",
+    "town": "Rampur Naikin",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "1",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.3543670",
+    "longitude": "81.4748179",
+    "geocode_display_name": "Rampur Naikin, SH14, Jhajh, Rampur, Rampur Naikin Tahsil, Sidhi, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #269 (Rampur Naikin (NP), 1 MLD, 1 STP, 0%, Work Order Issued, completion Dec-27, SBM 2.0); classified 'proposed', see NOTES; Rampur Naikin is listed among the towns on the Sone — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.4748179,
+     24.354367
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-025",
+    "plant_name": "Sarai STP 2.5 MLD",
+    "town": "Sarai",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "2.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.0543535",
+    "longitude": "82.2181356",
+    "geocode_display_name": "Sarai, Sarai Tahsil, Singrauli, Madhya Pradesh, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #91 (Sarai, 1 STP, 2.5 MLD, DPR Under Preparation, SBM 2.0); Sarai is a nagar parishad in Singrauli district, on the Gopad River (Gopad → Son) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.2181356,
+     24.0543535
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-026",
+    "plant_name": "Obra STP 6 MLD",
+    "town": "Obra",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": "6",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.4676117",
+    "longitude": "82.9932634",
+    "geocode_display_name": "Obra, Robertsganj, Sonbhadra, Uttar Pradesh, India",
+    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B (SBM 2.0 proposed STPs) #126 (Obra (NP), 6.00 MLD, DPR under preparation, approval 01.11.22/02.11.22); Obra is on the Son (Obra dam/barrage) — see NOTES",
+    "as_of": "2024-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.9932634,
+     24.4676117
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-027",
+    "plant_name": "Ambikapur STP 1 (2 MLD)",
+    "town": "Ambikapur",
+    "state": "Chhattisgarh",
+    "technology": "",
+    "capacity_mld": "2",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.1226343",
+    "longitude": "83.1981886",
+    "geocode_display_name": "Ambikapur, Ambikapur Tahsil, Surguja, Chhattisgarh, India",
+    "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of under construction STP in the State' #8 (Ambikapur STP 1, 2 MLD, work order issued 23/07/2025, work progress 38% for the set, ETC 27 months from contract award, AMRUT 2.0); the MPR's narrative (§II.d) still lists Ambikapur among AMRUT-proposed STPs — the detailed table outranks the summary, see NOTES; Ambikapur is on the Rihand River (Rihand → Son) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.1981886,
+     23.1226343
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-028",
+    "plant_name": "Ambikapur STP 2 (14 MLD)",
+    "town": "Ambikapur",
+    "state": "Chhattisgarh",
+    "technology": "",
+    "capacity_mld": "14",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.1226343",
+    "longitude": "83.1981886",
+    "geocode_display_name": "Ambikapur, Ambikapur Tahsil, Surguja, Chhattisgarh, India",
+    "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of under construction STP in the State' #9 (Ambikapur STP 2, 14 MLD, work order issued 23/07/2025, work progress 38% for the set, ETC 27 months from contract award, AMRUT 2.0)",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.1981886,
+     23.1226343
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-029",
+    "plant_name": "Ambikapur STP 3 (16 MLD)",
+    "town": "Ambikapur",
+    "state": "Chhattisgarh",
+    "technology": "",
+    "capacity_mld": "16",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.1226343",
+    "longitude": "83.1981886",
+    "geocode_display_name": "Ambikapur, Ambikapur Tahsil, Surguja, Chhattisgarh, India",
+    "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of under construction STP in the State' #10 (Ambikapur STP 3, 16 MLD, work order issued 23/07/2025, work progress 38% for the set, ETC 27 months from contract award, AMRUT 2.0)",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.1981886,
+     23.1226343
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-030",
+    "plant_name": "Singrauli STP 11 MLD (Ward 43, Near Nirvah)",
+    "town": "Singrauli",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "11",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.1974432",
+    "longitude": "82.6661453",
+    "geocode_display_name": "Singrauli, Singrauli Tahsil, Singrauli, Madhya Pradesh, 486889, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #33 (Singrauli, Ward 43 Near Nirvah, 11 MLD, 1 STP, 95% physical progress, Balance Work in progress, completion Oct-26, Amrut 1.0); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 listed the same three Singrauli municipal plants as work-in-progress 11/10/10 MLD — see NOTES; discharge to the Rihand reservoir (→ Son) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.6661453,
+     24.1974432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-031",
+    "plant_name": "Singrauli STP 10 MLD (Ward 29, Near Devera)",
+    "town": "Singrauli",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.1974432",
+    "longitude": "82.6661453",
+    "geocode_display_name": "Singrauli, Singrauli Tahsil, Singrauli, Madhya Pradesh, 486889, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #34 (Singrauli, Ward 29 Near Devera, 10 MLD, 1 STP, 85% physical progress, Balance Work in progress, completion Nov-26, Amrut 1.0)",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.6661453,
+     24.1974432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-032",
+    "plant_name": "Singrauli STP 10 MLD (Ward 32, Navjivan Vihar)",
+    "town": "Singrauli",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.1974432",
+    "longitude": "82.6661453",
+    "geocode_display_name": "Singrauli, Singrauli Tahsil, Singrauli, Madhya Pradesh, 486889, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #35 (Singrauli, Ward 32 Navjivan Vihar, 10 MLD, 1 STP, 98% physical progress, Balance Work in progress, completion Dec-26, Amrut 1.0)",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.6661453,
+     24.1974432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-033",
+    "plant_name": "Singrauli (NTPC) STP 18.73 MLD",
+    "town": "Singrauli",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": "18.73",
+    "operational_status": "operational",
+    "utilised_mld": "15.4",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.1974432",
+    "longitude": "82.6661453",
+    "geocode_display_name": "Singrauli, Singrauli Tahsil, Singrauli, Madhya Pradesh, 486889, India",
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-I 'Details of Operational STPs in the State' #73 (Singrauli (NTPC), 18.73 MLD, utilised 15.4 MLD, reuse 3.08 MLD, NTPC, Operational, Compliant — the 'Compliant' flag is a self-reported MPR artefact, not a grade, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 and older MP MPRs list the same plant at 28.22 MLD (utilised 9.09 MLD) — unexplained downward revision, see NOTES; NTPC places its Singrauli STPP at Shaktinagar, Dist. Sonebhadra, Uttar Pradesh, so the state is recorded as Uttar Pradesh although the MP MPR lists the plant under Madhya Pradesh — see NOTES; discharge to the Rihand reservoir (→ Son) — see NOTES",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.6661453,
+     24.1974432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-034",
+    "plant_name": "Pipari STP 1.6 MLD",
+    "town": "Pipari",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": "1.6",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.2036015",
+    "longitude": "83.0179250",
+    "geocode_display_name": "Pipri, Dudhi, Sonbhadra, Uttar Pradesh, 231221, India",
+    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B #287 (Pipari (NP), 1.60 MLD, DPR under preparation, approval 06.03.23 — the MPR spells the town 'Pipari'; the Rihand dam town is Pipri); the Rihand Dam is at Pipri, on the Rihand River (→ Son) — see NOTES",
+    "as_of": "2024-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.017925,
+     24.2036015
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-035",
+    "plant_name": "Renukoot STP 2.1 MLD",
+    "town": "Renukoot",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": "2.1",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.2032305",
+    "longitude": "83.0400348",
+    "geocode_display_name": "Renukoot, NH39, Renukoot, Dudhi, Sonbhadra, Uttar Pradesh, 231217, India",
+    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B #290 (Renukot (NP), 2.10 MLD, DPR under preparation, approval 06.03.23 — the MPR spells the town 'Renukot'); Renukoot is the Rihand-dam town, on the Rihand reservoir (→ Son) — see NOTES",
+    "as_of": "2024-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.0400348,
+     24.2032305
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-036",
+    "plant_name": "Anpara STP 7.5 MLD",
+    "town": "Anpara",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": "7.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.2055078",
+    "longitude": "82.7715236",
+    "geocode_display_name": "Anpara, Dudhi, Sonbhadra, Uttar Pradesh, 231225, India",
+    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B #127 (Anpara (NP), 7.50 MLD, DPR under preparation, approval 01.11.22/02.11.22); Anpara is on the Rihand reservoir (→ Son) — see NOTES",
+    "as_of": "2024-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.7715236,
+     24.2055078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-037",
+    "plant_name": "Dala Bazar STP 1.1 MLD",
+    "town": "Dala Bazar",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": "1.1",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.4514325",
+    "longitude": "83.0456083",
+    "geocode_display_name": "Dalla, Robertsganj, Sonbhadra, Uttar Pradesh, India",
+    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B #288 (Dala Bazar (NP), 1.10 MLD, DPR under preparation, approval 06.03.23); Dala Bazar (Dalla) is in the Son/Rihand valley near Obra — the exact receiving water is not published, see NOTES",
+    "as_of": "2024-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.0456083,
+     24.4514325
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-038",
+    "plant_name": "Chopan STP 1.3 MLD",
+    "town": "Chopan",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": "1.3",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.5135590",
+    "longitude": "83.0263892",
+    "geocode_display_name": "Chopan, SH5A, Chopan, Robertsganj, Sonbhadra, Uttar Pradesh, 231205, India",
+    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B #292 (Chopan (NP), 1.30 MLD, DPR under preparation, approval 06.03.23); Chopan is situated on the Sone River (the UP MPR itself names the polluted stretch 'River Son (Chaupan)') — see NOTES",
+    "as_of": "2024-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.0263892,
+     24.513559
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-039",
+    "plant_name": "Robertsganj STP 6.1 MLD",
+    "town": "Robertsganj",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": "6.1",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.6898057",
+    "longitude": "83.0653008",
+    "geocode_display_name": "Robertsganj, Sonbhadra, Uttar Pradesh, 231216, India",
+    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B #128 (Robertsganj (NPP), 6.10 MLD, DPR under preparation, approval 01.11.22/02.11.22); Robertsganj is the Sonbhadra HQ in the Son valley, south of the Kaimur escarpment, draining south to the Son (the river flows ~25 km south of the town) — see NOTES",
+    "as_of": "2024-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.0653008,
+     24.6898057
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-040",
+    "plant_name": "Churk-Ghurma STP 0.7 MLD",
+    "town": "Churk-Ghurma",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": "0.7",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.6363468",
+    "longitude": "83.1044244",
+    "geocode_display_name": "Churk, Robertsganj, Sonbhadra, Uttar Pradesh, 231206, India",
+    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B #291 (Churk-Ghurma (NP), 0.70 MLD, DPR under preparation, approval 06.03.23); Churk is on the Robertsganj–Churk road south toward the Son — see NOTES",
+    "as_of": "2024-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.1044244,
+     24.6363468
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-041",
+    "plant_name": "Duddhi STP 1.1 MLD",
+    "town": "Duddhi",
+    "state": "Uttar Pradesh",
+    "technology": "",
+    "capacity_mld": "1.1",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.2134531",
+    "longitude": "83.2365498",
+    "geocode_display_name": "CHC Duddhi, NH39, Dudhi, Sonbhadra, Uttar Pradesh, 231208, India",
+    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B #293 (Duddhi (NP), 1.10 MLD, DPR under preparation, approval 06.03.23); Duddhi is in the Kanhar valley (Kanhar → Son; the Kanhar Irrigation Project dam is at Amwar village in Duddhi tehsil) — see NOTES",
+    "as_of": "2024-09"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.2365498,
+     24.2134531
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-042",
+    "plant_name": "Garhwa STP 5 MLD",
+    "town": "Garhwa",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": "5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.1600361",
+    "longitude": "83.8075433",
+    "geocode_display_name": "Garhwa, Jharkhand, 822114, India",
+    "source": "Jharkhand MPR in NGT OA 673/2018, Jul-Aug 2026 (NMCG) — 'I&D Infrastructure and treatment system projects proposed under SBM 2.0' (July 2026) #12 (Garhwa, 3 I&D, 1 STP, 5 MLD, DPR under Administrative Approval); classified 'proposed', see NOTES; Garhwa town is on the Son (the Sone enters Jharkhand in Garhwa district) — see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.8075433,
+     24.1600361
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-043",
+    "plant_name": "Hussainabad STP 3 MLD",
+    "town": "Hussainabad",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": "3",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.5308585",
+    "longitude": "84.0003705",
+    "geocode_display_name": "Hussainabad, Palamu, Jharkhand, 822116, India",
+    "source": "Jharkhand MPR in NGT OA 673/2018, Jul-Aug 2026 (NMCG) — SBM 2.0 table #19 (Hussainabad, 3 I&D, 1 STP, 3 MLD, DPR under Administrative Approval); classified 'proposed', see NOTES; Hussainabad (Japla) is on the Son — see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.0003705,
+     24.5308585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-044",
+    "plant_name": "Latehar STP 3 MLD",
+    "town": "Latehar",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": "3",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "23.6880057",
+    "longitude": "84.4969551",
+    "geocode_display_name": "Latehar, Jharkhand, India",
+    "source": "Jharkhand MPR in NGT OA 673/2018, Jul-Aug 2026 (NMCG) — SBM 2.0 table #7 (Latehar, 3 I&D, 1 STP, 3 MLD, DPR under Administrative Approval); classified 'proposed', see NOTES; Latehar is on the Auranga River (Auranga → North Koel → Son) — see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.4969551,
+     23.6880057
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-045",
+    "plant_name": "Shri Bansidharnagar STP 3 MLD",
+    "town": "Shri Bansidharnagar",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": "3",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.2804816",
+    "longitude": "83.4938413",
+    "geocode_display_name": "Nagar Untāri, Nagaruntari, Garhwa, Jharkhand, 822121, India",
+    "source": "Jharkhand MPR in NGT OA 673/2018, Jul-Aug 2026 (NMCG) — SBM 2.0 table #17 (Shri Bansidharnagar, 3 I&D, 1 STP, 3 MLD, DPR under Administrative Approval); classified 'proposed', see NOTES; Nagar Untari is on the Banki River (Banki → North Koel → Son) — see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.4938413,
+     24.2804816
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-046",
+    "plant_name": "Dehri-on-Sone I&D and STP 21 MLD (3 plants)",
+    "town": "Dehri-on-Sone",
+    "state": "Bihar",
+    "technology": "",
+    "capacity_mld": "21",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "24.9258862",
+    "longitude": "84.1728723",
+    "geocode_display_name": "Dehri, Rohtas, Bihar, India",
+    "source": "Bihar MPR in NGT OA 673/2018, Jul 2025 (NMCG) — under-construction STP table #1 (Dehri on Sone I&D and STP, 21.0 MLD, 08.00% physical progress, due JULY-2026); one row covering 3 physical plants — 11 MLD near Shiv Mandir, 7 MLD near Dalmia Nagar, 3 MLD near Islam Ganj (PIB release, 29 Oct 2021, 38th NMCG Executive Committee) — see NOTES; the Feb–Mar 2025 MPR project table records 15% physical progress — the Jul 2025 figure is used as the newest, see NOTES; Dehri's drains flow to the Sone River — see NOTES",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.1728723,
+     24.9258862
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-047",
+    "plant_name": "Daudnagar I&D and STP 10.5 MLD",
+    "town": "Daudnagar",
+    "state": "Bihar",
+    "technology": "",
+    "capacity_mld": "10.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "25.0439844",
+    "longitude": "84.4322897",
+    "geocode_display_name": "Daudnagar, Aurangabad, Bihar, 824143, India",
+    "source": "Bihar MPR in NGT OA 673/2018, Jul 2025 (NMCG) — under-construction STP table #4 (Daudnagar I&D and STP, 10.5 MLD, 00.00% physical progress, due OCT-2026; LoA issued 26.12.2024, agreement done); the Feb–Mar 2025 MPR lists the same project as 'Sanctioned but not Started Projects' — see NOTES; Daudnagar is a Sone-side town (the Bihar MPR groups it with the Dehri/Arwal Sone I&D projects) — see NOTES",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.4322897,
+     25.0439844
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-048",
+    "plant_name": "Arwal I&D and STP 3.5 MLD",
+    "town": "Arwal",
+    "state": "Bihar",
+    "technology": "",
+    "capacity_mld": "3.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "25.2368774",
+    "longitude": "84.6738490",
+    "geocode_display_name": "Arwal, Bihar, India",
+    "source": "Bihar MPR in NGT OA 673/2018, Jul 2025 (NMCG) — proposed STP table #1 (Arwal I&D and STP, 3.50 MLD, DPR Submitted to NMCG, under TPA at NIT Patna); Arwal's drains flow 'Sone River → Ganga River' (Bihar MPR drain table) — see NOTES",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.673849,
+     25.2368774
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-SON-049",
+    "plant_name": "Maner I&D and STP 6.5 MLD",
+    "town": "Maner",
+    "state": "Bihar",
+    "technology": "SBR",
+    "capacity_mld": "6.5",
+    "operational_status": "operational",
+    "utilised_mld": "1.71",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "25.6595984",
+    "longitude": "84.9104699",
+    "geocode_display_name": "Maner, Patna, Bihar, India",
+    "source": "Bihar MPR in NGT OA 673/2018, Jul 2025 (NMCG) — STP table #9 (Maner I&D and STP, 6.5 MLD, utilised 1.71 MLD) and compliance table (Maner 'Complied', Apr 2025 — a self-reported MPR flag, not a grade, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Bihar annexure) records Maner 6.5 MLD SBR, agreement executed Jun-21; the Feb–Mar 2025 MPR records utilised 1.90 MLD and 'Sampling not done' — the Jul 2025 figures are used as the newest, see NOTES; Maner's drains are routed 'Sone River Stream/Canal → Ganga River' and Maner sits at the Son–Ganga confluence — the MPR labels it a 'Ganga Town', so the coordinator should check the Ganga file for a double count, see NOTES",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.9104699,
+     25.6595984
+    ]
+   }
+  }
+ ]
+}

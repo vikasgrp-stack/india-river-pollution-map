@@ -1,0 +1,168 @@
+{
+ "river": {
+  "name": "Gandak",
+  "osm_relation": 4839382,
+  "centreline_length_km": 298.6,
+  "published_length_km": 300,
+  "length_note": "OSM centreline (Indian stretch, clipped) 298.6 km vs published Indian stretch 300 km (-1.4 km, -0.5%). Published 300 km is the Wikipedia figure for the Indian course (en:Gandaki River); FMIS gives 260 km in Bihar alone and WII-GACMC 292 km from the Gandak Barrage to the confluence. The commonly cited ~652 km is the TOTAL river length, not the Indian stretch — see river_NOTES.md.",
+  "from": {
+   "place": "India–Nepal border at Triveni, near Valmikinagar, West Champaran, Bihar",
+   "coordinates": [
+    83.885411,
+    27.433394100000005
+   ]
+  },
+  "to": {
+   "place": "Ganga confluence at Sonepur/Hajipur, Saran/Vaishali, Bihar (mouth)",
+   "coordinates": [
+    85.18933657895545,
+    25.65110470716059
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 5810
+ },
+ "drains": {
+  "count": 4,
+  "by_data_status": {
+   "measured": 4,
+   "estimated": 0,
+   "unmeasured": 0
+  },
+  "measured": {
+   "count": 4,
+   "flow_mld": 18.79,
+   "bod_tpd": 1.03,
+   "note": "4 measured drains, all Gopalganj (Bihar), all discharging to the Gandaki Nala — a 168 km Gandak tributary (cGanga Bihar River Atlas 2023, Appendix 1 entry 162). Biggest: Dargah Road Drain 9.59 MLD / 0.42 TPD (BOD 44); highest BOD: Sri Ram Nagar 115 mg/l at 0.57 MLD."
+  },
+  "estimated": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No estimated drains: no town total or per-drain flow exists anywhere else on the Gandak to apportion."
+  },
+  "unmeasured": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No unmeasured drain rows: every named Gandak drain found carries a published flow and BOD. Named-but-unflowed drains (Bagaha's 9 outfalls, Gopalganj's 3 low-lying-area drains) are recorded in drains_NOTES.md, not rowed."
+  },
+  "note": "There is NO consolidated per-drain inventory for the Gandak. Five of the brief's seven towns drain to the Burhi Gandak (a separate river) — Muzaffarpur 79.74 MLD, Bettiah 26.19 MLD via Kohra, Siwan 22.65 MLD via Daha, plus Ramnagar/Raxaul/Narkatiaganj/Areraj — all excluded with routing proof in drains_NOTES.md. Hajipur has zero drain rows anywhere despite its 22 MLD sewerage/STP scheme at the Gandak's mouth. The Ganga file has 0 Gandak drain rows (grep -ri gandak = 0 matches) and 0 Hajipur / 0 Sonepur drain rows.",
+  "tapped_status": {
+   "Untapped": 4
+  },
+  "top_by_bod_mg_l": [
+   {
+    "drain": "Sri Ram Nagar Drain",
+    "town": "Gopalganj",
+    "bod_mg_l": 115.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Haziapur Pool Drain",
+    "town": "Gopalganj",
+    "bod_mg_l": 70.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Haziapur Block Drain",
+    "town": "Gopalganj",
+    "bod_mg_l": 60.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Dargah Road Drain",
+    "town": "Gopalganj",
+    "bod_mg_l": 44.0,
+    "data_status": "measured"
+   }
+  ]
+ },
+ "stps": {
+  "count": 4,
+  "physical_plants": 4,
+  "grouped_rows": 0,
+  "by_state": {
+   "Bihar": 1,
+   "Uttar Pradesh": 3
+  },
+  "capacity_mld_total": 28.6,
+  "operational_status": {
+   "proposed": 3,
+   "under construction": 1,
+   "operational": 0
+  },
+  "utilised_mld_known_plants": 0,
+  "utilised_mld_total": 0,
+  "utilised_mld_unknown_plants": 4,
+  "utilised_mld_assessed_capacity": 0,
+  "utilisation_pct_of_assessed": null,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 4,
+  "moefcc_compliant": 0,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 4,
+  "budgets": {
+   "undisclosed": 3,
+   "disclosed": 1,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 305.19,
+   "funds_utilised_crore_disclosed": 312.54
+  },
+  "budgets_note": "1 of 4 plants discloses a sanctioned cost: Hajipur Rs 305.19 crore (contract Rs 316.28 crore, funds utilised Rs 312.54 crore, contractor Toshiba Water Solutions Pvt. Ltd. (JV)). Funds released published for no plant. Alternates recorded, not used: revised sanction Rs 385.09 crore; AMRUT portal Rs 231.67 crore (NIT Issued).",
+  "note": "Zero operational STPs in the whole Indian Gandak basin. Hajipur 22 MLD is under construction at 93.05% — stalled there since May 2025, its Sept-2025 due date passed, and the Jan 2026 MPR lists no expected completion date (Feb–Mar 2025 MPR says 94.50%, recorded as alternate). The 3 UP plants (Chhitauni 2.5, Khadda 1.6, Dudahi 2.5 MLD) are proposed, DPR under preparation. No per-plant effluent lab value is published for any Gandak STP, so no NGT or MoEFCC grade is recorded anywhere. Gopalganj, on the Gandak itself, has no STP at any stage. Motihari 23 MLD (brief) is under construction but drains via the Dhanauti to the Burhi Gandak — excluded, with its budget preserved in stp_budgets_NOTES.md for the future Burhi Gandak file. Sonepur's 3.5 MLD plant (STP-BH-100) is already in the Ganga file, not re-rowed; the Jan 2026 MPR now lists Sonepur as 'Complied' (Nov 2025), flipped from non-compliant in Apr 2025 — the Ganga file's row may want that update."
+ },
+ "water_quality": {
+  "stations": 5,
+  "bod_trend": null,
+  "series_years": "2024 annual means/medians/minima only (CPCB NWMP 2024); 0 stations with a genuine multi-year series",
+  "worst_station": {
+   "station_code": "GAN-05",
+   "station": "Gandak at Konhara Ghat, opposite Hariharnath Mandir, Sonepur",
+   "bod_latest_mg_l": 1.9
+  },
+  "worst_stretch": "Along Rewaghat, Priority V (CPCB PRS 2022, max BOD 3.8); PRS 2025 lists NO Gandak stretch at all (dropped out on 2022–23 data — verified by full-text search); Bihar MPR Jul 2025 puts the Gandak at Priority IV on 2024 data (river-level, no named stretch location)",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "do_minimum_mg_l": {
+   "station_code": "GAN-05",
+   "station": "Gandak at Konhara Ghat, opposite Hariharnath Mandir, Sonepur",
+   "value": 6.0
+  },
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "GAN-04",
+    "GAN-05"
+   ],
+   "value": 17000.0
+  },
+  "fc_latest_max_note": "Sonepur (GAN-04) and Konhara Ghat (GAN-05) tied at FC median 17,000 MPN/100 ml (2024, n=12 each) — 6.8x the 2,500 bathing criterion. All 5 stations exceed 2,500 (Gopalganj 7,900; Rewaghat 13,000; Hajipur 15,000), on solid n=11–12 medians.",
+  "priority_class": "Priority IV on 2024 data (Bihar MPR Jul 2025); Priority V on 2018 and 2019/2021 data; PRS 2025 lists no Gandak stretch",
+  "note": "The finding is the BOD/FC split: clean on organic load — worst annual mean BOD 1.9 mg/l (Konhara Ghat), 0 of 5 stations above the 3 mg/l bathing criterion, worst 2024 maximum 6.2 mg/l (Konhara, 09.10.2024, the single reading above 3 in the whole year, corroborated by the Bihar MPR's '59 samples, 1 exceedance') — but failing on faecal coliform at every station, including the Sonepur/Konhara/Hajipur Chhath ghats. No station below the 4 mg/l DO criterion on annual minima (lowest 6.0). No station at Bettiah, Motihari, Lalganj, or the confluence point itself; the ~100 km Indian reach from the border (Valmikinagar/Triveni) to Gopalganj is unmonitored, as is the whole UP side. The CPCB real-time station could not be located — recorded as a gap, not a row. NWMP 2023 not retrievable (same timeout as Betwa/Son)."
+ },
+ "people": {
+  "towns": 20,
+  "towns_with_population_2011": 20,
+  "towns_with_mla": 20,
+  "summed_town_population_2011": 2388653,
+  "note": "The summed town population is NOT the corridor population; see population below. 11 in-corridor towns (<=10 km) + 9 flagged basin towns, the furthest being Gorakhpur at 69.99 km (division HQ + largest city in the basin's UP reach; distance stated on the row; furthest flagged inclusion in the project so far, beyond Son's Singrauli 44.32 km). Gorakhpur stands on the Rapti and Deoria on the Chhoti Gandak system — both flagged basin towns per the brief's town list, not corridor towns. Valmiki Nagar (the river's entry town) has no Census row. 15 further towns have no coordinate (corridor status unverified) — listed in people_NOTES.md. No Nepal-side towns invented."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 8820663,
+  "corridor_10km_worldpop_2020": 8424919,
+  "worldpop_status": "computed",
+  "buffer_area_km2": 5810,
+  "cells_in_buffer_ghsl": 7583
+ },
+ "industries": {
+  "rows": 2,
+  "rows_with_effluent_figure": 0,
+  "effluent_mld_total": null,
+  "note": "No basin total exists and bases are never blended: ZERO of 2 rows carries a published actual discharge volume. The 'Gandak sugar belt' mostly isn't on the Gandak: Narkatiaganj, Majhaulia, Lauriya and Sugauli mills drain to the Burhi Gandak; Sidhwalia and Sasamusa to the Ghaghra. Only one named unit is documented within 1.75 km of the main stem: Tirupati Sugars Ltd, Naraipur, Bagaha (7,000 TCD; expansion to 15,000 TCD + 200 KLPD distillery EC-deferred Oct 2020; proposed generation 972 m3/day sugar effluent + 700 m3/day spent wash — generation, not discharge; ZLD is a design claim for the deferred proposal). Second row: West Champaran sand-mining aggregate (NGT 17.03.2021). Bihar MPR Nov 2025 is statewide only (983 water-polluting industries, ~112.33 MLD statewide; 1 CETP proposed at Hajipur) — NOT a Gandak figure."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Gandak drain course can be drawn honestly from the sources available: no published geometry; Overpass rejected the queries during the build. No fabricated geometry."
+ }
+}

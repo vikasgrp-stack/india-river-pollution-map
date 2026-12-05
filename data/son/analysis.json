@@ -1,0 +1,206 @@
+{
+ "river": {
+  "name": "Son",
+  "osm_relation": 12559166,
+  "centreline_length_km": 827.7,
+  "published_length_km": 784,
+  "length_note": "OSM centreline 827.7 km vs published 784 km (+43.7 km, +5.6%). Published 784 km is the Wikipedia infobox figure (en:Sone River), corroborated by Rao (1975) / India WRIS (500 km MP + 82 km UP + 202 km Jharkhand and Bihar). A studyiq MP-rivers note says 780 km — see river_NOTES.md.",
+  "from": {
+   "place": "Sonmuda, near Amarkantak, Madhya Pradesh (source)",
+   "coordinates": [
+    82.0581255,
+    22.7285508
+   ]
+  },
+  "to": {
+   "place": "Ganga confluence near Maner/Danapur, Patna district, Bihar (mouth)",
+   "coordinates": [
+    84.8712675,
+    25.710638
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 15166
+ },
+ "drains": {
+  "count": 12,
+  "by_data_status": {
+   "measured": 5,
+   "estimated": 5,
+   "unmeasured": 2
+  },
+  "measured": {
+   "count": 5,
+   "flow_mld": 8.04,
+   "bod_tpd": 0.39,
+   "note": "5 measured drains: 3 Koilwar + 2 Bihta (Bihar MPR Jul 2025 Annexure-10), totalling 8.04 MLD / 0.39 TPD. Biggest measured load: Bhawari Railway Bridge Drain, Koilwar, 2.62 MLD / 0.17 TPD."
+  },
+  "estimated": {
+   "count": 5,
+   "flow_mld": 7.92,
+   "bod_tpd": 2.0,
+   "note": "5 estimated drains: Nargadha Nalla, Dhanpuri 3.66 MLD / 0.92 TPD (published town generation, seasonal — \"except summer season\"); Gaibuda + Baigha Nallas, Khad 0.43 MLD each; Chopan 2 drains at 1.70 MLD each (JJM). All at 250 mg/l. The Ganga v1.1 population formula (148 lpcd) was deliberately NOT used for the MP rows: the MPPCB plan's own Section 10 generation is 81 lpcd, and the formula would overstate Dhanpuri by ~83% (6.68 vs published 3.66 MLD)."
+  },
+  "unmeasured": {
+   "count": 2,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "2 unmeasured drains: Ghattan Nalla, Dhanpuri and Tanki Nalla, Shahdol (via the Mudna tributary — the plan says its load is purified over the 22 km Mudna transit, so no load is estimated)."
+  },
+  "note": "There is NO consolidated per-drain inventory for the Son: the Bihar MPR names Koilwar/Bihta drains; the MPPCB plan names Mandideep-area nallas; UP drains come from the JJM live tables. No named drains were found for Sidhi, Singrauli, Daudnagar, Sasaram or Robertsganj. The 16 Sone drains already in the Ganga file (Maner, Behta, Rohtas, Arwal — CPCB Pre-Monsoon 2023, 25.68 MLD / 0.75 TPD) are NOT re-rowed here (Hindon/Sahibabad precedent). Measured and estimated totals are separate and are never summed into a single total-pollution figure.",
+  "tapped_status": {
+   "Untapped": 12
+  },
+  "top_10_by_bod_mg_l": [
+   {
+    "drain": "Nargadha Nalla",
+    "town": "Dhanpuri",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Gaibuda Nalla",
+    "town": "Khad",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Baigha Nalla",
+    "town": "Khad",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Mallahi Tola Drain Near Bajarang Ghat",
+    "town": "Chopan",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Mallahi Tola-1",
+    "town": "Chopan",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Bhawari Railway Bridge Drain",
+    "town": "Koilwar",
+    "bod_mg_l": 65.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Samasthu Sthan Drain",
+    "town": "Bihta",
+    "bod_mg_l": 55.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Bijli Office Drain",
+    "town": "Bihta",
+    "bod_mg_l": 42.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Khetari Mohalla Drain",
+    "town": "Koilwar",
+    "bod_mg_l": 36.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Katira More Drain",
+    "town": "Koilwar",
+    "bod_mg_l": 26.0,
+    "data_status": "measured"
+   }
+  ]
+ },
+ "stps": {
+  "count": 49,
+  "physical_plants": 52,
+  "grouped_rows": 2,
+  "by_state": {
+   "Madhya Pradesh": 28,
+   "Uttar Pradesh": 10,
+   "Chhattisgarh": 3,
+   "Jharkhand": 4,
+   "Bihar": 4
+  },
+  "capacity_mld_total": 212.42,
+  "operational_status": {
+   "proposed": 38,
+   "under construction": 9,
+   "operational": 2
+  },
+  "utilised_mld_known_plants": 2,
+  "utilised_mld_total": 17.11,
+  "utilised_mld_unknown_plants": 47,
+  "utilised_mld_assessed_capacity": 25.23,
+  "utilisation_pct_of_assessed": 67.8,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 49,
+  "moefcc_compliant": 0,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 49,
+  "budgets": {
+   "undisclosed": 44,
+   "disclosed": 5,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 304.29,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "5 of 49 plants disclose a sanctioned cost (Rs 304.29 crore total): Dehri 63.89, Daudnagar 42.25, Maner 43.56, Arwal 50.19 (DPR-stage estimate), Ambikapur whole master plan 104.40. Like-for-like sanctioned NMCG costs for built/under-construction plants only: Rs 149.70 crore. Funds released published for no plant; contractors published for 2 plants only.",
+  "note": "Only 2 of 49 rows are operational (Singrauli NTPC 18.73 MLD and Maner 6.5 MLD); 9 under construction (111.50 MLD) and 38 proposed (75.69 MLD). No per-plant effluent lab value is published for any Son STP, so no NGT or MoEFCC grade is recorded anywhere. Sidhi (district HQ on the Son) has no STP anywhere. The Dehri row covers 3 plants (11 + 7 + 3 MLD); the Sohagpur row covers 2 (2.15 + 0.35 MLD)."
+ },
+ "water_quality": {
+  "stations": 22,
+  "bod_trend": null,
+  "series_years": "2024 annual means/medians/minima only (CPCB NWMP 2024); 0 stations with a genuine multi-year series",
+  "worst_station": {
+   "station_code": "SON-10",
+   "station": "Son on Kachan Dam near Imilya North Coal Mines, Singrauli",
+   "bod_latest_mg_l": 2.8
+  },
+  "worst_stretch": "Son at Chitawal near road bridge, Chitrangi — Priority IV (CPCB PRS 2025, max BOD 7 mg/l, 2022–23), the only Sone stretch in PRS 2025",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "do_minimum_mg_l": {
+   "station_code": "SON-10",
+   "station": "Son on Kachan Dam near Imilya North Coal Mines, Singrauli",
+   "value": 6.5
+  },
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "SON-14"
+   ],
+   "value": 12500.0
+  },
+  "fc_latest_max_note": "Chopan (SON-14), FC median 12,500 MPN/100 ml (2024, n=4, range 2–330,000 — thin median dominated by one extreme reading, flagged). All 8 Bihar stations (3,300–7,900) exceed the 2,500 bathing criterion; all 11 other MP stations sit at the 2 MPN/100 ml reporting floor.",
+  "priority_class": "Son at Chitawal Priority IV (PRS 2025); Koilwar (V, max 4.0) and Chopan (V, max 4.0) stretches dropped out of PRS 2025; Bihar MPR July 2025 still calls the Sone Priority V on 2024 data",
+  "note": "The worst station by BOD annual mean is SON-10 Kachan Dam, 2.8 mg/l — but n=1, a single reading, not a mean; same caveat for SON-11 Chitawal, 2.3 mg/l, n=1. On properly sampled stations (n>=4) the worst is 1.6 mg/l (four Bihar stations tied). No station's 2024 annual mean exceeds the 3 mg/l bathing criterion — the low-severity finding holds. The brief's \"BOD ~4.3\" was not found in any source; closest are 4.2 mg/l (Indrapuri 2024 maximum) and 4.0 (Koilwar/Chopan PRS 2022 maxima). The CPCB real-time station on the Son could not be located — recorded as a gap, not a row."
+ },
+ "people": {
+  "towns": 33,
+  "towns_with_population_2011": 33,
+  "towns_with_mla": 33,
+  "summed_town_population_2011": 1590506,
+  "note": "The summed town population is NOT the corridor population; see population below. 27 in-corridor towns (<=10 km) + 6 flagged basin towns, the furthest being Singrauli at 44.32 km (district HQ + basin's largest town/industrial hub; distance stated on the row; kept under the flagged-basin-town precedent, Mahanadi Raipur 35.5 km). Amarkantak (32.55 km) is excluded — the mapped line starts ~35 km downstream of the source town. Maner is in both the Ganga and Son people files (established per-river pattern, Prayagraj precedent)."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 7712448,
+  "corridor_10km_worldpop_2020": 7904293,
+  "worldpop_status": "computed",
+  "buffer_area_km2": 15166,
+  "cells_in_buffer_ghsl": 19404
+ },
+ "industries": {
+  "rows": 19,
+  "rows_with_effluent_figure": 0,
+  "effluent_mld_total": null,
+  "note": "No basin total exists and bases are never blended: ZERO of 19 rows carries a published actual discharge volume. 10 of the 15 named units are Singrauli/Sonebhadra thermal plants discharging to the Rihand Reservoir/River, not the Son main stem (the Rihand joins the Son near Chopan). Their water story is ash-pond overflow and three ash-dyke breaches in 14 months (Essar Mahan 07.08.2019, NTPC Vindhyachal 06.10.2019, Sasan UMPP 10.04.2020). The genuine main-stem dischargers are Orient Paper Mills Amlai and Amarkantak TPS Chachai. The biggest named water number is a withdrawal, not a discharge: Jaypee Nigrie permitted withdrawal of 42 MCM/yr from the Gopad River."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Son drain course can be drawn honestly from the sources available: no published geometry; Overpass returned 406/timeouts during the build. VECL-style channel geometry does not exist for the Son."
+ }
+}

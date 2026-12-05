@@ -1,0 +1,665 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Maharajganj",
+    "state": "Uttar Pradesh",
+    "population_2011": 33930,
+    "population_basis": "Census 2011 (NPP)",
+    "area_km2": "18.0",
+    "population_density_per_sqkm": "1885.0",
+    "literacy_pct": "77.24",
+    "sex_ratio": 922,
+    "urban_pct": "5.02",
+    "rural_pct": "94.98",
+    "urban_rural_basis": "Mahrajganj district, Census 2011 (urban 5.02%)",
+    "livelihoods": "{\"cultivators_pct\": 23.1, \"agricultural_labourers_pct\": 53.6, \"household_industry_pct\": 4.3, \"other_workers_pct\": 19.0, \"basis\": \"Mahrajganj district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers over half, cultivators nearly a quarter; other work under a fifth.\"}",
+    "mla_name": "Jay Mangal",
+    "mla_party": "BJP",
+    "constituency": "Maharajganj (SC)",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Uttar Pradesh Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Uttar Pradesh Assembly Election 2022)",
+    "coord_source": "Nominatim town point (27.1445, 83.5623)",
+    "notes": "Maharajganj — Census town Maharajganj (NPP), code 801157, Mahrajganj district. Population 33,930 (M 17,656 / F 16,274); effective literacy 77.24% (literates 22,920). Area 18.0 km2 (DCHB Part B). MLA: Maharajganj (SC) — Jay Mangal (BJP), 2022. FLAGGED basin town: district HQ, 31.62 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ the drains/STP/WQ layers need, flagged, not as a river town. Delimitation: ECI Delimitation Order 2008 Table-A (UP), 318-Maharajganj (SC) = KCs 1-Sadar, 2-Ghughuli, 4-Bhitauli, Mahrajganj MB & Ghughuli NP of 4-Maharajganj Tehsil. MyNeta prints the winner 'Jay Mangal'; testbook prints 'Jaimangal Kanojiya' — same person, MyNeta form used. 31.62 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.5623,
+     27.1445
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Gorakhpur",
+    "state": "Uttar Pradesh",
+    "population_2011": 673446,
+    "population_basis": "Census 2011 (M Corp.)",
+    "area_km2": "141.02",
+    "population_density_per_sqkm": "4775.5",
+    "literacy_pct": "83.91",
+    "sex_ratio": 903,
+    "urban_pct": "18.83",
+    "rural_pct": "81.17",
+    "urban_rural_basis": "Gorakhpur district, Census 2011 (urban 18.83%)",
+    "livelihoods": "{\"cultivators_pct\": 18.9, \"agricultural_labourers_pct\": 33.7, \"household_industry_pct\": 6.1, \"other_workers_pct\": 41.3, \"basis\": \"Gorakhpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Mixed livelihoods — other work the largest share at two-fifths, agricultural labourers a third; cultivators under a fifth.\"}",
+    "mla_name": "Adityanath",
+    "mla_party": "BJP",
+    "constituency": "Gorakhpur Urban",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Uttar Pradesh Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Uttar Pradesh Assembly Election 2022)",
+    "coord_source": "Wikipedia city coordinate (26.7637, 83.4039)",
+    "notes": "Gorakhpur — Census town Gorakhpur (M Corp.), code 801160, Gorakhpur district. Population 673,446 (M 353,907 / F 319,539); effective literacy 83.91% (literates 506,694). Area 141.02 km2 (DCHB Part B). MLA: Gorakhpur Urban — Adityanath (BJP), 2022. FLAGGED basin town: division HQ and the largest city in the basin's UP reach, 69.99 km from the main stem — FAILS the 10 km corridor test, the furthest flagged inclusion in the project so far, beyond Son's Singrauli 44.32 km; included because the other layers will name it, flagged, not as a river town. Delimitation: ECI Delimitation Order 2008 Table-A (UP), 322-Gorakhpur Urban = Ward Nos. 1-4, 6, 7, 8, 11-13, 16-21, 23, 25-28, 30, 32, 34, 37, 40-45, 47-49, 54, 55 & 57-60 in Gorakhpur (M Corp.) of 3-Sadar Tehsil. Wikipedia: the constituency covers the city of Gorakhpur. 69.99 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.4039,
+     26.7637
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Khadda",
+    "state": "Uttar Pradesh",
+    "population_2011": 16117,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "5.0",
+    "population_density_per_sqkm": "3223.4",
+    "literacy_pct": "69.89",
+    "sex_ratio": 918,
+    "urban_pct": "4.72",
+    "rural_pct": "95.28",
+    "urban_rural_basis": "Kushinagar district, Census 2011 (urban 4.72%)",
+    "livelihoods": "{\"cultivators_pct\": 23.8, \"agricultural_labourers_pct\": 47.3, \"household_industry_pct\": 5.1, \"other_workers_pct\": 23.8, \"basis\": \"Kushinagar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators nearly a quarter; other work nearly a quarter.\"}",
+    "mla_name": "Viveka Nand Pandey",
+    "mla_party": "Nirbal Indian Shoshit Hamara Aam Dal",
+    "constituency": "Khadda",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Uttar Pradesh Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Uttar Pradesh Assembly Election 2022)",
+    "coord_source": "Nominatim town point (27.1784, 83.8715)",
+    "notes": "Khadda — Census town Khadda (NP), code 801166, Kushinagar district. Population 16,117 (M 8,402 / F 7,715); effective literacy 69.89% (literates 9,653). Area 5.0 km2 (DCHB Part B). MLA: Khadda — Viveka Nand Pandey (Nirbal Indian Shoshit Hamara Aam Dal), 2022. Delimitation: ECI Delimitation Order 2008 Table-A (UP), 329-Khadda = KCs 1-Khadda, 2-Bhujauli, 3-Kotwa & Khadda NP of 1-Padrauna Tehsil. 5.68 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.8715,
+     27.1784
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bagaha",
+    "state": "Bihar",
+    "population_2011": 112634,
+    "population_basis": "Census 2011 (Nagar Parishad)",
+    "area_km2": "46.83",
+    "population_density_per_sqkm": "2405.2",
+    "literacy_pct": "59.84",
+    "sex_ratio": 889,
+    "urban_pct": "9.99",
+    "rural_pct": "90.01",
+    "urban_rural_basis": "Pashchim Champaran district, Census 2011 (urban 9.99%)",
+    "livelihoods": "{\"cultivators_pct\": 14.7, \"agricultural_labourers_pct\": 67.5, \"household_industry_pct\": 2.6, \"other_workers_pct\": 15.1, \"basis\": \"Pashchim Champaran district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers over two-thirds, the most farm-labour-dominated district in the file; cultivators under a sixth.\"}",
+    "mla_name": "Ram Singh",
+    "mla_party": "BJP",
+    "constituency": "Bagaha",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim town point (27.0979, 84.0894)",
+    "notes": "Bagaha — Census town Bagaha (Nagar Parishad), code 801279, Pashchim Champaran district. Population 112,634 (M 59,614 / F 53,020); effective literacy 59.84% (literates 55,400). Area 46.83 km2 (DCHB Part B). MLA: Bagaha — Ram Singh (BJP), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), Bagaha AC = CD Block Bagaha incl. NP Bagaha. 0.97 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.0894,
+     27.0979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Padrauna",
+    "state": "Uttar Pradesh",
+    "population_2011": 49723,
+    "population_basis": "Census 2011 (NPP)",
+    "area_km2": "6.89",
+    "population_density_per_sqkm": "7216.7",
+    "literacy_pct": "78.98",
+    "sex_ratio": 935,
+    "urban_pct": "4.72",
+    "rural_pct": "95.28",
+    "urban_rural_basis": "Kushinagar district, Census 2011 (urban 4.72%)",
+    "livelihoods": "{\"cultivators_pct\": 23.8, \"agricultural_labourers_pct\": 47.3, \"household_industry_pct\": 5.1, \"other_workers_pct\": 23.8, \"basis\": \"Kushinagar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators nearly a quarter; other work nearly a quarter.\"}",
+    "mla_name": "Manish Kumar Alias Mantu",
+    "mla_party": "BJP",
+    "constituency": "Padrauna",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Uttar Pradesh Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Uttar Pradesh Assembly Election 2022)",
+    "coord_source": "Nominatim town point (26.9036, 83.9793)",
+    "notes": "Padrauna — Census town Padrauna (NPP), code 801167, Kushinagar district. Population 49,723 (M 25,700 / F 24,023); effective literacy 78.98% (literates 33,912). Area 6.89 km2 (DCHB Part B). MLA: Padrauna — Manish Kumar Alias Mantu (BJP), 2022. FLAGGED basin town: district HQ (Kushinagar), 18.62 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. Delimitation: ECI Delimitation Order 2008 Table-A (UP), 330-Padrauna = KCs 4-Vishunpura, 5-Padrauna & Padrauna NPP of 1-Padrauna Tehsil. 18.62 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.9793,
+     26.9036
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sewarhi",
+    "state": "Uttar Pradesh",
+    "population_2011": 23077,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "8.0",
+    "population_density_per_sqkm": "2884.6",
+    "literacy_pct": "83.35",
+    "sex_ratio": 906,
+    "urban_pct": "4.72",
+    "rural_pct": "95.28",
+    "urban_rural_basis": "Kushinagar district, Census 2011 (urban 4.72%)",
+    "livelihoods": "{\"cultivators_pct\": 23.8, \"agricultural_labourers_pct\": 47.3, \"household_industry_pct\": 5.1, \"other_workers_pct\": 23.8, \"basis\": \"Kushinagar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators nearly a quarter; other work nearly a quarter.\"}",
+    "mla_name": "Asim Kumar",
+    "mla_party": "BJP",
+    "constituency": "Tamkuhi Raj",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Uttar Pradesh Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Uttar Pradesh Assembly Election 2022)",
+    "coord_source": "Wikipedia town coordinate (26.7246, 84.2254)",
+    "notes": "Sewarhi — Census town Sewarhi (NP), code 801172, Kushinagar district. Population 23,077 (M 12,110 / F 10,967); effective literacy 83.35% (literates 16,550). Area 8.0 km2 (DCHB Part B). MLA: Tamkuhi Raj — Asim Kumar (BJP), 2022. Delimitation: ECI Delimitation Order 2008 Table-A (UP), 331-Tamkuhi Raj = KCs 3-Tamkuhi Raj, 4-Taraya, PCs 147-154 of 1-Dudahi KC & Seorahi NP of 4-Tamkuhi Raj Tehsil. Census spells the town Sewarhi; the delimitation spells it Seorahi — same town. 8.49 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.2254,
+     26.7246
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bettiah",
+    "state": "Bihar",
+    "population_2011": 132209,
+    "population_basis": "Census 2011 (Nagar Parishad)",
+    "area_km2": "8.01",
+    "population_density_per_sqkm": "16505.5",
+    "literacy_pct": "80.64",
+    "sex_ratio": 901,
+    "urban_pct": "9.99",
+    "rural_pct": "90.01",
+    "urban_rural_basis": "Pashchim Champaran district, Census 2011 (urban 9.99%)",
+    "livelihoods": "{\"cultivators_pct\": 14.7, \"agricultural_labourers_pct\": 67.5, \"household_industry_pct\": 2.6, \"other_workers_pct\": 15.1, \"basis\": \"Pashchim Champaran district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers over two-thirds, the most farm-labour-dominated district in the file; cultivators under a sixth.\"}",
+    "mla_name": "Renu Devi",
+    "mla_party": "BJP",
+    "constituency": "Bettiah",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim city point (26.8023, 84.5074)",
+    "notes": "Bettiah — Census town Bettiah (Nagar Parishad), code 801281, Pashchim Champaran district. Population 132,209 (M 69,529 / F 62,680); effective literacy 80.64% (literates 91,298). Area 8.01 km2 (DCHB Part B). MLA: Bettiah — Renu Devi (BJP), 2025. FLAGGED basin town: district HQ (Pashchim Champaran), 12.83 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), Bettiah AC = CD Block Bettiah. 12.83 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.5074,
+     26.8023
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Deoria",
+    "state": "Uttar Pradesh",
+    "population_2011": 129479,
+    "population_basis": "Census 2011 (NPP)",
+    "area_km2": "16.19",
+    "population_density_per_sqkm": "7997.5",
+    "literacy_pct": "86.8",
+    "sex_ratio": 919,
+    "urban_pct": "10.22",
+    "rural_pct": "89.78",
+    "urban_rural_basis": "Deoria district, Census 2011 (urban 10.22%)",
+    "livelihoods": "{\"cultivators_pct\": 27.2, \"agricultural_labourers_pct\": 33.2, \"household_industry_pct\": 5.8, \"other_workers_pct\": 33.9, \"basis\": \"Deoria district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Mixed — other work and agricultural labourers each about a third, cultivators over a quarter.\"}",
+    "mla_name": "Shalabh Mani Tripathi",
+    "mla_party": "BJP",
+    "constituency": "Deoria",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta Uttar Pradesh Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Uttar Pradesh Assembly Election 2022)",
+    "coord_source": "Nominatim city point (26.4999, 83.783)",
+    "notes": "Deoria — Census town Deoria (NPP), code 801175, Deoria district. Population 129,479 (M 67,462 / F 62,017); effective literacy 86.8% (literates 99,562). Area 16.19 km2 (DCHB Part B). MLA: Deoria — Shalabh Mani Tripathi (BJP), 2022. FLAGGED basin town: district HQ, 57.76 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. Delimitation: ECI Delimitation Order 2008 Table-A (UP), 337-Deoria = KCs 1-Gauribazar, 6-Deoria, Gauribazar NP & Deoria MB of 1-Deoria Tehsil. 57.76 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.783,
+     26.4999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Gopalganj",
+    "state": "Bihar",
+    "population_2011": 67339,
+    "population_basis": "Census 2011 (Nagar Parishad)",
+    "area_km2": "11.11",
+    "population_density_per_sqkm": "6061.1",
+    "literacy_pct": "80.66",
+    "sex_ratio": 946,
+    "urban_pct": "6.35",
+    "rural_pct": "93.65",
+    "urban_rural_basis": "Gopalganj district, Census 2011 (urban 6.35%)",
+    "livelihoods": "{\"cultivators_pct\": 28.7, \"agricultural_labourers_pct\": 46.5, \"household_industry_pct\": 3.6, \"other_workers_pct\": 21.2, \"basis\": \"Gopalganj district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators over a quarter; other work a fifth.\"}",
+    "mla_name": "Subhash Singh",
+    "mla_party": "BJP",
+    "constituency": "Gopalganj",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim town point (26.461, 84.4398)",
+    "notes": "Gopalganj — Census town Gopalganj (Nagar Parishad), code 801327, Gopalganj district. Population 67,339 (M 34,603 / F 32,736); effective literacy 80.66% (literates 46,237). Area 11.11 km2 (DCHB Part B). MLA: Gopalganj — Subhash Singh (BJP), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), Gopalganj AC = CD Blocks Thawe & Gopalganj. 7.56 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.4398,
+     26.461
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Siwan",
+    "state": "Bihar",
+    "population_2011": 135066,
+    "population_basis": "Census 2011 (Nagar Parishad)",
+    "area_km2": "13.05",
+    "population_density_per_sqkm": "10349.9",
+    "literacy_pct": "79.61",
+    "sex_ratio": 909,
+    "urban_pct": "5.49",
+    "rural_pct": "94.51",
+    "urban_rural_basis": "Siwan district, Census 2011 (urban 5.49%)",
+    "livelihoods": "{\"cultivators_pct\": 28.4, \"agricultural_labourers_pct\": 40.4, \"household_industry_pct\": 3.4, \"other_workers_pct\": 27.9, \"basis\": \"Siwan district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers two-fifths, cultivators over a quarter; other work over a quarter.\"}",
+    "mla_name": "Mangal Pandey",
+    "mla_party": "BJP",
+    "constituency": "Siwan",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim city point (26.2185, 84.3585)",
+    "notes": "Siwan — Census town Siwan (Nagar Parishad), code 801329, Siwan district. Population 135,066 (M 70,756 / F 64,310); effective literacy 79.61% (literates 92,967). Area 13.05 km2 (DCHB Part B). MLA: Siwan — Mangal Pandey (BJP), 2025. FLAGGED basin town: district HQ, 32.77 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), Siwan AC = CD Block Siwan incl. NP Siwan. 32.77 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.3585,
+     26.2185
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Barauli",
+    "state": "Bihar",
+    "population_2011": 41877,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "22.21",
+    "population_density_per_sqkm": "1885.5",
+    "literacy_pct": "67.8",
+    "sex_ratio": 1013,
+    "urban_pct": "6.35",
+    "rural_pct": "93.65",
+    "urban_rural_basis": "Gopalganj district, Census 2011 (urban 6.35%)",
+    "livelihoods": "{\"cultivators_pct\": 28.7, \"agricultural_labourers_pct\": 46.5, \"household_industry_pct\": 3.6, \"other_workers_pct\": 21.2, \"basis\": \"Gopalganj district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators over a quarter; other work a fifth.\"}",
+    "mla_name": "Manjeet Kumar Singh",
+    "mla_party": "JD(U)",
+    "constituency": "Barauli",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim village point (26.3826, 84.5867)",
+    "notes": "Barauli — Census town Barauli (NP), code 801328, Gopalganj district. Population 41,877 (M 20,806 / F 21,071); effective literacy 67.8% (literates 23,582). Area 22.21 km2 (DCHB Part B). MLA: Barauli — Manjeet Kumar Singh (JD(U)), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), Barauli AC = Barauli CD Block + Barauli NA. 4.97 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.5867,
+     26.3826
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Areraj",
+    "state": "Bihar",
+    "population_2011": 26014,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "13.7",
+    "population_density_per_sqkm": "1898.8",
+    "literacy_pct": "73.57",
+    "sex_ratio": 888,
+    "urban_pct": "7.87",
+    "rural_pct": "92.13",
+    "urban_rural_basis": "Purba Champaran district, Census 2011 (urban 7.87%)",
+    "livelihoods": "{\"cultivators_pct\": 20.1, \"agricultural_labourers_pct\": 60.9, \"household_industry_pct\": 2.7, \"other_workers_pct\": 16.4, \"basis\": \"Purba Champaran district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers three-fifths, cultivators a fifth; other work under a sixth.\"}",
+    "mla_name": "Raju Tiwari",
+    "mla_party": "Lok Janshakti Party (Ram Vilas)",
+    "constituency": "Govindganj",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim village point (26.5486, 84.6659)",
+    "notes": "Areraj — Census town Areraj (NP), code 801286, Purba Champaran district. Population 26,014 (M 13,779 / F 12,235); effective literacy 73.57% (literates 15,701). Area 13.7 km2 (DCHB Part B). MLA: Govindganj — Raju Tiwari (Lok Janshakti Party (Ram Vilas)), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), Govindganj AC = CD Blocks Paharpur & Areraj. Areraj town has no AC of its own name; it falls in Govindganj. 8.61 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.6659,
+     26.5486
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Motihari",
+    "state": "Bihar",
+    "population_2011": 126158,
+    "population_basis": "Census 2011 (Nagar Parishad)",
+    "area_km2": "16.38",
+    "population_density_per_sqkm": "7702.0",
+    "literacy_pct": "84.91",
+    "sex_ratio": 859,
+    "urban_pct": "7.87",
+    "rural_pct": "92.13",
+    "urban_rural_basis": "Purba Champaran district, Census 2011 (urban 7.87%)",
+    "livelihoods": "{\"cultivators_pct\": 20.1, \"agricultural_labourers_pct\": 60.9, \"household_industry_pct\": 2.7, \"other_workers_pct\": 16.4, \"basis\": \"Purba Champaran district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers three-fifths, cultivators a fifth; other work under a sixth.\"}",
+    "mla_name": "Pramod Kumar",
+    "mla_party": "BJP",
+    "constituency": "Motihari",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim city point (26.6507, 84.9115)",
+    "notes": "Motihari — Census town Motihari (Nagar Parishad), code 801285, Purba Champaran district. Population 126,158 (M 67,861 / F 58,297); effective literacy 84.91% (literates 92,798). Area 16.38 km2 (DCHB Part B). MLA: Motihari — Pramod Kumar (BJP), 2025. FLAGGED basin town: district HQ (Purba Champaran), 30.62 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), Motihari AC = CD Block Motihari incl. NP Motihari + Piprakothi. 30.62 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.9115,
+     26.6507
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kesaria",
+    "state": "Bihar",
+    "population_2011": 18984,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "17.1",
+    "population_density_per_sqkm": "1110.2",
+    "literacy_pct": "61.5",
+    "sex_ratio": 885,
+    "urban_pct": "7.87",
+    "rural_pct": "92.13",
+    "urban_rural_basis": "Purba Champaran district, Census 2011 (urban 7.87%)",
+    "livelihoods": "{\"cultivators_pct\": 20.1, \"agricultural_labourers_pct\": 60.9, \"household_industry_pct\": 2.7, \"other_workers_pct\": 16.4, \"basis\": \"Purba Champaran district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers three-fifths, cultivators a fifth; other work under a sixth.\"}",
+    "mla_name": "Shalini Mishra",
+    "mla_party": "JD(U)",
+    "constituency": "Kesaria",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim administrative point (26.3543, 84.824)",
+    "notes": "Kesaria — Census town Kesaria (NP), code 801287, Purba Champaran district. Population 18,984 (M 10,072 / F 8,912); effective literacy 61.5% (literates 9,444). Area 17.1 km2 (DCHB Part B). MLA: Kesaria — Shalini Mishra (JD(U)), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), Kesaria AC = CD Block Kesaria. 4.94 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.824,
+     26.3543
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sahebganj",
+    "state": "Bihar",
+    "population_2011": 23224,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "9.81",
+    "population_density_per_sqkm": "2367.4",
+    "literacy_pct": "62.0",
+    "sex_ratio": 917,
+    "urban_pct": "9.86",
+    "rural_pct": "90.14",
+    "urban_rural_basis": "Muzaffarpur district, Census 2011 (urban 9.86%)",
+    "livelihoods": "{\"cultivators_pct\": 17.7, \"agricultural_labourers_pct\": 49.7, \"household_industry_pct\": 4.2, \"other_workers_pct\": 28.4, \"basis\": \"Muzaffarpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers half, other work over a quarter; cultivators under a fifth.\"}",
+    "mla_name": "Raju Kumar Singh",
+    "mla_party": "BJP",
+    "constituency": "Sahebganj",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim administrative point (26.2979, 84.928)",
+    "notes": "Sahebganj — Census town Sahebganj (NP), code 801321, Muzaffarpur district. Population 23,224 (M 12,117 / F 11,107); effective literacy 62.0% (literates 11,886). Area 9.81 km2 (DCHB Part B). MLA: Sahebganj — Raju Kumar Singh (BJP), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), Sahebganj AC = CD Block Sahebganj. 8.46 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.928,
+     26.2979
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Chapra",
+    "state": "Bihar",
+    "population_2011": 202352,
+    "population_basis": "Census 2011 (Nagar Parishad)",
+    "area_km2": "16.96",
+    "population_density_per_sqkm": "11931.1",
+    "literacy_pct": "78.47",
+    "sex_ratio": 900,
+    "urban_pct": "8.94",
+    "rural_pct": "91.06",
+    "urban_rural_basis": "Saran district, Census 2011 (urban 8.94%)",
+    "livelihoods": "{\"cultivators_pct\": 22.3, \"agricultural_labourers_pct\": 47.4, \"household_industry_pct\": 4.0, \"other_workers_pct\": 26.2, \"basis\": \"Saran district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators over a fifth; other work over a quarter.\"}",
+    "mla_name": "Chhoti Kumari",
+    "mla_party": "BJP",
+    "constituency": "Chapra",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Wikipedia city coordinate (25.7848, 84.7274)",
+    "notes": "Chapra — Census town Chapra (Nagar Parishad), code 801333, Saran district. Population 202,352 (M 106,501 / F 95,851); effective literacy 78.47% (literates 135,951). Area 16.96 km2 (DCHB Part B). MLA: Chapra — Chhoti Kumari (BJP), 2025. FLAGGED basin town: district HQ (Saran), 36.10 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), Chapra AC = Chapra (M) of Chapra CD Block. 36.10 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.7274,
+     25.7848
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Muzaffarpur",
+    "state": "Bihar",
+    "population_2011": 354462,
+    "population_basis": "Census 2011 (M Corp.)",
+    "area_km2": "26.43",
+    "population_density_per_sqkm": "13411.4",
+    "literacy_pct": "83.07",
+    "sex_ratio": 890,
+    "urban_pct": "9.86",
+    "rural_pct": "90.14",
+    "urban_rural_basis": "Muzaffarpur district, Census 2011 (urban 9.86%)",
+    "livelihoods": "{\"cultivators_pct\": 17.7, \"agricultural_labourers_pct\": 49.7, \"household_industry_pct\": 4.2, \"other_workers_pct\": 28.4, \"basis\": \"Muzaffarpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers half, other work over a quarter; cultivators under a fifth.\"}",
+    "mla_name": "Ranjan Kumar",
+    "mla_party": "BJP",
+    "constituency": "Muzaffarpur",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim city point (26.1183, 85.3858)",
+    "notes": "Muzaffarpur — Census town Muzaffarpur (M Corp.), code 801324, Muzaffarpur district. Population 354,462 (M 187,564 / F 166,898); effective literacy 83.07% (literates 257,663). Area 26.43 km2 (DCHB Part B). MLA: Muzaffarpur — Ranjan Kumar (BJP), 2025. FLAGGED basin town: district HQ and the largest city in the basin's Bihar reach, 35.47 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), Muzaffarpur AC = Muzaffarpur M Corp. of Musahari CD Block. 35.47 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3858,
+     26.1183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Lalganj",
+    "state": "Bihar",
+    "population_2011": 37098,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "7.86",
+    "population_density_per_sqkm": "4719.8",
+    "literacy_pct": "71.91",
+    "sex_ratio": 886,
+    "urban_pct": "6.67",
+    "rural_pct": "93.33",
+    "urban_rural_basis": "Vaishali district, Census 2011 (urban 6.67%)",
+    "livelihoods": "{\"cultivators_pct\": 24.1, \"agricultural_labourers_pct\": 47.4, \"household_industry_pct\": 3.5, \"other_workers_pct\": 25.1, \"basis\": \"Vaishali district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators nearly a quarter; other work a quarter.\"}",
+    "mla_name": "Sanjay Kumar Singh",
+    "mla_party": "BJP",
+    "constituency": "Lalganj",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim village point (25.8699, 85.1754)",
+    "notes": "Lalganj — Census town Lalganj (NP), code 801337, Vaishali district. Population 37,098 (M 19,671 / F 17,427); effective literacy 71.91% (literates 22,544). Area 7.86 km2 (DCHB Part B). MLA: Lalganj — Sanjay Kumar Singh (BJP), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), Lalganj AC = CD Blocks Lalganj & Bhagwanpur. 3.81 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.1754,
+     25.8699
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sonepur",
+    "state": "Bihar",
+    "population_2011": 37776,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "8.27",
+    "population_density_per_sqkm": "4567.8",
+    "literacy_pct": "79.66",
+    "sex_ratio": 889,
+    "urban_pct": "8.94",
+    "rural_pct": "91.06",
+    "urban_rural_basis": "Saran district, Census 2011 (urban 8.94%)",
+    "livelihoods": "{\"cultivators_pct\": 22.3, \"agricultural_labourers_pct\": 47.4, \"household_industry_pct\": 4.0, \"other_workers_pct\": 26.2, \"basis\": \"Saran district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators over a fifth; other work over a quarter.\"}",
+    "mla_name": "Vinay Kumar Singh",
+    "mla_party": "BJP",
+    "constituency": "Sonepur",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim town point (25.6978, 85.157)",
+    "notes": "Sonepur — Census town Sonepur (NP), code 801336, Saran district. Population 37,776 (M 19,995 / F 17,781); effective literacy 79.66% (literates 25,893). Area 8.27 km2 (DCHB Part B). MLA: Sonepur — Vinay Kumar Singh (BJP), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), Sonepur AC = CD Blocks Dighwara & Sonepur. 3.52 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.157,
+     25.6978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Hajipur",
+    "state": "Bihar",
+    "population_2011": 147688,
+    "population_basis": "Census 2011 (Nagar Parishad)",
+    "area_km2": "19.64",
+    "population_density_per_sqkm": "7519.8",
+    "literacy_pct": "76.8",
+    "sex_ratio": 892,
+    "urban_pct": "6.67",
+    "rural_pct": "93.33",
+    "urban_rural_basis": "Vaishali district, Census 2011 (urban 6.67%)",
+    "livelihoods": "{\"cultivators_pct\": 24.1, \"agricultural_labourers_pct\": 47.4, \"household_industry_pct\": 3.5, \"other_workers_pct\": 25.1, \"basis\": \"Vaishali district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators nearly a quarter; other work a quarter.\"}",
+    "mla_name": "Awadhesh Singh",
+    "mla_party": "BJP",
+    "constituency": "Hajipur",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim city point (25.6906, 85.209)",
+    "notes": "Hajipur — Census town Hajipur (Nagar Parishad), code 801338, Vaishali district. Population 147,688 (M 78,047 / F 69,641); effective literacy 76.8% (literates 97,372). Area 19.64 km2 (DCHB Part B). MLA: Hajipur — Awadhesh Singh (BJP), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), Hajipur AC = CD Block Hajipur. 1.55 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.209,
+     25.6906
+    ]
+   }
+  }
+ ]
+}

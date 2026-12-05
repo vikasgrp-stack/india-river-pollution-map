@@ -1,0 +1,214 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 3629202,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 78.6289E/24.8645N) around the Betwa centreline: OSM relation 6100712 (Jhirri village, Sehore district, Madhya Pradesh to the Yamuna confluence near Hamirpur, Uttar Pradesh, 628.1 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 11002,
+  "centreline_length_km": 628.1,
+  "cells_in_buffer": 14154,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": 3587047,
+   "status": "computed",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": 1415151
+  }
+ },
+ "towns": [
+  {
+   "town": "Obedullaganj",
+   "state": "Madhya Pradesh",
+   "population_2011": 22845,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mandideep",
+   "state": "Madhya Pradesh",
+   "population_2011": 59654,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Satlapur",
+   "state": "Madhya Pradesh",
+   "population_2011": 14755,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Raisen",
+   "state": "Madhya Pradesh",
+   "population_2011": 44162,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sanchi",
+   "state": "Madhya Pradesh",
+   "population_2011": 8401,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Vidisha",
+   "state": "Madhya Pradesh",
+   "population_2011": 155951,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Swaroop Nagar",
+   "state": "Madhya Pradesh",
+   "population_2011": 7258,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Basoda",
+   "state": "Madhya Pradesh",
+   "population_2011": 78289,
+   "basis": "Census 2011 (M + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kurwai",
+   "state": "Madhya Pradesh",
+   "population_2011": 15487,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Deogarh",
+   "state": "Uttar Pradesh",
+   "population_2011": 783,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Lalitpur",
+   "state": "Uttar Pradesh",
+   "population_2011": 133305,
+   "basis": "Census 2011 (NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Talbehat",
+   "state": "Uttar Pradesh",
+   "population_2011": 14176,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Babina",
+   "state": "Uttar Pradesh",
+   "population_2011": 27852,
+   "basis": "Census 2011 (CB)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Orchha",
+   "state": "Madhya Pradesh",
+   "population_2011": 11511,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Prithvipur",
+   "state": "Madhya Pradesh",
+   "population_2011": 26883,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Barua Sagar",
+   "state": "Uttar Pradesh",
+   "population_2011": 25028,
+   "basis": "Census 2011 (NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Baragaon",
+   "state": "Uttar Pradesh",
+   "population_2011": 8585,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Parichha",
+   "state": "Uttar Pradesh",
+   "population_2011": 7047,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jhansi",
+   "state": "Uttar Pradesh",
+   "population_2011": 505693,
+   "basis": "Census 2011 (M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chirgaon",
+   "state": "Uttar Pradesh",
+   "population_2011": 16724,
+   "basis": "Census 2011 (NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Moth",
+   "state": "Uttar Pradesh",
+   "population_2011": 12947,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Erich",
+   "state": "Uttar Pradesh",
+   "population_2011": 9531,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kurara",
+   "state": "Uttar Pradesh",
+   "population_2011": 13408,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Hamirpur",
+   "state": "Uttar Pradesh",
+   "population_2011": 35475,
+   "basis": "Census 2011 (NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled row for row from people.csv (Census 2011 town-proper figures), as in the Subarnarekha population.json. No town populations are invented here. Jhansi and Lalitpur are flagged basin towns (11.28 km and 13.83 km from the centreline) — included in people.csv on the Mahanadi Raipur precedent, never presented as river towns."
+}

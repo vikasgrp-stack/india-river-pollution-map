@@ -1,0 +1,53 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tirupati Sugars Ltd (Bagaha Chini Mill), Naraipur",
+    "industry_type": "sugar (7,000 TCD existing; expansion to 15,000 TCD + 88 MW cogen + 200 KLPD distillery proposed, EC deferred Oct 2020)",
+    "town": "Bagaha",
+    "state": "Bihar",
+    "drain_name": "Gandak River (mill site 1.75 km east of the river — nearest river; no published outfall route or discharge volume)",
+    "effluent_mld": null,
+    "effluent_source": "No published actual discharge volume. PROPOSED-PLANT GENERATION (EAC minutes, Oct 2020 — NOT a discharge): sugar-mill effluent 972 m3/day (~0.97 MLD) to the existing 1,400 KLD ETP, and distillery spent wash 700 m3/day via MEE + CPU + RO; 'the plant will be based on Zero Liquid discharge system' — a DESIGN claim for the proposed (deferred) expansion, not a measured discharge and not evidence the operating 7,000 TCD mill discharges nothing. Total water requirement 4,000 m3/day (fresh groundwater 3,300 m3/day) is a WITHDRAWAL, not a discharge.",
+    "coord_status": "Nominatim Bagaha town point (27.0979483N, 84.0893554E); no plant-gate coordinates published. Bagaha town is 4.4 km from the OSM Gandak centreline; the mill site itself is 1.75 km east of the river (EAC minutes).",
+    "source_name": "MoEFCC Expert Appraisal Committee (Industry-2) — 24th meeting minutes, 20-22 Oct 2020, Agenda 24.4 (Tirupati Sugars Ltd expansion, Naraipur, Bagaha)",
+    "source_url": "https://environmentclearance.nic.in/writereaddata/Form-1A/Minutes/29102020H5MUIT6WApproved24thEACMinutesheldduringOctober20-22,2020.pdf",
+    "as_of": "2020",
+    "notes": "Sugar mill at Vill. Naraipur, Bagaha (origin: Ganga Devi Sugar Mills, 1936; Tirupati Sugars Ltd since 18.06.2002; taken over Sept 2008 as a sick BIFR unit). SEIAA Bihar EC 16.04.2015 for the existing 7,000 TCD mill. The expansion EC (15,000 TCD + 88 MW + 200 KLPD molasses distillery) was DEFERRED by the EAC on 29.10.2020 — NBWL recommendation needed (Valmiki Tiger Reserve 5 km NW), TOR compliance and land-conversion status outstanding; whether it was later granted is unverified. Operating status: the mill is in Bihar's 2026-27 crushing plan with a 115 lakh-quintal target (Patna Press, 2026), i.e. operating at ~7,000 TCD scale. The 972 + 700 m3/day figures are PROPOSED generation, not current discharge — do not use them as a Gandak load."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.0893554,
+     27.0979483
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gandak sand mining ghats — West Champaran district (aggregate)",
+    "industry_type": "aggregate — river sand mining (licensed ghats + illegal extraction)",
+    "town": "Bagaha",
+    "state": "Bihar",
+    "drain_name": "Gandak River (direct — riverbed extraction; also its tributary the Bansi)",
+    "effluent_mld": null,
+    "effluent_source": "No effluent volume — sand mining produces no effluent; the load is sediment/hydrology, not a discharge, so effluent_mld is blank by nature, not by missing data. NGT order 17.03.2021 (Harivansh Yadav vs UoI): sand mining leases granted to M/s Singh & Giri Infrastructure Pvt Ltd on the banks of the Gandak, the Bansi (tributary of Gandak) and Burhi Gandak tributaries; EC granted 21.04.2016 subject to six-monthly compliance reports, which the authorities were not enforcing; NGT directed EC conditions be monitored and applied its 01.02.2021 and 26.02.2021 sand-mining regulation orders. No extraction volume is published in the material read.",
+    "coord_status": "Nominatim Bagaha town point (27.0979483N, 84.0893554E); ghats are spread along the river in the district, no single ghat coordinate published",
+    "source_name": "National Green Tribunal — Harivansh Yadav vs Union of India & Ors, order dated 17.03.2021 (sand mining, West Champaran district, Bihar)",
+    "source_url": "https://www.indiaenvironmentportal.org.in/in-court/order-of-the-national-green-tribunal-regarding-mining-in-west-champaran-district-bihar-17032021/",
+    "as_of": "2021",
+    "notes": "OVERLAPS nothing in the per-unit rows — sand mining is a separate pressure. The same NGT order lists Burhi Gandak tributaries (Harbora, Masan, Jhikrauli, Koshil, Harha, Dwar-Da, Kathan, Pandee, Uria) — ghats on those rivers are NOT Gandak ghats and are not rowed here. Context: NGT OA 1184/2024 (CPCB reply 02.01.2025) records illegal sand mining continuing in the Ganga's tributaries including the Gandak despite the monsoon-season ban, as a threat to Gangetic dolphins. Plotted at Bagaha, the district's Gandak-bank town (4.4 km from the centreline). No extraction volume (tonnes/yr) is published; none is estimated here."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.0893554,
+     27.0979483
+    ]
+   }
+  }
+ ]
+}

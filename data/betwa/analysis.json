@@ -1,0 +1,204 @@
+{
+ "river": {
+  "name": "Betwa",
+  "osm_relation": 6100712,
+  "centreline_length_km": 628.1,
+  "published_length_km": 590,
+  "length_note": "OSM centreline 628.1 km vs published 590 km (+38.1 km, +6.5%). Published 590 km is the Wikipedia infobox figure, the NWDA Ken-Betwa link report figure and the WII-GACMC 2025 assessment figure (232 km in MP, 358 km in UP). The MPPCB Betwa Action Plan (2019) says ~654 km — see river_NOTES.md.",
+  "from": {
+   "place": "Jhirri village, Sehore district, Madhya Pradesh (source)",
+   "coordinates": [
+    77.5821526,
+    23.0276506
+   ]
+  },
+  "to": {
+   "place": "Yamuna confluence near Hamirpur, Uttar Pradesh (mouth)",
+   "coordinates": [
+    80.2148938,
+    25.9198192
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 11002
+ },
+ "drains": {
+  "count": 13,
+  "by_data_status": {
+   "measured": 5,
+   "estimated": 7,
+   "unmeasured": 1
+  },
+  "measured": {
+   "count": 5,
+   "flow_mld": 25.3,
+   "bod_tpd": 0.18,
+   "note": "5 measured drains: 4 Mandideep drains (MPPCB Action Plan section III datasheets, 2019 — Patel Nagar 0.05 MLD/BOD 16, Mandheri/AKVN 0.05/BOD 5, Nayapura 0.1/BOD 12, Rahul Nagar 0.1/BOD 19) totalling 0.30 MLD / 0.00 TPD (all four loads round to 0.00), plus Piliya Nallah, Vidisha, 25.00 MLD at BOD 7.0 — a monsoon-maximum storm flow, not a dry-weather flow, so the measured total (25.30 MLD / 0.18 TPD) is dominated by one wet-weather number."
+  },
+  "estimated": {
+   "count": 7,
+   "flow_mld": 32.8,
+   "bod_tpd": 8.23,
+   "note": "7 estimated drains: Vidisha 4 drains at 2.5 MLD each (10.00 MLD / 2.52 TPD, apportioned from the NGT Aug 2024 inspection's ~10 MLD untreated total at 250 mg/l); Lalitpur Bayana Nala 20.00 MLD / 5.00 TPD (JJM Namami Gange live table, 30 Mar 2026, flow x 250 mg/l); Hamirpur Khalepur 0.70 + Ramedi 2.10 MLD (JJM, 13 Jul 2026). The JJM flows reconcile exactly with the JJM river-wise summary (24 Nov 2026): Betwa total 3 drains / 22.80 MLD, all untapped."
+  },
+  "unmeasured": {
+   "count": 1,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "1 unmeasured drain: Jatrapura Nalla, Vidisha — partially tapped (a 2019 diversion claim overridden by 2024 evidence: only 12.2 MLD reaching the 22.25 MLD Jatrapura STP per the NGT Aug 2024 inspection; the Jul 2026 MPR reports 11.2 MLD utilised — two vintages, both recorded). No flow published, so no load is estimated for it."
+  },
+  "note": "There is NO consolidated per-drain inventory for the Betwa: the MPPCB Action Plan names Mandideep and Vidisha drains; UP drains come from the JJM live tables. No named drains were found for Orchha, Bhojpur, Raisen, Jalaun, or the Betwa-Yamuna mouth. Jhansi's ~1.4 MLD 'Babedi Nala' (UPPCB 2019 plan) is unverifiable and has no row; JJM 2026 lists zero Betwa drains for Jhansi (its drains are on the Pahuj tributary). Measured and estimated totals are separate and are never summed into a single total-pollution figure; they are also different vintages (MP 2019, JJM 2026).",
+  "tapped_status": {
+   "Untapped": 12,
+   "Partially tapped": 1
+  },
+  "top_10_by_bod_mg_l": [
+   {
+    "drain": "Chorghat Nalla",
+    "town": "Vidisha",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Gaushala Drain",
+    "town": "Vidisha",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Cemetery Drain",
+    "town": "Vidisha",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Cowshed Drain",
+    "town": "Vidisha",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Bayana Nala",
+    "town": "Lalitpur",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Khalepur Nala",
+    "town": "Hamirpur",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Ramedi Nala",
+    "town": "Hamirpur",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Rahul Nagar Nallah",
+    "town": "Mandideep",
+    "bod_mg_l": 19.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Patel Nagar Nallah",
+    "town": "Mandideep",
+    "bod_mg_l": 16.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Nayapura Nallah",
+    "town": "Nayapura",
+    "bod_mg_l": 12.0,
+    "data_status": "measured"
+   }
+  ]
+ },
+ "stps": {
+  "count": 24,
+  "physical_plants": 26,
+  "grouped_rows": 1,
+  "by_state": {
+   "Madhya Pradesh": 19,
+   "Uttar Pradesh": 5
+  },
+  "capacity_mld_total": 126.0,
+  "operational_status": {
+   "operational": 2,
+   "under construction": 2,
+   "proposed": 20
+  },
+  "utilised_mld_known_plants": 2,
+  "utilised_mld_total": 33.2,
+  "utilised_mld_unknown_plants": 22,
+  "utilised_mld_assessed_capacity": 48.25,
+  "utilisation_pct_of_assessed": 68.8,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 24,
+  "moefcc_compliant": 0,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 24,
+  "budgets": {
+   "undisclosed": 23,
+   "disclosed": 1,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 22.0,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "1 of 24 plants discloses a sanctioned cost: Vidisha AMRUT whole-town sewerage scheme Rs 22.00 crore (verified by direct fetch of the AMRUT list page) — a scheme figure, not an STP-alone cost. Zero rows disclose funds released/utilised or a contractor. One unused figure is flagged in stp_budgets_NOTES.md: an AMRUT 'Sewerage System' Rs 374.41 crore project whose city cannot be identified from the published record.",
+  "note": "Only 2 of 24 rows are operational (Vidisha 22.25 MLD and Jhansi 26 MLD, 48.25 MLD together); 20 of 24 rows (65.65 MLD) are still proposed, including all 5 Mandideep plants (10 MLD, DPR approved, SBM 2.0) at the head of the Priority II stretch. Utilisation 68.8% is of operational capacity with a known utilisation (33.20 of 48.25 MLD). The Vidisha row (STP-BET-001) is one grouped row covering the action plan's 3 STPs (7.75 + 7.75 + 6.75 = 22.25 MLD), so physical plants are 26, not 24. Sagar 43 MLD operational is Ken, not Betwa (Bewas -> Sonar -> Ken) and is excluded. Bhopal's 15 operational STPs (178.53 MLD) + 3 under construction (95 MLD) are excluded as a group: the city straddles the Betwa/Narmada divide and no per-plant discharge routing is published — the biggest open scope item (see stps_NOTES.md). Jhansi is classified operational (22 MLD utilisation published) but the same UP MPR also lists it 'commissioned & under trial' and dates it 2024 vs 2021 in Annexure-1 — both recorded as alternates (Dasna precedent). Lalitpur town has no STP row anywhere in the UP MPR."
+ },
+ "water_quality": {
+  "stations": 13,
+  "bod_trend": null,
+  "series_years": "2024 annual means/medians/minima only (CPCB NWMP 2024); 0 stations with a genuine multi-year series. No annual values for any other year in the per-year columns. NWMP 2023 was not retrievable (CPCB PDF timed out) — a 2023 parse is the top follow-up.",
+  "worst_station": {
+   "station_code": "BET-13",
+   "station": "Betwa before conf. Yamuna at Hamirpur",
+   "bod_latest_mg_l": 3.4
+  },
+  "worst_stretch": "Betwa, Kanjia road bridge -> D/S after mixing of Bais at Vidisha — Priority II (CPCB PRS 2025, current; max BOD 20.4 in 2022-23). History: II (2018) -> IV (PRS 2022, max 7.3) -> II (PRS 2025, max 20.4). UP stretch Hamirpur -> Sukma-Dukma is Priority V (was IV in 2022). Kaliasot stretch is Priority V.",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "do_minimum_mg_l": {
+   "station_code": "BET-05",
+   "station": "Betwa near water supply intake well, Vidisha",
+   "value": 4.3
+  },
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "BET-09"
+   ],
+   "value": 6400.0
+  },
+  "fc_latest_max_note": "Kanjia road bridge (BET-09), FC median 6,400 MPN/100 ml (2024, n=4, range 2-350,000) — a thin median dominated by one extreme reading, flagged in the row and notes. Next: Hamirpur 3,550 (n=2), Sukma-Dukma 1,001 (n=4). No station median exceeds the 2,500 bathing criterion except Kanjia and Hamirpur, and both rest on very small n.",
+  "priority_class": "Betwa Kanjia-Bais Priority II (PRS 2025); UP stretch Hamirpur-Sukma-Dukma Priority V; Kaliasot Priority V",
+  "note": "The worst station by BOD is BET-13 Hamirpur (before Yamuna confluence), 3.4 mg/l (2024 annual mean, n=11) — the only station above the 3 mg/l bathing criterion on annual means. Next: Nayapur 2.7, Kanjia 2.5, Kaliasot 2.5. The headline improvement is max-to-max, NOT mean-to-mean: 20.4 = PRS 2025 Annexure II station maximum at Charantirghat (NWMP 2124) during 2022-23; 4.2 = PRS 2025 Annexure XIV station maximum at 2124 during 2024, identical to the NWMP 2024 BOD range maximum (annual mean 2.1, n=10). No 2022-23 annual mean is published, so no mean-to-mean trend exists. THE WATER QUALITY CONTEST: MPPCB 2023-24 says Category B, average BOD ~3 mg/l at Charnteerth Ghat (as reported by Ground Report, 6 Feb 2026); the NGT inspection of Aug 2024 disagreed (only 12.2 MLD reaching the 22.25 MLD Jatrapura STP, ~10 MLD untreated entering the river, Chorghat/Gaushala/cemetery drains named). Both are shown in the file and wq_NOTES.md; no winner is picked. No station at the origin, Bhopal reach, Ganj Basoda, Rajghat/Parichha, or on the Bina river."
+ },
+ "people": {
+  "towns": 24,
+  "towns_with_population_2011": 24,
+  "towns_with_mla": 24,
+  "summed_town_population_2011": 1255750,
+  "note": "The summed town population is NOT the corridor population; see population below. 24 towns: 22 in-corridor (<=10 km of the centreline) + 2 flagged basin towns, Jhansi 11.28 km and Lalitpur 13.83 km (both district HQs, Mahanadi Raipur precedent). 12 distinct constituencies (7 MP 2023, 5 UP 2022), each winner verified individually via MyNeta. Closest exclusions: Bhopal 23.73 km (catchment town only), Chhatarpur 98.46 km, Mauranipur (on the Dhasan, not the Betwa), Sironj, Berasia, Tikamgarh, Rahatgarh 42.88 km. Jhansi town-proper is 505,693 (M Corp.) — NOT the 547,638 UA figure. Weakest AC mappings: Swaroop Nagar -> Basoda and Deogarh -> Lalitpur (see people_NOTES.md). Nayapura (drain + WQ station near Mandideep) is a village, not a Census town — two Nayapura villages exist in Raisen district; the drains/WQ workers do not say which one they mean."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 3629202,
+  "corridor_10km_worldpop_2020": 3587047,
+  "worldpop_status": "computed",
+  "buffer_area_km2": 11002,
+  "cells_in_buffer_ghsl": 14154
+ },
+ "industries": {
+  "rows": 27,
+  "rows_with_effluent_figure": 0,
+  "effluent_mld_total": null,
+  "note": "No basin total exists and bases are never blended: ZERO of 27 rows carries a published actual discharge volume. 24 named units come from the MPPCB Betwa Action Plan body (6 Patel Nagar catchment, 8 Rahul Nagar, 9 River Kaliasot, 1 Pilia Nallah Vidisha) + 2 CPCB-named units (P&G, Godrej Foods) + 1 aggregate row (whole Mandideep Industrial Area); 26 Mandideep, 1 Vidisha. The plan asserts zero-discharge (ETP + reuse for horticulture) for every unit it names — recorded as a claim, never as a measured 0. The plan's Annexure 2 is '17 types' of industries, not 17 units, and its contents are unretrievable (image-only pages; MPPCB PDF unreachable). A 2011-12 CPCB study directly contradicts the 2019 zero-discharge claim ('effluent... is being discharged in river Betwa'). HEG Ltd's only published water number is a 2,500 KLD (2.5 MLD) river withdrawal at its Bhojpur stop-dam, not a discharge. No CETP exists in the stretch. Bhopal's runoff reaches the Betwa via Patra Nala -> Halali (d/s of Vidisha) and Kaliasot (before Bhojpur) — recorded in NOTES, no Bhopal row."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Betwa drain course can be drawn honestly from the sources available: no published drain-course geometry was found for any drain in the basin. The OSM-way check could not be run — Overpass main endpoint returned 502/empty and kumi timed out on 28 Nov 2026; a later re-check can add rows."
+ }
+}
