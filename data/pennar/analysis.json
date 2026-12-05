@@ -1,0 +1,140 @@
+{
+ "river": {
+  "name": "Pennar",
+  "osm_relation": 3757421,
+  "centreline_length_km": 578.9,
+  "published_length_km": 597,
+  "length_note": "OSM centreline (relation 3757421, 26 main_stream ways chained) 578.9 km vs published 597 km. See river_NOTES.md.",
+  "from": {
+   "place": "Nandi Hills, Chikkaballapur district, Karnataka (source)",
+   "coordinates": [
+    77.3140043,
+    13.6015836
+   ]
+  },
+  "to": {
+   "place": "Bay of Bengal near Utukuru, Nellore district, Andhra Pradesh (mouth)",
+   "coordinates": [
+    80.1931572,
+    14.5805308
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 10784
+ },
+ "drains": {
+  "count": 0,
+  "by_data_status": {
+   "measured": 0,
+   "estimated": 0,
+   "unmeasured": 0
+  },
+  "measured": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No measured drains: no per-drain inventory for the Pennar exists in any source retrieved (see drains_NOTES.md)."
+  },
+  "estimated": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No estimated drains: nothing was modelled — no drain is named in any source and no per-town sewage total exists to apportion (Ganga v1.1 method needs both); the Kosi precedent applies."
+  },
+  "unmeasured": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No unmeasured drain rows either: the AP MPR Feb 2026 reports 32 outfall points statewide (unnamed, no flows, for all 8 monitored stretches) and the Pennar is not among the monitored stretches — there is not even a named-but-unflowed Pennar drain to row."
+  },
+  "note": "There is NO consolidated per-drain inventory for the Pennar. The gap is the file's biggest: Nellore (71.00 MLD STP capacity, 20.59 utilised), Kadapa (20 MLD plant under rehabilitation), Proddatur (217,895 people, no STP) and Jammalamadugu (46,069, no STP) all discharge sewage whose entry points to the river are unpublished. The Ganga file holds no Pennar drain (grep, 2026-11-29).",
+  "tapped_status": {},
+  "top_by_bod_mg_l": []
+ },
+ "stps": {
+  "count": 21,
+  "physical_plants": 21,
+  "grouped_rows": 0,
+  "by_state": {
+   "Andhra Pradesh": 21
+  },
+  "capacity_mld_total": 205.85,
+  "operational_status": {
+   "operational": 9,
+   "not in operation": 1,
+   "under construction": 8,
+   "proposed": 3
+  },
+  "utilised_mld_known_plants": 32.54,
+  "utilised_mld_total": 32.54,
+  "utilised_mld_unknown_plants": 12,
+  "utilised_mld_assessed_capacity": 96.4,
+  "utilisation_pct_of_assessed": 33.76,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 21,
+  "moefcc_compliant": 4,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 17,
+  "budgets": {
+   "undisclosed": 15,
+   "disclosed": 0,
+   "partially disclosed": 6,
+   "sanctioned_cost_crore_disclosed": 0,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "0 of 21 plants disclose a per-plant sanctioned cost — the Feb 2026 MPR publishes no costs at all. 6 rows are partially disclosed (joint figures only, never entered as sanctions): Kadapa Nanepally contract Rs 36.50 crore (GO MS 205/2018); the Nellore APTIDCO trio's joint Rs 13.86 crore (3.90 MLD); the Kadapa APTIDCO pair's joint Rs 8.04 crore (2.00 MLD). See stp_budgets_NOTES.md.",
+  "note": "9 operational plants (96.40 MLD, 32.54 utilised = 33.8%). Biggest plant: Nellore Allepuram 55 MLD (utilised 19.00 in Feb 2026, down from 55.00 in Aug 2025 — unexplained fall, recorded in stps_NOTES.md). Kadapa's 20 MLD Nanepally plant is under rehabilitation (99%, due Oct-26), not operational. Proddatur (217,895) and Jammalamadugu (46,069) have no STP at any stage. Anantapuramu carries a possible double-count: a 10 MLD under-construction STP and a 25 MLD proposed STP share the 'Tadakaleru' site name. Vanished from the Feb 2026 MPR (not rowed): Nellore Pottepalem 20 MLD (last seen 2021) and Nellore HUDCO 14 MLD (last seen Sep 2023). No NGT compliance grade is published for any Pennar plant."
+ },
+ "water_quality": {
+  "stations": 4,
+  "bod_trend": null,
+  "series_years": "Sparse genuine series: CPCB ENVIS annual means 2012, 2013, 2014 + NWMP 2024 (2013 has no row for stn 1255; NWMP 2023 unretrievable). 4 stations with a series, 0 with a continuous series.",
+  "worst_station": {
+   "station_code": "PEN-01",
+   "station": "Pennar B/C with Chitravathi, Tadipatri",
+   "bod_latest_mg_l": 2.0
+  },
+  "worst_stretch": "River Pennar A/C with Papagni, Pushpagiri (V), Vallur (M) — Priority V (PRS 2025, max BOD 3.2 mg/l at stn 1256, 2022-23 data). The same station's 2024 BOD is 2.6 mg/l (PRS 2025 Annexure XIV) and its 2024 annual mean is 1.8 mg/l. The Pennar does NOT appear among the 8 polluted stretches the AP MPR Feb 2026 monitors; the MPR reports 5 delistings without naming them, so listed/delisted status is unconfirmed, not asserted.",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "do_minimum_mg_l": {
+   "station_code": "PEN-01",
+   "station": "Pennar B/C with Chitravathi, Tadipatri",
+   "value": 4.9
+  },
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "PEN-02"
+   ],
+   "value": 189.0
+  },
+  "fc_latest_max_note": "Pushpagiri (PEN-02) FC median 189 MPN/100 ml (2024, n=11) — 0.08x the 2,500 bathing criterion; 0 of 4 stations exceed it. The Pennar is unusually clean on faecal coliform for a river with towns of this size on it.",
+  "priority_class": "Priority V (PRS 2025; also Priority V in CPCB 2015). Current listed/delisted status unconfirmed — see worst_stretch.",
+  "note": "Clean on every criterion in 2024: worst BOD annual mean 2.0 mg/l (PEN-01 Tadipatri and PEN-04 Somasila tied), 0 of 4 stations above 3 mg/l; lowest DO annual minimum 4.9 mg/l (PEN-01); worst FC median 189 (PEN-02). Three stations improved 2012-2024 (BOD -20% to -25%); Somasila 'worsened' +300% only from a very low base (0.5-0.7 in 2012-14) to a still-compliant 2.0. No station at the mouth or headwaters; Tadipatri 2024 rests on n=3. Pre-2024 FC values are annual MEANS, 2024 values are MEDIANS — never mixed in one column (see wq_NOTES.md)."
+ },
+ "people": {
+  "towns": 9,
+  "towns_with_population_2011": 9,
+  "towns_with_mla": 9,
+  "summed_town_population_2011": 1871317,
+  "note": "The summed town population is NOT the corridor population; see population below. 6 in-corridor towns (<=10 km: Nellore 1.97, Kadapa 6.94, Tadipatri 1.16, Proddatur 2.73, Jammalamadugu 0.69, Hindupur 5.23 km) + 3 flagged basin towns (Anantapur 26.37 km via the Chitravathi; Pulivendula 41.77 km, Papagni sub-basin, route unverified; Dharmavaram 40.42 km via the Chitravathi). Chikkaballapur, Manchenahalli and Gauribidanuru (upper reach, Karnataka) have no rows; Kamalapuram, Siddavatam, Somasila, Atmakur and Utukuru are villages, not Census towns. DCHB area/literacy/livelihood detail was not extracted for this short entry (blanks are gaps)."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 3664626,
+  "corridor_10km_worldpop_2020": 3623175,
+  "worldpop_status": "computed",
+  "buffer_area_km2": 10784,
+  "cells_in_buffer_ghsl": 13026
+ },
+ "industries": {
+  "rows": 1,
+  "rows_with_effluent_figure": 0,
+  "effluent_mld_total": null,
+  "note": "No basin total exists and bases are never blended: ZERO of 1 row carries a published actual discharge volume. The single row is the Pennar sand-mining ghats aggregate (YSR Kadapa / Nellore districts) — sand mining produces no effluent, so the blank is by nature, not by missing data; sources: NGT OA 29/2026 (SZ), APPCB report 19.03.2026 (illegal mining in the Penna + Papagni at Kamalapuram; Penna 66 km in YSR Kadapa district), and the 25.11.2026 Somulavaripalli (Proddatur mandal) incident — FIR, drinking-water pipeline damaged, checkposts set up. No extraction volume published; none estimated. Excluded with reasons in industries_NOTES.md: no basin-split inventory of water-polluting industries exists (MPR gives statewide totals only); no named unit's Pennar outfall or effluent figure was located."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Pennar drain course can be drawn honestly from the sources available: no published geometry, and no named drain at all. No fabricated geometry."
+ }
+}

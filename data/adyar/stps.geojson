@@ -1,0 +1,185 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-ADY-001",
+    "plant_name": "Nesapakkam STP Zone-IV 54 MLD",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "technology": "ASP",
+    "capacity_mld": "54",
+    "operational_status": "operational",
+    "utilised_mld": "47.34",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "13.08404",
+    "longitude": "80.28274",
+    "geocode_display_name": "Chennai, Tamil Nadu, India",
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Adyar River, S.No. 8 (54 MLD, utilised 47.34 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CMWSSB plant; technology ASP and commissioning 01-10-2014 per CPCB National Inventory of Sewage Treatment Plants 2021 (March 2021, cpcb.nic.in), \u00a74.30 Tamil Nadu annexure row 10 (54 MLD, Compiled)",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.28274,
+     13.08404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-ADY-002",
+    "plant_name": "Nesapakkam STP Zone-IV 50 MLD",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "technology": "",
+    "capacity_mld": "50",
+    "operational_status": "operational",
+    "utilised_mld": "52.11",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "13.08404",
+    "longitude": "80.28274",
+    "geocode_display_name": "Chennai, Tamil Nadu, India",
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Adyar River, S.No. 9 (50 MLD, utilised 52.11 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CMWSSB plant; utilised 52.11 MLD EXCEEDS the 50 MLD installed capacity as published in the MPR \u2014 recorded exactly as published, not corrected (the same over-capacity pattern appears in the Buckingham Canal block: Perungudi 54 MLD utilised 54.82, 60 MLD utilised 63.38, Sholinganallur 18 MLD utilised 20.14). No matching row in the CPCB 2021 inventory \u2014 only the 40 / 54 / 23 MLD Nesapakkam units appear there \u2014 so the 50 MLD unit post-dates the inventory and no process technology is published",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.28274,
+     13.08404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-ADY-003",
+    "plant_name": "Nesapakkam STP Zone-IV 40 MLD",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "technology": "ASP",
+    "capacity_mld": "40",
+    "operational_status": "operational",
+    "utilised_mld": "39.5",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "13.08404",
+    "longitude": "80.28274",
+    "geocode_display_name": "Chennai, Tamil Nadu, India",
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Adyar River, S.No. 7 (40 MLD, utilised 39.5 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CMWSSB plant; technology ASP and commissioning 20-05-2006 per CPCB National Inventory of Sewage Treatment Plants 2021 (March 2021, cpcb.nic.in), \u00a74.30 Tamil Nadu annexure row 9 (40 MLD, Compiled)",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.28274,
+     13.08404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-ADY-004",
+    "plant_name": "Nesapakkam TTUF 10 MLD",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "technology": "TTUF",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "9.33",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "13.08404",
+    "longitude": "80.28274",
+    "geocode_display_name": "Chennai, Tamil Nadu, India",
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Adyar River, S.No. 10 (10 MLD, utilised 9.33 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CMWSSB tertiary unit; TTUF (tertiary treatment ultrafiltration) is in the MPR plant name. Absent from the CPCB 2021 inventory \u2014 zero \"TTUF\" matches in the whole document. No process technology beyond TTUF published",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.28274,
+     13.08404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-ADY-005",
+    "plant_name": "CRRT - Todd Hunter Nagar MSTP 4 MLD",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "technology": "",
+    "capacity_mld": "4",
+    "operational_status": "operational",
+    "utilised_mld": "3.61",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "13.08404",
+    "longitude": "80.28274",
+    "geocode_display_name": "Chennai, Tamil Nadu, India",
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Adyar River, S.No. 11 (4 MLD, utilised 3.61 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CRRT modular unit; no process technology published (MSTP = modular STP, a form factor, not a process). Absent from the CPCB 2021 inventory \u2014 \"Todd Hunter\" zero matches in the whole document",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.28274,
+     13.08404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-ADY-006",
+    "plant_name": "CRRT - Kotturpuram MSTP 0.6 MLD",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "technology": "",
+    "capacity_mld": "0.6",
+    "operational_status": "operational",
+    "utilised_mld": "0.59",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "13.08404",
+    "longitude": "80.28274",
+    "geocode_display_name": "Chennai, Tamil Nadu, India",
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Adyar River, S.No. 12 (0.6 MLD, utilised 0.59 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CRRT modular unit; no process technology published (MSTP = modular STP, a form factor, not a process). Absent from the CPCB 2021 inventory \u2014 \"Kotturpuram\" zero matches in the whole document",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.28274,
+     13.08404
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-COO-001",
+    "plant_name": "Koyambedu STP Zone-III 120 MLD",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "technology": "ASP",
+    "capacity_mld": "120",
+    "operational_status": "operational",
+    "utilised_mld": "113.59",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "13.08404",
+    "longitude": "80.28274",
+    "geocode_display_name": "Chennai, Tamil Nadu, India",
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Cooum River, S.No. 2 (120 MLD, utilised 113.59 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CMWSSB plant; technology ASP and commissioning 22-12-2014 per CPCB National Inventory of Sewage Treatment Plants 2021 (March 2021, cpcb.nic.in), \u00a74.30 Tamil Nadu annexure row 7 (120 MLD, TTP RO - 65 MLD, Compiled)",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.28274,
+     13.08404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-COO-002",
+    "plant_name": "Koyambedu STP Zone-III 60 MLD",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "technology": "ASP",
+    "capacity_mld": "60",
+    "operational_status": "operational",
+    "utilised_mld": "56.75",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "13.08404",
+    "longitude": "80.28274",
+    "geocode_display_name": "Chennai, Tamil Nadu, India",
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Cooum River, S.No. 1 (60 MLD, utilised 56.75 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CMWSSB plant; technology ASP and commissioning 10-07-2005 per CPCB National Inventory of Sewage Treatment Plants 2021 (March 2021, cpcb.nic.in), \u00a74.30 Tamil Nadu annexure row 6 (60 MLD, Compiled)",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.28274,
+     13.08404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-COO-003",
+    "plant_name": "Koyambedu STP Zone-III 34 MLD",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "technology": "ASP",
+    "capacity_mld": "34",
+    "operational_status": "non-operational",
+    "utilised_mld": "0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "13.08404",
+    "longitude": "80.28274",
+    "geocode_display_name": "Chennai, Tamil Nadu, India",
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Cooum River, S.No. 6 (34 MLD, utilised 0 MLD, Non-Operational, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CMWSSB plant; flow diverted to the 120 MLD and 60 MLD STPs in the same compound (MPR remark). Technology ASP and commissioning 05-07-1978 per CPCB National Inventory of Sewage Treatment Plants 2021 (March 2021, cpcb.nic.in), \u00a74.30 Tamil Nadu annexure row 8 \u2014 listed Operational there in 2021; non-operational by July 2026",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.28274,
+     13.08404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-COO-004",
+    "plant_name": "CRRT - Langs Garden TTUF 10 MLD",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "technology": "TTUF",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "9.18",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "13.08404",
+    "longitude": "80.28274",
+    "geocode_display_name": "Chennai, Tamil Nadu, India",
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Cooum River, S.No. 5 (10 MLD, utilised 9.18 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CRRT modular/tertiary unit; TTUF (tertiary treatment ultrafiltration) is in the MPR plant name; CMWSSB 2021 NGT OA 171/2021 filing called it a 10 MLD ultrafiltration plant (then 34% complete). No process technology beyond TTUF published",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.28274,
+     13.08404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-COO-005",
+    "plant_name": "CRRT - Nungambakkam MSTP 1.2 MLD",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "technology": "",
+    "capacity_mld": "1.2",
+    "operational_status": "operational",
+    "utilised_mld": "0.94",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "13.08404",
+    "longitude": "80.28274",
+    "geocode_display_name": "Chennai, Tamil Nadu, India",
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Cooum River, S.No. 4 (1.2 MLD, utilised 0.94 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CRRT modular unit; no process technology published (MSTP = modular STP, a form factor, not a process). Absent from the CPCB 2021 inventory \u2014 under construction in 2021 (66% complete per CMWSSB NGT OA 171/2021 filing)",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.28274,
+     13.08404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-COO-006",
+    "plant_name": "CRRT - Chetpet MSTP 1.0 MLD",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "technology": "",
+    "capacity_mld": "1",
+    "operational_status": "operational",
+    "utilised_mld": "0.89",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "13.08404",
+    "longitude": "80.28274",
+    "geocode_display_name": "Chennai, Tamil Nadu, India",
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Cooum River, S.No. 3 (1 MLD, utilised 0.89 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CRRT modular unit; no process technology published (MSTP = modular STP, a form factor, not a process). Absent from the CPCB 2021 inventory \u2014 under construction in 2021 (95% complete per CMWSSB NGT OA 171/2021 filing)",
+    "as_of": "2026-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.28274,
+     13.08404
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,4385 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-001",
+    "plant_name": "Kalka STP 4.5 MLD",
+    "town": "Kalka",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "4.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-14",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.8249757",
+    "longitude": "76.8826281",
+    "geocode_display_name": "Kalka, NH105, Chawla Colony, Kalka, Panchkula, Haryana, 134102, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #19 (4.5 MLD Kalka, Panchkula, PHED 30.3.2015; sampled 14.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8826281,
+     30.8249757
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-002",
+    "plant_name": "Kalka STP 0.25 MLD",
+    "town": "Kalka",
+    "state": "Haryana",
+    "technology": "MBBR+TT",
+    "capacity_mld": "0.25",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-29",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.8249757",
+    "longitude": "76.8826281",
+    "geocode_display_name": "Kalka, NH105, Chawla Colony, Kalka, Panchkula, Haryana, 134102, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #20 (0.25 MLD Kalka, Panchkula, PHED 28.5.2017; sampled 29.01.2025, Complying); technology MBBR+TT per \u00a7IX Phase-2 reuse list #9 (Kalka, Bangala Town, 0.25 MLD)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8826281,
+     30.8249757
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-003",
+    "plant_name": "Pinjore STP 8 MLD (proposed)",
+    "town": "Pinjore",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "8",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.8042411",
+    "longitude": "76.9149498",
+    "geocode_display_name": "Pinjore, Kalka, Panchkula, Haryana, 134102, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 proposed table, Ghaggar catchment #3 (Pinjore, Panchkula, HSVP, EOI of the consultant under approval, likely completion 31.12.2027)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.9149498,
+     30.8042411
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-004",
+    "plant_name": "Nalagarh Road STP 5 MLD, Pinjore",
+    "town": "Pinjore",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-14",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.8042411",
+    "longitude": "76.9149498",
+    "geocode_display_name": "Pinjore, Kalka, Panchkula, Haryana, 134102, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #21 (5 MLD Nalagarh Road, Manakpur, Pinjore, Panchkula, PHED 31.1.2015; sampled 14.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.9149498,
+     30.8042411
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-005",
+    "plant_name": "Himshikha Colony STP 2.2 MLD, Pinjore",
+    "town": "Pinjore",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "2.2",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.8042411",
+    "longitude": "76.9149498",
+    "geocode_display_name": "Pinjore, Kalka, Panchkula, Haryana, 134102, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 under-construction table, Ghaggar catchment #4 (Pinjore, Himshikha Colony, PHED, 10% physical progress, completion 30.06.2026)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.9149498,
+     30.8042411
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-006",
+    "plant_name": "Panchkula STP 39 MLD",
+    "town": "Panchkula",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "39",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-13",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6975401",
+    "longitude": "76.8551066",
+    "geocode_display_name": "Panchkula, Haryana, 134108, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #23 (39 MLD STP Panchkula by HUDA Nov 2011; sampled 13.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8551066,
+     30.6975401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-007",
+    "plant_name": "Panchkula STP 19 MLD",
+    "town": "Panchkula",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "19",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-13",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6975401",
+    "longitude": "76.8551066",
+    "geocode_display_name": "Panchkula, Haryana, 134108, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #22 (19 MLD STP Panchkula by HUDA 31.12.2002 \u2014 printed '1 9 MLD', read as 19 MLD: the Panchkula town total 88.5 MLD requires 19, see NOTES; sampled 13.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8551066,
+     30.6975401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-008",
+    "plant_name": "Sector-28 STP 15 MLD, Panchkula",
+    "town": "Panchkula",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "15",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-13",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6975401",
+    "longitude": "76.8551066",
+    "geocode_display_name": "Panchkula, Haryana, 134108, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #24 (15 MLD STP Sector-28, Panchkula by HUDA 2012; sampled 13.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8551066,
+     30.6975401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-009",
+    "plant_name": "Chandimandir STP 9 MLD",
+    "town": "Panchkula",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "9",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-29",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6975401",
+    "longitude": "76.8551066",
+    "geocode_display_name": "Panchkula, Haryana, 134108, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #33 (9 MLD STP Garrison Engineer, Chandimandir, Panchkula, April 2012; sampled 29.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8551066,
+     30.6975401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-010",
+    "plant_name": "Saketri STP 1.5 MLD",
+    "town": "Panchkula",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "1.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-15",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6975401",
+    "longitude": "76.8551066",
+    "geocode_display_name": "Panchkula, Haryana, 134108, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #31 (Saketri, ULBD 30.06.2022, 1.5 MLD; sampled 15.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8551066,
+     30.6975401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-011",
+    "plant_name": "Ramgarh STP 1 MLD",
+    "town": "Panchkula",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "1",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-15",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6975401",
+    "longitude": "76.8551066",
+    "geocode_display_name": "Panchkula, Haryana, 134108, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #32 (Ramgarh, ULBD 30.06.2022, 1 MLD; sampled 15.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8551066,
+     30.6975401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-012",
+    "plant_name": "Billa STP 0.75 MLD",
+    "town": "Panchkula",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "0.75",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-17",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6975401",
+    "longitude": "76.8551066",
+    "geocode_display_name": "Panchkula, Haryana, 134108, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #29 (Billa, ULBD 31.10.2021, 0.75 MLD; sampled 17.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8551066,
+     30.6975401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-013",
+    "plant_name": "Khatoli STP 0.75 MLD",
+    "town": "Panchkula",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "0.75",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-17",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6975401",
+    "longitude": "76.8551066",
+    "geocode_display_name": "Panchkula, Haryana, 134108, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #28 (Khatoli, ULBD 31.10.2021, 0.75 MLD; sampled 17.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8551066,
+     30.6975401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-014",
+    "plant_name": "Kot STP 0.75 MLD",
+    "town": "Panchkula",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "0.75",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-17",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6975401",
+    "longitude": "76.8551066",
+    "geocode_display_name": "Panchkula, Haryana, 134108, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #26 (Kot, ULBD 31.10.2021, 0.75 MLD; sampled 17.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8551066,
+     30.6975401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-015",
+    "plant_name": "Sukhdarshanpur STP 0.75 MLD",
+    "town": "Panchkula",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "0.75",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-16",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6975401",
+    "longitude": "76.8551066",
+    "geocode_display_name": "Panchkula, Haryana, 134108, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #30 (Sukhdarshanpur, ULBD 30.09.2021, 0.75 MLD; sampled 16.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8551066,
+     30.6975401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-016",
+    "plant_name": "Khagesara & Toka STP 0.5 MLD",
+    "town": "Panchkula",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "0.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-16",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6975401",
+    "longitude": "76.8551066",
+    "geocode_display_name": "Panchkula, Haryana, 134108, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #27 (Khagesara & Toka, ULBD 31.10.2021, 0.5 MLD; sampled 16.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8551066,
+     30.6975401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-017",
+    "plant_name": "Nangal & Alipur STP 0.5 MLD",
+    "town": "Panchkula",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "0.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-16",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6975401",
+    "longitude": "76.8551066",
+    "geocode_display_name": "Panchkula, Haryana, 134108, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #25 (Nangal & Alipur, ULBD 31.10.2021, 0.5 MLD; sampled 16.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8551066,
+     30.6975401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-018",
+    "plant_name": "Mohali STP 45 MLD",
+    "town": "Mohali",
+    "state": "Punjab",
+    "technology": "UASB",
+    "capacity_mld": "45",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6908804",
+    "longitude": "76.7114879",
+    "geocode_display_name": "Mohali, S.A.S. Nagar (Mohali) Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 140062, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #82 (Ghaggar, Mohali, GMADA, 45 MLD UASB; Aug 2026 monitoring: Not Monitored*). Mar 2026: per-row status '-', Not Monitored*; Apr 2026: Operational, Not Monitored* \u2014 operational per Apr, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.7114879,
+     30.6908804
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-019",
+    "plant_name": "Bassi Pathana STP 3 MLD",
+    "town": "Bassi Pathana",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6896408",
+    "longitude": "76.4042392",
+    "geocode_display_name": "Bassi Pathana, Bassi Pathana Tahsil, Fatehgarh Sahib, Punjab, 140412, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #26 (Ghaggar, Fatehgarh Sahib, PWSSB, 3 MLD; Aug 2026 monitoring: Not Monitored*). Mar 2026: Operational, no technology, Not Monitored*; Apr/Aug 2026: SBR",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.4042392,
+     30.6896408
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-020",
+    "plant_name": "Mandi Gobindgarh STP 25 MLD (DLG)",
+    "town": "Mandi Gobindgarh",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "25",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6693384",
+    "longitude": "76.2974678",
+    "geocode_display_name": "Mandi Gobindgarh, Grand Trunk Road, Mandi Gobindgarh, Amloh Tahsil, Fatehgarh Sahib, Punjab, 147301, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #22 (Ghaggar, Fatehgarh Sahib, DLG, 25 MLD SBR; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2974678,
+     30.6693384
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-021",
+    "plant_name": "Mandi Gobindgarh STP 12 MLD (PWSSB)",
+    "town": "Mandi Gobindgarh",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "12",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6693384",
+    "longitude": "76.2974678",
+    "geocode_display_name": "Mandi Gobindgarh, Grand Trunk Road, Mandi Gobindgarh, Amloh Tahsil, Fatehgarh Sahib, Punjab, 147301, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #25 (Ghaggar, Fatehgarh Sahib, PWSSB, 12 MLD SBR; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant; Mar prints no technology, Apr/Aug print SBR",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2974678,
+     30.6693384
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-022",
+    "plant_name": "Mandi Gobindgarh Focal Point STP 3 MLD (PSIEC)",
+    "town": "Mandi Gobindgarh",
+    "state": "Punjab",
+    "technology": "MBBR",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6693384",
+    "longitude": "76.2974678",
+    "geocode_display_name": "Mandi Gobindgarh, Grand Trunk Road, Mandi Gobindgarh, Amloh Tahsil, Fatehgarh Sahib, Punjab, 147301, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #23 (Ghaggar, Fatehgarh Sahib, PSIEC, 3 MLD MBBR, Mandi Gobindgarh focal point; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2974678,
+     30.6693384
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-023",
+    "plant_name": "Zirakpur STP 22.5 MLD (proposed)",
+    "town": "Zirakpur",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "22.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6557257",
+    "longitude": "76.8200648",
+    "geocode_display_name": "Zirakpur, Dera Bassi Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 140603, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-III #9 (Ghaggar, Mohali, PWSSB, 22.5 MLD, DPR Stage; land identified, yet to be handed over by MC Zirakpur; funds arranged by MC)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8200648,
+     30.6557257
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-024",
+    "plant_name": "Zirakpur STP 17 MLD",
+    "town": "Zirakpur",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "17",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6557257",
+    "longitude": "76.8200648",
+    "geocode_display_name": "Zirakpur, Dera Bassi Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 140603, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #81 (Ghaggar, Mohali, DLG, 17 MLD SBR; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8200648,
+     30.6557257
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-025",
+    "plant_name": "Aerocity STP 10 MLD",
+    "town": "Aerocity",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6462439",
+    "longitude": "76.7535538",
+    "geocode_display_name": "Park 10 in C-Block of Aerocity, Sector 66B, Rurka, S.A.S. Nagar (Mohali) Tahsil, Sahibzada Ajit Singh Nagar, Punjab, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #87 (Ghaggar, Mohali, GMADA, 10 MLD SBR, 'Aertocity' as printed; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.7535538,
+     30.6462439
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-026",
+    "plant_name": "Sirhind STP 5 MLD (Annexure-I #134)",
+    "town": "Sirhind",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6250150",
+    "longitude": "76.3853971",
+    "geocode_display_name": "Sirhind, Fatehgarh Sahib Tahsil, Fatehgarh Sahib, Punjab, 140406, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #134 (Ghaggar, Fatehgarh Sahib, PWSSB, 5 MLD SBR; Aug 2026 monitoring: Not Monitored*). Mar 2026 lists this row as 4 MLD with per-row status '-'; Apr/Aug 2026 list it as 5 MLD SBR, Operational \u2014 5 MLD used, Mar's 4 MLD recorded as alternate, see NOTES. Distinct from Annexure-I #27, also Sirhind 5 MLD",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3853971,
+     30.625015
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-027",
+    "plant_name": "Sirhind STP 5 MLD (Annexure-I #27)",
+    "town": "Sirhind",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6250150",
+    "longitude": "76.3853971",
+    "geocode_display_name": "Sirhind, Fatehgarh Sahib Tahsil, Fatehgarh Sahib, Punjab, 140406, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #27 (Ghaggar, Fatehgarh Sahib, PWSSB, 5 MLD; Aug 2026 monitoring: Not Monitored*). Mar 2026: Operational, no technology, Not Monitored*; Apr/Aug 2026: SBR. Distinct from Annexure-I #134, also Sirhind 5 MLD \u2014 see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3853971,
+     30.625015
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-028",
+    "plant_name": "Sirhind STP 4 MLD (proposed)",
+    "town": "Sirhind",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "4",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6250150",
+    "longitude": "76.3853971",
+    "geocode_display_name": "Sirhind, Fatehgarh Sahib Tahsil, Fatehgarh Sahib, Punjab, 140406, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-III #10 (Ghaggar, Fatehgarh Sahib, PWSSB, 4 MLD, DPR Stage; DPR being prepared under SBM 2.0)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3853971,
+     30.625015
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-029",
+    "plant_name": "Amloh STP 3 MLD",
+    "town": "Amloh",
+    "state": "Punjab",
+    "technology": "MBBR",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.6115717",
+    "longitude": "76.2316357",
+    "geocode_display_name": "Amloh, Amloh Tahsil, Fatehgarh Sahib, Punjab, 147203, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #24 (Ghaggar, Fatehgarh Sahib, PWSSB, 3 MLD; Aug 2026 monitoring: Not Monitored*). Mar 2026: Operational, no technology, Not Monitored*; Apr 2026 prints technology 'RMBR' (evidently a typo for MBBR) \u2014 MBBR per Aug 2026 used here, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2316357,
+     30.6115717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-030",
+    "plant_name": "Dera Bassi STP 7.5 MLD (proposed)",
+    "town": "Dera Bassi",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "7.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.5882408",
+    "longitude": "76.8438542",
+    "geocode_display_name": "Dera Bassi, Dera Bassi Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 140412, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-III #6 (Ghaggar, Mohali, PWSSB, 7.5 MLD, Tender Stage, DPR approved; tender opened and under check at Aug 2026; funds under SBM 2.0)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8438542,
+     30.5882408
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-031",
+    "plant_name": "Dera Bassi STP 4 MLD (DLG)",
+    "town": "Dera Bassi",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "4",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.5882408",
+    "longitude": "76.8438542",
+    "geocode_display_name": "Dera Bassi, Dera Bassi Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 140412, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #85 (Ghaggar, Mohali, DLG, 4 MLD SBR; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8438542,
+     30.5882408
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-032",
+    "plant_name": "Dera Bassi STP 3.5 MLD (proposed)",
+    "town": "Dera Bassi",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "3.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.5882408",
+    "longitude": "76.8438542",
+    "geocode_display_name": "Dera Bassi, Dera Bassi Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 140412, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-III #5 (Ghaggar, Mohali, PWSSB, 3.5 MLD, Tender Stage, DPR approved; tender opened and under check at Aug 2026; funds under SBM 2.0)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8438542,
+     30.5882408
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-033",
+    "plant_name": "Dera Bassi STP 3 MLD (proposed)",
+    "town": "Dera Bassi",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "3",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.5882408",
+    "longitude": "76.8438542",
+    "geocode_display_name": "Dera Bassi, Dera Bassi Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 140412, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-III #4 (Ghaggar, Mohali, PWSSB, 3 MLD, Tender Stage, DPR approved; tender opened and under check at Aug 2026; funds under SBM 2.0). Mar/Apr 2026: same, tender to open 20.03.26",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8438542,
+     30.5882408
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-034",
+    "plant_name": "Dera Bassi STP 2 MLD (PSIEC)",
+    "town": "Dera Bassi",
+    "state": "Punjab",
+    "technology": "MBBR",
+    "capacity_mld": "2",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.5882408",
+    "longitude": "76.8438542",
+    "geocode_display_name": "Dera Bassi, Dera Bassi Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 140412, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #84 (Ghaggar, Mohali, PSIEC, 2 MLD MBBR; Aug 2026 monitoring: Compliant). Mar 2026: Operational, Compliant; Apr 2026: Operational, Not Monitored*",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8438542,
+     30.5882408
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-035",
+    "plant_name": "Banur STP 4 MLD",
+    "town": "Banur",
+    "state": "Punjab",
+    "technology": "MBBR",
+    "capacity_mld": "4",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.5558556",
+    "longitude": "76.7172678",
+    "geocode_display_name": "Banur, Rajpura Tahsil, Patiala, Punjab, 140601, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #80 (Ghaggar, Mohali, DLG, 4 MLD MBBR; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.7172678,
+     30.5558556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-036",
+    "plant_name": "Banur (Bassilsse Khan) STP 1 MLD",
+    "town": "Banur",
+    "state": "Punjab",
+    "technology": "ASP",
+    "capacity_mld": "1",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.5558556",
+    "longitude": "76.7172678",
+    "geocode_display_name": "Banur, Rajpura Tahsil, Patiala, Punjab, 140601, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #86 (Ghaggar, Mohali, DLG, 1 MLD, Banur (Bassilsse Khan); Aug 2026 monitoring: Not Monitored*). Mar 2026: per-row status '-', no technology, Not Monitored*; Apr/Aug 2026: ASP, Operational (Apr) \u2014 operational per Apr, see NOTES. Spelling 'Bassilsse Khan' as printed",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.7172678,
+     30.5558556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-037",
+    "plant_name": "Bhadson STP 2 MLD",
+    "town": "Bhadson",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "2",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.5064737",
+    "longitude": "76.2451478",
+    "geocode_display_name": "Bhadson, Nabha Tahsil, Patiala, Punjab, 147202, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #136 (Ghaggar, Patiala, PWSSB, 2 MLD; Aug 2026 monitoring: Compliant). Mar 2026 prints district/RO as 'Ferozepur' \u2014 a misprint: Bhadson is in Patiala district (Nabha Tahsil), corrected in the Apr and Aug 2026 MPRs, see NOTES; Mar per-row status '-', Apr '-', Aug no status column \u2014 operational per the MPR summary (all Annexure-I plants counted operational) and Aug Compliant monitoring",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2451478,
+     30.5064737
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-038",
+    "plant_name": "Lalru STP 3.5 MLD",
+    "town": "Lalru",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "3.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.4797102",
+    "longitude": "76.7944291",
+    "geocode_display_name": "Lalru, NH22, Lalru, Dera Bassi Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 140501, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-II #14 (Ghaggar, Mohali, 3.5 MLD, 'Recently Allotted', design under process, completion 31.01.28). PROMOTED: DNIT-stage proposed in Mar/Apr 2026 Annexure-III; first appears under construction in Aug 2026",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.7944291,
+     30.4797102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-039",
+    "plant_name": "Lalru STP 3 MLD",
+    "town": "Lalru",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "3",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.4797102",
+    "longitude": "76.7944291",
+    "geocode_display_name": "Lalru, NH22, Lalru, Dera Bassi Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 140501, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-II #15 (Ghaggar, Mohali, 3 MLD, 'Recently Allotted', design under process, completion 31.01.28). PROMOTED: DNIT-stage proposed in Mar/Apr 2026 Annexure-III; first appears under construction in Aug 2026",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.7944291,
+     30.4797102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-040",
+    "plant_name": "Lalru STP 2 MLD (GMADA)",
+    "town": "Lalru",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "2",
+    "operational_status": "non-operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.4797102",
+    "longitude": "76.7944291",
+    "geocode_display_name": "Lalru, NH22, Lalru, Dera Bassi Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 140501, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #83 (Ghaggar, Mohali, GMADA, 2 MLD SBR; Aug 2026 monitoring: Not Monitored*). Mar 2026: per-row status '-', Not Monitored*; Apr 2026: 'Non Operational', Not Monitored* \u2014 the newest explicit status statement, used here; Aug 2026 prints no per-row status (extraction drops the column), see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.7944291,
+     30.4797102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-041",
+    "plant_name": "Lalru STP 1 MLD (PWSSB)",
+    "town": "Lalru",
+    "state": "Punjab",
+    "technology": "Vermi-Filtration",
+    "capacity_mld": "1",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.4797102",
+    "longitude": "76.7944291",
+    "geocode_display_name": "Lalru, NH22, Lalru, Dera Bassi Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 140501, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #88 (Ghaggar, Mohali, PWSSB, 1 MLD; Aug 2026 monitoring: Not Monitored*). Mar 2026: per-row status '-', no technology, Not Monitored*; Apr 2026: Operational, technology printed 'Vermi-' (wrapped); Aug 2026: 'Vermi-Filtration' \u2014 entered as printed, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.7944291,
+     30.4797102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-042",
+    "plant_name": "Lalru STP 1 MLD (proposed)",
+    "town": "Lalru",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "1",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.4797102",
+    "longitude": "76.7944291",
+    "geocode_display_name": "Lalru, NH22, Lalru, Dera Bassi Tahsil, Sahibzada Ajit Singh Nagar, Punjab, 140501, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-III #7 (Ghaggar, Mohali, PWSSB, 1 MLD, DNIT Stage, DPR approved; DNIT under preparation at Aug 2026). The 3.5 and 3 MLD Lalru rows were promoted to under construction in Aug 2026; only this 1 MLD row remains proposed",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.7944291,
+     30.4797102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-043",
+    "plant_name": "Rajpura-II STP 10 MLD",
+    "town": "Rajpura",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.4776857",
+    "longitude": "76.5937658",
+    "geocode_display_name": "Rajpura, Rajpura Tahsil, Patiala, Punjab, 140401, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #100 (Ghaggar, Patiala, DLG, 10 MLD SBR; Aug 2026 monitoring: Not Monitored*). Mar/Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.5937658,
+     30.4776857
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-044",
+    "plant_name": "Rajpura-I STP 7 MLD",
+    "town": "Rajpura",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "7",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.4776857",
+    "longitude": "76.5937658",
+    "geocode_display_name": "Rajpura, Rajpura Tahsil, Patiala, Punjab, 140401, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #99 (Ghaggar, Patiala, DLG, 7 MLD SBR; Aug 2026 monitoring: Not Monitored*). Mar/Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.5937658,
+     30.4776857
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-045",
+    "plant_name": "Naraingarh STP 3 MLD",
+    "town": "Naraingarh",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-04",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.4455761",
+    "longitude": "77.1256318",
+    "geocode_display_name": "Naraingarh, Ambala, Haryana, 134203, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #11 (3 MLD Naraingarh, Ambala, PHED 1.7.2014; sampled 04.02.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.1256318,
+     30.4455761
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-046",
+    "plant_name": "Naraingarh STP 1 MLD (proposed)",
+    "town": "Naraingarh",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "1",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.4455761",
+    "longitude": "77.1256318",
+    "geocode_display_name": "Naraingarh, Ambala, Haryana, 134203, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 proposed table, Ghaggar catchment #2 (Naraingarh, Ambala, HSVP, revised estimate under preparation by consultant, likely completion 31.12.2026)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.1256318,
+     30.4455761
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-047",
+    "plant_name": "12 Cross Road STP 12 MLD",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "12",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 under-construction table, Ghaggar catchment #1 (12 Cross Road, Ambala, ULBD, 35% physical progress, completion 31.12.2025)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-048",
+    "plant_name": "Khuda Khurd STP 12 MLD",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "12",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 under-construction table, Ghaggar catchment #2 (Khuda Khurd, Ambala, ULBD, 42% physical progress, completion 31.12.2025)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-049",
+    "plant_name": "Babyal STP 10 MLD",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #14 (Babyal, ULBD 31.03.2023, 10 MLD; Complying; NO sampling date published); counted under Ambala town in the \u00a7III town table (Ambala 54 MLD = 44 + Babyal 10) \u2014 see NOTES; no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-050",
+    "plant_name": "Model Town STP 6 MLD",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "MBBR",
+    "capacity_mld": "6",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-13",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #7 (6 MLD Model Town, Ambala City, PHED 1.7.2012; sampled 13.02.2025, Complying); technology MBBR per \u00a7IX Phase-2 reuse list #5",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-051",
+    "plant_name": "Baldev Nagar Unit-I STP 5 MLD",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "MBBR",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-05",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #3 (5 MLD Baldev Nagar Unit-I, Ambala City, PHED 1.12.2012; sampled 05.02.2025, Complying); technology MBBR per \u00a7IX Phase-2 reuse list #6",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-052",
+    "plant_name": "HSVP STP 5 MLD, Ambala",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-14",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #13 (5 MLD STP Ambala by HSVP 31.03.2021; sampled 14.02.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-053",
+    "plant_name": "Moti Nagar Unit-I STP 5 MLD",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "MBBR",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-13",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #5 (5 MLD Moti Nagar Unit-I, Ambala City, PHED June 2010; sampled 13.02.2025, Complying); technology MBBR per \u00a7IX Phase-2 reuse list #3",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-054",
+    "plant_name": "Moti Nagar Unit-II STP 5 MLD",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "MBBR",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-13",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #6 (5 MLD Moti Nagar Unit-II, Ambala City, PHED 1.8.2016; sampled 13.02.2025, Complying); technology MBBR per \u00a7IX Phase-2 reuse list #4",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-055",
+    "plant_name": "Baldev Nagar Unit-II STP 3.25 MLD",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "MBBR",
+    "capacity_mld": "3.25",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-05",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #4 (3.25 MLD Baldev Nagar Unit-II, Ambala City, PHED 1.4.2016; sampled 05.02.2025, Complying); technology MBBR per \u00a7IX Phase-2 reuse list #7",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-056",
+    "plant_name": "Nasirpur STP 3.25 MLD",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "3.25",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-13",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #8 (3.25 MLD Nasirpur, Ambala City, PHED 31.9.2016 [sic \u2014 31 September does not exist]; sampled 13.02.2025, Complying); no technology published (the \u00a7IX Phase-2 list has no Nasirpur row)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-057",
+    "plant_name": "Naya Gaon Unit-II STP 3.25 MLD",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "MBBR",
+    "capacity_mld": "3.25",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-14",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #2 (3.25 MLD Naya Gaon Unit-II, Ambala City, PHED 1.4.2016; sampled 14.02.2025, Complying); technology MBBR per \u00a7IX Phase-2 reuse list #1 (Nayagaon-I 3.25 MLD) \u2014 see NOTES",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-058",
+    "plant_name": "Devi Nagar STP 3 MLD",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-14",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #10 (3 MLD Devi Nagar, Ambala City, PHED 31.5.2013; sampled 14.02.2025, Non-Complying \u2014 one of the 5 non-complying plants, see NOTES); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-059",
+    "plant_name": "Naya Gaon Unit-I STP 3 MLD",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "MBBR",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-14",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #1 (3 MLD Naya Gaon Unit-I, Ambala City, PHED Jan 2011; sampled 14.02.2025, Complying); technology MBBR per \u00a7IX Phase-2 reuse list #2 (Nayagaon-II 3 MLD) \u2014 see NOTES",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-060",
+    "plant_name": "Sector-7 Urban Estate STP 2 MLD",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "2",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-13",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #12 (2 MLD Sec.7, Urban Estate, Ambala City, HSVP 10.9.2015; sampled 13.02.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-061",
+    "plant_name": "Sadopur STP 0.25 MLD",
+    "town": "Ambala",
+    "state": "Haryana",
+    "technology": "MBBR+TT",
+    "capacity_mld": "0.25",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-14",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3843674",
+    "longitude": "76.7704210",
+    "geocode_display_name": "Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #9 (0.25 MLD Sadopur, Ambala, PHED 31.12.2016; sampled 14.02.2025, Complying); technology MBBR+TT per \u00a7IX Phase-2 reuse list #8 (Saddopur)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-062",
+    "plant_name": "Nabha STP 12 MLD (PWSSB)",
+    "town": "Nabha",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "12",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3739948",
+    "longitude": "76.1528674",
+    "geocode_display_name": "Nabha, Nabha Tahsil, Patiala, Punjab, 147201, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #109 (Ghaggar, Patiala, PWSSB, 12 MLD; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant; no technology published in any vintage",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.1528674,
+     30.3739948
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-063",
+    "plant_name": "Nabha STP 3 MLD (PSIEC)",
+    "town": "Nabha",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3739948",
+    "longitude": "76.1528674",
+    "geocode_display_name": "Nabha, Nabha Tahsil, Patiala, Punjab, 147201, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #104 (Ghaggar, Patiala, PSIEC, 3 MLD SBR; Aug 2026 monitoring: Not Monitored*). Mar/Apr 2026: Operational, Not Monitored*",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.1528674,
+     30.3739948
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-064",
+    "plant_name": "Dhuri STP 6.5 MLD (proposed)",
+    "town": "Dhuri",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "6.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3708266",
+    "longitude": "75.8647369",
+    "geocode_display_name": "Dhuri, Dhuri Tahsil, Sangrur, Punjab, 148024, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-III #8 (Ghaggar, Sangrur, PWSSB, 6.5 MLD, Tender Stage, DPR approved; land not handed over by MC at Aug 2026). A separate 5 MLD Dhuri plant is operational (Annexure-I #140)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8647369,
+     30.3708266
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-065",
+    "plant_name": "Dhuri STP 5 MLD",
+    "town": "Dhuri",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3708266",
+    "longitude": "75.8647369",
+    "geocode_display_name": "Dhuri, Dhuri Tahsil, Sangrur, Punjab, 148024, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #140 (Ghaggar, Sangrur, PWSSB, 5 MLD; Aug 2026 monitoring: Not Monitored*). PROMOTED: under construction in Mar 2026 (97% physical progress, due 31.03.26) and Apr 2026 (98%, due 31.05.26); first appears in the existing-STP list in Aug 2026 \u2014 operational per the Aug listing, see NOTES; no technology published",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8647369,
+     30.3708266
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-066",
+    "plant_name": "Sector-32 STP 5 MLD, Ambala Cantt",
+    "town": "Ambala Cantt",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3382427",
+    "longitude": "76.8286956",
+    "geocode_display_name": "Ambala Cantonment Junction, Grand Trunk Road, Sadar Bazaar, Ambala, Ambala Cantt, Ambala, Haryana, 134002, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 proposed table, Ghaggar catchment #1 (Sector-32, Ambala Cantt., HSVP, DPR under preparation by consultant, likely completion 31.12.2027)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8286956,
+     30.3382427
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-067",
+    "plant_name": "Chaura STP 4 MLD",
+    "town": "Chaura",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "4",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3333241",
+    "longitude": "76.4401245",
+    "geocode_display_name": "Chaura, Patiala Tahsil, Patiala, Punjab, 147002, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #108 (Ghaggar, Patiala, DLG, 4 MLD; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant; Mar prints no technology",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.4401245,
+     30.3333241
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-068",
+    "plant_name": "Ghanour STP 2 MLD",
+    "town": "Ghanour",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "2",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3312684",
+    "longitude": "76.6120004",
+    "geocode_display_name": "Ghanaur, Rajpura Tahsil, Patiala, Punjab, 140702, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #110 (Ghaggar, Patiala, PWSSB, 2 MLD; Aug 2026 monitoring: Not Monitored*). Mar/Apr 2026: Operational, Compliant; no technology published in any vintage. MPR spells the town 'Ghanour'; standard spelling Ghanaur used",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.6120004,
+     30.3312684
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-069",
+    "plant_name": "Sanour STP 4 MLD",
+    "town": "Sanour",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "4",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.3016735",
+    "longitude": "76.4569821",
+    "geocode_display_name": "Sanaur, Patiala Tahsil, Patiala, Punjab, 147103, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #141 (Ghaggar, Patiala, PWSSB, 4 MLD; Aug 2026 monitoring: Not Monitored*). PROMOTED: under construction in Mar 2026 (90% physical progress, due 31.03.2026) and Apr 2026 (90%, 'Under'); first appears in the existing-STP list in Aug 2026 \u2014 operational per the Aug listing, see NOTES; no technology published. The Mar/Apr remark on this row about the 26 MLD Badi Nadi & Chhoti Nadi STP is NOT repeated in Aug \u2014 see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.4569821,
+     30.3016735
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-070",
+    "plant_name": "Shahpur Machhonda STP 7.5 MLD",
+    "town": "Shahpur",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "7.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.2991481",
+    "longitude": "76.8410638",
+    "geocode_display_name": "Shahpur, Ambala, Haryana, 133001, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 under-construction table, Ghaggar catchment #3 (Shahpur Machhonda, ULBD, 96% physical progress, completion 31.07.2025)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8410638,
+     30.2991481
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-071",
+    "plant_name": "Patiala-I (Shermajra) STP 46 MLD",
+    "town": "Patiala",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "46",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.2092778",
+    "longitude": "76.3397231",
+    "geocode_display_name": "Patiala, Punjab, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #101 (Ghaggar, Patiala, DLG, 46 MLD SBR; Aug 2026 monitoring: Non-Compliant* \u2014 the largest Ghaggar STP in Punjab and the ONLY Ghaggar row non-compliant in Aug 2026; Mar/Apr 2026 both said Compliant \u2014 see NOTES). Monitoring flag recorded here only, NOT as a grade",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3397231,
+     30.2092778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-072",
+    "plant_name": "Patiala STP 26 MLD (Badi Nadi & Chhoti Nadi Project)",
+    "town": "Patiala",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "26",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.2092778",
+    "longitude": "76.3397231",
+    "geocode_display_name": "Patiala, Punjab, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Mar 2026 (NMCG) \u2014 Annexure-II #5 remark on the Sanour row: 'Waste Water taken in under construction 26 MLD STP by PDA under Badi Nadi & Chhoti Nadi Project'; Apr 2026 MPR repeats the remark. The plant has NO row of its own in any Annexure-II and is ABSENT ENTIRELY from the Aug 2026 MPR \u2014 status after Apr 2026 unknown; rowed as under construction on the Mar/Apr evidence only, see NOTES. as_of is 2026-04 (newest evidence).",
+    "as_of": "2026-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3397231,
+     30.2092778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-073",
+    "plant_name": "Patiala-IV (Shermajra) STP 15 MLD",
+    "town": "Patiala",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "15",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.2092778",
+    "longitude": "76.3397231",
+    "geocode_display_name": "Patiala, Punjab, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #105 (Ghaggar, Patiala, DLG, 15 MLD SBR; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3397231,
+     30.2092778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-074",
+    "plant_name": "Patiala-III STP 13 MLD",
+    "town": "Patiala",
+    "state": "Punjab",
+    "technology": "FAB",
+    "capacity_mld": "13",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.2092778",
+    "longitude": "76.3397231",
+    "geocode_display_name": "Patiala, Punjab, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #103 (Ghaggar, Patiala, PUDA, 13 MLD FAB; Aug 2026 monitoring: Compliant). Mar 2026: Operational, Compliant; Apr 2026: Operational, Not Monitored*",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3397231,
+     30.2092778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-075",
+    "plant_name": "Patiala-II (Ablowal) STP 10 MLD",
+    "town": "Patiala",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.2092778",
+    "longitude": "76.3397231",
+    "geocode_display_name": "Patiala, Punjab, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #102 (Ghaggar, Patiala, DLG, 10 MLD SBR; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3397231,
+     30.2092778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-076",
+    "plant_name": "Patiala STP 6 MLD (MES)",
+    "town": "Patiala",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "6",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.2092778",
+    "longitude": "76.3397231",
+    "geocode_display_name": "Patiala, Punjab, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #106 (Ghaggar, Patiala, MES, 6 MLD; Aug 2026 monitoring: Not Monitored*). Mar 2026: per-row status '-', no technology, Not Monitored*; Apr 2026: Operational, Not Monitored* \u2014 operational per Apr; no technology published in any vintage",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3397231,
+     30.2092778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-077",
+    "plant_name": "Bahadurgarh STP 4 MLD",
+    "town": "Bahadurgarh",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "4",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.1997400",
+    "longitude": "76.2343883",
+    "geocode_display_name": "Bahadurgarh, Tarkhan Majra, Samana Tahsil, Patiala, Punjab, 147101, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #107 (Ghaggar, Patiala, DWSS, 4 MLD; Aug 2026 monitoring: Not Monitored*). Mar 2026: per-row status '-', no technology, Not Monitored*; Apr 2026: Operational, Not Monitored* \u2014 operational per Apr; no technology published in any vintage. This is Bahadurgarh in Patiala district, NOT Bahadurgarh (Jhajjar, Haryana)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2343883,
+     30.19974
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-078",
+    "plant_name": "Longowal STP 5 MLD",
+    "town": "Longowal",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.1942109",
+    "longitude": "75.6798604",
+    "geocode_display_name": "Laungowal, Sangrur Tahsil, Sangrur, Punjab, 148106, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #126 (Ghaggar, Sangrur, PWSSB, 5 MLD; Aug 2026 monitoring: Not Monitored*). Mar 2026: Operational, no technology, Compliant; Apr/Aug 2026: SBR. MPR/Nominatim spell it 'Laungowal' in places; 'Longowal' used",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.6798604,
+     30.1942109
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-079",
+    "plant_name": "Ladwa Road STP 11.5 MLD, Shahbad",
+    "town": "Shahbad",
+    "state": "Haryana",
+    "technology": "SBR",
+    "capacity_mld": "11.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-24",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.1658852",
+    "longitude": "76.8616655",
+    "geocode_display_name": "Shahabad Markanda, Grand Trunk Road, Shahbad, Kurukshetra, Haryana, 132135, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #17 (11.5 MLD Ladwa Road, Shahbad, Kurukshetra, PHED May 2016; sampled 24.02.2025, Complying); technology SBR per \u00a7IX Phase-2 reuse list #25 (Shahbad, Chappra Road, 11.5 MLD)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8616655,
+     30.1658852
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-080",
+    "plant_name": "Samana STP 10 MLD",
+    "town": "Samana",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.1552451",
+    "longitude": "76.2024326",
+    "geocode_display_name": "Samana, State Highway 10, Malkana, Majri, Samana Tahsil, Patiala, Punjab, 147100, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #98 (Ghaggar, Patiala, DLG, 10 MLD SBR; Aug 2026 monitoring: Compliant). Mar 2026: per-row status '-', Not Monitored*; Apr 2026: 'Non Operational', Not Monitored* \u2014 same conflict as Patran; operational per Aug, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2024326,
+     30.1552451
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-081",
+    "plant_name": "Samana STP 8 MLD (proposed)",
+    "town": "Samana",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "8",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.1552451",
+    "longitude": "76.2024326",
+    "geocode_display_name": "Samana, State Highway 10, Malkana, Majri, Samana Tahsil, Patiala, Punjab, 147100, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-III #11 (Ghaggar, Patiala, PWSSB, 8 MLD, DPR Stage; land and funds not available, being arranged at Aug 2026)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2024326,
+     30.1552451
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-082",
+    "plant_name": "Sangrur STP 11 MLD",
+    "town": "Sangrur",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "11",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.1357170",
+    "longitude": "75.8533326",
+    "geocode_display_name": "Sangrur, Punjab, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-II #5 (Ghaggar, Sangrur, 11 MLD, 89% physical progress at Aug 2026, completion 31.10.26). Mar 2026: 80%, due 30.06.26; Apr 2026: 85%, due 30.06.26",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8533326,
+     30.135717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-083",
+    "plant_name": "Sangrur STP 4 MLD",
+    "town": "Sangrur",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "4",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.1357170",
+    "longitude": "75.8533326",
+    "geocode_display_name": "Sangrur, Punjab, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #125 (Ghaggar, Sangrur, PWSSB, 4 MLD; Aug 2026 monitoring: Not Monitored*). Mar 2026: Operational, no technology, Compliant; Apr/Aug 2026: SBR",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8533326,
+     30.135717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-084",
+    "plant_name": "Sunam STP 8 MLD",
+    "town": "Sunam",
+    "state": "Punjab",
+    "technology": "MBBR",
+    "capacity_mld": "8",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.1340040",
+    "longitude": "75.8062777",
+    "geocode_display_name": "Sunam, Sunam Tahsil, Sangrur, Punjab, 148028, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #124 (Ghaggar, Sangrur, DLG, 8 MLD MBBR; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8062777,
+     30.134004
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-085",
+    "plant_name": "Cheema STP 2.5 MLD",
+    "town": "Cheema",
+    "state": "Punjab",
+    "technology": "",
+    "capacity_mld": "2.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.1005325",
+    "longitude": "75.6815153",
+    "geocode_display_name": "Cheema Mandi, Sunam Tahsil, Sangrur, Punjab, 148029, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-II #9 (Ghaggar, Sangrur, 2.5 MLD, 40% physical progress at Aug 2026, completion 31.12.26). Mar 2026: 12%, due 31.12.26; Apr 2026: 15%, due 31.12.26",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.6815153,
+     30.1005325
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-086",
+    "plant_name": "Bhikhi STP 3 MLD",
+    "town": "Bhikhi",
+    "state": "Punjab",
+    "technology": "WSP",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.0591052",
+    "longitude": "75.5346778",
+    "geocode_display_name": "Bhikhi, Mansa Tehsil, Mansa, Punjab, 151504, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #14 (Ghaggar, Mansa, DLG, 3 MLD WSP; Aug 2026 monitoring: Not Monitored*). Mar 2026: Operational, Not Monitored*; Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.5346778,
+     30.0591052
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-087",
+    "plant_name": "Cheeka STP 10 MLD",
+    "town": "Cheeka",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-13",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "30.0480950",
+    "longitude": "76.3338623",
+    "geocode_display_name": "Cheeka, Guhla, Kaithal, Haryana, 136034, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #44 (10 MLD STP Cheeka, Kaithal, PHED 1.4.2013; sampled 13.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3338623,
+     30.048095
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-088",
+    "plant_name": "Model Town STP 8 MLD, Pehowa",
+    "town": "Pehowa",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "8",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-07",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.9988844",
+    "longitude": "76.5582773",
+    "geocode_display_name": "Pehowa, Kurukshetra, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #16 (8 MLD Model Town, Pehowa, Kurukshetra, PHED May 2015; sampled 07.02.2025, Non-Complying \u2014 one of the 5 non-complying plants, see NOTES); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.5582773,
+     29.9988844
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-089",
+    "plant_name": "Thanesar STP 25 MLD",
+    "town": "Thanesar",
+    "state": "Haryana",
+    "technology": "SBR",
+    "capacity_mld": "25",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-07",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.9930395",
+    "longitude": "76.8292228",
+    "geocode_display_name": "Thanesar, Kurukshetra, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #15 (25 MLD Thanesar, Kurukshetra, PHED 31.05.2019; sampled 07.02.2025, Complying); technology SBR per \u00a7IX Phase-2 reuse list #23 (Kurukshetra/Thanesar, Narkatari Road, 25 MLD)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8292228,
+     29.9930395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-090",
+    "plant_name": "Kurukshetra STP 15 MLD (HSVP)",
+    "town": "Thanesar",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "15",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-07",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.9930395",
+    "longitude": "76.8292228",
+    "geocode_display_name": "Thanesar, Kurukshetra, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #18 (15 MLD Kurukshetra by HSVP 2020; sampled 07.02.2025, Complying); counted under Thanesar town in the \u00a7III town table (Thanesar 40 MLD = 25 + 15); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8292228,
+     29.9930395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-091",
+    "plant_name": "Dabwali STP 16.5 MLD",
+    "town": "Mandi Dabwali",
+    "state": "Haryana",
+    "technology": "SBR",
+    "capacity_mld": "16.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-10",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.9657112",
+    "longitude": "74.7029370",
+    "geocode_display_name": "Mandi Dabwali, Dabwali, Sirsa, Haryana, 125104, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #65 (16.5 MLD STP Dabwali, Sirsa, PHED 04.12.2017; sampled 10.01.2025, Complying); technology SBR per \u00a7IX Phase-2 reuse list #31 (Chautala Road, 16.5 MLD)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.702937,
+     29.9657112
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-092",
+    "plant_name": "Patran STP 4 MLD",
+    "town": "Patran",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "4",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.9554252",
+    "longitude": "76.0516968",
+    "geocode_display_name": "Patran, Patran Tahsil, Patiala, Punjab, 147105, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #97 (Ghaggar, Patiala, DLG, 4 MLD SBR; Aug 2026 monitoring: Compliant). Mar 2026: per-row status '-', Not Monitored*; Apr 2026: 'Non Operational', Not Monitored* \u2014 CONFLICT: Aug monitoring says Compliant (a non-operating plant cannot produce a compliant sample), so operational per Aug; Apr value recorded as alternate, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.0516968,
+     29.9554252
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-093",
+    "plant_name": "Lehragaga STP 4 MLD",
+    "town": "Lehragaga",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "4",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.9371188",
+    "longitude": "75.8000781",
+    "geocode_display_name": "Lehragaga, Lehra Tahsil, Sangrur, Punjab, 148031, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #122 (Ghaggar, Sangrur, DLG, 4 MLD SBR; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8000781,
+     29.9371188
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-094",
+    "plant_name": "Budhlada STP 7 MLD",
+    "town": "Budhlada",
+    "state": "Punjab",
+    "technology": "MBBR",
+    "capacity_mld": "7",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.9255593",
+    "longitude": "75.5498540",
+    "geocode_display_name": "Budhlada, Budhlada Tahsil, Mansa, Punjab, 151502, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #15 (Ghaggar, Mansa, DLG, 7 MLD MBBR; Aug 2026 monitoring: Not Monitored*). Mar/Apr 2026: Operational, Not Monitored*",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.549854,
+     29.9255593
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-095",
+    "plant_name": "Siwan STP 4 MLD",
+    "town": "Siwan",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "4",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.9147153",
+    "longitude": "76.3155228",
+    "geocode_display_name": "Siwan, Kaithal, Haryana, 136033, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 under-construction table, Ghaggar catchment #6 (Siwan, PHED, 40% physical progress, completion 30.06.2025)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3155228,
+     29.9147153
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-096",
+    "plant_name": "Bareta STP 3 MLD",
+    "town": "Bareta",
+    "state": "Punjab",
+    "technology": "WSP",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.8615817",
+    "longitude": "75.6914815",
+    "geocode_display_name": "Bareta, Budhlada Tahsil, Mansa, Punjab, 151501, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #13 (Ghaggar, Mansa, DLG, 3 MLD WSP; Aug 2026 monitoring: Not Monitored*). Mar 2026: Operational, Not Monitored*; Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.6914815,
+     29.8615817
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-097",
+    "plant_name": "Boha STP 2 MLD",
+    "town": "Boha",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "2",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.8356370",
+    "longitude": "75.5238819",
+    "geocode_display_name": "Boha, Budhlada Tahsil, Mansa, Punjab, 151503, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #17 (Ghaggar, Mansa, PWSSB, 2 MLD; Aug 2026 monitoring: Not Monitored*). Mar 2026: Operational, no technology; Apr/Aug 2026: SBR. Mar/Apr: Operational, Compliant (Apr) / Not Monitored* (Mar)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.5238819,
+     29.835637
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-098",
+    "plant_name": "Khanauri STP 3 MLD",
+    "town": "Khanauri",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.8326902",
+    "longitude": "76.1137890",
+    "geocode_display_name": "Khanauri, Moonak Tahsil, Sangrur, Punjab, 148027, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #121 (Ghaggar, Sangrur, DLG, 3 MLD SBR; Aug 2026 monitoring: Not Monitored*). Mar/Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.113789,
+     29.8326902
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-099",
+    "plant_name": "Kalanwali STP 9.5 MLD",
+    "town": "Kalanwali",
+    "state": "Haryana",
+    "technology": "SBR",
+    "capacity_mld": "9.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-10",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.8223648",
+    "longitude": "74.9343591",
+    "geocode_display_name": "Kalanwali, Sirsa, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #63 (9.5 MLD STP, Daddu Road, Kalanwali, Sirsa, PHED 17.02.2018; sampled 10.01.2025, Complying); technology SBR per \u00a7IX Phase-2 reuse list #30 (Desumalkana Road, 9.5 MLD)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.9343591,
+     29.8223648
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-100",
+    "plant_name": "Moonak STP 3 MLD",
+    "town": "Moonak",
+    "state": "Punjab",
+    "technology": "SBR",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.8200935",
+    "longitude": "75.8912372",
+    "geocode_display_name": "Moonak, Moonak Tahsil, Sangrur, Punjab, 148033, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #123 (Ghaggar, Sangrur, DLG, 3 MLD SBR; Aug 2026 monitoring: Not Monitored*). Mar/Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8912372,
+     29.8200935
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-101",
+    "plant_name": "Jhakhal Mandi STP 3 MLD",
+    "town": "Jhakal Mandi",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-06",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.8053638",
+    "longitude": "75.8262181",
+    "geocode_display_name": "Tau Devi Lal Park,Jakhal Mandi, Near Jain clinic, Jakhal, Fatehabad, Haryana, 125133, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #73 (3 MLD STP Jhakhal Mandi, Fatehabad, PHED 30.9.2019; sampled 06.02.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8262181,
+     29.8053638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-102",
+    "plant_name": "Jind Road STP 10 MLD, Kaithal",
+    "town": "Kaithal",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-13",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.7996588",
+    "longitude": "76.3989903",
+    "geocode_display_name": "Kaithal, Haryana, 136027, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #45 (10 MLD STP, Jind Road, Kaithal, PHED September 2012; sampled 13.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3989903,
+     29.7996588
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-103",
+    "plant_name": "Manas Road STP 10 MLD (MBBR), Kaithal",
+    "town": "Kaithal",
+    "state": "Haryana",
+    "technology": "MBBR",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-14",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.7996588",
+    "longitude": "76.3989903",
+    "geocode_display_name": "Kaithal, Haryana, 136027, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #46 (10 MLD STP Manas Road, Kaithal, PHED June 2006 (MBBR); sampled 14.01.2025, Complying); technology MBBR as printed in Annexure-1 \u2014 the \u00a7IX Phase-2 list #21 gives the same plant as MBBR+TT, see NOTES",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3989903,
+     29.7996588
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-104",
+    "plant_name": "Manas Road STP 10 MLD (SBR), Kaithal",
+    "town": "Kaithal",
+    "state": "Haryana",
+    "technology": "SBR",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-14",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.7996588",
+    "longitude": "76.3989903",
+    "geocode_display_name": "Kaithal, Haryana, 136027, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #47 (10 MLD Manas Road, Kaithal, PHED Sept 2012 (SBR); sampled 14.01.2025, Complying); technology SBR as printed in Annexure-1 and \u00a7IX Phase-2 list #20",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3989903,
+     29.7996588
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-105",
+    "plant_name": "Kaithal STP 7.5 MLD (HUDA)",
+    "town": "Kaithal",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "7.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-13",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.7996588",
+    "longitude": "76.3989903",
+    "geocode_display_name": "Kaithal, Haryana, 136027, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #50 (7.5 MLD Kaithal by HUDA 31.8.2016; sampled 13.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3989903,
+     29.7996588
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-106",
+    "plant_name": "Keorak STP 3 MLD",
+    "town": "Kaithal",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-13",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.7996588",
+    "longitude": "76.3989903",
+    "geocode_display_name": "Kaithal, Haryana, 136027, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #51 (3 MLD STP, Village Keorak, Distt Kaithal, PHED; sampled 13.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3989903,
+     29.7996588
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-107",
+    "plant_name": "Pai Road STP 3.5 MLD, Pundri",
+    "town": "Pundri",
+    "state": "Haryana",
+    "technology": "MBBR+TT",
+    "capacity_mld": "3.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-14",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.7607616",
+    "longitude": "76.5590514",
+    "geocode_display_name": "Pundri, Fatehpur Pundri, Kaithal, Haryana, 136026, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #52 (3.5 MLD STP Pilni Road, Village Pai, Tehsil Pundri, Kaithal, PHED; sampled 14.01.2025, Complying); technology MBBR+TT per \u00a7IX Phase-2 reuse list #24 (Pundri, Pai Road, 3.5 MLD)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.5590514,
+     29.7607616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-108",
+    "plant_name": "Pundri STP 3.5 MLD",
+    "town": "Pundri",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "3.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-14",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.7607616",
+    "longitude": "76.5590514",
+    "geocode_display_name": "Pundri, Fatehpur Pundri, Kaithal, Haryana, 136026, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #49 (3.5 MLD Pundri, Kaithal, PHED 4.7.2014; sampled 14.01.2025, Complying); no technology published (the \u00a7IX Phase-2 3.5 MLD Pundri row is the Pai Road plant, #52 \u2014 see NOTES)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.5590514,
+     29.7607616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-109",
+    "plant_name": "Amani STP 10 MLD, Tohana",
+    "town": "Tohana",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-07",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.7107922",
+    "longitude": "75.9042326",
+    "geocode_display_name": "Tohana, Fatehabad, Haryana, 125120, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #70 (10 MLD STP Vill. Amani, Tohana, Distt. Fatehabad, PHED 1.4.2013; sampled 07.02.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.9042326,
+     29.7107922
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-110",
+    "plant_name": "Sardulgarh STP 4 MLD",
+    "town": "Sardulgarh",
+    "state": "Punjab",
+    "technology": "WSP",
+    "capacity_mld": "4",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2026-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.6934466",
+    "longitude": "75.2375300",
+    "geocode_display_name": "Sardulgarh, Sardulgarh Tehsil, Mansa, Punjab, 151507, India",
+    "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-I #16 (Ghaggar, Mansa, DLG, 4 MLD WSP; Aug 2026 monitoring: Not Monitored*). Mar 2026: Operational, Not Monitored*; Apr 2026: Operational, Compliant",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.23753,
+     29.6934466
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-111",
+    "plant_name": "Ratia STP 6.5 MLD",
+    "town": "Ratia",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "6.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-06",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.6930173",
+    "longitude": "75.5183068",
+    "geocode_display_name": "Ratia, Fatehabad, Haryana, 125051, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #71 (6.5 MLD STP Ratia, Fatehabad, PHED 1.9.2014; sampled 06.02.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.5183068,
+     29.6930173
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-112",
+    "plant_name": "Kalayat STP 5 MLD",
+    "town": "Kalayat",
+    "state": "Haryana",
+    "technology": "MBBR+TT",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-14",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.6710637",
+    "longitude": "76.2952417",
+    "geocode_display_name": "Kalayat, Kaithal, Haryana, 136117, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #48 (5 MLD STP Kalayat, Kaithal, PHED 1.4.2014; sampled 14.01.2025, Complying); technology MBBR+TT per \u00a7IX Phase-2 reuse list #22",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2952417,
+     29.6710637
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-113",
+    "plant_name": "Kelnia STP 20 MLD, Sirsa",
+    "town": "Sirsa",
+    "state": "Haryana",
+    "technology": "SBR",
+    "capacity_mld": "20",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-10",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.6063041",
+    "longitude": "74.9036568",
+    "geocode_display_name": "Sirsa, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #66 (20 MLD STP at Kelnia, Sirsa, PHED 30.10.2019; sampled 10.01.2025, Complying); technology SBR per \u00a7IX Phase-2 reuse list #29",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.9036568,
+     29.6063041
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-114",
+    "plant_name": "Shamsabad STP 15 MLD, Sirsa",
+    "town": "Sirsa",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "15",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-10",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.6063041",
+    "longitude": "74.9036568",
+    "geocode_display_name": "Sirsa, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #61 (15 MLD STP, Shamsabad patti, Kalania Road, Sirsa, PHED 1.7.2012; sampled 10.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.9036568,
+     29.6063041
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-115",
+    "plant_name": "Nattar STP 12.5 MLD, Sirsa",
+    "town": "Sirsa",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "12.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-10",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.6063041",
+    "longitude": "74.9036568",
+    "geocode_display_name": "Sirsa, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #68 (12.5 MLD STP, Nattar, Sirsa, PHED; sampled 10.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.9036568,
+     29.6063041
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-116",
+    "plant_name": "Sirsa STP 7.5 MLD (HSVP)",
+    "town": "Sirsa",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "7.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-10",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.6063041",
+    "longitude": "74.9036568",
+    "geocode_display_name": "Sirsa, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #67 (7.5 MLD STP, Sirsa by HSVP 31.01.2022; sampled 10.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.9036568,
+     29.6063041
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-117",
+    "plant_name": "Narwana STP 7 MLD",
+    "town": "Narwana",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "7",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2024-12-31",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.5830598",
+    "longitude": "76.0754066",
+    "geocode_display_name": "Narwana, Jind, Haryana, 126116, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #36 (7 MLD STP Narwana, Jind, PHED Jan 2011; sampled 31.12.2024, Complying); no technology published (no matching \u00a7IX Phase-2 row)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.0754066,
+     29.5830598
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-118",
+    "plant_name": "Patiala Road STP 5 MLD, Narwana",
+    "town": "Narwana",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2024-12-31",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.5830598",
+    "longitude": "76.0754066",
+    "geocode_display_name": "Narwana, Jind, Haryana, 126116, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #35 (5 MLD Patiala Road, Narwana, PHED Jan 2011; sampled 31.12.2024, Complying); no technology published (the \u00a7IX Phase-2 Narwana rows are 3.5/3.75/2 MLD and do not match this 5 MLD plant \u2014 see NOTES)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.0754066,
+     29.5830598
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-119",
+    "plant_name": "Dablain Road STP 2 MLD, Narwana",
+    "town": "Narwana",
+    "state": "Haryana",
+    "technology": "MBBR",
+    "capacity_mld": "2",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2024-12-31",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.5830598",
+    "longitude": "76.0754066",
+    "geocode_display_name": "Narwana, Jind, Haryana, 126116, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #37 (2 MLD STP, PHED, Dablain Road, Narwana, Jind, 24.5.2017; sampled 31.12.2024, Complying); technology MBBR per \u00a7IX Phase-2 reuse list #16 (Narwana, 2 MLD)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.0754066,
+     29.5830598
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-120",
+    "plant_name": "Rania STP 6 MLD",
+    "town": "Rania",
+    "state": "Haryana",
+    "technology": "SBR",
+    "capacity_mld": "6",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-10",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.5696836",
+    "longitude": "74.7337535",
+    "geocode_display_name": "Rania, Sirsa, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #64 (6 MLD STP Rania, Sirsa, PHED 30.6.2017; sampled 10.01.2025, Complying); technology SBR per \u00a7IX Phase-2 reuse list #28 (Jeevan Nagar Road, 6 MLD)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.7337535,
+     29.5696836
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-121",
+    "plant_name": "Bhodia Khera STP 10 MLD, Fatehabad",
+    "town": "Fatehabad",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-06",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.5359209",
+    "longitude": "75.5752901",
+    "geocode_display_name": "Fatehabad, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #69 (10 MLD STP Vill. Bhodia Khera, Bhattu Road, Fatehabad, PHED 1.4.2013; sampled 06.02.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.5752901,
+     29.5359209
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-122",
+    "plant_name": "Majra STP 10 MLD, Fatehabad",
+    "town": "Fatehabad",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-06",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.5359209",
+    "longitude": "75.5752901",
+    "geocode_display_name": "Fatehabad, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #75 (10 MLD STP Majra, Fatehabad by HUDA 16.12.17; sampled 06.02.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.5752901,
+     29.5359209
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-123",
+    "plant_name": "Kharati Khera Road STP 5 MLD, Fatehabad",
+    "town": "Fatehabad",
+    "state": "Haryana",
+    "technology": "SBR",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-06",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.5359209",
+    "longitude": "75.5752901",
+    "geocode_display_name": "Fatehabad, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #72 (5 MLD STP Kharati Khera Road, Fatehabad, PHED 31.10.2018; sampled 06.02.2025, Complying); technology SBR per \u00a7IX Phase-2 reuse list #27",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.5752901,
+     29.5359209
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-124",
+    "plant_name": "Bhuna STP 8 MLD",
+    "town": "Bhuna",
+    "state": "Haryana",
+    "technology": "SBR",
+    "capacity_mld": "8",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-02-07",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.5231680",
+    "longitude": "75.6883422",
+    "geocode_display_name": "Bhuna, Fatehabad, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #74 (8 MLD STP at Bhuna, Fatehabad, 30.06.2021, PHED; sampled 07.02.2025, Non-Complying \u2014 one of the 5 non-complying plants, see NOTES); counted under Fatehabad town in the \u00a7III town table (Fatehabad 33 MLD = 10 + 5 + 10 + Bhuna 8) \u2014 see NOTES; technology SBR per \u00a7IX Phase-2 reuse list #32 (Kullana Road, 8 MLD)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.6883422,
+     29.523168
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-125",
+    "plant_name": "Uchana STP 3 MLD",
+    "town": "Uchana",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2024-12-31",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.4884284",
+    "longitude": "76.1481213",
+    "geocode_display_name": "Uchana, Jind, Haryana, 126115, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #38 (3 MLD STP Uchana, Jind, PHED 30.6.2022; sampled 31.12.2024, Complying); no technology published (the \u00a7IX Phase-2 Uchana row is a 2 MLD oxidation pond \u2014 different capacity, not matched)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.1481213,
+     29.4884284
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-126",
+    "plant_name": "Uchana STP 1.5 MLD",
+    "town": "Uchana",
+    "state": "Haryana",
+    "technology": "MBBR",
+    "capacity_mld": "1.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2024-12-31",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.4884284",
+    "longitude": "76.1481213",
+    "geocode_display_name": "Uchana, Jind, Haryana, 126115, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #39 (1.5 MLD Uchana by PHED 31.5.2013; sampled 31.12.2024, Complying); technology MBBR per \u00a7IX Phase-2 reuse list #18 (Uchana, Bhangra Road, 1.5 MLD)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.1481213,
+     29.4884284
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-127",
+    "plant_name": "Ellenabad STP 7.5 MLD",
+    "town": "Ellenabad",
+    "state": "Haryana",
+    "technology": "MBBR+TT",
+    "capacity_mld": "7.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-10",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.4441080",
+    "longitude": "74.6579499",
+    "geocode_display_name": "Ellenabad, SH23, Ellenabad, Sirsa, Haryana, 125102, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #62 (7.5 MLD STP Ellenabad, Sirsa, PHED 11.5.2015; sampled 10.01.2025, Complying); technology MBBR+TT per \u00a7IX Phase-2 reuse list #26 (Ellenabad, Mamera Road, 7.5 MLD)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.6579499,
+     29.444108
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-128",
+    "plant_name": "Safidon STP 9 MLD",
+    "town": "Safidon",
+    "state": "Haryana",
+    "technology": "SBR",
+    "capacity_mld": "9",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-18",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.3783150",
+    "longitude": "76.6272830",
+    "geocode_display_name": "Safidon, Jind, Haryana, 126112, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #42 (9 MLD STP Safidon, Jind, PHED 31.05.2018; sampled 18.01.2025, Complying); technology SBR per \u00a7IX Phase-2 reuse list #19",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.627283,
+     29.378315
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-129",
+    "plant_name": "Hanumangarh STP 7.5 MLD (Jodkiya Phatak)",
+    "town": "Hanumangarh",
+    "state": "Rajasthan",
+    "technology": "WSP",
+    "capacity_mld": "7.5",
+    "operational_status": "operational",
+    "utilised_mld": "6.2",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.3659533",
+    "longitude": "74.2984290",
+    "geocode_display_name": "Hanumangarh, Rajasthan, India",
+    "source": "Rajasthan MPR in NGT OA 673/2018, June 2026 (as on 30.06.2026, NMCG) \u2014 Annexure-2 operational list #44 (Hanumangarh, Jodkiya Phatak, 7.50 MLD, utilised 6.20 MLD, reuse 2.30 MLD, WSP) AND Annexure-4 upgradation list #16 ('Hanumangarh Upgradation \u2014 7.50 MLD to 13 MLD, Jodkiya Phatak, 5.5 MLD additional, 97.40% complete, Aug 2026'). No row for this plant in the installed-STP compliance table, so no grade is recorded; the upgrade is NOT rowed as a second plant \u2014 see NOTES",
+    "as_of": "2026-06"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.298429,
+     29.3659533
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-130",
+    "plant_name": "Hanumangarh STP 5 MLD (near railway bridge over Ghaggar river)",
+    "town": "Hanumangarh",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "4.7",
+    "ngt_compliant": "False",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.3659533",
+    "longitude": "74.2984290",
+    "geocode_display_name": "Hanumangarh, Rajasthan, India",
+    "source": "Rajasthan MPR in NGT OA 673/2018, June 2026 (as on 30.06.2026, NMCG) \u2014 Annexure-2 operational list #43 (Hanumangarh, near railway bridge over Ghaggar river, 5.00 MLD, utilised 4.70 MLD, reuse 3.50 MLD, SBR) AND installed-STP compliance table #44 (Operational, 5 MLD, CTO 'pending', Compliance based on designed parameters: Non-complying, Compliance based on Hon'ble NGT order: Non-complying). ngt_compliant=False is entered because the table names the NGT-order standard explicitly \u2014 the one grade in this file; see NOTES. moefcc_compliant stays blank (the other column is 'designed parameters', not MoEFCC)",
+    "as_of": "2026-06"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.298429,
+     29.3659533
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-131",
+    "plant_name": "Jind STP 15 MLD (PHED, 2009)",
+    "town": "Jind",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "15",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-18",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.3152073",
+    "longitude": "76.3140820",
+    "geocode_display_name": "Jind, Haryana, 126100, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #34 (15 MLD STP by PHED Jind, Jan 2009; sampled 18.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.314082,
+     29.3152073
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-132",
+    "plant_name": "Jind STP 10 MLD (HUDA)",
+    "town": "Jind",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-18",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.3152073",
+    "longitude": "76.3140820",
+    "geocode_display_name": "Jind, Haryana, 126100, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #43 (10 MLD by HUDA Jind, 27.12.2014; sampled 18.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.314082,
+     29.3152073
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-133",
+    "plant_name": "Jind STP 7 MLD (PHED, 2019)",
+    "town": "Jind",
+    "state": "Haryana",
+    "technology": "SBR",
+    "capacity_mld": "7",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-18",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.3152073",
+    "longitude": "76.3140820",
+    "geocode_display_name": "Jind, Haryana, 126100, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #41 (7 MLD STP, Jind by PHED 30.11.2019; sampled 18.01.2025, Complying); technology SBR per \u00a7IX Phase-2 reuse list #13 (Jind, Old Hansi Road, 7 MLD)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.314082,
+     29.3152073
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-134",
+    "plant_name": "Jind STP 5 MLD (PHED, 2016)",
+    "town": "Jind",
+    "state": "Haryana",
+    "technology": "MBBR",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-18",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.3152073",
+    "longitude": "76.3140820",
+    "geocode_display_name": "Jind, Haryana, 126100, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #40 (5 MLD STP Jind by PHED 1.4.2016; sampled 18.01.2025, Non-Complying \u2014 one of the 5 non-complying plants, see NOTES); technology MBBR per \u00a7IX Phase-2 reuse list #12 (Jind, Narwana Road, 5 MLD)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.314082,
+     29.3152073
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-135",
+    "plant_name": "Adampur STP 5 MLD",
+    "town": "Adampur",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.2857734",
+    "longitude": "75.4789052",
+    "geocode_display_name": "Adampur, Hisar, Haryana, 125052, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 under-construction table, Ghaggar catchment #5 (Adampur, PHED, 40% physical progress, completion 30.06.2025)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.4789052,
+     29.2857734
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-136",
+    "plant_name": "Narnaund STP 4 MLD",
+    "town": "Narnaund",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "4",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-09",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.2772721",
+    "longitude": "76.1159442",
+    "geocode_display_name": "Narnaund, Hisar, Haryana, 125039, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #55 (4 MLD STP Narnaund, Hisar, PHED 31.03.2019; sampled 09.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.1159442,
+     29.2772721
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-137",
+    "plant_name": "Rishi Nagar STP 40 MLD, Hisar",
+    "town": "Hisar",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "40",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.2396596",
+    "longitude": "75.8174505",
+    "geocode_display_name": "Hisar, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #54 (40 MLD STP Rishi Nagar, Hisar, PHED 02.12.2017; sampled 08.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8174505,
+     29.2396596
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-138",
+    "plant_name": "Azad Nagar STP 15 MLD, Hisar",
+    "town": "Hisar",
+    "state": "Haryana",
+    "technology": "SBR",
+    "capacity_mld": "15",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.2396596",
+    "longitude": "75.8174505",
+    "geocode_display_name": "Hisar, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #53 (15 MLD STP Azad Nagar, Rajgarh Road, Hisar, PHED 31.12.2014; sampled 08.01.2025, Complying); technology SBR per \u00a7IX Phase-2 reuse list #10 (Hisar, Gangwa Rajgarh Road, 15 MLD)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8174505,
+     29.2396596
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-139",
+    "plant_name": "Dabara Tosham Road STP 15 MLD, Hisar",
+    "town": "Hisar",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "15",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-07",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.2396596",
+    "longitude": "75.8174505",
+    "geocode_display_name": "Hisar, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #57 (15 MLD STP Dabara Tosham Road, Hisar, HUDA 31.7.2014; sampled 07.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8174505,
+     29.2396596
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-140",
+    "plant_name": "Hisar STP 15 MLD (HSVP, 2024)",
+    "town": "Hisar",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "15",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.2396596",
+    "longitude": "75.8174505",
+    "geocode_display_name": "Hisar, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #59 (Hisar by HSVP dt. 31.05.2024, 15 MLD; sampled 08.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8174505,
+     29.2396596
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-141",
+    "plant_name": "Hisar STP 10 MLD (proposed)",
+    "town": "Hisar",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.2396596",
+    "longitude": "75.8174505",
+    "geocode_display_name": "Hisar, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 proposed table, Ghaggar catchment #5 (Hisar, HSVP, EoI under preparation, likely completion 31.12.2027)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8174505,
+     29.2396596
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-142",
+    "plant_name": "Dabra STP 8 MLD, Hisar",
+    "town": "Hisar",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "8",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-08",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.2396596",
+    "longitude": "75.8174505",
+    "geocode_display_name": "Hisar, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #58 (8 MLD STP Village Dabra by ULBD 31.03.2021; sampled 08.01.2025, Complying); no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8174505,
+     29.2396596
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-143",
+    "plant_name": "Hisar STP 5 MLD (PHED, 2025)",
+    "town": "Hisar",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.2396596",
+    "longitude": "75.8174505",
+    "geocode_display_name": "Hisar, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #60 (5 MLD STP Hisar by PHED in 31.03.2025; Complying; NO sampling date published); date anomaly: the MPR reports 'upto February 2025' but this plant is dated 31.03.2025 \u2014 see NOTES; no technology published",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8174505,
+     29.2396596
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-144",
+    "plant_name": "Hisar STP 5 MLD (proposed)",
+    "town": "Hisar",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.2396596",
+    "longitude": "75.8174505",
+    "geocode_display_name": "Hisar, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 proposed table, Ghaggar catchment #6 (Hisar, HSVP, estimate under preparation, likely completion 31.12.2026)",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8174505,
+     29.2396596
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-145",
+    "plant_name": "Kaimri Road STP 4 MLD, Hisar",
+    "town": "Hisar",
+    "state": "Haryana",
+    "technology": "SBR",
+    "capacity_mld": "4",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "2025-01-07",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.2396596",
+    "longitude": "75.8174505",
+    "geocode_display_name": "Hisar, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 Annexure-1 #56 (4 MLD STP Kaimri Road, Hisar, PHED 2018; sampled 07.01.2025, Non-Complying \u2014 one of the 5 non-complying plants, see NOTES); technology SBR per \u00a7IX Phase-2 reuse list #11",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8174505,
+     29.2396596
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-GHA-146",
+    "plant_name": "Hansi STP 5 MLD (proposed)",
+    "town": "Hansi",
+    "state": "Haryana",
+    "technology": "",
+    "capacity_mld": "5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "29.1409920",
+    "longitude": "75.9787139",
+    "geocode_display_name": "Hansi, Hisar, Haryana, India",
+    "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) \u2014 proposed table, Ghaggar catchment #4 (Hansi, HSVP, EOI for hiring of consultant under process, likely completion 31.12.2027). Hansi's EXISTING plant is NOT in the Ghaggar Annexure-1 (it sits in the MPR's 'Other STPs' list) \u2014 only this proposed plant is rowed; see NOTES",
+    "as_of": "2025-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.9787139,
+     29.140992
+    ]
+   }
+  }
+ ]
+}

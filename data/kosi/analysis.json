@@ -1,0 +1,154 @@
+{
+ "river": {
+  "name": "Kosi",
+  "osm_relation": 5702599,
+  "centreline_length_km": 224.5,
+  "published_length_km": 260,
+  "length_note": "OSM centreline (Indian stretch, clipped) 224.5 km vs published Indian stretch 260 km (-35.5 km, -13.7%). Published 260 km is the Wikipedia figure for the border-to-Kursela course (en:Kosi River); the total river is published as 729 km (infobox) / 720 km (article text) from the Himalayan headwaters — not comparable with this Indian-stretch line. See river_NOTES.md.",
+  "from": {
+   "place": "India–Nepal border at Bhimnagar/Setobadha, just below the Koshi Barrage, Supaul, Bihar",
+   "coordinates": [
+    86.9271877,
+    26.526127900000002
+   ]
+  },
+  "to": {
+   "place": "Ganga confluence near Kursela, Katihar, Bihar (mouth)",
+   "coordinates": [
+    87.2555658530584,
+    25.407426291393875
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 4540
+ },
+ "drains": {
+  "count": 2,
+  "by_data_status": {
+   "measured": 2,
+   "estimated": 0,
+   "unmeasured": 0
+  },
+  "measured": {
+   "count": 2,
+   "flow_mld": 1.43,
+   "bod_tpd": 0.03,
+   "note": "2 measured drains, both Nirmali (Supaul), both discharging to the Tilyuga River — a Kosi-system channel (cGanga Bihar River Atlas 2023; FMIS/NGT 'trijugi' among the Kosi's tributaries). Biggest: Purvi Ring Bandh Drain 0.93 MLD / 0.02 TPD (BOD 22); highest BOD: same row. The other, Ram Tola Pound Drain, 0.50 MLD / 0.01 TPD (BOD 11)."
+  },
+  "estimated": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No estimated drains: no town sewage total exists for any Kosi-basin town to apportion — nothing was modelled."
+  },
+  "unmeasured": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No unmeasured drain rows: every named Kosi drain found carries a published flow and BOD. Named-but-unflowed drains (Supaul's 4 drains, 2019 action plan count only) are recorded in drains_NOTES.md, not rowed."
+  },
+  "note": "There is NO consolidated per-drain inventory for the Kosi. No Annexure-10 drain discharges directly to the Kosi main stem by name; the 21 excluded Annexure-10 Kosi-basin rows (18 flowing, 28.57 MLD / 0.94 TPD) go to 'Low lying area' or a jhil, and Murliganj's 4 rows (7.73 MLD) to the Benga River, which no source links to the Kosi — all recorded with values in drains_NOTES.md. The Ganga file holds exactly ONE Kosi row — Rampur Drain, Rampur, Uttar Pradesh, 69.49 MLD / 7.5 TPD (CPCB Pre-Monsoon 2023) — which is the WESTERN Kosi (Uttarakhand/UP, joins the Ramganga), a different river; not re-rowed, not merged.",
+  "tapped_status": {
+   "Untapped": 2
+  },
+  "top_by_bod_mg_l": [
+   {
+    "drain": "Purvi Ring Bandh Drain",
+    "town": "Nirmali",
+    "bod_mg_l": 22.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Ram Tola Pound Drain",
+    "town": "Nirmali",
+    "bod_mg_l": 11.0,
+    "data_status": "measured"
+   }
+  ]
+ },
+ "stps": {
+  "count": 3,
+  "physical_plants": 3,
+  "grouped_rows": 0,
+  "by_state": {
+   "Bihar": 3
+  },
+  "capacity_mld_total": 41.52,
+  "operational_status": {
+   "proposed": 2,
+   "under construction": 1,
+   "operational": 0
+  },
+  "utilised_mld_known_plants": 0,
+  "utilised_mld_total": 0,
+  "utilised_mld_unknown_plants": 3,
+  "utilised_mld_assessed_capacity": 0,
+  "utilisation_pct_of_assessed": null,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 3,
+  "moefcc_compliant": 0,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 3,
+  "budgets": {
+   "undisclosed": 2,
+   "disclosed": 1,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 57.09,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "1 of 3 plants discloses a sanctioned cost: Supaul Rs 57.09 crore (contract Rs 73.97 crore, M/s SG Construction & M/s SN Invirotech Pvt. Ltd. (JV), LoA 22.10.2024, due Oct-2026; funds utilised Rs 0.0 crore). DPR-stage estimates exist for the other two totalling Rs 149.74 crore (Saharsa Rs 123.23 cr + Madhepura Rs 26.51 cr) — recorded in NOTES, deliberately NOT entered as sanctioned costs.",
+  "note": "Zero operational STPs in the whole Kosi basin. Supaul 12.1 MLD is under construction at 8-10% (Jan 2026 MPR); Saharsa 18.69 MLD and Madhepura 10.73 MLD are proposed, their DPRs returned by NMCG on 27.02.2025 as 'low priority stretches (Non-Ganga Town)'. The riverside towns have nothing: Birpur (at the Kosi Barrage), Nirmali, Triveniganj and Kursela (at the Ganga confluence) have no STP row at any stage. No per-plant effluent lab value or technology is published for any Kosi STP, so no NGT or MoEFCC grade is recorded anywhere. Biggest exclusion: Katihar 55.50 MLD (Rs 356.99 cr sanctioned, tender stage) — a Mahananda town, not Kosi; figures preserved in stp_budgets_NOTES.md for a future Mahananda file. The MPR drain table routes all three towns' drains to 'Low lying area' — no source names a Kosi outfall for any of them; inclusion rests on Kosi-sub-basin / Kosi Division grounds, stated in the NOTES."
+ },
+ "water_quality": {
+  "stations": 3,
+  "bod_trend": null,
+  "series_years": "2024 annual means/medians/minima only (CPCB NWMP 2024); 0 stations with a genuine multi-year series",
+  "worst_station": {
+   "station_code": "KOS-02",
+   "station": "Koshi at Madhepura",
+   "bod_latest_mg_l": 1.6
+  },
+  "worst_stretch": "NONE — the Bihar Kosi has no Priority class in any CPCB edition, not even Priority V. It is unlisted because it never met the listing criterion (BOD > 3 mg/l). The PRS Priority III entries are all the western Kosi (Kashipur–Dadiyal), a different river.",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "do_minimum_mg_l": {
+   "station_code": "KOS-02",
+   "station": "Koshi at Madhepura",
+   "value": 6.0
+  },
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "KOS-03"
+   ],
+   "value": 15950.0
+  },
+  "fc_latest_max_note": "Kurshela (KOS-03) FC median 15,950 MPN/100 ml (2024, n=12) — 6.4x the 2,500 bathing criterion; Madhepura 7,900 (3.2x); Beerpur 2,250 is the only station meeting the criterion. Faecal contamination builds downstream; organic load does not.",
+  "priority_class": "No Priority class in any CPCB edition (PRS 2022, PRS 2025, or the Bihar MPRs) — the brief's 'Priority V at most' is corrected: the Kosi is unlisted, not Priority V.",
+  "note": "The finding is the BOD/FC split: clean on organic load — worst annual mean BOD 1.6 mg/l (Madhepura and Kurshela tied), 0 of 3 stations above the 3 mg/l bathing criterion, worst 2024 maximum 2.7 mg/l (Beerpur and Kurshela) — but failing on faecal coliform at 2 of 3 stations, including the downstream Kurshela station near the Ganga confluence. No station below the 4 mg/l DO criterion on annual minima (lowest 6.0, Madhepura). No station at the entry point (Bhimnagar barrage/Birpur) and none in Nepal; KOS-01's NWMP-published coordinates (25.386081, 87.092419) sit 125.8 km south of Birpur town — used as published, flagged in the row and in wq_NOTES.md. The CPCB real-time station is attested to exist (Hawapani + Lok Sabha Q.2626) but its site name/coordinates could not be located — recorded as a gap, not a row. NWMP 2023 not retrievable (same timeout as Betwa/Son/Gandak). The Kosi is absent from the Bihar MPR entirely (zero hits for 'Kosi'/'Koshi') and from all PRS annexures; CPCB Pre-Monsoon 2023 has no Bihar Kosi section at all."
+ },
+ "people": {
+  "towns": 10,
+  "towns_with_population_2011": 10,
+  "towns_with_mla": 10,
+  "summed_town_population_2011": 1017152,
+  "note": "The summed town population is NOT the corridor population; see population below. 4 in-corridor towns (<=10 km: Birpur 6.59, Nirmali 2.19, Supaul 7.22, Naugachhia 2.77 km) + 6 flagged basin towns (district HQs: Saharsa 14.59, Khagaria 15.19, Madhepura 34.49, Katihar 34.70, Purnia 45.94, Araria 66.58 km — the furthest flagged inclusion is Araria at 66.58 km, within the Gandak Gorakhpur 69.99 km precedent). Kursela, Simri Bakhtiarpur and Triveniganj are NOT Census 2011 towns and have no rows; Bhimnagar is a hamlet, no row. Purnia is on the Kosi's old course (~46 km east of the present stem, near the Mahananda) and Khagaria sits on the Burhi Gandak — both flagged HQs only, routing stated on the rows. 3 towns ungeocoded (Raghunathpur, Nurpur, Shahjangi CTs) — listed in people_NOTES.md. No Nepal-side towns invented. NOTE: the river worker's corridor note measured Supaul town at 10.1 km (just outside) against the 224.5 km clip, while the towns worker measured 7.22 km against a 225.3 km clip of the same relation — the 2.9 km discrepancy (different town points / clip endpoints) is unresolved and recorded here; Supaul is in-corridor per the towns layer, which owns the measurement."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 4913297,
+  "corridor_10km_worldpop_2020": 5161684,
+  "worldpop_status": "computed",
+  "buffer_area_km2": 4540,
+  "cells_in_buffer_ghsl": 5885
+ },
+ "industries": {
+  "rows": 1,
+  "rows_with_effluent_figure": 0,
+  "effluent_mld_total": null,
+  "note": "No basin total exists and bases are never blended: ZERO of 1 row carries a published actual discharge volume. The single row is the Kosi sand-mining ghats aggregate (Supaul/Saharsa/Madhepura/Khagaria/Katihar districts) — sand mining produces no effluent, so the blank is by nature, not by missing data; source: CPCB reply in NGT OA 1184/2024 (02.01.2025) — illegal sand mining 'continues unabated' in the Kosi despite the monsoon ban. No extraction volume published; none estimated. Excluded with reasons in industries_NOTES.md: Katihar jute mills (RBHM closed since 2016, no Kosi outfall), Madhepura Electric Locomotive Factory (33.3 km, no river route), no operating sugar mill anywhere in the Kosi belt, Saharsa/Supaul/Madhepura brick kilns (no liquid effluent), Khagaria MSMEs (891 units, zero medium/large), Kosi–Mechi Link (flood-control project, not a discharger)."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Kosi drain course can be drawn honestly from the sources available: no published geometry. No fabricated geometry. The Ganga file's one Kosi course — Rampur Drain, Rampur, UP, 10.33 km — is the western Kosi, a different river; not re-rowed."
+ }
+}

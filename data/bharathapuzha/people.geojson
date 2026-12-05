@@ -1,0 +1,566 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.65813,
+     10.77581
+    ]
+   },
+   "properties": {
+    "town": "Palakkad",
+    "state": "Kerala",
+    "population_2011": 130955,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 26.6,
+    "population_density_per_sqkm": 4923.1,
+    "literacy_pct": 93.9,
+    "sex_ratio": 1052,
+    "urban_pct": 24.09,
+    "rural_pct": 75.91,
+    "urban_rural_basis": "Palakkad district, Census 2011 (urban 24.09%)",
+    "livelihoods": "{\"cultivators_pct\": 6.5, \"agricultural_labourers_pct\": 24.0, \"household_industry_pct\": 2.4, \"other_workers_pct\": 67.1, \"basis\": \"Palakkad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly a third of work \\u2014 agricultural labourers about a quarter, cultivators about a fifteenth; other work two-thirds.\"}",
+    "mla_name": "Ramesh Pisharody",
+    "mla_party": "INC",
+    "constituency": "Palakkad",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Palakkad (M), Census town code 803275, Palakkad district \u2014 the largest town in the Bharathapuzha basin and the district HQ, near the headwaters (Kannadipuzha/Kalpathipuzha, which meet at Parli to form the Bharathapuzha). Population 130,955 (M 63,833 / F 67,122); children 0-6 = 12,177; effective literacy 93.9%. Area 26.60 km2. Kudumbashree's 44,613 figure is wrong/stale \u2014 not used; the Palakkad metro/UA figure 293,533 is NEVER used (town-proper only). MLA: 56-Palakkad = Palakkad Municipality + Kannadi and Pirayiri panchayats (Palakkad taluk) and Mathur (Alathur taluk) (Delimitation Order 2008 Table-A). 2026 winner Ramesh Pisharody (INC, margin 13,147). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.37806,
+     10.77297
+    ]
+   },
+   "properties": {
+    "town": "Ottappalam",
+    "state": "Kerala",
+    "population_2011": 53792,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 32.7,
+    "population_density_per_sqkm": 1645.0,
+    "literacy_pct": 94.62,
+    "sex_ratio": 1121,
+    "urban_pct": 24.09,
+    "rural_pct": 75.91,
+    "urban_rural_basis": "Palakkad district, Census 2011 (urban 24.09%)",
+    "livelihoods": "{\"cultivators_pct\": 6.5, \"agricultural_labourers_pct\": 24.0, \"household_industry_pct\": 2.4, \"other_workers_pct\": 67.1, \"basis\": \"Palakkad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly a third of work \\u2014 agricultural labourers about a quarter, cultivators about a fifteenth; other work two-thirds.\"}",
+    "mla_name": "Adv. K. Premkumar",
+    "mla_party": "CPI(M)",
+    "constituency": "Ottappalam",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Ottappalam (M), Census town code 803274, Palakkad district, on the Bharathapuzha. Population 53,792 (M 25,359 / F 28,433); literates 45,486 over a 7+ population of 48,071 confirms effective literacy 94.62%. Area 32.7 km2 (Wikipedia; the Kerala towns list gives 32.68 \u2014 32.7 used). Wikipedia's 53,790 is a 2-person variant \u2014 53,792 used. MLA: 52-Ottappalam = Ottappalam Municipality + Ambalapara, Kadampazhipuram, Karimpuzha, Lakkidi-Perur, Pookkottukavu, Sreekrishnapuram and Thachanattukara panchayats (Delimitation Order 2008 Table-A). 2026 winner Adv. K. Premkumar (CPI(M), margin 26,777). Ottappalam STP (1.50 MLD) is under construction, ~50% complete \u2014 no operational municipal STP in the basin (see stps_NOTES.md). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.26935,
+     10.75757
+    ]
+   },
+   "properties": {
+    "town": "Shoranur",
+    "state": "Kerala",
+    "population_2011": 43533,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 32.28,
+    "population_density_per_sqkm": 1348.6,
+    "literacy_pct": 95.19,
+    "sex_ratio": 1097,
+    "urban_pct": 24.09,
+    "rural_pct": 75.91,
+    "urban_rural_basis": "Palakkad district, Census 2011 (urban 24.09%)",
+    "livelihoods": "{\"cultivators_pct\": 6.5, \"agricultural_labourers_pct\": 24.0, \"household_industry_pct\": 2.4, \"other_workers_pct\": 67.1, \"basis\": \"Palakkad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly a third of work \\u2014 agricultural labourers about a quarter, cultivators about a fifteenth; other work two-thirds.\"}",
+    "mla_name": "P. Mammikutty",
+    "mla_party": "CPI(M)",
+    "constituency": "Shoranur",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Shoranur (M), Census town code 803273, Palakkad district, on the banks of the Bharathapuzha (north bank; railway junction town). Population 43,533 (M 20,757 / F 22,776); children 0-6 = 3,928; effective literacy 95.19%. Area 32.28 km2 (Wikipedia; the Kerala towns list gives 32.34 \u2014 32.28 used). The towns-list 43,528 is a 5-person variant \u2014 43,533 used. Geocoder point 10.75757, 76.26935 agrees with Wikipedia ~10.77, 76.28. MLA: 51-Shornur = Shornur Municipality + Ananganadi, Chalavara, Cherpulasserry, Nellaya, Thrikkadeeri, Vaniyamkulam and Vellinezhi panchayats (Delimitation Order 2008 Table-A; the constituency is spelled 'Shornur' in the Order). 2026 winner P. Mammikutty (CPI(M), margin 16,517). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.32899,
+     10.78189
+    ]
+   },
+   "properties": {
+    "town": "Vaniyamkulam-II",
+    "state": "Kerala",
+    "population_2011": 16085,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 94.61,
+    "sex_ratio": 1075,
+    "urban_pct": 24.09,
+    "rural_pct": 75.91,
+    "urban_rural_basis": "Palakkad district, Census 2011 (urban 24.09%)",
+    "livelihoods": "{\"cultivators_pct\": 6.5, \"agricultural_labourers_pct\": 24.0, \"household_industry_pct\": 2.4, \"other_workers_pct\": 67.1, \"basis\": \"Palakkad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly a third of work \\u2014 agricultural labourers about a quarter, cultivators about a fifteenth; other work two-thirds.\"}",
+    "mla_name": "P. Mammikutty",
+    "mla_party": "CPI(M)",
+    "constituency": "Shoranur",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Vaniyamkulam-II (CT), Census town code 627601, Palakkad district, between Ottappalam and Shoranur. Population 16,085 (M 7,750 / F 8,335; census2011.co.in and Wikipedia agree); effective literacy 94.61%. Area BLANK: no published area matches this CT row \u2014 never back-calculated. censusindia2011.com's headline pastes Muthuthala's 24,861 block onto this page \u2014 trap; its ward row confirms 16,085 and sex ratio 1075. Vaniyamkulam-I (code 627591) is a separate VILLAGE, not this CT. MLA: Vaniyamkulam panchayat is named in the 51-Shornur extent (Delimitation Order 2008 Table-A) \u2014 2026 winner P. Mammikutty (CPI(M)). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.27465,
+     10.7469
+    ]
+   },
+   "properties": {
+    "town": "Cheruthuruthi",
+    "state": "Kerala",
+    "population_2011": 13828,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 92.96,
+    "sex_ratio": 1099,
+    "urban_pct": 67.17,
+    "rural_pct": 32.83,
+    "urban_rural_basis": "Thrissur district, Census 2011 (urban 67.17%)",
+    "livelihoods": "{\"cultivators_pct\": 3.8, \"agricultural_labourers_pct\": 6.7, \"household_industry_pct\": 2.5, \"other_workers_pct\": 86.9, \"basis\": \"Thrissur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services, trade and industry dominate \\u2014 nearly nine in ten workers are in other work; farming is about a tenth.\"}",
+    "mla_name": "U R Pradeep",
+    "mla_party": "CPI(M)",
+    "constituency": "Chelakkara",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Cheruthuruthi (CT), Census town code 627757, Thrissur district, on the south bank of the Bharathapuzha opposite Shoranur \u2014 home of Kerala Kalamandalam. Population 13,828 (M 6,588 / F 7,240); children 0-6 = 1,640; effective literacy 92.96%. Area BLANK: no published area matches this CT row \u2014 never back-calculated. Also known as Vallathol Nagar \u2014 the same place, NOT a separate town (Kerala land-revenue portal; the grama panchayat is Vallathol Nagar). MLA: Vallathol Nagar panchayat (listed as 'Vallatholenagar' in the Order) is in 61-Chelakkara (SC) (Delimitation Order 2008 Table-A) \u2014 NOT Wadakkanchery: the 65-Wadakkanchery extent names only Mundathikode, Wadakkanchery and Thekkumkara in Thalappilly taluk. 2026 winner U R Pradeep (CPI(M), 76,073 votes, margin 29,386 over Sivadasan, IND). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.12843,
+     10.80305
+    ]
+   },
+   "properties": {
+    "town": "Thrithala",
+    "state": "Kerala",
+    "population_2011": 27796,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 93.18,
+    "sex_ratio": 1119,
+    "urban_pct": 24.09,
+    "rural_pct": 75.91,
+    "urban_rural_basis": "Palakkad district, Census 2011 (urban 24.09%)",
+    "livelihoods": "{\"cultivators_pct\": 6.5, \"agricultural_labourers_pct\": 24.0, \"household_industry_pct\": 2.4, \"other_workers_pct\": 67.1, \"basis\": \"Palakkad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly a third of work \\u2014 agricultural labourers about a quarter, cultivators about a fifteenth; other work two-thirds.\"}",
+    "mla_name": "V. T. Balram",
+    "mla_party": "INC",
+    "constituency": "Thrithala",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Thrithala (CT), Census town code 627600, Palakkad district, on the Bharathapuzha. Population 27,796 (M 13,115 / F 14,681); effective literacy 93.18%. Area BLANK: no published area matches this CT row \u2014 never back-calculated. censusindia2011.com's headline pastes Muthuthala's 24,861 block onto this page \u2014 trap; populationindia.com figures used. MLA: 49-Thrithala = Anakkara, Chalissery, Kappur, Nagalassery, Parudur, Pattithara, Thirumittacode and Thrithala panchayats (Ottappalam taluk) (Delimitation Order 2008 Table-A). 2026 winner V. T. Balram (INC, margin 8,385). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.17722,
+     10.77763
+    ]
+   },
+   "properties": {
+    "town": "Thirumittacode-II",
+    "state": "Kerala",
+    "population_2011": 12855,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 90.72,
+    "sex_ratio": 1142,
+    "urban_pct": 24.09,
+    "rural_pct": 75.91,
+    "urban_rural_basis": "Palakkad district, Census 2011 (urban 24.09%)",
+    "livelihoods": "{\"cultivators_pct\": 6.5, \"agricultural_labourers_pct\": 24.0, \"household_industry_pct\": 2.4, \"other_workers_pct\": 67.1, \"basis\": \"Palakkad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly a third of work \\u2014 agricultural labourers about a quarter, cultivators about a fifteenth; other work two-thirds.\"}",
+    "mla_name": "V. T. Balram",
+    "mla_party": "INC",
+    "constituency": "Thrithala",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Thirumittacode-II (CT), Census town code 627602, Palakkad district, on the Bharathapuzha between Thrithala and Pattambi. Population 12,855 (M 6,000 / F 6,855; Wikipedia; 6,000 + 6,855 = 12,855 exactly); effective literacy 90.72%. Area BLANK: no published area matches this CT row \u2014 never back-calculated. Sex ratio is an exact .5 case: 6,855/6,000 = 1,142.5, so Python round() (banker's rounding, the Brahmani/Periyar convention) gives 1142; half-up rounding would give 1143 \u2014 flagged. Thirumittacode-I (code 627590) is a separate VILLAGE, not this CT. MLA: Thirumittacode panchayat is named in the 49-Thrithala extent (Delimitation Order 2008 Table-A) \u2014 2026 winner V. T. Balram (INC). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.18708,
+     10.80843
+    ]
+   },
+   "properties": {
+    "town": "Pattambi",
+    "state": "Kerala",
+    "population_2011": 28632,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 15.84,
+    "population_density_per_sqkm": 1807.6,
+    "literacy_pct": 95.18,
+    "sex_ratio": 1038,
+    "urban_pct": 24.09,
+    "rural_pct": 75.91,
+    "urban_rural_basis": "Palakkad district, Census 2011 (urban 24.09%)",
+    "livelihoods": "{\"cultivators_pct\": 6.5, \"agricultural_labourers_pct\": 24.0, \"household_industry_pct\": 2.4, \"other_workers_pct\": 67.1, \"basis\": \"Palakkad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly a third of work \\u2014 agricultural labourers about a quarter, cultivators about a fifteenth; other work two-thirds.\"}",
+    "mla_name": "Muhammed Muhassin",
+    "mla_party": "CPI",
+    "constituency": "Pattambi",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Pattambi (CT), Census town code 627598, Palakkad district, on the Bharathapuzha \u2014 NWMP station Pattambi (2332) and the PRS 2025 Priority V stretch Pattambi\u2013Kuttippuram (max BOD 3.9 Annexure VIII; 3.7 at Pattambi Annexure II). Population 28,632 (M 14,049 / F 14,583); children 0-6 = 3,534; literates 23,888 confirms effective literacy 95.18%. Area 15.84 km2. censusindia2011.com's headline pastes Muthuthala's 24,861 block onto this page \u2014 trap; populationindia.com figures used. MLA: 50-Pattambi = Koppam, Kulukkallur, Muthuthala, Ongallur, Pattambi, Thiruvegapura, Vallapuzha and Vilayur panchayats (Ottappalam taluk) (Delimitation Order 2008 Table-A). 2026 winner Muhammed Muhassin (CPI, margin 9,442). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.20306,
+     10.80644
+    ]
+   },
+   "properties": {
+    "town": "Ongallur-I",
+    "state": "Kerala",
+    "population_2011": 16998,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 15.31,
+    "population_density_per_sqkm": 1110.3,
+    "literacy_pct": 93.7,
+    "sex_ratio": 1045,
+    "urban_pct": 24.09,
+    "rural_pct": 75.91,
+    "urban_rural_basis": "Palakkad district, Census 2011 (urban 24.09%)",
+    "livelihoods": "{\"cultivators_pct\": 6.5, \"agricultural_labourers_pct\": 24.0, \"household_industry_pct\": 2.4, \"other_workers_pct\": 67.1, \"basis\": \"Palakkad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly a third of work \\u2014 agricultural labourers about a quarter, cultivators about a fifteenth; other work two-thirds.\"}",
+    "mla_name": "Muhammed Muhassin",
+    "mla_party": "CPI",
+    "constituency": "Pattambi",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Ongallur-I (CT), Census town code 627597, Palakkad district, on the Bharathapuzha just east of Pattambi. Population 16,998 (M 8,310 / F 8,688); effective literacy 93.7%. Area 15.31 km2. censusindia2011.com's headline pastes Muthuthala's 24,861 block onto this page \u2014 trap. The Ongallur-I VILLAGE (12,503, mapsofindia) is a different unit from this CT (16,998) \u2014 not used. Coordinates: the same geocoded Ongallur point as Ongallur-II \u2014 the two CTs are contiguous halves of one settlement and no separate point is published for either half. MLA: Ongallur panchayat is named in the 50-Pattambi extent (Delimitation Order 2008 Table-A) \u2014 2026 winner Muhammed Muhassin (CPI). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.20306,
+     10.80644
+    ]
+   },
+   "properties": {
+    "town": "Ongallur-II",
+    "state": "Kerala",
+    "population_2011": 26273,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 16.37,
+    "population_density_per_sqkm": 1604.9,
+    "literacy_pct": 92.21,
+    "sex_ratio": 1033,
+    "urban_pct": 24.09,
+    "rural_pct": 75.91,
+    "urban_rural_basis": "Palakkad district, Census 2011 (urban 24.09%)",
+    "livelihoods": "{\"cultivators_pct\": 6.5, \"agricultural_labourers_pct\": 24.0, \"household_industry_pct\": 2.4, \"other_workers_pct\": 67.1, \"basis\": \"Palakkad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly a third of work \\u2014 agricultural labourers about a quarter, cultivators about a fifteenth; other work two-thirds.\"}",
+    "mla_name": "Muhammed Muhassin",
+    "mla_party": "CPI",
+    "constituency": "Pattambi",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Ongallur-II (CT), Census town code 627596, Palakkad district, on the Bharathapuzha just east of Pattambi. Population 26,273 (M 12,924 / F 13,349); effective literacy 92.21%. Area 16.37 km2. city-facts.com's 13,435 is a modelled figure \u2014 not used. Coordinates: the same geocoded Ongallur point as Ongallur-I \u2014 the two CTs are contiguous halves of one settlement and no separate point is published for either half. MLA: Ongallur panchayat is named in the 50-Pattambi extent (Delimitation Order 2008 Table-A) \u2014 2026 winner Muhammed Muhassin (CPI). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.18926,
+     10.84046
+    ]
+   },
+   "properties": {
+    "town": "Muthuthala",
+    "state": "Kerala",
+    "population_2011": 24861,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 93.91,
+    "sex_ratio": 1104,
+    "urban_pct": 24.09,
+    "rural_pct": 75.91,
+    "urban_rural_basis": "Palakkad district, Census 2011 (urban 24.09%)",
+    "livelihoods": "{\"cultivators_pct\": 6.5, \"agricultural_labourers_pct\": 24.0, \"household_industry_pct\": 2.4, \"other_workers_pct\": 67.1, \"basis\": \"Palakkad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly a third of work \\u2014 agricultural labourers about a quarter, cultivators about a fifteenth; other work two-thirds.\"}",
+    "mla_name": "Muhammed Muhassin",
+    "mla_party": "CPI",
+    "constituency": "Pattambi",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Muthuthala (CT), Census town code 627599, Palakkad district, on the Bharathapuzha north of Pattambi. Population 24,861 (M 11,815 / F 13,046); effective literacy 93.91%. Area BLANK: no published area matches this CT row \u2014 never back-calculated. M/F is SINGLE-SOURCE (censusindia2011.com headline): its ward row confirms population 24,861 and sex ratio 1104, which is internally consistent with 13,046/11,815 = 1104.2 \u2014 but the same M/F block is pasted as a template error onto the Shoranur, Pattambi, Thrithala, Ongallur-I and Vaniyamkulam-II pages, so treat the M/F split as moderate-confidence (the population total itself is confirmed on three sources). MLA: Muthuthala panchayat is named in the 50-Pattambi extent (Delimitation Order 2008 Table-A) \u2014 2026 winner Muhammed Muhassin (CPI). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.03101,
+     10.84513
+    ]
+   },
+   "properties": {
+    "town": "Kuttippuram",
+    "state": "Kerala",
+    "population_2011": 25750,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 94.53,
+    "sex_ratio": 1125,
+    "urban_pct": 44.18,
+    "rural_pct": 55.82,
+    "urban_rural_basis": "Malappuram district, Census 2011 (urban 44.18%)",
+    "livelihoods": "{\"cultivators_pct\": 5.4, \"agricultural_labourers_pct\": 11.1, \"household_industry_pct\": 1.7, \"other_workers_pct\": 81.8, \"basis\": \"Malappuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about a sixth of work \\u2014 agricultural labourers about a tenth, cultivators about a twentieth; other work over four-fifths.\"}",
+    "mla_name": "Prof. Abid Hussain Thangal",
+    "mla_party": "IUML",
+    "constituency": "Kottakkal",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Kuttippuram (CT), Census town code 627537, Malappuram district, on the northern bank of the Bharathapuzha \u2014 NWMP station Kuttippuram (2331) and the downstream end of the PRS 2025 Priority V stretch Pattambi\u2013Kuttippuram. Population 25,750 (M 12,120 / F 13,630); literates 21,112 (crude 82.0% \u2014 not the effective figure); effective literacy 94.53%. Area BLANK: no published area matches this CT row \u2014 never back-calculated. The Kuttippuram panchayat area 31.32 km2 is the PANCHAYAT (pop 47,023), not the CT \u2014 not used. Part of the Malappuram metropolitan area (UA never used). censusindia2011.com's headline pastes Cheriyamundam's 31,212 block onto this page \u2014 trap. Code 627536 / pop 21,273 is Naduvattom CT, not Kuttippuram \u2014 not used. Coordinates: geocoder 10.84513, 76.03101 vs Wikipedia 10.83, 76.07, ~4 km apart \u2014 flagged; the geocoder point (near the bridge/station) is used. MLA: Kuttippuram panchayat is named in the 46-Kottakkal extent (Delimitation Order 2008 Table-A). The Kuttippuram Assembly constituency was ABOLISHED in the 2008 delimitation (last election 2006) \u2014 2026 winner Prof. Abid Hussain Thangal (IUML, Kottakkal). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.09425,
+     10.86082
+    ]
+   },
+   "properties": {
+    "town": "Irimbiliyam",
+    "state": "Kerala",
+    "population_2011": 30635,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 93.94,
+    "sex_ratio": 1104,
+    "urban_pct": 44.18,
+    "rural_pct": 55.82,
+    "urban_rural_basis": "Malappuram district, Census 2011 (urban 44.18%)",
+    "livelihoods": "{\"cultivators_pct\": 5.4, \"agricultural_labourers_pct\": 11.1, \"household_industry_pct\": 1.7, \"other_workers_pct\": 81.8, \"basis\": \"Malappuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about a sixth of work \\u2014 agricultural labourers about a tenth, cultivators about a twentieth; other work over four-fifths.\"}",
+    "mla_name": "Prof. Abid Hussain Thangal",
+    "mla_party": "IUML",
+    "constituency": "Kottakkal",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Irimbiliyam (CT), Census town code 627538, Malappuram district, at the Thuthapuzha confluence (the Kunthipuzha/Thuthapuzha meets the Bharathapuzha here; the Kerala land-revenue portal confirms the village is 'surrounded by Bharatapuzha, Thoothappuzha...'). Population 30,635 (M 14,557 / F 16,078); literates 25,047 (crude 81.8% \u2014 not the effective figure); effective literacy 93.94%. Area BLANK: no published area matches this CT row \u2014 never back-calculated. The land-revenue village population 34,500 is a different unit from this CT (30,635) \u2014 not used. MLA: Irimbiliyam panchayat is named in the 46-Kottakkal extent (Delimitation Order 2008 Table-A) \u2014 2026 winner Prof. Abid Hussain Thangal (IUML, Kottakkal). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.00856,
+     10.78687
+    ]
+   },
+   "properties": {
+    "town": "Edappal",
+    "state": "Kerala",
+    "population_2011": 32550,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 22.2,
+    "population_density_per_sqkm": 1466.2,
+    "literacy_pct": 95.01,
+    "sex_ratio": 1154,
+    "urban_pct": 44.18,
+    "rural_pct": 55.82,
+    "urban_rural_basis": "Malappuram district, Census 2011 (urban 44.18%)",
+    "livelihoods": "{\"cultivators_pct\": 5.4, \"agricultural_labourers_pct\": 11.1, \"household_industry_pct\": 1.7, \"other_workers_pct\": 81.8, \"basis\": \"Malappuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about a sixth of work \\u2014 agricultural labourers about a tenth, cultivators about a twentieth; other work over four-fifths.\"}",
+    "mla_name": "Adv. V. S. Joy",
+    "mla_party": "INC",
+    "constituency": "Thavanur",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Edappal (CT), Census town code 627563, Malappuram district, on the Bharathapuzha near Ponnani. Population 32,550 (M 15,113 / F 17,439; khulee.com Census 2011 table; sex ratio 1154 confirms); effective literacy 95.01%. Area 22.2 km2 (Wikipedia). censusindia2011.com's headline pastes Alamcode's 33,918 block (15,798 / 18,120) onto this page \u2014 trap; its ward row confirms 32,550 and sex ratio 1154. The town lies in two panchayats (Vattamkulam + Edappal). Ponnani Kole Wetlands / Biyyam backwater nearby. Part of the Malappuram metropolitan area (UA never used). Geocoder point 10.78687, 76.00856 agrees with Wikipedia 10.7837, 76.0076. MLA: Edappal panchayat is named in the 47-Thavanur extent (Delimitation Order 2008 Table-A) \u2014 2026 winner Adv. V. S. Joy (INC, margin 14,647). Edappal is in Thavanur AC, NOT Ponnani AC. Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.9362,
+     10.76724
+    ]
+   },
+   "properties": {
+    "town": "Ponnani",
+    "state": "Kerala",
+    "population_2011": 90491,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 24.82,
+    "population_density_per_sqkm": 3645.9,
+    "literacy_pct": 90.0,
+    "sex_ratio": 1123,
+    "urban_pct": 44.18,
+    "rural_pct": 55.82,
+    "urban_rural_basis": "Malappuram district, Census 2011 (urban 44.18%)",
+    "livelihoods": "{\"cultivators_pct\": 5.4, \"agricultural_labourers_pct\": 11.1, \"household_industry_pct\": 1.7, \"other_workers_pct\": 81.8, \"basis\": \"Malappuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about a sixth of work \\u2014 agricultural labourers about a tenth, cultivators about a twentieth; other work over four-fifths.\"}",
+    "mla_name": "K. P. Noushad Ali",
+    "mla_party": "INC",
+    "constituency": "Ponnani",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Ponnani (M), Census town code 803272, Malappuram district \u2014 at the MOUTH of the Bharathapuzha, where the river meets the Arabian Sea at the azhi estuary (the Tirur River joins here). Population 90,491 (M 42,627 / F 47,864); literates 70,714 over a 7+ population of ~78,574 (children ~13.17%) confirms effective literacy 90.00%. Area 24.82 km2. MLA: 48-Ponnani = Ponnani Municipality + Alamcode, Maranchery, Nannamukku, Perumpadappa and Veliyankode panchayats (Ponnani taluk) (Delimitation Order 2008 Table-A). 2026 winner K. P. Noushad Ali (INC, margin 13,267). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.45573,
+     10.99125
+    ]
+   },
+   "properties": {
+    "town": "Mannarkkad",
+    "state": "Kerala",
+    "population_2011": 34839,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 33.01,
+    "population_density_per_sqkm": 1055.4,
+    "literacy_pct": 92.58,
+    "sex_ratio": 1091,
+    "urban_pct": 24.09,
+    "rural_pct": 75.91,
+    "urban_rural_basis": "Palakkad district, Census 2011 (urban 24.09%)",
+    "livelihoods": "{\"cultivators_pct\": 6.5, \"agricultural_labourers_pct\": 24.0, \"household_industry_pct\": 2.4, \"other_workers_pct\": 67.1, \"basis\": \"Palakkad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly a third of work \\u2014 agricultural labourers about a quarter, cultivators about a fifteenth; other work two-thirds.\"}",
+    "mla_name": "Adv. N. Samsudheen",
+    "mla_party": "IUML",
+    "constituency": "Mannarkkad",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Mannarkkad \u2014 Census town Mannarkad-I (CT), Census town code 627627, Palakkad district. FLAGGED tributary town: on the Kunthipuzha (= Thuthapuzha, the same river under two names by reach), which rises at Anginda peak in Silent Valley and merges with the Bharathapuzha at Irimbiliyam/Pallippuram \u2014 NOT on the main stem. Population 34,839 (M 16,658 / F 18,181); effective literacy 92.58%. Area 33.01 km2. Row name uses the municipality spelling 'Mannarkkad'; the Census town is 'Mannarkad-I'. MLA: 54-Mannarkkad = Agali, Alanallur, Kottoppadam, Kumaramputhur, Mannarkkad, Pudur and Sholayur panchayats (Mannarkkad taluk) (Delimitation Order 2008 Table-A). 2026 winner Adv. N. Samsudheen (IUML, margin 25,903). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.22738,
+     10.97103
+    ]
+   },
+   "properties": {
+    "town": "Perinthalmanna",
+    "state": "Kerala",
+    "population_2011": 49723,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 34.41,
+    "population_density_per_sqkm": 1445.0,
+    "literacy_pct": 95.28,
+    "sex_ratio": 1112,
+    "urban_pct": 44.18,
+    "rural_pct": 55.82,
+    "urban_rural_basis": "Malappuram district, Census 2011 (urban 44.18%)",
+    "livelihoods": "{\"cultivators_pct\": 5.4, \"agricultural_labourers_pct\": 11.1, \"household_industry_pct\": 1.7, \"other_workers_pct\": 81.8, \"basis\": \"Malappuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about a sixth of work \\u2014 agricultural labourers about a tenth, cultivators about a twentieth; other work over four-fifths.\"}",
+    "mla_name": "Najeeb Kanthapuram",
+    "mla_party": "IUML",
+    "constituency": "Perinthalmanna",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (polling 9 Apr 2026, results 4 May 2026; Gazette Notification No. 308/KL-LA/2026, 5 May 2026); cross-checked against IndiaVotes, MapsOfIndia and Entri winners lists",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Geocode lookup (map.geocode town point, 29 Nov 2026)",
+    "notes": "Perinthalmanna (M), Census town code 803270, Malappuram district. FLAGGED basin town: in the Thuthapuzha valley north of the main stem; its routing to the Thuthapuzha is NOT fully verified (E.M.S. Namboodiripad was born 'near Perinthalmanna, at the bank of Thootha', referring to the Elamkulam area) \u2014 reclassify once the river line is measured. Population 49,723 (M 23,542 / F 26,181); effective literacy 95.28%. Area 34.41 km2. censusindia2011.com's headline 45,459 is wrong \u2014 49,723 used (populationindia.com, census2011.co.in, census360.in agree). MLA: 38-Perinthalmanna = Perinthalmanna Municipality + Aliparamba, Elamkulam, Pulamanthole, Thazhekode, Vettathur and Melattur panchayats (Perinthalmanna taluk) (Delimitation Order 2008 Table-A). 2026 winner Najeeb Kanthapuram (IUML, margin 32,431). Distance from the Bharathapuzha centreline: PENDING \u2014 the river line is not ready (river worker owns the corridor measurement); re-check the in-corridor / flagged-basin call once measured.",
+    "featured": "False"
+   }
+  }
+ ]
+}

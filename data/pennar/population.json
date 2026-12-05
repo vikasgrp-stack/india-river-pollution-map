@@ -1,0 +1,94 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 3664626,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 78.3153E/14.5323N) around the Pennar centreline: OSM relation 3757421 main_stream ways, Nandi Hills headwater reach (line starts 39.7 km straight-line from the published source point; the relation notes the origin reach is not captured) to the Bay of Bengal mouth near Utukuru, 578.9 km. GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 10784,
+  "centreline_length_km": 578.9,
+  "cells_in_buffer": 13026,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": 3623175,
+   "status": "computed",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": 1302154
+  }
+ },
+ "towns": [
+  {
+   "town": "Nellore",
+   "state": "Andhra Pradesh",
+   "population_2011": 547621,
+   "basis": "Census 2011 (M Corp + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kadapa",
+   "state": "Andhra Pradesh",
+   "population_2011": 344893,
+   "basis": "Census 2011 (M Corp + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Tadipatri",
+   "state": "Andhra Pradesh",
+   "population_2011": 108421,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pulivendula",
+   "state": "Andhra Pradesh",
+   "population_2011": 65706,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Proddatur",
+   "state": "Andhra Pradesh",
+   "population_2011": 217895,
+   "basis": "Census 2011 (M Corp + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jammalamadugu",
+   "state": "Andhra Pradesh",
+   "population_2011": 46069,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Hindupur",
+   "state": "Andhra Pradesh",
+   "population_2011": 151677,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Anantapur",
+   "state": "Andhra Pradesh",
+   "population_2011": 267161,
+   "basis": "Census 2011 (M Corp)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dharmavaram",
+   "state": "Andhra Pradesh",
+   "population_2011": 121874,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled at assembly (2026-11-29) row for row from people.csv (Census 2011 town-proper figures). 6 in-corridor towns (<=10 km: Nellore 1.97, Kadapa 6.94, Tadipatri 1.16, Proddatur 2.73, Jammalamadugu 0.69, Hindupur 5.23 km) + 3 flagged basin towns (Anantapur 26.37 km via the Chitravathi; Pulivendula 41.77 km, Papagni sub-basin, route unverified; Dharmavaram 40.42 km via the Chitravathi — the furthest flagged inclusion is Pulivendula at 41.77 km, within the Gandak Gorakhpur 69.99 km precedent). No town populations are invented here. Chikkaballapur, Manchenahalli and Gauribidanuru (upper reach, Karnataka) have no rows."
+}

@@ -1,0 +1,335 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Birpur",
+    "state": "Bihar",
+    "population_2011": 19932,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "8.67",
+    "population_density_per_sqkm": "2299.0",
+    "literacy_pct": "79.91",
+    "sex_ratio": 864,
+    "urban_pct": "4.74",
+    "rural_pct": "95.26",
+    "urban_rural_basis": "Supaul district, Census 2011 (urban 4.74%)",
+    "livelihoods": "{\"cultivators_pct\": 23.0, \"agricultural_labourers_pct\": 63.2, \"household_industry_pct\": 2.6, \"other_workers_pct\": 11.3, \"basis\": \"Supaul district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly two-thirds, cultivators nearly a quarter; other work just over a tenth.\"}",
+    "mla_name": "Niraj Kumar Singh",
+    "mla_party": "BJP",
+    "constituency": "Chhatapur",
+    "mla_election_year": "2025",
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim town point (26.5152, 87.0085)",
+    "notes": "Birpur — Census town Birpur (NP), code 801303, Supaul district. Population 19,932 (M 10,691 / F 9,241); effective literacy 79.91% (literates 13,551). Area 8.67 km2 (DCHB Part B). MLA: Chhatapur — Niraj Kumar Singh (BJP), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), 45-Chhatapur. Birpur has no AC of its own name: the town is in Basantpur CD Block, so it falls in Chhatapur AC (Delimitation Order 2008, 45-Chhatapur = CD Blocks Basantpur & Chhatapur; corroborated by school records listing Birpur-Town Panchayat under Chhatapur AC). MyNeta prints 'Niraj Kumar Singh'; Wikipedia/onefivenine print 'Neeraj Kumar Singh' — same person, MyNeta form used. 6.59 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.0084605,
+     26.5151843
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Araria",
+    "state": "Bihar",
+    "population_2011": 79021,
+    "population_basis": "Census 2011 (Nagar Parishad)",
+    "area_km2": "30.97",
+    "population_density_per_sqkm": "2551.5",
+    "literacy_pct": "72.4",
+    "sex_ratio": 875,
+    "urban_pct": "6.0",
+    "rural_pct": "94.0",
+    "urban_rural_basis": "Araria district, Census 2011 (urban 6.0%)",
+    "livelihoods": "{\"cultivators_pct\": 20.8, \"agricultural_labourers_pct\": 64.7, \"household_industry_pct\": 2.3, \"other_workers_pct\": 12.2, \"basis\": \"Araria district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly two-thirds, cultivators a fifth; other work just over a tenth.\"}",
+    "mla_name": "Abidur Rahman",
+    "mla_party": "INC",
+    "constituency": "Araria",
+    "mla_election_year": "2025",
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim town point (26.1346, 87.4654)",
+    "notes": "Araria — Census town Araria (Nagar Parishad), code 801307, Araria district. Population 79,021 (M 42,136 / F 36,885); effective literacy 72.4% (literates 47,396). Area 30.97 km2 (DCHB Part B). MLA: Araria — Abidur Rahman (INC), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), 49-Araria. FLAGGED basin town: district HQ, 66.58 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. The furthest flagged inclusion in the file, within the Gandak precedent (Gorakhpur 69.99 km). Araria town drains to the Parman (Mahananda system) on the Kosi fan, not to the present Kosi main stem. Nominatim town point used; Wikipedia gives (26.15, 87.52), ~5.5 km away — out either way. 66.58 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.4654062,
+     26.1346459
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Nirmali",
+    "state": "Bihar",
+    "population_2011": 20189,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "5.3",
+    "population_density_per_sqkm": "3809.2",
+    "literacy_pct": "69.69",
+    "sex_ratio": 891,
+    "urban_pct": "4.74",
+    "rural_pct": "95.26",
+    "urban_rural_basis": "Supaul district, Census 2011 (urban 4.74%)",
+    "livelihoods": "{\"cultivators_pct\": 23.0, \"agricultural_labourers_pct\": 63.2, \"household_industry_pct\": 2.6, \"other_workers_pct\": 11.3, \"basis\": \"Supaul district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly two-thirds, cultivators nearly a quarter; other work just over a tenth.\"}",
+    "mla_name": "Aniruddha Prasad Yadav",
+    "mla_party": "JD(U)",
+    "constituency": "Nirmali",
+    "mla_election_year": "2025",
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim administrative point (26.3789, 86.7324)",
+    "notes": "Nirmali — Census town Nirmali (NP), code 801302, Supaul district. Population 20,189 (M 10,676 / F 9,513); effective literacy 69.69% (literates 11,533). Area 5.3 km2 (DCHB Part B). MLA: Nirmali — Aniruddha Prasad Yadav (JD(U)), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), 41-Nirmali. Coordinate is an administrative (block-HQ) point only — the weakest point in the file; no town/city point was returned. The town is 2.19 km from the line, so it is IN either way. MLA verified in only 1 MyNeta sort (candidate); corroborated by Wikipedia (Nirmali AC page, incumbent Aniruddha Prasad Yadav, JD(U), elected 2025) and IndiaVotes (118,904 votes, 54.81%). 2.19 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.7324221,
+     26.3789228
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Supaul",
+    "state": "Bihar",
+    "population_2011": 65437,
+    "population_basis": "Census 2011 (Nagar Parishad)",
+    "area_km2": "22.37",
+    "population_density_per_sqkm": "2925.2",
+    "literacy_pct": "71.43",
+    "sex_ratio": 901,
+    "urban_pct": "4.74",
+    "rural_pct": "95.26",
+    "urban_rural_basis": "Supaul district, Census 2011 (urban 4.74%)",
+    "livelihoods": "{\"cultivators_pct\": 23.0, \"agricultural_labourers_pct\": 63.2, \"household_industry_pct\": 2.6, \"other_workers_pct\": 11.3, \"basis\": \"Supaul district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly two-thirds, cultivators nearly a quarter; other work just over a tenth.\"}",
+    "mla_name": "Bijendra Prasad Yadav",
+    "mla_party": "JD(U)",
+    "constituency": "Supaul",
+    "mla_election_year": "2025",
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Wikipedia town coordinate (26.126, 86.605)",
+    "notes": "Supaul — Census town Supaul (Nagar Parishad), code 801304, Supaul district. Population 65,437 (M 34,421 / F 31,016); effective literacy 71.43% (literates 38,855). Area 22.37 km2 (DCHB Part B). MLA: Supaul — Bijendra Prasad Yadav (JD(U)), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), 43-Supaul. Nominatim returned only the administrative (district) point (26.0846, 86.5785); the Wikipedia town coordinate is used. 7.22 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.605,
+     26.126
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Madhepura",
+    "state": "Bihar",
+    "population_2011": 54472,
+    "population_basis": "Census 2011 (Nagar Parishad)",
+    "area_km2": "25.84",
+    "population_density_per_sqkm": "2108.0",
+    "literacy_pct": "76.65",
+    "sex_ratio": 880,
+    "urban_pct": "4.42",
+    "rural_pct": "95.58",
+    "urban_rural_basis": "Madhepura district, Census 2011 (urban 4.42%)",
+    "livelihoods": "{\"cultivators_pct\": 24.5, \"agricultural_labourers_pct\": 62.3, \"household_industry_pct\": 2.1, \"other_workers_pct\": 11.1, \"basis\": \"Madhepura district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly two-thirds, cultivators a quarter; other work just over a tenth.\"}",
+    "mla_name": "Chandra Shekhar",
+    "mla_party": "RJD",
+    "constituency": "Madhepura",
+    "mla_election_year": "2025",
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Wikipedia town coordinate (25.92, 86.792)",
+    "notes": "Madhepura — Census town Madhepura (Nagar Parishad), code 801316, Madhepura district. Population 54,472 (M 28,980 / F 25,492); effective literacy 76.65% (literates 35,244). Area 25.84 km2 (DCHB Part B). MLA: Madhepura — Chandra Shekhar (RJD), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), 73-Madhepura. FLAGGED basin town: district HQ, 34.49 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. 34.49 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.792,
+     25.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Saharsa",
+    "state": "Bihar",
+    "population_2011": 156540,
+    "population_basis": "Census 2011 (Nagar Parishad)",
+    "area_km2": "21.13",
+    "population_density_per_sqkm": "7408.4",
+    "literacy_pct": "75.63",
+    "sex_ratio": 879,
+    "urban_pct": "8.24",
+    "rural_pct": "91.76",
+    "urban_rural_basis": "Saharsa district, Census 2011 (urban 8.24%)",
+    "livelihoods": "{\"cultivators_pct\": 25.3, \"agricultural_labourers_pct\": 54.9, \"household_industry_pct\": 2.9, \"other_workers_pct\": 16.9, \"basis\": \"Saharsa district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers over half, cultivators a quarter; other work under a fifth.\"}",
+    "mla_name": "Indrajeet Prasad Gupta",
+    "mla_party": "Indian Inclusive Party",
+    "constituency": "Saharsa",
+    "mla_election_year": "2025",
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim city point (25.8759, 86.5927)",
+    "notes": "Saharsa — Census town Saharsa (Nagar Parishad), code 801318, Saharsa district. Population 156,540 (M 83,291 / F 73,249); effective literacy 75.63% (literates 98,919). Area 21.13 km2 (DCHB Part B). MLA: Saharsa — Indrajeet Prasad Gupta (Indian Inclusive Party), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), 75-Saharsa. FLAGGED basin town: district HQ, 14.59 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. 14.59 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.5926702,
+     25.8758962
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Khagaria",
+    "state": "Bihar",
+    "population_2011": 49406,
+    "population_basis": "Census 2011 (Nagar Parishad)",
+    "area_km2": "2.97",
+    "population_density_per_sqkm": "16635.0",
+    "literacy_pct": "83.36",
+    "sex_ratio": 858,
+    "urban_pct": "5.23",
+    "rural_pct": "94.77",
+    "urban_rural_basis": "Khagaria district, Census 2011 (urban 5.23%)",
+    "livelihoods": "{\"cultivators_pct\": 18.6, \"agricultural_labourers_pct\": 58.1, \"household_industry_pct\": 3.7, \"other_workers_pct\": 19.6, \"basis\": \"Khagaria district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly three-fifths, other work a fifth; cultivators under a fifth.\"}",
+    "mla_name": "Bablu Kumar",
+    "mla_party": "JD(U)",
+    "constituency": "Khagaria",
+    "mla_election_year": "2025",
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Wikipedia town coordinate (25.5083, 86.4742)",
+    "notes": "Khagaria — Census town Khagaria (Nagar Parishad), code 801349, Khagaria district. Population 49,406 (M 26,594 / F 22,812); effective literacy 83.36% (literates 35,124). Area 2.97 km2 (DCHB Part B). MLA: Khagaria — Bablu Kumar (JD(U)), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), 149-Khagaria. FLAGGED basin town: district HQ, 15.19 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. Khagaria town sits on the Burhi Gandak / near the Ganga, west of the Kosi mouth — it is the district HQ, not a Kosi town. 15.19 km from the centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.47416667,
+     25.50833333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Naugachhia",
+    "state": "Bihar",
+    "population_2011": 49069,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "11.24",
+    "population_density_per_sqkm": "4365.6",
+    "literacy_pct": "67.49",
+    "sex_ratio": 873,
+    "urban_pct": "19.83",
+    "rural_pct": "80.17",
+    "urban_rural_basis": "Bhagalpur district, Census 2011 (urban 19.83%)",
+    "livelihoods": "{\"cultivators_pct\": 13.7, \"agricultural_labourers_pct\": 48.3, \"household_industry_pct\": 6.1, \"other_workers_pct\": 31.8, \"basis\": \"Bhagalpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates but other work is nearly a third — agricultural labourers nearly half, household industry the highest in the file; cultivators under a seventh.\"}",
+    "mla_name": "Shailesh Kumar Alias Bulo Mandal",
+    "mla_party": "JD(U)",
+    "constituency": "Gopalpur",
+    "mla_election_year": "2025",
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Wikipedia town coordinate (25.4, 87.1)",
+    "notes": "Naugachhia — Census town Naugachhia (NP), code 801351, Bhagalpur district. Population 49,069 (M 26,202 / F 22,867); effective literacy 67.49% (literates 27,279). Area 11.24 km2 (DCHB Part B). MLA: Gopalpur — Shailesh Kumar Alias Bulo Mandal (JD(U)), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), 153-Gopalpur. Naugachhia has no AC of its own name: the town is in Naugachhia CD Block, so it falls in Gopalpur AC (Delimitation Order 2008, 153-Gopalpur = CD Blocks Gopalpur, Naugachhia, Rangra Chowk & Ismailpur; Wikipedia Gopalpur AC page confirms the same extent). The town sits at the Kosi–Ganga confluence, on the Ganga's north bank just below the Kosi mouth — in-corridor by the 10 km rule, like Gandak's Sonepur/Hajipur at the Gandak–Ganga confluence. 2.77 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.1,
+     25.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Purnia",
+    "state": "Bihar",
+    "population_2011": 282248,
+    "population_basis": "Census 2011 (M Corp.)",
+    "area_km2": "92.29",
+    "population_density_per_sqkm": "3058.3",
+    "literacy_pct": "73.02",
+    "sex_ratio": 906,
+    "urban_pct": "10.51",
+    "rural_pct": "89.49",
+    "urban_rural_basis": "Purnia district, Census 2011 (urban 10.51%)",
+    "livelihoods": "{\"cultivators_pct\": 17.3, \"agricultural_labourers_pct\": 65.2, \"household_industry_pct\": 2.5, \"other_workers_pct\": 15.0, \"basis\": \"Purnia district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers two-thirds, other work a seventh; cultivators under a fifth.\"}",
+    "mla_name": "Vijay Kumar Khemka",
+    "mla_party": "BJP",
+    "constituency": "Purnia",
+    "mla_election_year": "2025",
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim city point (25.7773, 87.4731)",
+    "notes": "Purnia — Census town Purnia (M Corp.), code 801312, Purnia district. Population 282,248 (M 148,077 / F 134,171); effective literacy 73.02% (literates 174,658). Area 92.29 km2 (DCHB Part B). MLA: Purnia — Vijay Kumar Khemka (BJP), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), 62-Purnia. FLAGGED basin town: district HQ and the largest city in the Kosi belt, 45.94 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. ROUTING: Purnia stands on the Kosi's OLD course, east of the present main stem, near the Mahananda — it is not on the present Kosi. Delimitation spells the AC's block 'Purnia East' (CD Block Purnia East incl. Nagar Parishad Purnia East); the Census town is Purnia (M Corp.). 45.94 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.4731227,
+     25.7773312
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Katihar",
+    "state": "Bihar",
+    "population_2011": 240838,
+    "population_basis": "Census 2011 (M Corp. + OG)",
+    "area_km2": "51.7",
+    "population_density_per_sqkm": "4658.4",
+    "literacy_pct": "78.77",
+    "sex_ratio": 893,
+    "urban_pct": "8.92",
+    "rural_pct": "91.08",
+    "urban_rural_basis": "Katihar district, Census 2011 (urban 8.92%)",
+    "livelihoods": "{\"cultivators_pct\": 16.7, \"agricultural_labourers_pct\": 66.3, \"household_industry_pct\": 2.0, \"other_workers_pct\": 15.0, \"basis\": \"Katihar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers two-thirds, the most farm-labour-dominated district in the file; cultivators a sixth.\"}",
+    "mla_name": "Tarkishore Prasad",
+    "mla_party": "BJP",
+    "constituency": "Katihar",
+    "mla_election_year": "2025",
+    "mla_source": "MyNeta Bihar Assembly Election 2025 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Bihar Assembly Election 2025)",
+    "coord_source": "Nominatim city point (25.5434, 87.569)",
+    "notes": "Katihar — Census town Katihar (M Corp. + OG), code 801314, Katihar district. Population 240,838 (M 127,240 / F 113,598); effective literacy 78.77% (literates 162,501). Area 51.7 km2 (DCHB Part B). MLA: Katihar — Tarkishore Prasad (BJP), 2025. Delimitation: ECI Delimitation Order 2008 Table-A (Bihar), 63-Katihar. FLAGGED basin town: district HQ (confluence district), 34.70 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. 34.7 km from the centreline.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.5690417,
+     25.5433817
+    ]
+   }
+  }
+ ]
+}

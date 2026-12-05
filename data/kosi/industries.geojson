@@ -1,0 +1,29 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kosi sand mining ghats — Supaul/Saharsa/Madhepura/Khagaria/Katihar districts (aggregate)",
+    "industry_type": "aggregate — river sand mining (licensed ghats + illegal extraction)",
+    "town": "Supaul",
+    "state": "Bihar",
+    "drain_name": "Kosi River (direct — riverbed extraction along the Indian stretch, Bhimnagar to Kursela)",
+    "effluent_mld": null,
+    "effluent_source": "No effluent volume — sand mining produces no effluent; the load is sediment/hydrology, not a discharge, so effluent_mld is blank by nature, not by missing data. No extraction volume (tonnes/yr) is published in the material read.",
+    "coord_status": "Nominatim Supaul town point (26.2768089N, 86.7959614E); ghats are spread along the river in five districts, no single ghat coordinate published. Supaul town is 10.1 km from the OSM Kosi centreline.",
+    "source_name": "Central Pollution Control Board — Reply in NGT OA 1184/2024, dated 02.01.2025 (illegal sand mining in Ganga tributaries including the Kosi)",
+    "source_url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/Reply of CPCB in OA NO 1184 of 2024 (NEWS ITEM TITLED BIHAR RAMPANT ILLEGAL SAND MINING THREATENS GANGETIC RIVER DOLPHINS IN GAGA TRIBUTARIES.pdf",
+    "as_of": "2025",
+    "notes": "OVERLAPS nothing in the per-unit rows — sand mining is a separate pressure and there are no per-unit rows. Basis: CPCB reply (02.01.2025), para 3: \"despite a ban during the monsoon season, illegal sand mining continues unabated in the Ganga and its tributaries, including Gandak, Ghaghra, Mahananda, Parman, and Kosi\" (NewsClick item 02.09.2024, \"Bihar Rampant Illegal Sand Mining Threatens Gangetic River Dolphins in Ganga Tributaries\"). Corroborated by the Bihar Mines & Geology Dept crackdown reported Jan 2025 (IANS via The Rahnuma Daily): \"mining takes place in Gandak, Kosi, Burhi Gandak, Parman, Kamla Balan and others as well\" — 4,582 raids statewide in Dec 2024, 574 vehicles seized, 248 FIRs. The Kosi is also named in the same CPCB reply (para 6) as one of the five Bihar rivers monitored by BSPCB at 45 locations in 2023 — that is a WQ fact for the WQ worker, not an industry figure. Plotted at Supaul, the upstream Kosi-belt district HQ town nearest the river. No extraction volume (tonnes/yr) is published; none is estimated here. The 2008 Kusaha breach (embankment failure in Nepal, 2.7 million affected) is the Kosi's defining sand/sediment event but is a flood event, not a mining figure, and is not rowed."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.7959614,
+     26.2768089
+    ]
+   }
+  }
+ ]
+}

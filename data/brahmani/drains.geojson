@@ -1,0 +1,71 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Guradih Nallah",
+    "town": "Rourkela",
+    "state": "Odisha",
+    "source_type": "Mixed",
+    "river": "Brahmani",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Guradih nallah, a natural storm water drain carrying treated industrial and domestic wastewater, listed as the Brahmani's drain in Annexure-2 stretch 9 (Rourkela to Biritol): Quantity '-' (no flow), BOD 5.4 mg/l, FC 64,117 MPN/100 ml (2019 averages). Its own stretch entry (stretch 2, Guradih nallah, Rourkela) counts '1 No.' drain, Type Industrial, with Quantity, BOD and FC all '-'. One row only: the two Annexure-2 entries describe the same nallah. Plotted at the Rourkela town point (22.23304, 84.87238; geocoder STREET match, Rourkela Junction); no drain-mouth coordinate is published. No interception of this nallah is recorded in any source retrieved; Rourkela's 40 MLD STP (Ruptala-Balughat, utilised 17.1 MLD, June 2026 MPR) is a separate discharge point - its outlet is the June/July 2026 Brahmani drain-table row - and no source states it intercepts the Guradih.",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 5.4,
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.87238,
+     22.23304
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kisindajhor",
+    "town": "Talcher",
+    "state": "Odisha",
+    "source_type": "Industrial",
+    "river": "Brahmani",
+    "group": "Nandira",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Kisindajhor, a natural storm water drain carrying treated industrial discharge, listed as the single drain of Annexure-2 stretch 4 (Nandira Jhor, D/s of Talcher): Quantity '-' (no flow), BOD 1.1 mg/l, FC 1,569 MPN/100 ml (2019 averages). The Kisindajhor flows to the Nandira Jhor, a tributary of the Brahmani (group Nandira). Plotted at the Talcher town point (20.95913, 85.23676; geocoder FULL_ADDRESS match, Talcher Stadium); no drain-mouth coordinate is published. No interception recorded; Talcher has no municipal STP (2 MLD grey-water WWTP only, June 2026 MPR).",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 1.1,
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.23676,
+     20.95913
+    ]
+   }
+  }
+ ]
+}

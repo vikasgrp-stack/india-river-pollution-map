@@ -1,0 +1,154 @@
+{
+ "river": {
+  "name": "Brahmani",
+  "osm_relation": 8829511,
+  "centreline_length_km": 503.5,
+  "published_length_km": 480,
+  "length_note": "OSM centreline (Brahmani proper, Vedvyas to Dhamra mouth) 503.5 km vs published ~480 km for the Brahmani proper (+23.5 km, +4.9%). Published 799 km is the TOTAL including the Sankh and South Koel constituent rivers (541 km of it in Odisha) — NOT comparable with this line. See river_NOTES.md.",
+  "from": {
+   "place": "Vedvyas confluence of the Sankh and South Koel rivers, near Rourkela, Sundargarh, Odisha",
+   "coordinates": [
+    84.7975583,
+    22.2383259
+   ]
+  },
+  "to": {
+   "place": "Bay of Bengal at the Dhamra mouth, east of Dhamra port, Bhadrak/Kendrapara, Odisha",
+   "coordinates": [
+    87.0024915,
+    20.7048073
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 8704
+ },
+ "drains": {
+  "count": 2,
+  "by_data_status": {
+   "measured": 0,
+   "estimated": 0,
+   "unmeasured": 2
+  },
+  "measured": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No measured drain exists for the Brahmani: no flow figure is published for any Brahmani drain in any source checked."
+  },
+  "estimated": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No estimated drains: with no town sewage total to apportion and only two named drains, nothing was modelled."
+  },
+  "unmeasured": {
+   "count": 2,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "2 unmeasured rows, both with a published BOD but no flow, so no load is computed: Guradih Nallah, Rourkela (BOD 5.4 mg/l, 2019 average) and Kisindajhor, Talcher (BOD 1.1 mg/l, 2019 average)."
+  },
+  "note": "The drain layer is almost empty by design — this is a SHORT entry. The Odisha MPR drain table contains exactly ONE row for the Brahmani, and it is not a drain at all: the outlet of the Rourkela STP (40 MLD, BOD 3.8, FC <1.8). No CPCB drain PDF for the Brahmani was found. Inherited from the Mahanadi build (Talcher/Angul cluster excluded there as Brahmani-system): Guradih Nallah, Nandira Jhor / Kisindajhor, Banguru Nallah and Kusumi — none carries a flow figure, and Banguru and Kusumi are 'No drain' cases in the Mahanadi notes. Kusumi's Brahmani routing is WITHDRAWN: the MPR places Kusumi 'Along Tangi', and the Kusumi River in Nayagarh merges with the Mahanadi, so it is not rowed as a Brahmani drain (see drains_NOTES.md). CPCB's 108-page report to the Odisha High Court blames industries discharging through four rivulets — Bangaru, Nandira, Damasala and Ganda Nullahs — plus effluents from 11 NACs/urban localities; no per-drain flows are published. The Ganga file holds no Brahmani rows and no Brahmani mentions at all (checked at assembly, recursive grep over data/ganga/). The Mahanadi file excludes the Talcher/Angul cluster as Brahmani-system in its NOTES (not as rows).",
+  "tapped_status": {
+   "Untapped": 2
+  },
+  "top_by_bod_mg_l": [
+   {
+    "drain": "Guradih Nallah",
+    "town": "Rourkela",
+    "bod_mg_l": 5.4,
+    "data_status": "unmeasured"
+   },
+   {
+    "drain": "Kisindajhor",
+    "town": "Talcher",
+    "bod_mg_l": 1.1,
+    "data_status": "unmeasured"
+   }
+  ]
+ },
+ "stps": {
+  "count": 3,
+  "physical_plants": 3,
+  "grouped_rows": 0,
+  "by_state": {
+   "Odisha": 3
+  },
+  "capacity_mld_total": 72.0,
+  "operational_status": {
+   "proposed": 0,
+   "under construction": 0,
+   "operational": 3
+  },
+  "utilised_mld_known_plants": 2,
+  "utilised_mld_total": 19.1,
+  "utilised_mld_unknown_plants": 1,
+  "utilised_mld_assessed_capacity": 42.0,
+  "utilisation_pct_of_assessed": 45.5,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 3,
+  "moefcc_compliant": 0,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 3,
+  "budgets": {
+   "undisclosed": 2,
+   "disclosed": 1,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 96.0,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "1 of 3 plants discloses a cost: the SAIL Rourkela township STP, ~Rs 96 crore REPORTED project cost (Newsmantra / Ministry of Steel), not a government sanction figure — entered as sanctioned_cost_crore because it is the only published total cost; ProjectX India reports Rs 96.63 crore (recorded as the alternate, not re-verified). Rourkela 40 MLD and Talcher 2 MLD disclose no sanctioned cost, funds, contractor or dates. No funds-released/utilised figure is published for any plant.",
+  "note": "Three plants, 72 MLD, all operational — the smallest STP layer of any river built so far. Rourkela Ruptala-Balughat 40 MLD (SBR, partly commissioned Feb 2021, O&M by WATCO from June 2022, utilised 17.1 MLD against 44.95 MLD sewage generation); its outlet is the single row in the MPR's Brahmani drain table (BOD 3.8, FC <1.8) — effluent lab values, not a per-plant NGT/MoEFCC grade, so no compliance grade is recorded. SAIL Rourkela Steel Plant township STP 30 MLD (MBBR, inaugurated 27 Aug 2025, non-municipal, NOT in the MPR's 12-STP / 373.50 MLD state list; whether its treated effluent reaches the Brahmani is NOT stated in the sources — recorded as a gap, no discharge point assumed). Talcher Mandapal WWTP 2 MLD (WSP, operational 2018 per CPCB 2021, utilised 2 MLD, 'Discharged to River Brahmani' — 2021-vintage figures; no utilisation published in the 2026 MPRs). Angul and Dhenkanal have no STP. No per-plant NGT or MoEFCC grade is published for any Brahmani plant, so compliance is null on all three rows."
+ },
+ "water_quality": {
+  "stations": 43,
+  "bod_trend": null,
+  "series_years": "2024 annual means/medians/minima only (CPCB NWMP 2024); 0 stations with a genuine multi-year series",
+  "worst_station": {
+   "station_code": "BRM-24",
+   "station": "South Koel at Manoharpur, after Koina confluence (tributary)",
+   "bod_latest_mg_l": 5.3
+  },
+  "worst_stretch": "Rourkela to Biritol, Priority V (both CPCB editions). Headline max BOD: PRS 2022: 5.6, PRS 2025: 5.7 — the max ROSE 0.1 between editions, it did not ease. Worst main-stem station by 2024 annual mean BOD: Panposh D/s (BRM-02), 4.1 mg/l; worst main-stem FC median: Panposh D/s, 22,000 MPN/100 ml (8.8x the 2,500 bathing criterion).",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "do_minimum_mg_l": {
+   "station_code": "BRM-02",
+   "station": "Brahmani at Panposh D/s (Deogaon)",
+   "value": 4.1
+  },
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "BRM-02"
+   ],
+   "value": 22000.0
+  },
+  "fc_latest_max_note": "Panposh D/s (BRM-02) FC median 22,000 MPN/100 ml (2024, n=8, range 7,900-92,000) — 8.8x the 2,500 bathing criterion; Rourkela D/s (BRM-03) 10,450 is the only other station above the criterion. The June 2026 single-month record is higher still: Panposh D/s FC 54,000 (21.6x) and Guradih nallah FC 160,000 (64x, tributary only — never a main-stem reading).",
+  "priority_class": "Priority V in both CPCB editions (PRS 2022 and PRS 2025), stretch 'Brahmani along Rourkela' / 'Rourkela to Biritol'. The verification brief's 'BOD eased 5.7 -> 4.8' is corrected at assembly: PRS 2022 max is 5.6 (Odisha chapter table + stretch list; Annexure I station max Panposh D/s 5.6), PRS 2025 max is 5.7 (Annexure II station maxima 2022-23: Panposh D/s 5.7; Annexure VIII stretch list 5.7 V). The 4.8 is the 2025 annual maximum in the Odisha MPR tracking table, not the PRS 2025 headline max.",
+  "note": "20 main-stem stations (BRM-01..BRM-20) + 23 tributary stations (BRM-21..BRM-43: Sankh, South Koel, Karo, Kharasrota, Nandira, Kisindajhor, Badajhor, Lingira, Tikira, Singda Jhor, Banguru, Bangurusingada, Ramiala, Damasala). Worst by 2024 annual mean BOD is a tributary: South Koel at Manoharpur (BRM-24), 5.3 mg/l — a skewed series (range 1.0-12.2) with no bacteriological row, so its FC is unknown. Only 3 of 43 stations exceed the 3 mg/l BOD criterion on annual means (2 main stem: Panposh D/s 4.1, Rourkela D/s 3.7; 1 tributary: Manoharpur 5.3). No station falls below the 4 mg/l DO criterion on annual minima (lowest 4.1, Panposh D/s). Annexure-7(a) annual-max history (Odisha MPR June 2026, read positionally by the assembler — the verification brief's series was misaligned by two years): 2017: 6.0 (V), 2018: 7.6 (IV), 2019: 5.3 (V), 2020: 6.3 (IV), 2021: 5.6 (V), 2022: 5.7 (V), 2023: 5.3 (V), 2024: 4.3 (V), 2025: 4.8 (V), Jan-Jun 2026: 4.4 (V); remark 'No Improvement'. The alleged Annexure-vs-status-table discrepancy does NOT exist: both give 2024: 4.3 and 2025: 4.8. Nandira Jhor was Priority III only in the 2018 list (max BOD 13.0 in 2017) and has been Clean every year since 2019 — never label it Priority III. Guradih nallah: Priority III in 2017 (11.3), Priority IV 2018-2024, Priority V Jan-Jun 2026 (5.8) — still tracked among Odisha's 19 legacy stretches, NOT a PRS 2022/2025 stretch and NOT the main stem. The MPR's 47-station Brahmani-system inventory includes 8 stations with no NWMP row (incl. Guradih nallah, FC 160,000 June 2026) — preserved in wq_NOTES.md, not rowed. 4 Jharkhand headwater stations (Sankh/Koel/Karo) are rowed; the North Koel is NOT a Brahmani tributary (it joins the Son) and has no row. The 'BOD up to 39' press claim was excluded as unverified (contradicts the whole OSPCB series, max ever 7.6)."
+ },
+ "people": {
+  "towns": 19,
+  "towns_with_population_2011": 19,
+  "towns_with_mla": 19,
+  "summed_town_population_2011": 988514,
+  "note": "The summed town population is NOT the corridor population; see population below. 14 in-corridor towns (<=10 km: 772,595 people) + 5 flagged basin towns (215,919 people), classified by centreline distance measured at assembly against the 503.5 km centreline. Dhenkanal (7.92 km) and Sayadpur (7.65 km) flipped from flagged to in-corridor on measurement; Rajgangpur (21.45 km, Koel tributary), Angul (16.25 km, via tributaries) and Byasanagar (10.19 km, Jajpur Road — borderline, 0.19 km outside the threshold, within simplification noise) flipped to flagged. Kamakhyanagar stays flagged (16.34 km). Kendrapara flagged (11.08 km, Gobari tidal river). Bonaigarh's town point sits 1.64 km from the centreline, confirming the real town on the upper reach. Biramitrapur (M, 33,442) and OCL Industrial Township (2,397) are excluded with full rows in people_NOTES.md for reinstatement. All 19 MLAs verified (Odisha Assembly Election 2024, MyNeta + ECI Gazette No. 1206, 5 June 2024)."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 4270081,
+  "corridor_10km_worldpop_2020": 4058147,
+  "worldpop_status": "computed",
+  "buffer_area_km2": 8704,
+  "cells_in_buffer_ghsl": 10899
+ },
+ "industries": {
+  "rows": 15,
+  "rows_with_effluent_figure": 0,
+  "effluent_mld_total": null,
+  "note": "No basin total exists and bases are never blended: ZERO of 15 rows carries a published actual discharge volume. The only quantified figure anywhere is a consented cap, not a discharge: NALCO smelter 2.64 MLD (2,640 KLD) of treated effluent permitted, rainy season only. Three plants record 'Adopted ZLD' (JSPL Angul, Tata Steel Meramandali, NTPC Talcher STPS/TTPS). SAIL Rourkela Steel Plant targets Zero Liquid Discharge; its stated Brahmani discharge is the lagoon polishing pond blowdown, with no volume published. No per-unit discharge (MLD) figure for NALCO Angul, NTPC Talcher, Tata Steel Meramandali, JSPL Angul or MCL Talcher was found in any public source checked — none invented. Excluded with reasons in industries_NOTES.md: Kalinganagar's five steel plants sit on the Brahmani's Jajpur reach but discharge via the Ganda/Banguru/Damasala nullahs with no published volumes; the Sukinda chromite mines aggregate has no mine-effluent volume published."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Brahmani drain course can be drawn honestly from the sources available: no published geometry. No fabricated geometry. The two named drains (Guradih Nallah, Kisindajhor) have no published course geometry."
+ }
+}

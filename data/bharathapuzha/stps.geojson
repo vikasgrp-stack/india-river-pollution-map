@@ -1,0 +1,95 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.6525766,
+     10.7535046
+    ]
+   },
+   "properties": {
+    "id": "STP-BHA-001",
+    "plant_name": "FSTP at Yakkara, Palakkad Municipality (AMRUT-1.0)",
+    "town": "Palakkad",
+    "state": "Kerala",
+    "technology": "",
+    "capacity_mld": "0.1",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "locality",
+    "latitude": "10.7535046",
+    "longitude": "76.6525766",
+    "geocode_display_name": "Yakkara, Palakkad, Kerala, 678001, India",
+    "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/30_Kerala - MPR March 2026.pdf — 'Other operational STPs' table #1 (FSTP at Yakkara, Palakkad Municipality (AMRUT-1.0), 0.1 MLD, 'Functional'); identical in Kerala MPR in NGT OA 673/2018, Feb 2026 (NMCG) https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/11_Kerala - MPR February 2026.pdf ('Other operational STPs' #1, Functional). Earlier vintage: Kerala MPR in NGT OA 673/2018, Dec 2025 (NMCG, dated 05.02.2026) https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/34_Kerala - MPR December 2025.pdf — under-construction table #16 (0.1 MLD, 'Physically completed', inauguration held 27/10/2025, electrical connection + approach road / solar panels pending, 'By law operational regarding septage collection is to be placed in the new Council for approval', expected to be made operational by 28.02.2026) — the Dec 2025 wording is NOT 'by-law operational'; the by-law was still awaiting Council approval, see NOTES. SEPTAGE plant (FSTP), not a sewage STP — rowed per the build brief as the basin's only operating treatment plant, and flagged as septage throughout; do NOT add its 0.1 MLD to municipal sewage treatment capacity without the caveat. No technology, utilisation or per-plant NGT/MoEFCC grade is published.",
+    "as_of": "2026-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.4742172,
+     10.7873692
+    ]
+   },
+   "properties": {
+    "id": "STP-BHA-002",
+    "plant_name": "STP for Municipal Buildings, Palakkad Municipality (AMRUT-2.0)",
+    "town": "Palakkad",
+    "state": "Kerala",
+    "technology": "",
+    "capacity_mld": "0.03",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "10.7873692",
+    "longitude": "76.4742172",
+    "geocode_display_name": "Palakkad, Kerala, India",
+    "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/30_Kerala - MPR March 2026.pdf — proposed-STP table #21, Palakkad district (STP for Municipal Buildings, Palakkad Municipality (AMRUT-2.0), 0.030 MLD, DPR Stage, AS to be issued, 'DPR is expected to be submitted by 15.04.2026'). Earlier vintage: Kerala MPR in NGT OA 673/2018, Dec 2025 (NMCG, dated 05.02.2026) https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/34_Kerala - MPR December 2025.pdf — proposed-STP table #24 (0.030 MLD, DPR Stage, DPR being prepared by the DBOT contractor, expected to be submitted by 31.01.2026) — the DPR date slipped 31.01.2026 to 15.04.2026, see NOTES. No technology, contractor, cost or completion date is published.",
+    "as_of": "2026-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3772453,
+     10.7732226
+    ]
+   },
+   "properties": {
+    "id": "STP-BHA-003",
+    "plant_name": "STP at Ottappalam Municipality",
+    "town": "Ottappalam",
+    "state": "Kerala",
+    "technology": "SBR",
+    "capacity_mld": "1.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "10.7732226",
+    "longitude": "76.3772453",
+    "geocode_display_name": "Ottappalam, Palakkad, Kerala, 679101, India",
+    "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/30_Kerala - MPR March 2026.pdf — under-construction table #18, Palakkad district (STP at Ottappalam Municipality, 1.50 MLD, co-treatment, implementing agency IMPACT Kerala Ltd, 60% physical progress, 'Sewer network design finalised using vacuum sewer technology. PWD NoC need to be obtained.', timeline of completion 30.06.2026). Progress series: Kerala MPR in NGT OA 673/2018, Dec 2025 (NMCG, dated 05.02.2026) https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/34_Kerala - MPR December 2025.pdf — under-construction table #15 ('Around 50% plant work completed', concrete completed for SBR 1 & 2 tanks, network design finalised considering the taluk hospital area instead of the railway land); Kerala MPR in NGT OA 673/2018, Feb 2026 (NMCG) https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/11_Kerala - MPR February 2026.pdf — under-construction table #17 (60%, same 30.06.2026 date). Technology SBR is evidenced by the Dec 2025 text (SBR-1/SBR-2 tanks); the MPR tables themselves label the plant 'Co-treatment'. No utilisation, cost or per-plant NGT/MoEFCC grade is published. This is the only STP under construction anywhere in the Bharathapuzha basin in any source checked.",
+    "as_of": "2026-03"
+   }
+  }
+ ]
+}

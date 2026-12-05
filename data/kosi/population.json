@@ -1,0 +1,102 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 4913297,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 86.7218E/25.8570N) around the Kosi centreline, INDIAN STRETCH ONLY: OSM relation 5702599 main_stream ways, India-Nepal border at Bhimnagar (just below the Koshi Barrage) to the Ganga confluence near Kursela, 224.5 km. GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 4540,
+  "centreline_length_km": 224.5,
+  "cells_in_buffer": 5885,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": 5161684,
+   "status": "computed",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": 588813
+  }
+ },
+ "towns": [
+  {
+   "town": "Birpur",
+   "state": "Bihar",
+   "population_2011": 19932,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Araria",
+   "state": "Bihar",
+   "population_2011": 79021,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nirmali",
+   "state": "Bihar",
+   "population_2011": 20189,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Supaul",
+   "state": "Bihar",
+   "population_2011": 65437,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Madhepura",
+   "state": "Bihar",
+   "population_2011": 54472,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Saharsa",
+   "state": "Bihar",
+   "population_2011": 156540,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Khagaria",
+   "state": "Bihar",
+   "population_2011": 49406,
+   "basis": "Census 2011 (Nagar Parishad)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Naugachhia",
+   "state": "Bihar",
+   "population_2011": 49069,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Purnia",
+   "state": "Bihar",
+   "population_2011": 282248,
+   "basis": "Census 2011 (M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Katihar",
+   "state": "Bihar",
+   "population_2011": 240838,
+   "basis": "Census 2011 (M Corp. + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled at assembly (2026-11-28) row for row from people.csv (Census 2011 town-proper figures). 4 in-corridor towns (<=10 km: Birpur 6.59, Nirmali 2.19, Supaul 7.22, Naugachhia 2.77 km) + 6 flagged basin towns (district HQs: Saharsa 14.59, Khagaria 15.19, Madhepura 34.49, Katihar 34.70, Purnia 45.94, Araria 66.58 km — the furthest flagged inclusion is Araria at 66.58 km, within the Gandak Gorakhpur 69.99 km precedent). No town populations are invented here. Kursela, Simri Bakhtiarpur and Triveniganj are NOT Census 2011 towns and have no rows."
+}

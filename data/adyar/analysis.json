@@ -1,0 +1,147 @@
+{
+ "river": {
+  "name": "Adyar",
+  "osm_relation": 8336182,
+  "centreline_length_km": 50.4,
+  "published_length_km": 42.5,
+  "length_note": "OSM centreline 50.4 km vs published 42.5 km (+7.9 km, +18.5%) — recorded honestly, no clip applied. Alternate: Wikipedia infobox 42 km. Relation 8336182 is complete (5 member ways, all named \"Adyar River\", already in source→mouth order, chaining by exact endpoint matching with 0.0 km gaps). The extra length sits in a ~10 km headwater reach southwest of the published Malaipattu tank source (line start is 6.78 km from Malaipattu's published coords, 11.6 km along the line); the restoration literature names Adhanur Lake as the origin but still gives 42 km, so the extra reach does not reconcile cleanly with either published figure. Source naming unresolved: Wikipedia infobox \"Adanur Tank\", article text Malaipattu tank (80.00°E, 12.93°N), Neer Vazhvu \"Adhanur Lake (origin)\" — possibly variant spellings of one tank, unverified. Adyar Creek excluded (sandbar backwater at the mouth, waterway=stream, does not chain onto the mouth end). Chembarambakkam Lake is not the source — it feeds the river via surplus at Thiruneermalai (0.44 km off-line, 25.1 km along). Sinuosity 1.36 (straight 37.1 km). See river_NOTES.md.",
+  "from": {
+   "place": "Near Adhanur / Malaipattu tank, Manimangalam, Sriperumbudur taluk, Tamil Nadu (source end of OSM line)",
+   "coordinates": [
+    79.9821856,
+    12.8437178
+   ]
+  },
+  "to": {
+   "place": "Bay of Bengal, Adyar estuary, Chennai, Tamil Nadu (mouth)",
+   "coordinates": [
+    80.2774629,
+    13.0126145
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 1148
+ },
+ "drains": {
+  "count": 0,
+  "by_data_status": {
+   "measured": 0,
+   "estimated": 0,
+   "unmeasured": 0
+  },
+  "measured": {
+   "count": 0,
+   "flow_mld": 0,
+   "bod_tpd": null,
+   "note": "No named Adyar drain/outfall with a published flow exists in any public source checked (17-source hunt log in work/drains/raw/sources_checked.md). The 369 counted outfalls (TN MPR July 2026 §X, confirmed unchanged in Aug 2026) are unnamed. The 680 MLD Chennai-city sewage total was NOT apportioned across invented drain rows (Cooum precedent) — no named drains per town and no Cooum-vs-Adyar split exists."
+  },
+  "estimated": {
+   "count": 0,
+   "flow_mld": 0,
+   "bod_tpd": 0,
+   "note": "No estimated rows: the Ganga v1.1 estimation method needs NAMED drains to apportion a town sewage total across, and the Adyar has none — the 369 counted outfalls are unnamed and the 680 MLD city total has no river split."
+  },
+  "unmeasured": {
+   "count": 0
+  },
+  "note": "Outfall counts only, not rows: 369 (TN MPR July 2026 §X, confirmed unchanged Aug 2026 — authoritative current count; grand total 839 across TN's 9 PRS); 605 \"wet outfalls\" (CRRT Adyar PPP scope, status report 16 Apr 2026 — project-scope count, includes drains/odais, NOT reconcilable with 369) vs 76 identified wet outfalls (same report's feasibility figure) — irreconcilable with each other and with 369; 385 (CMWSSB OA 171/2021 filing — Cooum + Adyar + Buckingham Canal combined); 330 (Minister Nehru 2021 — same three waterways combined); ~380 (c. 2019, waterways + drains combined, 217 on the canal); 97 infalls / 58 sewage points (NPTEL/Murthy, older, undated). Plugged/targeted, no names/flows: 21 Adyar outfalls plugged (CMC 19th minutes, 30.09.2024); 39 targeted by CMWSSB's share of CRRT's 56 sub-projects (~₹555 cr); 19 to plug on completion of OA 171/2021 Phase I works (₹364.80 cr, combined scope). Named feeder drains (names only, no flows, from NGT OA 41/2020 orders 07.02.2022 and 03.08.2022): Manapakkam Channel (WAPCOS: 20 outfalls, 16 wet / 4 dry, 6.9 km, Porur Eri → Adyar behind Officers Training Academy; the per-outfall inspection table is referenced in the order but not reproduced in the public text), Manickam Odai (Pallavaram/Pammal), Karima Nagar odai (Kundrathur), Nattu Kalvoi (Thiruneermalai). Mariappan et al. 2017 Table 1 was NOT reused (Cooum-sub-basin only); its row 30, Annai Kasthuriba Nagar (2,651 m³/day), was examined and excluded — coordinates sit in the Adyar/South Canal zone but the paper's stated scope excludes the Adyar and the row carries no waterway label, so assigning it would be inference. Gowri et al. 2008 gives river-mouth mass transport only (Adyar flow 514.59–2,585.08 ×10⁶ L/day at the mouth), no per-drain table. Buckingham Canal outfalls kept out.",
+  "tapped_status": {
+   "tapped": 0,
+   "partially_tapped": 0,
+   "untapped": 0
+  },
+  "top_by_load_tpd": null,
+  "top_by_bod_mg_l": null
+ },
+ "stps": {
+  "count": 6,
+  "physical_plants": 6,
+  "grouped_rows": 0,
+  "by_state": {
+   "Tamil Nadu": 6
+  },
+  "capacity_mld_total": 158.6,
+  "capacity_by_state": {
+   "Tamil Nadu": 158.6
+  },
+  "operational_status": {
+   "operational": 6
+  },
+  "operational_capacity_mld": 158.6,
+  "under_construction_capacity_mld": 0,
+  "proposed_capacity_mld": 0,
+  "utilised_mld_known_plants": 6,
+  "utilised_mld_total": 152.48,
+  "utilised_mld_unknown_plants": 0,
+  "utilised_mld_assessed_capacity": 158.6,
+  "utilisation_pct_of_assessed": 96.1,
+  "utilisation_note": "Utilised 152.48 MLD of 158.6 MLD total capacity (96.1%) — the highest utilisation of any river built so far (Cooum was 80.2%). All 6 plants operational. Utilised figures are monthly snapshots (Adyar was 100.01 MLD in Sept 2024 vs 152.48 now); July 2026 is the rowed value, not an annual mean. The 50 MLD unit is published at 52.11 MLD utilised (104.2% of capacity) — recorded as-is, not corrected; the same over-capacity pattern appears in the Buckingham Canal block, so it is an MPR reporting pattern.",
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 6,
+  "moefcc_compliant": 0,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 6,
+  "budgets": {
+   "undisclosed": 6,
+   "disclosed": 0,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 0,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "0 of 6 plants discloses a sanctioned cost, funds released/utilised, contractor, or award date in any source read — missing disclosure is itself a finding. Scheme-level money is in stp_budgets_NOTES.md only, never as a plant cost: Adyar restoration ₹744.60 cr admin sanction (CRRT); MPR states ₹2,371 cr principal approval for Cooum+Adyar+Buckingham Canal and ₹1,001 cr sanctioned phase-1 for Cooum+Adyar; CRRT 56 short-term sub-projects ₹555.46 cr incl. ₹123.19 cr for 14 CMWSSB works (no per-unit breakup); Adyar PPP project — 605 wet outfalls, 89 km trunk sewer, 14 proposed STPs / 110 MLD, concessionaire P&C Adyar Water Projects Pvt Ltd (proposed, not the 6 existing rows); ₹7,500 cr Urban Challenge Fund in-principle approval recorded as secondary/unverified.",
+  "note": "River-tagged list from TN MPR July 2026 §IV (newest full MPR with a river-tagged §IV table; the Aug 2026 file is the gist only, no §IV table; no Sept/Oct 2026 full MPR found on nmcg.nic.in). CPCB National Inventory 2021 §4.30 corroborates the Nesapakkam 54 MLD (row 10, ASP, comm. 01-10-2014) and 40 MLD (row 9, ASP, comm. 20-05-2006) units; the 50 MLD unit, the TTUF and the two MSTPs appear nowhere in the 2021 inventory (the 50 MLD post-dates it). Edition trap verified first-hand against MPR Sept 2024 (re-pulled): Sept 2024 listed Adyar at 181.6 MLD / 7 rows, including a 23 MLD Nesapakkam unit (S.No. 13, non-operational, \"Under study for Rehab\", Not Complied, 0 utilised) — by July 2026 it has dropped out entirely (181.6 − 23 = 158.6); it is CPCB 2021 row 11 (Apr-74, ASP, irrigation use) and is NOT rowed. Editions are never mixed. MPR \"Complied\" is general TNPCB status only — ngt_compliant/moefcc_compliant are blank on every row (Cooum/Vaigai/Cauvery precedent). Buckingham Canal plants (588 MLD) kept out; Cooum + Adyar + Canal subtotal 972.8 / 728.88 reconciles exactly. Tambaram 30 MLD and Pammal & Anagaputhur 27 MLD (trial run) sit in the Adyar catchment but are not river-tagged to the Adyar in §IV — not rowed; flag for a later MPR to re-check (same precedent as Cooum's Tiruvallur/Thirumazhisai)."
+ },
+ "water_quality": {
+  "stations": 5,
+  "bod_trend": "No trend: 2024 annual means only (CPCB NWMP 2024); the three PRS maxima (2019+2021, 2022–23, 2024) are maxima at three different worst stations, not a series. The 2023 annual-mean/median series was NOT pulled — the CPCB reply in NGT OA 250/2024 carries it as Annexure-1 (filed 05.03.2025) but a direct fetch of the greentribunal.gov.in PDF failed; the OA 46/2025 reply carries the same table as Annexure-2 and is the first copy to try next (needs a live-browser pull).",
+  "series_years": "2024 annual means/medians/minima only (CPCB NWMP 2024); PRS station BOD maxima for 2019+2021, 2022–23 and 2024 in each row's source",
+  "worst_station": {
+   "station_code": "ADY-05",
+   "station": "Adyar near Boat Club",
+   "bod_latest_mg_l": 17.8
+  },
+  "worst_stretch": "Tambaram to Nandanam (30.10 km), Priority I (PRS 2022, max BOD 40.0 mg/l) / Ekkattuthangal to near Boat Club, Priority I (PRS 2025, max BOD 62 mg/l at Kotturpuram Bridge).",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "do_minimum_mg_l": {
+   "station_code": "ADY-01",
+   "station": "Adyar at Ekkattuthangal",
+   "value": 0.3
+  },
+  "do_minimum_note": "DO annual minimum 0.3 mg/l at 4 of 5 stations (Kotturpuram Bridge least-bad at 1.2). Unlike Cooum, two stations' DO maxima do reach 5 mg/l (Ekkattuthangal 5.5, Maraimalai Bridge 5.8). No station reached DO nil in 2024.",
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "ADY-05"
+   ],
+   "value": 744.0
+  },
+  "fc_latest_max_note": "Boat Club FC median 744 MPN/100 ml (1.5× the 500 bathing criterion); 3 of 5 stations exceed 500 on the median (Ekkattuthangal 335 and Jaferkhanpet 481 are below it). Highest FC maximum is Jaferkhanpet (1,116). Neer Vazhvu's Adyar figures (Ekkattuthangal DO 2.9/BOD 12/FC 439; Jaferkhanpet 2.6/26/595) are NOT rowed: they are (min+max)/2 midpoints, not CPCB means/medians — same finding as Cooum. No FS or E.coli values for any station (blank in the NWMP 2024 bacteriological table). pH has no annual mean (range only); Ekkattuthangal pH min 6.49 marginally below the 6.5 bound.",
+  "priority_class": "Priority I (both editions, PRS 2022 and PRS 2025). Class unchanged; stretch redefined (now the urban reach only, Ekkattuthangal → Boat Club); headline max ROSE 40 → 62.",
+  "note": "Worst BOD annual mean (NWMP 2024): Boat Club 17.8 mg/l (5.9× the 3 mg/l bathing criterion); all 5 stations' means are 9.5–17.8, all failing. Worst BOD by vintage (all MAXIMA, never means): 40.0 mg/l stretch max (PRS 2022, 2019+2021 data — recorded at Nandambakkam, NWMP 10033, a station now retired from the network along with 10037 Before Golf Course, 25.0; the current stations' 2019+2021 maxima were only 23–30); 62 mg/l at Kotturpuram Bridge (2022–23, PRS 2025); 52 mg/l at Maraimalai Bridge (2024, PRS 2025 Annexure XIV). NWMP 2024 BOD max equals PRS 2025 Annexure XIV max for all 5 stations (two CPCB documents agree exactly). All 5 stations have CPCB-published coordinates — no geocoding needed (contrast Cooum's Central Jail 0,0). Fish kill 16 June 2024 at Adyar Eco-Park (NGT OA 250/2024) and OA 46/2025 (\"10X fecal coliform\", DT Next 06.01.2025) documented as dated events/dockets in wq_NOTES.md. The exam-site numbers (FC 1,026, BOD 133, COD 136, TN 57.74) are excluded: FC 1,026 and COD 136 do match the TNPCB October report as quoted in CPCB's OA 46/2025 reply, but that filing quotes BOD as 30, not 133, and total nitrogen 57.74 is untraceable — so BOD 133/TN 57.74 are out entirely, and FC 1,026/COD 136 are context-only single monthly readings, never rowed."
+ },
+ "people": {
+  "towns": 63,
+  "towns_with_population_2011": 63,
+  "towns_with_mla": 63,
+  "summed_town_population_2011": 7056998,
+  "note": "The summed town population is NOT the corridor population; see population below. 63 in-corridor towns (<=10 km) + 0 flagged basin towns — Chengalpattu (17.91 km) and Kancheepuram (30.22 km) are Palar-basin; Sriperumbudur (13.90 km) and Avadi (13.43 km) are Cooum-basin; the Adyar rises near Guduvancheri, which is itself in-corridor, so no town qualifies under the Ghaggar/Cooum flagged-town precedent. Chennai alone is 4,646,732 (M Corp. town-proper, not the 8,696,010 UA). MLAs 63/63 verified, all Tamil Nadu Assembly Election 2026 (polling 23 Apr 2026, results 4 May 2026) across 11 distinct ACs — 62 TVK, 1 DMK (Chennai/Harbour, P. K. Sekarbabu). MyNeta's TN 2026 file covers only 208/234 seats and omits 4 Adyar ACs (Maduravoyal, Harbour, Tambaram, Chengalpattu); those were verified against three independent ECI-based lists each plus the ECI List of Successful Candidates itself. Assembly corrections: Pallavaram literates corrected (parser took 14,558, 7.5% effective literacy — plainly wrong; the DCHB split-town row is 179,375, proved by the exact sum of its 42 ward rows and by 179,375 + 14,558 = 193,933 = the full municipality's literates); Madambakkam (CT) coordinate corrected (Cooum's merge shared the Tambaram point for both Madambakkams; the (CT) is the Sriperumbudur-taluk village, Wikidata Q110635752, 12.84722222, 80.03611111 — distance 7.82 → 2.44 km). Kotturpuram has no Census 2011 town row — it is a neighbourhood inside Chennai (M Corp.); the PRS 2025 max-BOD station (Kotturpuram Bridge, 62 mg/l) sits there, covered by the Chennai row. Marginal towns: Puthagaram (9.95 km) and Thirumazhisai (9.80 km) just inside the 10 km line within coordinate error; mirrors outside are Ambattur (10.50 km — the largest near-corridor town at 466,205, a Cooum-side town) and Ayappakkam (10.79 km). Cooum/Adyar corridor overlap is 33 towns, not 15 (verified programmatically). No by-elections: none of the 11 Adyar ACs is vacant as of 29 Nov 2026, but Kolathur's vacancy (Nov 2026) shows seats change fast — re-verify MLAs if this file is reused after any by-election."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 8331739,
+  "corridor_10km_worldpop_2020": 7743115,
+  "worldpop_status": "computed",
+  "buffer_area_km2": 1148,
+  "cells_in_buffer_ghsl": 1377
+ },
+ "industries": {
+  "rows": 2,
+  "rows_with_effluent_figure": 1,
+  "effluent_mld_total": null,
+  "note": "No basin total: the 0.775 MLD figure is a reach-only (A6–A9 lower urban reach, not the whole ~42.5 km river), second-hand aggregate of unstated vintage (Saravanan et al. 2019, Minerals 9(11), 688, §3.1, citing Veerasingam et al. 2012 and S.P. Saravanan 2019, neither read in full) and is explicitly NOT claimed as a current basin total. The same passage puts Adyar domestic sewage at 8.1 MLD between stations A6 and A9 — ~10× the industrial figure. Gowri et al. 2008 is NOT the source of the Adyar figure (in the same passage Gowri [66] is cited only for the Cooum 0.4 MLD). The Pallavaram Tanners CETP row (Pammal, 130 member tanneries) carries a blank effluent figure: its routing to the Adyar via Nattukalvai is NGT-confirmed (OA 261/2020: 2.5 km pipeline + 1.5 km earthen drain; inlet/outlet concentrations sampled 02.01.2021, no flow) and its only published quantity is the 3,000 KLD \"restricted quantity\" (TN MPR July 2026 §V #31; TNPCB consent 1908221327691: 2,850 trade + 150 sewage KL/day) — a consented quantity, explicitly NOT rowed as a discharge. The two figures are different bases/vintages and were never summed. No current (2020s) Adyar industrial discharge figure exists anywhere read. Excluded deliberately: Thirumudivakkam CETP (4 units, 200 KLD, no routing stated); SIDCO/Guindy industrial estates (named in OA 41/2020 interception works, no volumes); Buckingham Canal industries. The regulator's current account is effectively \"zero discharge\" via ZLD (TN MPR July 2026 §V: 60,506 industries; 32,474 water-polluting; 29,817 ETP units, all stated ZLD with \"no discharge into the water bodies\") — recorded as a claim, never as a measured 0; it sits uneasily with the NGT tannery record and sediment chromium data. The MPR's \"56,914.25 MLD\" statewide effluent figure is flagged as an implausible unit/decimal error (vs 5,500.538 MLD statewide sewage) and unused."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Adyar drain course can be drawn honestly from the sources available: no published geometry. No fabricated geometry."
+ }
+}

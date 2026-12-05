@@ -1,0 +1,71 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ram Tola Pound Drain",
+    "town": "Nirmali",
+    "state": "Bihar",
+    "source_type": "",
+    "river": "Kosi",
+    "group": "Tilyuga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Bihar MPR July 2025, Annexure-10, row 497: Flowing, flow 0.50 MLD, BOD 11 mg/l, Pollution Sources column BLANK in the source (verified against the MPR PDF itself, not an extraction artefact), catchment 'Ward No.- 1,2,3,4,5,6', traceable length 4 km, sampling point 0.2 km from confluence, recipient 'Tilyuga River'. The Tilyuga/Tilijuga/Tiyuga is a Kosi-system channel (cGanga Bihar River Atlas 2023: 'Tilijuga Nala' in the Saharsa district river list, 'Tiyuga' in the Supaul district river list; Bihar WRD FMIS / NGT order 18.09.2023 list 'trijugi' among the Kosi's tributaries; full proof in work/drains_wq/raw/cganga_atlas_koshi_notes.txt). Plotted at the Nirmali town place node (26.3070921, 86.5738696); no drain-mouth coordinate is published. No interception of this drain is recorded in any source retrieved (no Nirmali I&D/STP scheme appears in the July 2025 MPR's STP tables).",
+    "flow_mld": 0.5,
+    "bod_load_tpd": 0.01,
+    "bod_mg_l": 11.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Bihar MPR July 2025 (NGT OA 673/2018), Annexure-10, 'Details of Drains (Flowing and Standing under ULBs in Bihar)'; transcription in work/drains_wq/raw/bihar_mpr_jul2025_annexure10_kosi_rows.txt",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.5738696,
+     26.3070921
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Purvi Ring Bandh Drain",
+    "town": "Nirmali",
+    "state": "Bihar",
+    "source_type": "",
+    "river": "Kosi",
+    "group": "Tilyuga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Bihar MPR July 2025, Annexure-10, row 498: Flowing, flow 0.93 MLD, BOD 22 mg/l, Pollution Sources column BLANK in the source (verified against the MPR PDF itself, not an extraction artefact), catchment 'Ward-no- 6,7,9,10,11,12', traceable length 4 km, sampling point 0.2 km from confluence, recipient 'Tilyuga River'. The Tilyuga/Tilijuga/Tiyuga is a Kosi-system channel (cGanga Bihar River Atlas 2023: 'Tilijuga Nala' in the Saharsa district river list, 'Tiyuga' in the Supaul district river list; Bihar WRD FMIS / NGT order 18.09.2023 list 'trijugi' among the Kosi's tributaries; full proof in work/drains_wq/raw/cganga_atlas_koshi_notes.txt). Plotted at the Nirmali town place node (26.3070921, 86.5738696); no drain-mouth coordinate is published. No interception of this drain is recorded in any source retrieved (no Nirmali I&D/STP scheme appears in the July 2025 MPR's STP tables).",
+    "flow_mld": 0.93,
+    "bod_load_tpd": 0.02,
+    "bod_mg_l": 22.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Bihar MPR July 2025 (NGT OA 673/2018), Annexure-10, 'Details of Drains (Flowing and Standing under ULBs in Bihar)'; transcription in work/drains_wq/raw/bihar_mpr_jul2025_annexure10_kosi_rows.txt",
+    "as_of": "2025-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.5738696,
+     26.3070921
+    ]
+   }
+  }
+ ]
+}

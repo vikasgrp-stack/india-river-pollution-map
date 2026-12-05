@@ -1,0 +1,302 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Nellore",
+    "state": "Andhra Pradesh",
+    "population_2011": 547621,
+    "population_basis": "Census 2011 (M Corp + OG)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Narayana Ponguru",
+    "mla_party": "TDP",
+    "constituency": "Nellore City",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Andhra Pradesh Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Andhra Pradesh Assembly Election 2024)",
+    "coord_source": "Nominatim town point (14.4493717, 79.9873763)",
+    "notes": "Nellore — Census 2011 M Corp + OG 547,621 (town-proper M Corp alone is 505,258; the +OG figure is used, basis stated). MLA: Nellore City — Narayana Ponguru (TDP), 2024. The city also spans Nellore Rural AC (Kotamreddy Sridhar Reddy, TDP, 2024) — City is used as the town's MLA. 1.97 km from the centreline. Pennar mouth town: the river meets the Bay of Bengal near Utukuru, just east of the city.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.9873763,
+     14.4493717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kadapa",
+    "state": "Andhra Pradesh",
+    "population_2011": 344893,
+    "population_basis": "Census 2011 (M Corp + OG)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Madhavi Reddappa Gari",
+    "mla_party": "TDP",
+    "constituency": "Kadapa",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Andhra Pradesh Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Andhra Pradesh Assembly Election 2024)",
+    "coord_source": "Nominatim town point (14.4752936, 78.8216861)",
+    "notes": "Kadapa (Cuddapah) — Census 2011 M Corp + OG 344,893. MLA: Kadapa — Madhavi Reddappa Gari (TDP), 2024. 6.94 km from the centreline. The Pennar passes north of the city; the Papagni joins the Pennar at Pushpagiri just downstream. The Nanepally STP (STP-PEN-011) is under rehabilitation here.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.8216861,
+     14.4752936
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Tadipatri",
+    "state": "Andhra Pradesh",
+    "population_2011": 108421,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "J. C. Ashmit Reddy",
+    "mla_party": "TDP",
+    "constituency": "Tadipatri",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Andhra Pradesh Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Andhra Pradesh Assembly Election 2024)",
+    "coord_source": "Nominatim town point (14.9069559, 78.0097071)",
+    "notes": "Tadipatri — Census 2011 (M) 108,421. MLA: Tadipatri — J. C. Ashmit Reddy (TDP), 2024. 1.16 km from the centreline, at the Pennar–Chitravathi confluence (NWMP stn 1255 is 'Pennar B/C with Chitravathi, Tadipatri'). Two municipal STPs + one APTIDCO STP at Gannevaripalle here.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.0097071,
+     14.9069559
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Pulivendula",
+    "state": "Andhra Pradesh",
+    "population_2011": 65706,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Y. S. Jagan Mohan Reddy",
+    "mla_party": "YSRCP",
+    "constituency": "Pulivendla",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Andhra Pradesh Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Andhra Pradesh Assembly Election 2024)",
+    "coord_source": "Nominatim town point (14.422918, 78.2265949)",
+    "notes": "Pulivendula — Census 2011 (M) 65,706. MLA: Pulivendla — Y. S. Jagan Mohan Reddy (YSRCP), 2024. FLAGGED basin town: 41.77 km from the main stem — FAILS the 10 km corridor test, included only as a Pennar-basin town (Papagni sub-basin; the precise drain route from the town to the Papagni/Pennar is NOT verified in the sources read — stated, not assumed) with its 10 MLD Rotarypuram STP. Within the Gandak precedent (Gorakhpur 69.99 km).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.2265949,
+     14.422918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Proddatur",
+    "state": "Andhra Pradesh",
+    "population_2011": 217895,
+    "population_basis": "Census 2011 (M Corp + OG)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Nandyala Varada Rajula Reddy",
+    "mla_party": "TDP",
+    "constituency": "Proddatur",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Andhra Pradesh Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Andhra Pradesh Assembly Election 2024)",
+    "coord_source": "Nominatim town point (14.7555953, 78.5501531)",
+    "notes": "Proddatur — Census 2011 M Corp + OG 217,895 (municipality alone is 163,970 per the YSR Kadapa district table — alternate recorded here, +OG figure used). MLA: Proddatur — Nandyala Varada Rajula Reddy (TDP), 2024. 2.73 km from the centreline, on the Pennar's bank. Nov 2026 illegal sand-mining incident at Somulavaripalli, Proddatur mandal (FIR; CM-ordered checkposts) — see industries_NOTES.md. No STP row exists for Proddatur in any source consulted.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.5501531,
+     14.7555953
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Jammalamadugu",
+    "state": "Andhra Pradesh",
+    "population_2011": 46069,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "24.82",
+    "population_density_per_sqkm": "1856.0",
+    "literacy_pct": "67.1",
+    "sex_ratio": 1035,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Adinarayana Reddy Chadipirala",
+    "mla_party": "BJP",
+    "constituency": "Jammalamadugu",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Andhra Pradesh Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Andhra Pradesh Assembly Election 2024)",
+    "coord_source": "Nominatim town point (14.8473457, 78.382172)",
+    "notes": "Jammalamadugu — Census 2011 (NP) 46,069 (M 22,636 / F 23,433); area 24.82 km2; effective literacy 67.1%; sex ratio 1035. MLA: Jammalamadugu — Adinarayana Reddy Chadipirala (BJP), 2024. 0.69 km from the centreline — the closest town to the river in the file. No STP row exists for Jammalamadugu in any source consulted.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.382172,
+     14.8473457
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Hindupur",
+    "state": "Andhra Pradesh",
+    "population_2011": 151677,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": 982,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Nandamuri Balakrishna",
+    "mla_party": "TDP",
+    "constituency": "Hindupur",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Andhra Pradesh Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Andhra Pradesh Assembly Election 2024)",
+    "coord_source": "Nominatim town point (13.8306127, 77.492635)",
+    "notes": "Hindupur — Census 2011 (M) 151,677 (the municipality figure 151,835 appears in the same Wikipedia article — alternate recorded here; 151,677 used). Sex ratio 982 (76,625 M / 75,210 F — those two sum to 151,835, the municipality figure; see people_NOTES.md). MLA: Hindupur — Nandamuri Balakrishna (TDP), 2024. 5.23 km from the centreline. The Pennar enters Andhra Pradesh at Hindupur and meets the Jayamangali near the town (Wikipedia, Penna River). One 28 MLD STP proposed (RTC Colony) + one 0.7 MLD APTIDCO STP under construction here.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.492635,
+     13.8306127
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Anantapur",
+    "state": "Andhra Pradesh",
+    "population_2011": 267161,
+    "population_basis": "Census 2011 (M Corp)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Daggupati Venkateswara Prasad",
+    "mla_party": "TDP",
+    "constituency": "Anantapur Urban",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Andhra Pradesh Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Andhra Pradesh Assembly Election 2024)",
+    "coord_source": "Nominatim town point (14.6783221, 77.6065039)",
+    "notes": "Anantapur — Census 2011 (M Corp) 267,161; the urban agglomeration is 340,613 (not used — town-proper figure throughout). MLA: Anantapur Urban — Daggupati Venkateswara Prasad (TDP), 2024. FLAGGED basin town: 26.37 km from the main stem — FAILS the 10 km corridor test, included only as the district HQ on the Chitravathi (Pennar tributary; the Chitravathi drains Anantapur district and joins the Penna at Gandikota). Within the Gandak precedent. Two STPs here (10 MLD under construction + 25 MLD proposed, both 'Tadakaleru' — possible double-count, see stps_NOTES.md).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6065039,
+     14.6783221
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dharmavaram",
+    "state": "Andhra Pradesh",
+    "population_2011": 121874,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Satya Kumar Yadav",
+    "mla_party": "BJP",
+    "constituency": "Dharmavaram",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Andhra Pradesh Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Andhra Pradesh Assembly Election 2024)",
+    "coord_source": "Nominatim town point (14.4138405, 77.7208432)",
+    "notes": "Dharmavaram — Census 2011 (M) 121,874. MLA: Dharmavaram — Satya Kumar Yadav (BJP), 2024. FLAGGED basin town: 40.42 km from the main stem — FAILS the 10 km corridor test, included only because Dharmavaram mandal is drained by the Chitravathi (Pennar tributary; Wikipedia, Chitravathi River) and its 4 MLD STP is under construction. Within the Gandak precedent.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7208432,
+     14.4138405
+    ]
+   }
+  }
+ ]
+}

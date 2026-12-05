@@ -1,0 +1,233 @@
+{
+ "river": {
+  "name": "Ghaggar",
+  "osm_relation": 5388381,
+  "centreline_length_km": 417.3,
+  "published_length_km": 320,
+  "length_note": "OSM centreline (source to Ottu barrage, clipped) 417.3 km vs published ~320 km (+97.3 km, +30.4%). Published ~320 km is the Britannica figure for the Shivalik-to-Ottu course; the OSM line is highly sinuous in its upper reach (sinuosity 1.63; the single Panchkula–Ambala way is 116.9 km along for ~81 km straight, verified simple with all-unique points, no mapping artefact). Whole-relation figures (545 km waterwaymap.org, 484 km Wikidata Q798422) include the desert Ghaggar Channel / Hakra and are NOT comparable with this line. The OSM line starts ~10–15 km downstream of the named source villages (Dagshai/Parwanoo); no headwater extension was invented. See river_NOTES.md.",
+  "from": {
+   "place": "Shivalik Hills near Dagshai/Parwanoo, Himachal Pradesh (OSM line starts ~10-15 km downstream of the named source villages)",
+   "coordinates": [
+    77.0973172,
+    30.7745001
+   ]
+  },
+  "to": {
+   "place": "Ottu barrage, Sirsa, Haryana (mouth of the Ghaggar; downstream it is the Hakra)",
+   "coordinates": [
+    74.8921433,
+    29.4878738
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 6592
+ },
+ "drains": {
+  "count": 25,
+  "by_data_status": {
+   "measured": 24,
+   "unmeasured": 1
+  },
+  "measured": {
+   "count": 23,
+   "flow_mld": 536.07,
+   "bod_tpd": 24.22,
+   "note": "23 measured drains (12 Punjab, Feb 2020; 11 Haryana, Feb 2025), 536.07 MLD / 24.22 TPD as summed from the CSV's rounded values (536.08 / 24.21 from full-precision source flows). The 24th measured row is the Markanda River at Bhagal Bridge (60.15 MLD / 1.38 TPD) — a TRIBUTARY, never counted as a drain load. Biggest by load: Singh Nallah Choe 6.12 TPD (60 MLD, BOD 102); MDC Drain 4.14; Patiala Nadi 3.64 (biggest by flow after Sirhind Choe: 94.52 MLD); Ambala Drain 3.47 (highest BOD, 110 mg/l). Biggest by flow: Sirhind Choe 102.86 MLD (BOD 9.5). Sagarpara + Kaithal drains appear in BOTH state tables, so the combined total double-counts them (Kaithal: 2.641 Punjab vs 39.25 Haryana MLD — 15x disagreement, unresolved)."
+  },
+  "estimated": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No estimated drains: every named Ghaggar drain found carries a published flow and BOD."
+  },
+  "unmeasured": {
+   "count": 1,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "Bagna Drain — named in the HP Interim Report Table 2 with no discharge or BOD published."
+  },
+  "markanda_tributary_row": {
+   "count": 1,
+   "flow_mld": 60.15,
+   "bod_tpd": 1.38,
+   "note": "Markanda River at Bhagal Bridge, 60.15 MLD / 1.38 TPD (BOD 23, FC 45,000), rowed as group=Markanda, a tributary — never a drain load. The historic extreme Kala Amb figures (590 / 1,025 mg/l) are Markanda figures, never Ghaggar BOD."
+  },
+  "note": "A named, quantified per-drain inventory exists for both main states — unusually complete for a second-wave river. No single all-India drain PDF covers the Ghaggar; the build stitches the Punjab Feb 2020 and Haryana Feb 2025 MPR tables plus the HP Interim Report list. Punjab's table is Feb 2020 (6 years old — May/July 2026 Punjab MPRs carry no per-drain table at all). No drain-mouth coordinates are published for any Ghaggar drain except the Haryana rows, which carry sampling-point coordinates in the MPR itself. No interception evidence for any drain.",
+  "tapped_status": {
+   "Untapped": 23,
+   "STP effluent discharge (treated)": 2
+  },
+  "top_by_load_tpd": [
+   {
+    "drain": "Singh Nallah Choe",
+    "town": "Panchkula",
+    "flow_mld": 60.0,
+    "bod_mg_l": 102.0,
+    "bod_load_tpd": 6.12,
+    "data_status": "measured"
+   },
+   {
+    "drain": "MDC Drain",
+    "town": "Panchkula",
+    "flow_mld": 45.0,
+    "bod_mg_l": 92.0,
+    "bod_load_tpd": 4.14,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Patiala Nadi",
+    "town": "Patiala",
+    "flow_mld": 94.52,
+    "bod_mg_l": 38.55,
+    "bod_load_tpd": 3.64,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Ambala Drain",
+    "town": "Ambala",
+    "flow_mld": 31.53,
+    "bod_mg_l": 110.0,
+    "bod_load_tpd": 3.47,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Ghail Drain",
+    "town": "Ambala",
+    "flow_mld": 17.95,
+    "bod_mg_l": 80.0,
+    "bod_load_tpd": 1.44,
+    "data_status": "measured"
+   }
+  ],
+  "top_by_bod_mg_l": [
+   {
+    "drain": "Ambala Drain",
+    "town": "Ambala",
+    "bod_mg_l": 110.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Singh Nallah Choe",
+    "town": "Panchkula",
+    "bod_mg_l": 102.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "MDC Drain",
+    "town": "Panchkula",
+    "bod_mg_l": 92.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Ghail Drain",
+    "town": "Ambala",
+    "bod_mg_l": 80.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Sagarpara Drain",
+    "town": "Sagra",
+    "bod_mg_l": 67.88,
+    "data_status": "measured"
+   }
+  ]
+ },
+ "stps": {
+  "count": 146,
+  "physical_plants": 146,
+  "grouped_rows": 0,
+  "by_state": {
+   "Haryana": 87,
+   "Punjab": 57,
+   "Rajasthan": 2
+  },
+  "capacity_mld_total": 1130.95,
+  "capacity_by_state": {
+   "Haryana": 671.45,
+   "Punjab": 447.0,
+   "Rajasthan": 12.5
+  },
+  "operational_status": {
+   "operational": 120,
+   "proposed": 14,
+   "under construction": 11,
+   "non-operational": 1
+  },
+  "operational_capacity_mld": 950.25,
+  "under_construction_capacity_mld": 88.7,
+  "proposed_capacity_mld": 90.0,
+  "utilised_mld_known_plants": 2,
+  "utilised_mld_total": 10.9,
+  "utilised_mld_unknown_plants": 144,
+  "utilised_mld_assessed_capacity": 12.5,
+  "utilisation_pct_of_assessed": 87.2,
+  "utilisation_note": "Per-plant utilisation is published for 2 rows only (Hanumangarh 4.70 + 6.20 = 10.90 MLD of 12.50, 87.2%). Haryana publishes utilisation per town only: 461.6 MLD reaching STPs of 594.75 MLD installed (77.6%); Punjab publishes none. The 77.6% is the meaningful basin utilisation figure, not the 87.2% of two plants.",
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 1,
+  "ngt_compliance_null": 145,
+  "moefcc_compliant": 0,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 146,
+  "budgets": {
+   "undisclosed": 146,
+   "disclosed": 0,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 0,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "0 of 146 plants discloses a sanctioned cost, funds released/utilised, contractor, or award date in any source read — missing disclosure is itself a finding. scheduled_completion is filled for 16 rows from MPR timeline statements only.",
+  "note": "The largest STP layer of any river built so far (146 rows, 1,130.95 MLD) — full per-plant lists for all three states, not town totals. Punjab primary vintage is Aug 2026 (44 plants / 345 MLD), superseding the Dec 2024 Lok Sabha figure (28 / 291.7 MLD); recorded as different vintages, not a trend. Haryana vintage is Feb 2025 (21 months old; all six under-construction completion dates already past) — a newer Haryana MPR should be pulled before wiring. Compliance discrepancy recorded, not resolved: Feb 2025 Haryana MPR summary says 2 non-complying, its own Annexure-1 header says 5 and names the same 5 plants, Oct 2023 MPR said 19 of 72. Bare MPR 'Complying' flags are artefacts, never grades — the single graded plant is Hanumangarh railway-bridge 5 MLD (ngt_compliant=False, stated explicitly against the NGT-order standard). Patiala 26 MLD (Badi Nadi & Chhoti Nadi) is rowed under construction on Mar/Apr 2026 evidence only — absent entirely from the Aug 2026 MPR; status after Apr 2026 unknown, flagged prominently."
+ },
+ "water_quality": {
+  "stations": 28,
+  "bod_trend": "2013→2024 two-point comparison (mean-vs-mean, 15 stations matched by code+name): 13 improving, 2 worsening (Bankarpur +28.3%, Chhatbir +29.2%); biggest falls at Sardulgarh (-60%). Caveated: 2013 n unstated; different publications — not a series.",
+  "series_years": "2024 annual means/medians/minima only (CPCB NWMP 2024); 2013 annual means for 15 matched stations (two-point comparison only, not a series)",
+  "worst_station": {
+   "station_code": "GHA-04",
+   "station": "Ghaggar at confluence of Sukhana Choe, Mubarakpur",
+   "bod_latest_mg_l": 109.1
+  },
+  "worst_stretch": "Two Priority I stretches, PRS 2022 and PRS 2025: Haryana 'RIVER GHAGGAR FROM PARWANOO D/S, AMRAVATI TO OTTU WEIR', max BOD 108 mg/l (PRS 2025; 206.0 in PRS 2022); Punjab 'RIVER GHAGGAR FROM D/S PARWANOO TO D/S SARDULGARH', max BOD 115 mg/l (PRS 2025; 210.0 in PRS 2022). The 2024 maximum at GHA-04 (142 mg/l) already exceeds the Punjab stretch's 2025 maximum (115). Nationally only 37 Priority I stretches in 2025.",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "do_minimum_mg_l": {
+   "station_code": "GHA-02",
+   "station": "Ghaggar at D/S of Surajpur",
+   "value": 0.3
+  },
+  "do_minimum_note": "DO annual minimum 0.3 mg/l at three stations (GHA-02 D/S Surajpur, GHA-04 Sukhana Choe confluence, GHA-16 Kala Amb D/S Markanda) — near-anoxic, not nil. 17 of 28 stations fall below the 4 mg/l criterion on annual minimum. pH complies everywhere (6.58–8.5).",
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "GHA-04"
+   ],
+   "value": 120000.0
+  },
+  "fc_latest_max_note": "GHA-04 Sukhana Choe confluence FC median 120,000 MPN/100 ml (48x the 2,500 bathing criterion); 19 of 26 usable medians exceed it. Worst FC maximum: 210,000 at GHA-01 Parwanoo D/S. FC/TC/FS for GHA-05 (30015) and GHA-10 (30016) are WITHHELD (blank in the CSV) — printed medians (38,500,000 / 18,350,000) are not credible and the corruption is in CPCB's source table, not the extraction; no ÷1,000 correction applied.",
+  "priority_class": "Priority I (both state stretches, PRS 2022 and PRS 2025). Not delisted; priority did not drop; survived two delisting rounds (351 → 311 → 296 nationally) while Punjab's Priority I count fell 5 → 2.",
+  "note": "All 28 stations exceed the 3 mg/l bathing criterion on annual mean (lowest 6.5 at GHA-25 Sirsa-Dabwali Road). The river enters Haryana nearly clean (BOD 4.8 at the HP border, Morni) and degrades stepwise at each drain (20 after Ambala Drain, 21 after Markanda, 23 after Kaithal Drain — Haryana MPR Feb 2025 §XIII(b)). Coordinate caveats (used as published): GHA-17 plots ~110 km SW of the Saraswati confluence; GHA-07 ~65 km south of Chhatbir; GHA-18 ~90 km east of Moonak town; GHA-19/GHA-20 share identical published coordinates. No NWMP station exists in Himachal Pradesh."
+ },
+ "people": {
+  "towns": 52,
+  "towns_with_population_2011": 52,
+  "towns_with_mla": 52,
+  "summed_town_population_2011": 3592857,
+  "note": "The summed town population is NOT the corridor population; see population below. 25 in-corridor towns (<=10 km from the final Ottu-clipped centreline) + 27 flagged basin towns (district HQs and brief-listed towns). Furthest flagged inclusion: Pilibanga at 78.85 km (beyond Gandak's Gorakhpur 69.99 km) — it stands on the Nali course downstream of Ottu, outside the map's river line; see people_NOTES.md §10 for the assembly correction that moved six towns (Ellenabad, Rania, Hanumangarh, Pilibanga, Rawatsar, Mandi Dabwali) to flagged status. 13 of 125 parsed Census towns have no coordinate (corridor status unverified); Kala Amb is a locality, not a Census town — no row."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 4021768,
+  "corridor_10km_worldpop_2020": 4218077,
+  "worldpop_status": "computed",
+  "buffer_area_km2": 6592,
+  "cells_in_buffer_ghsl": 8878
+ },
+ "industries": {
+  "rows": 11,
+  "rows_with_effluent_figure": 8,
+  "effluent_mld_total": null,
+  "note": "No basin total exists and none is constructed: the naive sum (23.751 MLD) mixes a Feb 2025 Haryana discharge/generation figure with Jan 2026 tributary discharges on different bases/vintages, while Punjab and Parwanoo have no discharge volumes. 8 of 11 rows carry an effluent figure (6 Haryana town aggregates summing exactly to the published catchment total 419 units / 19.1 MLD; Kala Amb CETP 0.65 MLD; Ruchira Papers ~4 MLD). Kala Amb rows are routed Jattanwala Nallah → Markanda → Ghaggar at Kaithal, never as direct Ghaggar discharges. Punjab has no Ghaggar-split industry figure newer than Jan 2019 and no volume at all; Rajasthan (Hanumangarh) has no industry figure found. NGT docket OA 138/2016 + 139/2016 ('Stench Grips Mansa's Sacred Ghaggar River') recorded as dated events in industries_NOTES.md §8."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Ghaggar drain course can be drawn honestly from the sources available: no published geometry. No fabricated geometry. The Markanda is a tributary group in drains.csv, not a course — its geometry is not published in the sources read either."
+ }
+}

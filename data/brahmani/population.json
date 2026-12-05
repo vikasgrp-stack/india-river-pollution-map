@@ -1,0 +1,174 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 4270081,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 85.6530E/21.1031N) around the Brahmani centreline, Brahmani proper only: OSM relation 8829511 (9 of 10 member ways) plus non-member mouth ways 456223213 + 77354987, Vedvyas confluence near Rourkela to the Dhamra mouth on the Bay of Bengal, 503.5 km. GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 8704,
+  "centreline_length_km": 503.5,
+  "cells_in_buffer": 10899,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": 4058147,
+   "status": "computed",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": 1089832
+  }
+ },
+ "towns": [
+  {
+   "town": "Rourkela",
+   "state": "Odisha",
+   "population_2011": 320040,
+   "basis": "Census 2011 (M + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Rourkela Industrial Township",
+   "state": "Odisha",
+   "population_2011": 216410,
+   "basis": "Census 2011 (ITS + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Panposh",
+   "state": "Odisha",
+   "population_2011": 9923,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jalda",
+   "state": "Odisha",
+   "population_2011": 15789,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Rajgangpur",
+   "state": "Odisha",
+   "population_2011": 51362,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bonaigarh",
+   "state": "Odisha",
+   "population_2011": 7080,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Rengali Damproject Township",
+   "state": "Odisha",
+   "population_2011": 6345,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Talcher",
+   "state": "Odisha",
+   "population_2011": 40841,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Angul",
+   "state": "Odisha",
+   "population_2011": 43795,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dhenkanal",
+   "state": "Odisha",
+   "population_2011": 67414,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bhuban",
+   "state": "Odisha",
+   "population_2011": 22200,
+   "basis": "Census 2011 (NAC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kamakhyanagar",
+   "state": "Odisha",
+   "population_2011": 16810,
+   "basis": "Census 2011 (NAC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Saranga",
+   "state": "Odisha",
+   "population_2011": 6426,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Byasanagar",
+   "state": "Odisha",
+   "population_2011": 56946,
+   "basis": "Census 2011 (M + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Brahmabarada",
+   "state": "Odisha",
+   "population_2011": 10721,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kabatabandha",
+   "state": "Odisha",
+   "population_2011": 4080,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sayadpur",
+   "state": "Odisha",
+   "population_2011": 8798,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pattamundai",
+   "state": "Odisha",
+   "population_2011": 36528,
+   "basis": "Census 2011 (NAC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kendrapara",
+   "state": "Odisha",
+   "population_2011": 47006,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled at assembly (2026-11-29) row for row from people.csv (Census 2011 town-proper figures). 14 in-corridor towns (<=10 km from the 503.5 km main-stem centreline, measured point-to-segment at assembly): Rourkela 5.74, Rourkela Industrial Township 4.27, Panposh 0.44, Jalda 3.20, Bonaigarh 1.64, Rengali Damproject Township 0.58, Talcher 1.76, Dhenkanal 7.92, Bhuban 2.67, Saranga 1.61, Brahmabarada 0.85, Kabatabandha 0.70, Sayadpur 7.65, Pattamundai 3.05 km. 5 flagged basin towns (>10 km): Rajgangpur 21.45 (Koel tributary, upstream of the Vedvyas confluence), Angul 16.25 (via Lingira/Tikira/Nandira tributaries), Kamakhyanagar 16.34, Byasanagar 10.19 (Jajpur Road — borderline, 0.19 km outside the threshold, within simplification noise), Kendrapara 11.08 (Gobari tidal river, delta district HQ). Dhenkanal and Sayadpur flipped from flagged to in-corridor on measurement; Rajgangpur, Angul and Byasanagar flipped the other way. Bonaigarh's town point sits 1.64 km from the centreline, confirming it is the real town on the upper reach (resolving the river worker's road-hit flag)."
+}

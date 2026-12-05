@@ -1,0 +1,1721 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.1023645,
+     30.9077569
+    ]
+   },
+   "properties": {
+    "town": "Solan",
+    "state": "Himachal Pradesh",
+    "population_2011": 39256,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "6.18",
+    "population_density_per_sqkm": "6352.1",
+    "literacy_pct": "93.02",
+    "sex_ratio": 853,
+    "urban_pct": "17.6",
+    "rural_pct": "82.4",
+    "urban_rural_basis": "Solan district, Census 2011 (urban 17.6%)",
+    "livelihoods": "{\"cultivators_pct\": 47.3, \"agricultural_labourers_pct\": 3.4, \"household_industry_pct\": 1.7, \"other_workers_pct\": 47.6, \"basis\": \"Solan district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Cultivators are nearly half and other work nearly half; agricultural labourers under a thirtieth.\"}",
+    "mla_name": "Dhani Ram Shandil",
+    "mla_party": "INC",
+    "constituency": "Solan (SC)",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Himachal Pradesh Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Himachal Pradesh Assembly Election 2022)",
+    "coord_source": "Nominatim city point (30.9078, 77.1024)",
+    "notes": "Solan — Census town Solan (M Cl), code 800128, Solan district. Population 39,256 (M 21,182 / F 18,074); effective literacy 93.02% (literates 33,239). Area 6.18 km2 (DCHB Part B). MLA: Solan (SC) — Dhani Ram Shandil (INC), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XI, 53-Solan (SC). FLAGGED basin town: district HQ, 14.74 km from the centreline — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. 14.74 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.2923596,
+     30.5601803
+    ]
+   },
+   "properties": {
+    "town": "Nahan",
+    "state": "Himachal Pradesh",
+    "population_2011": 28899,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "8.89",
+    "population_density_per_sqkm": "3250.7",
+    "literacy_pct": "91.49",
+    "sex_ratio": 898,
+    "urban_pct": "10.79",
+    "rural_pct": "89.21",
+    "urban_rural_basis": "Sirmaur district, Census 2011 (urban 10.79%)",
+    "livelihoods": "{\"cultivators_pct\": 65.3, \"agricultural_labourers_pct\": 3.8, \"household_industry_pct\": 1.9, \"other_workers_pct\": 28.9, \"basis\": \"Sirmaur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Cultivators dominate — nearly two-thirds; other work under three-tenths, agricultural labourers under a twenty-fifth.\"}",
+    "mla_name": "Ajay Solanki",
+    "mla_party": "INC",
+    "constituency": "Nahan",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Himachal Pradesh Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Himachal Pradesh Assembly Election 2022)",
+    "coord_source": "Nominatim town point (30.5602, 77.2924)",
+    "notes": "Nahan — Census town Nahan (M Cl), code 800131, Sirmaur district. Population 28,899 (M 15,225 / F 13,674); effective literacy 91.49% (literates 23,740). Area 8.89 km2 (DCHB Part B). MLA: Nahan — Ajay Solanki (INC), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XI, 56-Nahan. FLAGGED basin town: district HQ (Sirmaur), 23.64 km from the centreline — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. Nahan stands on the Markanda, not the Ghaggar. 23.64 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.9601747,
+     30.837887
+    ]
+   },
+   "properties": {
+    "town": "Parwanoo",
+    "state": "Himachal Pradesh",
+    "population_2011": 8758,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "8.49",
+    "population_density_per_sqkm": "1031.6",
+    "literacy_pct": "88.43",
+    "sex_ratio": 703,
+    "urban_pct": "17.6",
+    "rural_pct": "82.4",
+    "urban_rural_basis": "Solan district, Census 2011 (urban 17.6%)",
+    "livelihoods": "{\"cultivators_pct\": 47.3, \"agricultural_labourers_pct\": 3.4, \"household_industry_pct\": 1.7, \"other_workers_pct\": 47.6, \"basis\": \"Solan district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Cultivators are nearly half and other work nearly half; agricultural labourers under a thirtieth.\"}",
+    "mla_name": "Vinod Sultanpuri",
+    "mla_party": "INC",
+    "constituency": "Kasauli (SC)",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Himachal Pradesh Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Himachal Pradesh Assembly Election 2022)",
+    "coord_source": "Nominatim town point (30.8379, 76.9602)",
+    "notes": "Parwanoo — Census town Parwanoo (M Cl), code 800126, Solan district. Population 8,758 (M 5,144 / F 3,614); effective literacy 88.43% (literates 6,973). Area 8.49 km2 (DCHB Part B). MLA: Kasauli (SC) — Vinod Sultanpuri (INC), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XI, 54-Kasauli (SC). FLAGGED basin town: 10.47 km from the centreline — just outside the corridor, included as the headwaters town (the Ghaggar rises in the Shivalik foothills above Parwanoo/Kalka). MLA: Parwanoo (MC) is named in the Kasauli (SC) AC extent ('KCs Kasauli ... Kasauli Cantonment Board & Parwanoo Municipal Council of Kasauli Tehsil'). MyNeta prints the MLA as 'Vinod Sultanpuri'; ECI/Wikipedia give 'Vinod Kumar Sultanpuri' — same person. 10.47 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.93,
+     30.83
+    ]
+   },
+   "properties": {
+    "town": "Kalka",
+    "state": "Haryana",
+    "population_2011": 34134,
+    "population_basis": "Census 2011 (MC + OG)",
+    "area_km2": "3.72",
+    "population_density_per_sqkm": "9175.8",
+    "literacy_pct": "90.01",
+    "sex_ratio": 864,
+    "urban_pct": "55.81",
+    "rural_pct": "44.19",
+    "urban_rural_basis": "Panchkula district, Census 2011 (urban 55.81%)",
+    "livelihoods": "{\"cultivators_pct\": 12.6, \"agricultural_labourers_pct\": 6.1, \"household_industry_pct\": 4.7, \"other_workers_pct\": 76.7, \"basis\": \"Panchkula district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over three-quarters; cultivators an eighth, agricultural labourers a sixteenth.\"}",
+    "mla_name": "Shakti Rani Sharma",
+    "mla_party": "BJP",
+    "constituency": "Kalka",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Wikipedia town coordinate (30.83, 76.93)",
+    "notes": "Kalka — Census town Kalka (MC + OG), code 800361, Panchkula district. Population 34,134 (M 18,311 / F 15,823); effective literacy 90.01% (literates 27,522). Area 3.72 km2 (DCHB Part B). MLA: Kalka — Shakti Rani Sharma (BJP), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 1-Kalka. Coordinate is the Wikipedia town coordinate; Nominatim returned only the aerodrome point (30.8250, 76.8826). Kalka town is in Kalka Tehsil, hence Kalka AC. 9.24 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.9149498,
+     30.8042411
+    ]
+   },
+   "properties": {
+    "town": "Pinjore",
+    "state": "Haryana",
+    "population_2011": 35912,
+    "population_basis": "Census 2011 (MC)",
+    "area_km2": "16.0",
+    "population_density_per_sqkm": "2244.5",
+    "literacy_pct": "89.64",
+    "sex_ratio": 875,
+    "urban_pct": "55.81",
+    "rural_pct": "44.19",
+    "urban_rural_basis": "Panchkula district, Census 2011 (urban 55.81%)",
+    "livelihoods": "{\"cultivators_pct\": 12.6, \"agricultural_labourers_pct\": 6.1, \"household_industry_pct\": 4.7, \"other_workers_pct\": 76.7, \"basis\": \"Panchkula district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over three-quarters; cultivators an eighth, agricultural labourers a sixteenth.\"}",
+    "mla_name": "Shakti Rani Sharma",
+    "mla_party": "BJP",
+    "constituency": "Kalka",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim town point (30.8042, 76.9149)",
+    "notes": "Pinjore — Census town Pinjore (MC), code 800362, Panchkula district. Population 35,912 (M 19,157 / F 16,755); effective literacy 89.64% (literates 28,437). Area 16.0 km2 (DCHB Part B). MLA: Kalka — Shakti Rani Sharma (BJP), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 1-Kalka. Pinjore town is in Kalka Tehsil, hence Kalka AC (confirmed on the Kalka AC polling-station list, elections.in). 6.42 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.9061127,
+     30.7775112
+    ]
+   },
+   "properties": {
+    "town": "HMT Pinjore",
+    "state": "Haryana",
+    "population_2011": 3873,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "3.44",
+    "population_density_per_sqkm": "1125.9",
+    "literacy_pct": "95.05",
+    "sex_ratio": 867,
+    "urban_pct": "55.81",
+    "rural_pct": "44.19",
+    "urban_rural_basis": "Panchkula district, Census 2011 (urban 55.81%)",
+    "livelihoods": "{\"cultivators_pct\": 12.6, \"agricultural_labourers_pct\": 6.1, \"household_industry_pct\": 4.7, \"other_workers_pct\": 76.7, \"basis\": \"Panchkula district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over three-quarters; cultivators an eighth, agricultural labourers a sixteenth.\"}",
+    "mla_name": "Shakti Rani Sharma",
+    "mla_party": "BJP",
+    "constituency": "Kalka",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim industrial point (30.7775, 76.9061)",
+    "notes": "HMT Pinjore — Census town HMT Pinjore (CT), code 057045, Panchkula district. Population 3,873 (M 2,074 / F 1,799); effective literacy 95.05% (literates 3,419). Area 3.44 km2 (DCHB Part B). MLA: Kalka — Shakti Rani Sharma (BJP), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 1-Kalka. HMT Pinjore is the HMT factory township CT adjacent to Pinjore town, in Kalka Tehsil, hence Kalka AC (confirmed on the Kalka AC polling-station list, elections.in). 3.71 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.894276,
+     30.728849
+    ]
+   },
+   "properties": {
+    "town": "Bir Ghaghar",
+    "state": "Haryana",
+    "population_2011": 4943,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "1.7",
+    "population_density_per_sqkm": "2907.6",
+    "literacy_pct": "78.44",
+    "sex_ratio": 965,
+    "urban_pct": "55.81",
+    "rural_pct": "44.19",
+    "urban_rural_basis": "Panchkula district, Census 2011 (urban 55.81%)",
+    "livelihoods": "{\"cultivators_pct\": 12.6, \"agricultural_labourers_pct\": 6.1, \"household_industry_pct\": 4.7, \"other_workers_pct\": 76.7, \"basis\": \"Panchkula district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over three-quarters; cultivators an eighth, agricultural labourers a sixteenth.\"}",
+    "mla_name": "Chander Mohan",
+    "mla_party": "INC",
+    "constituency": "Panchkula",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Gazetteer place point, meta.ai (30.728849, 76.894276)",
+    "notes": "Bir Ghaghar — Census town Bir Ghaghar (CT), code 057168, Panchkula district. Population 4,943 (M 2,516 / F 2,427); effective literacy 78.44% (literates 3,355). Area 1.7 km2 (DCHB Part B). MLA: Panchkula — Chander Mohan (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 2-Panchkula. Census name Bir Ghaghar (392) (CT). Coordinate is a gazetteer place point (meta.ai), corroborated by Instagram (30.728511, 76.892274) and geoplace (30.7090, 76.8886); Nominatim has no pick. MLA: Bir Ghaghar polling booths are listed under Panchkula AC (elections.in polling-station list), not Kalka — the pre-2008 Kalka voter list showing Birghaggar parts is superseded by the 2008 delimitation. 0.29 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8872227,
+     30.7270873
+    ]
+   },
+   "properties": {
+    "town": "Chandi Mandir",
+    "state": "Haryana",
+    "population_2011": 9051,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "3.0",
+    "population_density_per_sqkm": "3017.0",
+    "literacy_pct": "87.75",
+    "sex_ratio": 671,
+    "urban_pct": "55.81",
+    "rural_pct": "44.19",
+    "urban_rural_basis": "Panchkula district, Census 2011 (urban 55.81%)",
+    "livelihoods": "{\"cultivators_pct\": 12.6, \"agricultural_labourers_pct\": 6.1, \"household_industry_pct\": 4.7, \"other_workers_pct\": 76.7, \"basis\": \"Panchkula district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over three-quarters; cultivators an eighth, agricultural labourers a sixteenth.\"}",
+    "mla_name": "Chander Mohan",
+    "mla_party": "INC",
+    "constituency": "Panchkula",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim station point (30.7271, 76.8872)",
+    "notes": "Chandi Mandir — Census town Chandi Mandir (CT), code 057167, Panchkula district. Population 9,051 (M 5,417 / F 3,634); effective literacy 87.75% (literates 6,919). Area 3.0 km2 (DCHB Part B). MLA: Panchkula — Chander Mohan (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 2-Panchkula. Census name Chandi Mandir (391) (CT). Chandi Mandir CT is in Panchkula Tehsil; the Kalka AC polling-station list (2014) has no Chandi Mandir entry, so it falls in Panchkula AC (KC Panchkula of Panchkula Tehsil). 0.71 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8551066,
+     30.6975401
+    ]
+   },
+   "properties": {
+    "town": "Panchkula",
+    "state": "Haryana",
+    "population_2011": 211355,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "32.6",
+    "population_density_per_sqkm": "6483.3",
+    "literacy_pct": "85.96",
+    "sex_ratio": 892,
+    "urban_pct": "55.81",
+    "rural_pct": "44.19",
+    "urban_rural_basis": "Panchkula district, Census 2011 (urban 55.81%)",
+    "livelihoods": "{\"cultivators_pct\": 12.6, \"agricultural_labourers_pct\": 6.1, \"household_industry_pct\": 4.7, \"other_workers_pct\": 76.7, \"basis\": \"Panchkula district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — over three-quarters; cultivators an eighth, agricultural labourers a sixteenth.\"}",
+    "mla_name": "Chander Mohan",
+    "mla_party": "INC",
+    "constituency": "Panchkula",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim city point (30.6975, 76.8551)",
+    "notes": "Panchkula — Census town Panchkula (M Cl), code 800363, Panchkula district. Population 211,355 (M 111,731 / F 99,624); effective literacy 85.96% (literates 162,031). Area 32.6 km2 (DCHB Part B). MLA: Panchkula — Chander Mohan (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 2-Panchkula. Panchkula (M Cl) is the town-proper figure, NOT the Panchkula Urban Agglomeration. MLA verified in only 1 MyNeta sort (party); corroborated by Wikipedia (Panchkula Assembly constituency page: incumbent Chander Mohan, INC, elected 2024, 67,397 votes). 2.08 km from the centreline.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8365,
+     30.6056
+    ]
+   },
+   "properties": {
+    "town": "Bhankharpur",
+    "state": "Punjab",
+    "population_2011": 10768,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "5.92",
+    "population_density_per_sqkm": "1818.9",
+    "literacy_pct": "83.31",
+    "sex_ratio": 864,
+    "urban_pct": "54.76",
+    "rural_pct": "45.24",
+    "urban_rural_basis": "Sahibzada Ajit Singh Nagar district, Census 2011 (urban 54.76%)",
+    "livelihoods": "{\"cultivators_pct\": 11.5, \"agricultural_labourers_pct\": 6.1, \"household_industry_pct\": 3.8, \"other_workers_pct\": 78.6, \"basis\": \"Sahibzada Ajit Singh Nagar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly four-fifths; cultivators just over a tenth, agricultural labourers a sixteenth.\"}",
+    "mla_name": "Kuljit Singh Randhawa",
+    "mla_party": "AAP",
+    "constituency": "Dera Bassi",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Wikipedia town coordinate (30.6056, 76.8365)",
+    "notes": "Bhankharpur — Census town Bhankharpur (CT), code 039383, Sahibzada Ajit Singh Nagar district. Population 10,768 (M 5,776 / F 4,992); effective literacy 83.31% (literates 7,856). Area 5.92 km2 (DCHB Part B). MLA: Dera Bassi — Kuljit Singh Randhawa (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 112-Dera Bassi. Coordinate is the Wikipedia town coordinate; Nominatim has no pick. Bhankharpur is in Dera Bassi Tehsil, hence Dera Bassi AC. 0.83 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8200648,
+     30.6557257
+    ]
+   },
+   "properties": {
+    "town": "Zirakpur",
+    "state": "Punjab",
+    "population_2011": 95553,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "18.0",
+    "population_density_per_sqkm": "5308.5",
+    "literacy_pct": "88.3",
+    "sex_ratio": 892,
+    "urban_pct": "54.76",
+    "rural_pct": "45.24",
+    "urban_rural_basis": "Sahibzada Ajit Singh Nagar district, Census 2011 (urban 54.76%)",
+    "livelihoods": "{\"cultivators_pct\": 11.5, \"agricultural_labourers_pct\": 6.1, \"household_industry_pct\": 3.8, \"other_workers_pct\": 78.6, \"basis\": \"Sahibzada Ajit Singh Nagar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly four-fifths; cultivators just over a tenth, agricultural labourers a sixteenth.\"}",
+    "mla_name": "Kuljit Singh Randhawa",
+    "mla_party": "AAP",
+    "constituency": "Dera Bassi",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim town point (30.6557, 76.8201)",
+    "notes": "Zirakpur — Census town Zirakpur (M Cl), code 800267, Sahibzada Ajit Singh Nagar district. Population 95,553 (M 50,497 / F 45,056); effective literacy 88.3% (literates 73,715). Area 18.0 km2 (DCHB Part B). MLA: Dera Bassi — Kuljit Singh Randhawa (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 112-Dera Bassi. Zirakpur is in Dera Bassi Tehsil, hence Dera Bassi AC. 4.82 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8438542,
+     30.5882408
+    ]
+   },
+   "properties": {
+    "town": "Dera Bassi",
+    "state": "Punjab",
+    "population_2011": 26295,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "20.0",
+    "population_density_per_sqkm": "1314.8",
+    "literacy_pct": "90.13",
+    "sex_ratio": 865,
+    "urban_pct": "54.76",
+    "rural_pct": "45.24",
+    "urban_rural_basis": "Sahibzada Ajit Singh Nagar district, Census 2011 (urban 54.76%)",
+    "livelihoods": "{\"cultivators_pct\": 11.5, \"agricultural_labourers_pct\": 6.1, \"household_industry_pct\": 3.8, \"other_workers_pct\": 78.6, \"basis\": \"Sahibzada Ajit Singh Nagar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly four-fifths; cultivators just over a tenth, agricultural labourers a sixteenth.\"}",
+    "mla_name": "Kuljit Singh Randhawa",
+    "mla_party": "AAP",
+    "constituency": "Dera Bassi",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim town point (30.5882, 76.8439)",
+    "notes": "Dera Bassi — Census town Dera Bassi (M Cl), code 800268, Sahibzada Ajit Singh Nagar district. Population 26,295 (M 14,102 / F 12,193); effective literacy 90.13% (literates 20,771). Area 20.0 km2 (DCHB Part B). MLA: Dera Bassi — Kuljit Singh Randhawa (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 112-Dera Bassi. Dera Bassi town is in Dera Bassi Tehsil, hence Dera Bassi AC. 2.71 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.693,
+     30.699
+    ]
+   },
+   "properties": {
+    "town": "Mohali",
+    "state": "Punjab",
+    "population_2011": 166864,
+    "population_basis": "Census 2011 (M Cl + OG)",
+    "area_km2": "23.86",
+    "population_density_per_sqkm": "6993.5",
+    "literacy_pct": "92.42",
+    "sex_ratio": 910,
+    "urban_pct": "54.76",
+    "rural_pct": "45.24",
+    "urban_rural_basis": "Sahibzada Ajit Singh Nagar district, Census 2011 (urban 54.76%)",
+    "livelihoods": "{\"cultivators_pct\": 11.5, \"agricultural_labourers_pct\": 6.1, \"household_industry_pct\": 3.8, \"other_workers_pct\": 78.6, \"basis\": \"Sahibzada Ajit Singh Nagar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly four-fifths; cultivators just over a tenth, agricultural labourers a sixteenth.\"}",
+    "mla_name": "Kulwant Singh",
+    "mla_party": "AAP",
+    "constituency": "S.A.S. Nagar",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Wikipedia town coordinate (30.699, 76.693)",
+    "notes": "Mohali — Census town Mohali (M Cl + OG), code 800266, Sahibzada Ajit Singh Nagar district. Population 166,864 (M 87,380 / F 79,484); effective literacy 92.42% (literates 139,675). Area 23.86 km2 (DCHB Part B). MLA: S.A.S. Nagar — Kulwant Singh (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 53-S.A.S. Nagar. Census town S.A.S. Nagar (Mohali) (M Cl + OG). Coordinate is the Wikipedia town coordinate; Nominatim returned only the administrative point (30.6767, 76.7085), 11.46 km. FLAGGED basin town: district HQ (SAS Nagar), 14.32 km from the centreline — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. 14.32 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3968197,
+     30.6425392
+    ]
+   },
+   "properties": {
+    "town": "Sirhind Fatehgarh Sahib",
+    "state": "Punjab",
+    "population_2011": 58097,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "28.4",
+    "population_density_per_sqkm": "2045.7",
+    "literacy_pct": "83.49",
+    "sex_ratio": 896,
+    "urban_pct": "30.91",
+    "rural_pct": "69.09",
+    "urban_rural_basis": "Fatehgarh Sahib district, Census 2011 (urban 30.91%)",
+    "livelihoods": "{\"cultivators_pct\": 20.6, \"agricultural_labourers_pct\": 10.0, \"household_industry_pct\": 3.7, \"other_workers_pct\": 65.7, \"basis\": \"Fatehgarh Sahib district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — two-thirds; cultivators a fifth, agricultural labourers a tenth.\"}",
+    "mla_name": "Lakhbir Singh Rai",
+    "mla_party": "AAP",
+    "constituency": "Fatehgarh Sahib",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim bank-anchored point (30.6425, 76.3968)",
+    "notes": "Sirhind Fatehgarh Sahib — Census town Sirhind Fatehgarh Sahib (M Cl), code 800185, Fatehgarh Sahib district. Population 58,097 (M 30,642 / F 27,455); effective literacy 83.49% (literates 43,375). Area 28.4 km2 (DCHB Part B). MLA: Fatehgarh Sahib — Lakhbir Singh Rai (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 55-Fatehgarh Sahib. Census name Sirhind Fatehgarh Sahib (M Cl). Coordinate is a Nominatim bank-anchored point inside the town; no town/city point was returned. FLAGGED basin town: district HQ, 36.53 km from the centreline — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. 36.53 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.7984,
+     30.5222
+    ]
+   },
+   "properties": {
+    "town": "Daper",
+    "state": "Punjab",
+    "population_2011": 5936,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.87",
+    "population_density_per_sqkm": "2068.3",
+    "literacy_pct": "85.98",
+    "sex_ratio": 801,
+    "urban_pct": "54.76",
+    "rural_pct": "45.24",
+    "urban_rural_basis": "Sahibzada Ajit Singh Nagar district, Census 2011 (urban 54.76%)",
+    "livelihoods": "{\"cultivators_pct\": 11.5, \"agricultural_labourers_pct\": 6.1, \"household_industry_pct\": 3.8, \"other_workers_pct\": 78.6, \"basis\": \"Sahibzada Ajit Singh Nagar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly four-fifths; cultivators just over a tenth, agricultural labourers a sixteenth.\"}",
+    "mla_name": "Kuljit Singh Randhawa",
+    "mla_party": "AAP",
+    "constituency": "Dera Bassi",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Gazetteer point, mapsofindia (30.5222, 76.7984)",
+    "notes": "Daper — Census town Daper (CT), code 039386, Sahibzada Ajit Singh Nagar district. Population 5,936 (M 3,296 / F 2,640); effective literacy 85.98% (literates 4,434). Area 2.87 km2 (DCHB Part B). MLA: Dera Bassi — Kuljit Singh Randhawa (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 112-Dera Bassi. Coordinate is a gazetteer point (mapsofindia), corroborated by the pincode centre (30.53025, 76.79679); Nominatim has no pick. Daper is in Dera Bassi Tehsil, hence Dera Bassi AC. 2.51 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.7944291,
+     30.4797102
+    ]
+   },
+   "properties": {
+    "town": "Lalru",
+    "state": "Punjab",
+    "population_2011": 21394,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "14.85",
+    "population_density_per_sqkm": "1440.7",
+    "literacy_pct": "82.56",
+    "sex_ratio": 899,
+    "urban_pct": "54.76",
+    "rural_pct": "45.24",
+    "urban_rural_basis": "Sahibzada Ajit Singh Nagar district, Census 2011 (urban 54.76%)",
+    "livelihoods": "{\"cultivators_pct\": 11.5, \"agricultural_labourers_pct\": 6.1, \"household_industry_pct\": 3.8, \"other_workers_pct\": 78.6, \"basis\": \"Sahibzada Ajit Singh Nagar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly four-fifths; cultivators just over a tenth, agricultural labourers a sixteenth.\"}",
+    "mla_name": "Kuljit Singh Randhawa",
+    "mla_party": "AAP",
+    "constituency": "Dera Bassi",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim station point (30.4797, 76.7944)",
+    "notes": "Lalru — Census town Lalru (CT), code 039387, Sahibzada Ajit Singh Nagar district. Population 21,394 (M 11,266 / F 10,128); effective literacy 82.56% (literates 15,465). Area 14.85 km2 (DCHB Part B). MLA: Dera Bassi — Kuljit Singh Randhawa (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 112-Dera Bassi. Lalru is in Dera Bassi Tehsil, hence Dera Bassi AC (112-Dera Bassi = Dera Bassi Tehsil). 2.46 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.770421,
+     30.3843674
+    ]
+   },
+   "properties": {
+    "town": "Ambala",
+    "state": "Haryana",
+    "population_2011": 195153,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "34.14",
+    "population_density_per_sqkm": "5716.3",
+    "literacy_pct": "87.35",
+    "sex_ratio": 902,
+    "urban_pct": "44.38",
+    "rural_pct": "55.62",
+    "urban_rural_basis": "Ambala district, Census 2011 (urban 44.38%)",
+    "livelihoods": "{\"cultivators_pct\": 14.2, \"agricultural_labourers_pct\": 15.4, \"household_industry_pct\": 4.2, \"other_workers_pct\": 66.2, \"basis\": \"Ambala district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — two-thirds; agricultural labourers and cultivators about a seventh each.\"}",
+    "mla_name": "Nirmal Singh Mohra",
+    "mla_party": "INC",
+    "constituency": "Ambala City",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim city point (30.3844, 76.7704)",
+    "notes": "Ambala — Census town Ambala (M Cl), code 800365, Ambala district. Population 195,153 (M 102,607 / F 92,546); effective literacy 87.35% (literates 152,546). Area 34.14 km2 (DCHB Part B). MLA: Ambala City — Nirmal Singh Mohra (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 5-Ambala City. Ambala Sadar (M Cl + OG, 104,974) and Ambala Cantt. (CB, 55,370) are separate Census towns of the same city and are NOT separately rowed; this row is the town-proper Ambala (M Cl). MyNeta prints the MLA as 'Nirmal Singh Mohra'. 4.18 km from the centreline.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.7951835,
+     30.357234
+    ]
+   },
+   "properties": {
+    "town": "Jandli",
+    "state": "Haryana",
+    "population_2011": 14397,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.9",
+    "population_density_per_sqkm": "4964.5",
+    "literacy_pct": "87.54",
+    "sex_ratio": 873,
+    "urban_pct": "44.38",
+    "rural_pct": "55.62",
+    "urban_rural_basis": "Ambala district, Census 2011 (urban 44.38%)",
+    "livelihoods": "{\"cultivators_pct\": 14.2, \"agricultural_labourers_pct\": 15.4, \"household_industry_pct\": 4.2, \"other_workers_pct\": 66.2, \"basis\": \"Ambala district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — two-thirds; agricultural labourers and cultivators about a seventh each.\"}",
+    "mla_name": "Nirmal Singh Mohra",
+    "mla_party": "INC",
+    "constituency": "Ambala City",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim village point (30.3572, 76.7952)",
+    "notes": "Jandli — Census town Jandli (CT), code 057510, Ambala district. Population 14,397 (M 7,686 / F 6,711); effective literacy 87.54% (literates 11,252). Area 2.9 km2 (DCHB Part B). MLA: Ambala City — Nirmal Singh Mohra (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 5-Ambala City. Census name Jandli (Part) (113) (CT). MLA: Jandli polling booths (booths 30-39) are listed in the Haryana CEO's Ambala City AC (No. 5) booth list (ceoharyana.gov.in, 2023) — not Ambala Cantt., as one gazetteer site claims. 7.82 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.5937658,
+     30.4776857
+    ]
+   },
+   "properties": {
+    "town": "Rajpura",
+    "state": "Punjab",
+    "population_2011": 92301,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "25.0",
+    "population_density_per_sqkm": "3692.0",
+    "literacy_pct": "86.42",
+    "sex_ratio": 909,
+    "urban_pct": "40.26",
+    "rural_pct": "59.74",
+    "urban_rural_basis": "Patiala district, Census 2011 (urban 40.26%)",
+    "livelihoods": "{\"cultivators_pct\": 17.1, \"agricultural_labourers_pct\": 13.5, \"household_industry_pct\": 3.6, \"other_workers_pct\": 65.8, \"basis\": \"Patiala district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — two-thirds; cultivators a sixth, agricultural labourers an eighth.\"}",
+    "mla_name": "Neena Mittal",
+    "mla_party": "AAP",
+    "constituency": "Rajpura",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim town point (30.4777, 76.5938)",
+    "notes": "Rajpura — Census town Rajpura (M Cl), code 800245, Patiala district. Population 92,301 (M 48,340 / F 43,961); effective literacy 86.42% (literates 71,192). Area 25.0 km2 (DCHB Part B). MLA: Rajpura — Neena Mittal (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 111-Rajpura. FLAGGED basin town: brief-listed, 14.52 km from the centreline — FAILS the 10 km corridor test, included only as a brief-listed town, flagged, not as a river town. 14.52 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.6120004,
+     30.3312684
+    ]
+   },
+   "properties": {
+    "town": "Ghanaur",
+    "state": "Punjab",
+    "population_2011": 6985,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "5.0",
+    "population_density_per_sqkm": "1397.0",
+    "literacy_pct": "72.44",
+    "sex_ratio": 900,
+    "urban_pct": "40.26",
+    "rural_pct": "59.74",
+    "urban_rural_basis": "Patiala district, Census 2011 (urban 40.26%)",
+    "livelihoods": "{\"cultivators_pct\": 17.1, \"agricultural_labourers_pct\": 13.5, \"household_industry_pct\": 3.6, \"other_workers_pct\": 65.8, \"basis\": \"Patiala district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — two-thirds; cultivators a sixth, agricultural labourers an eighth.\"}",
+    "mla_name": "Gurlal Ghanaur",
+    "mla_party": "AAP",
+    "constituency": "Ghanaur",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim village point (30.3313, 76.6120)",
+    "notes": "Ghanaur — Census town Ghanaur (NP), code 800244, Patiala district. Population 6,985 (M 3,677 / F 3,308); effective literacy 72.44% (literates 4,448). Area 5.0 km2 (DCHB Part B). MLA: Ghanaur — Gurlal Ghanaur (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 113-Ghanaur. Ghanaur (NP) is named in the Ghanaur AC extent (Delimitation Order 2008, Sch. XXIII: 'KCs Marda Pur, Harpalpur, Ghanaur, Ghanaur (NP) ...'). MyNeta prints the MLA as 'Gurlal Ghanaur'. 2.64 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8650398,
+     30.1471498
+    ]
+   },
+   "properties": {
+    "town": "Shahbad",
+    "state": "Haryana",
+    "population_2011": 42607,
+    "population_basis": "Census 2011 (MC)",
+    "area_km2": "16.0",
+    "population_density_per_sqkm": "2662.9",
+    "literacy_pct": "83.77",
+    "sex_ratio": 860,
+    "urban_pct": "28.95",
+    "rural_pct": "71.05",
+    "urban_rural_basis": "Kurukshetra district, Census 2011 (urban 28.95%)",
+    "livelihoods": "{\"cultivators_pct\": 20.5, \"agricultural_labourers_pct\": 25.5, \"household_industry_pct\": 2.0, \"other_workers_pct\": 52.0, \"basis\": \"Kurukshetra district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly half — agricultural labourers a quarter, cultivators a fifth; other work just over half.\"}",
+    "mla_name": "Ram Karan",
+    "mla_party": "INC",
+    "constituency": "Shahbad (SC)",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim administrative point (30.1471, 76.8650)",
+    "notes": "Shahbad — Census town Shahbad (MC), code 800370, Kurukshetra district. Population 42,607 (M 22,913 / F 19,694); effective literacy 83.77% (literates 32,048). Area 16.0 km2 (DCHB Part B). MLA: Shahbad (SC) — Ram Karan (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 12-Shahbad (SC). FLAGGED basin town: brief-listed, 27.83 km from the centreline — FAILS the 10 km corridor test, included only as a brief-listed town, flagged, not as a river town. 27.83 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.4007656,
+     30.3301995
+    ]
+   },
+   "properties": {
+    "town": "Patiala",
+    "state": "Punjab",
+    "population_2011": 446246,
+    "population_basis": "Census 2011 (M Corp. + OG)",
+    "area_km2": "70.0",
+    "population_density_per_sqkm": "6374.9",
+    "literacy_pct": "86.01",
+    "sex_ratio": 889,
+    "urban_pct": "40.26",
+    "rural_pct": "59.74",
+    "urban_rural_basis": "Patiala district, Census 2011 (urban 40.26%)",
+    "livelihoods": "{\"cultivators_pct\": 17.1, \"agricultural_labourers_pct\": 13.5, \"household_industry_pct\": 3.6, \"other_workers_pct\": 65.8, \"basis\": \"Patiala district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — two-thirds; cultivators a sixth, agricultural labourers an eighth.\"}",
+    "mla_name": "Ajit Pal Singh Kohli",
+    "mla_party": "AAP",
+    "constituency": "Patiala",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim city point (30.3302, 76.4008)",
+    "notes": "Patiala — Census town Patiala (M Corp. + OG), code 800242, Patiala district. Population 446,246 (M 236,198 / F 210,048); effective literacy 86.01% (literates 345,992). Area 70.0 km2 (DCHB Part B). MLA: Patiala — Ajit Pal Singh Kohli (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 115-Patiala. FLAGGED basin town: district HQ, 15.11 km from the centreline — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. The constituency is Patiala (115), not 'Patiala Urban'. 15.11 km from the centreline.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.4569821,
+     30.3016735
+    ]
+   },
+   "properties": {
+    "town": "Sanaur",
+    "state": "Punjab",
+    "population_2011": 21201,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "5.18",
+    "population_density_per_sqkm": "4092.9",
+    "literacy_pct": "77.02",
+    "sex_ratio": 878,
+    "urban_pct": "40.26",
+    "rural_pct": "59.74",
+    "urban_rural_basis": "Patiala district, Census 2011 (urban 40.26%)",
+    "livelihoods": "{\"cultivators_pct\": 17.1, \"agricultural_labourers_pct\": 13.5, \"household_industry_pct\": 3.6, \"other_workers_pct\": 65.8, \"basis\": \"Patiala district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — two-thirds; cultivators a sixth, agricultural labourers an eighth.\"}",
+    "mla_name": "Harmit Singh Pathanmajra",
+    "mla_party": "AAP",
+    "constituency": "Sanour",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim town point (30.3017, 76.4570)",
+    "notes": "Sanaur — Census town Sanaur (M Cl), code 800243, Patiala district. Population 21,201 (M 11,291 / F 9,910); effective literacy 77.02% (literates 14,582). Area 5.18 km2 (DCHB Part B). MLA: Sanour — Harmit Singh Pathanmajra (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 114-Sanour. Census spelling Sanaur (M Cl); the brief spells it Sanour. MLA: Sanaur (MCI) is named in the Sanour AC extent (Delimitation Order 2008, Sch. XXIII: 'KCs Sanour, Masingan, Dudhan Sadha, Bhunerheri, Kasba & Sanaur (MCI) of Patiala Tehsil') — NOT in Patiala Rural AC, whose extent is the Patiala MC wards 2-7 fringe. 9.02 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.8292228,
+     29.9930395
+    ]
+   },
+   "properties": {
+    "town": "Thanesar",
+    "state": "Haryana",
+    "population_2011": 155152,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "32.28",
+    "population_density_per_sqkm": "4806.4",
+    "literacy_pct": "85.09",
+    "sex_ratio": 847,
+    "urban_pct": "28.95",
+    "rural_pct": "71.05",
+    "urban_rural_basis": "Kurukshetra district, Census 2011 (urban 28.95%)",
+    "livelihoods": "{\"cultivators_pct\": 20.5, \"agricultural_labourers_pct\": 25.5, \"household_industry_pct\": 2.0, \"other_workers_pct\": 52.0, \"basis\": \"Kurukshetra district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly half — agricultural labourers a quarter, cultivators a fifth; other work just over half.\"}",
+    "mla_name": "Ashok Kumar Arora",
+    "mla_party": "INC",
+    "constituency": "Thanesar",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim administrative point (29.9930, 76.8292)",
+    "notes": "Thanesar — Census town Thanesar (M Cl), code 800372, Kurukshetra district. Population 155,152 (M 83,994 / F 71,158); effective literacy 85.09% (literates 118,326). Area 32.28 km2 (DCHB Part B). MLA: Thanesar — Ashok Kumar Arora (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 13-Thanesar. FLAGGED basin town: district HQ (Thanesar is the Kurukshetra district HQ town), 36.24 km from the centreline — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. 36.24 km from the centreline.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.5582773,
+     29.9988844
+    ]
+   },
+   "properties": {
+    "town": "Pehowa",
+    "state": "Haryana",
+    "population_2011": 38853,
+    "population_basis": "Census 2011 (MC)",
+    "area_km2": "7.5",
+    "population_density_per_sqkm": "5180.4",
+    "literacy_pct": "82.12",
+    "sex_ratio": 905,
+    "urban_pct": "28.95",
+    "rural_pct": "71.05",
+    "urban_rural_basis": "Kurukshetra district, Census 2011 (urban 28.95%)",
+    "livelihoods": "{\"cultivators_pct\": 20.5, \"agricultural_labourers_pct\": 25.5, \"household_industry_pct\": 2.0, \"other_workers_pct\": 52.0, \"basis\": \"Kurukshetra district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly half — agricultural labourers a quarter, cultivators a fifth; other work just over half.\"}",
+    "mla_name": "Mandeep Chatha",
+    "mla_party": "INC",
+    "constituency": "Pehowa",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim administrative point (29.9989, 76.5583)",
+    "notes": "Pehowa — Census town Pehowa (MC), code 800371, Kurukshetra district. Population 38,853 (M 20,397 / F 18,456); effective literacy 82.12% (literates 28,168). Area 7.5 km2 (DCHB Part B). MLA: Pehowa — Mandeep Chatha (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 14-Pehowa. FLAGGED basin town: brief-listed, 18.17 km from the centreline — FAILS the 10 km corridor test, included only as a brief-listed town, flagged, not as a river town. 18.17 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3338623,
+     30.048095
+    ]
+   },
+   "properties": {
+    "town": "Cheeka",
+    "state": "Haryana",
+    "population_2011": 38952,
+    "population_basis": "Census 2011 (MC)",
+    "area_km2": "30.72",
+    "population_density_per_sqkm": "1268.0",
+    "literacy_pct": "75.18",
+    "sex_ratio": 890,
+    "urban_pct": "21.97",
+    "rural_pct": "78.03",
+    "urban_rural_basis": "Kaithal district, Census 2011 (urban 21.97%)",
+    "livelihoods": "{\"cultivators_pct\": 34.2, \"agricultural_labourers_pct\": 22.9, \"household_industry_pct\": 2.5, \"other_workers_pct\": 40.3, \"basis\": \"Kaithal district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is well over half — cultivators a third, agricultural labourers nearly a quarter; other work two-fifths.\"}",
+    "mla_name": "Devender Hans",
+    "mla_party": "INC",
+    "constituency": "Guhla (SC)",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim town point (30.0481, 76.3339)",
+    "notes": "Cheeka — Census town Cheeka (MC), code 800374, Kaithal district. Population 38,952 (M 20,610 / F 18,342); effective literacy 75.18% (literates 25,477). Area 30.72 km2 (DCHB Part B). MLA: Guhla (SC) — Devender Hans (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 15-Guhla (SC). Cheeka is in Guhla Tehsil, hence Guhla (SC) AC. 5.24 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2024326,
+     30.1552451
+    ]
+   },
+   "properties": {
+    "town": "Samana",
+    "state": "Punjab",
+    "population_2011": 54072,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "5.5",
+    "population_density_per_sqkm": "9831.3",
+    "literacy_pct": "78.85",
+    "sex_ratio": 910,
+    "urban_pct": "40.26",
+    "rural_pct": "59.74",
+    "urban_rural_basis": "Patiala district, Census 2011 (urban 40.26%)",
+    "livelihoods": "{\"cultivators_pct\": 17.1, \"agricultural_labourers_pct\": 13.5, \"household_industry_pct\": 3.6, \"other_workers_pct\": 65.8, \"basis\": \"Patiala district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — two-thirds; cultivators a sixth, agricultural labourers an eighth.\"}",
+    "mla_name": "Chetan Singh Jouramajra",
+    "mla_party": "AAP",
+    "constituency": "Samana",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim supermarket-anchored point (30.1552, 76.2024)",
+    "notes": "Samana — Census town Samana (M Cl), code 800237, Patiala district. Population 54,072 (M 28,309 / F 25,763); effective literacy 78.85% (literates 37,897). Area 5.5 km2 (DCHB Part B). MLA: Samana — Chetan Singh Jouramajra (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 116-Samana. BORDERLINE: the Nominatim town point gives 9.37 km (in corridor); the Wikipedia town coordinate (30.1583, 76.1931) gives 10.06 km — the town sits astride the 10 km line. Included as in-corridor on the Nominatim point, the file's standard; on the Wikipedia point it would be a flagged basin town instead. Samana (MCI) is named in the Samana AC extent. 9.35 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8647369,
+     30.3708266
+    ]
+   },
+   "properties": {
+    "town": "Dhuri",
+    "state": "Punjab",
+    "population_2011": 55225,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "32.0",
+    "population_density_per_sqkm": "1725.8",
+    "literacy_pct": "81.68",
+    "sex_ratio": 889,
+    "urban_pct": "31.17",
+    "rural_pct": "68.83",
+    "urban_rural_basis": "Sangrur district, Census 2011 (urban 31.17%)",
+    "livelihoods": "{\"cultivators_pct\": 27.6, \"agricultural_labourers_pct\": 16.1, \"household_industry_pct\": 3.3, \"other_workers_pct\": 53.0, \"basis\": \"Sangrur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is just over half; cultivators over a quarter, agricultural labourers a sixth.\"}",
+    "mla_name": "Bhagwant Mann",
+    "mla_party": "AAP",
+    "constituency": "Dhuri",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim town point (30.3708, 75.8647)",
+    "notes": "Dhuri — Census town Dhuri (M Cl), code 800271, Sangrur district. Population 55,225 (M 29,231 / F 25,994); effective literacy 81.68% (literates 40,067). Area 32.0 km2 (DCHB Part B). MLA: Dhuri — Bhagwant Mann (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 107-Dhuri. FLAGGED basin town: brief-listed, 47.81 km from the centreline — FAILS the 10 km corridor test, included only as a brief-listed town, flagged, not as a river town. Dhuri is the Chief Minister's (Bhagwant Mann) constituency. 47.81 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8358123,
+     30.2432006
+    ]
+   },
+   "properties": {
+    "town": "Sangrur",
+    "state": "Punjab",
+    "population_2011": 88043,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "18.0",
+    "population_density_per_sqkm": "4891.3",
+    "literacy_pct": "83.54",
+    "sex_ratio": 876,
+    "urban_pct": "31.17",
+    "rural_pct": "68.83",
+    "urban_rural_basis": "Sangrur district, Census 2011 (urban 31.17%)",
+    "livelihoods": "{\"cultivators_pct\": 27.6, \"agricultural_labourers_pct\": 16.1, \"household_industry_pct\": 3.3, \"other_workers_pct\": 53.0, \"basis\": \"Sangrur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is just over half; cultivators over a quarter, agricultural labourers a sixth.\"}",
+    "mla_name": "Narinder Kaur Bharaj",
+    "mla_party": "AAP",
+    "constituency": "Sangrur",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim town point (30.2432, 75.8358)",
+    "notes": "Sangrur — Census town Sangrur (M Cl), code 800273, Sangrur district. Population 88,043 (M 46,931 / F 41,112); effective literacy 83.54% (literates 66,010). Area 18.0 km2 (DCHB Part B). MLA: Sangrur — Narinder Kaur Bharaj (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 108-Sangrur. FLAGGED basin town: district HQ, 40.80 km from the centreline — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. 40.8 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.1052561,
+     30.0206889
+    ]
+   },
+   "properties": {
+    "town": "Ghagga",
+    "state": "Punjab",
+    "population_2011": 10162,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "3.0",
+    "population_density_per_sqkm": "3387.3",
+    "literacy_pct": "66.01",
+    "sex_ratio": 903,
+    "urban_pct": "40.26",
+    "rural_pct": "59.74",
+    "urban_rural_basis": "Patiala district, Census 2011 (urban 40.26%)",
+    "livelihoods": "{\"cultivators_pct\": 17.1, \"agricultural_labourers_pct\": 13.5, \"household_industry_pct\": 3.6, \"other_workers_pct\": 65.8, \"basis\": \"Patiala district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — two-thirds; cultivators a sixth, agricultural labourers an eighth.\"}",
+    "mla_name": "Kulwant Singh Bazigar",
+    "mla_party": "AAP",
+    "constituency": "Shutrana (SC)",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim village point (30.0207, 76.1053)",
+    "notes": "Ghagga — Census town Ghagga (NP), code 800239, Patiala district. Population 10,162 (M 5,340 / F 4,822); effective literacy 66.01% (literates 5,883). Area 3.0 km2 (DCHB Part B). MLA: Shutrana (SC) — Kulwant Singh Bazigar (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 117-Shutrana (SC). Ghagga (NP) is named in the Shutrana (SC) AC extent (Delimitation Order 2008, Sch. XXIII: 'KCs Ghagga, Patran, Shutrana, Ghagga (NP) & Patran (NP) of Samana Tehsil'). 8.24 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3989903,
+     29.7996588
+    ]
+   },
+   "properties": {
+    "town": "Kaithal",
+    "state": "Haryana",
+    "population_2011": 144915,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "43.74",
+    "population_density_per_sqkm": "3313.1",
+    "literacy_pct": "79.24",
+    "sex_ratio": 887,
+    "urban_pct": "21.97",
+    "rural_pct": "78.03",
+    "urban_rural_basis": "Kaithal district, Census 2011 (urban 21.97%)",
+    "livelihoods": "{\"cultivators_pct\": 34.2, \"agricultural_labourers_pct\": 22.9, \"household_industry_pct\": 2.5, \"other_workers_pct\": 40.3, \"basis\": \"Kaithal district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is well over half — cultivators a third, agricultural labourers nearly a quarter; other work two-fifths.\"}",
+    "mla_name": "Aditya Surjewala",
+    "mla_party": "INC",
+    "constituency": "Kaithal",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim city point (29.7997, 76.3990)",
+    "notes": "Kaithal — Census town Kaithal (M Cl), code 800375, Kaithal district. Population 144,915 (M 76,794 / F 68,121); effective literacy 79.24% (literates 100,944). Area 43.74 km2 (DCHB Part B). MLA: Kaithal — Aditya Surjewala (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 17-Kaithal. FLAGGED basin town: district HQ, 24.43 km from the centreline — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. 24.43 km from the centreline.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.113789,
+     29.8326902
+    ]
+   },
+   "properties": {
+    "town": "Khanauri",
+    "state": "Punjab",
+    "population_2011": 14096,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "5.0",
+    "population_density_per_sqkm": "2819.2",
+    "literacy_pct": "70.17",
+    "sex_ratio": 918,
+    "urban_pct": "31.17",
+    "rural_pct": "68.83",
+    "urban_rural_basis": "Sangrur district, Census 2011 (urban 31.17%)",
+    "livelihoods": "{\"cultivators_pct\": 27.6, \"agricultural_labourers_pct\": 16.1, \"household_industry_pct\": 3.3, \"other_workers_pct\": 53.0, \"basis\": \"Sangrur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is just over half; cultivators over a quarter, agricultural labourers a sixth.\"}",
+    "mla_name": "Barinder Kumar Goyal",
+    "mla_party": "AAP",
+    "constituency": "Lehra",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim town point (29.8327, 76.1138)",
+    "notes": "Khanauri — Census town Khanauri (NP), code 800280, Sangrur district. Population 14,096 (M 7,348 / F 6,748); effective literacy 70.17% (literates 8,540). Area 5.0 km2 (DCHB Part B). MLA: Lehra — Barinder Kumar Goyal (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 99-Lehra. Khanauri is in Moonak Tehsil, hence Lehra AC (99-Lehra = Moonak Tehsil). 1.44 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.314082,
+     29.3152073
+    ]
+   },
+   "properties": {
+    "town": "Jind",
+    "state": "Haryana",
+    "population_2011": 167592,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "42.0",
+    "population_density_per_sqkm": "3990.3",
+    "literacy_pct": "82.5",
+    "sex_ratio": 878,
+    "urban_pct": "22.9",
+    "rural_pct": "77.1",
+    "urban_rural_basis": "Jind district, Census 2011 (urban 22.9%)",
+    "livelihoods": "{\"cultivators_pct\": 44.0, \"agricultural_labourers_pct\": 19.5, \"household_industry_pct\": 1.7, \"other_workers_pct\": 34.7, \"basis\": \"Jind district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — cultivators over two-fifths, agricultural labourers a fifth; other work a third.\"}",
+    "mla_name": "Dr Krishan Lal Middha",
+    "mla_party": "BJP",
+    "constituency": "Jind",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim city point (29.3152, 76.3141)",
+    "notes": "Jind — Census town Jind (M Cl), code 800393, Jind district. Population 167,592 (M 89,253 / F 78,339); effective literacy 82.5% (literates 122,019). Area 42.0 km2 (DCHB Part B). MLA: Jind — Dr Krishan Lal Middha (BJP), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 36-Jind. FLAGGED basin town: district HQ, 61.78 km from the centreline — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. 61.78 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.0754066,
+     29.5830598
+    ]
+   },
+   "properties": {
+    "town": "Narwana",
+    "state": "Haryana",
+    "population_2011": 62090,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "6.0",
+    "population_density_per_sqkm": "10348.3",
+    "literacy_pct": "76.28",
+    "sex_ratio": 880,
+    "urban_pct": "22.9",
+    "rural_pct": "77.1",
+    "urban_rural_basis": "Jind district, Census 2011 (urban 22.9%)",
+    "livelihoods": "{\"cultivators_pct\": 44.0, \"agricultural_labourers_pct\": 19.5, \"household_industry_pct\": 1.7, \"other_workers_pct\": 34.7, \"basis\": \"Jind district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — cultivators over two-fifths, agricultural labourers a fifth; other work a third.\"}",
+    "mla_name": "Krishan Kumar",
+    "mla_party": "BJP",
+    "constituency": "Narwana (SC)",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim administrative point (29.5831, 76.0754)",
+    "notes": "Narwana — Census town Narwana (M Cl), code 800391, Jind district. Population 62,090 (M 33,024 / F 29,066); effective literacy 76.28% (literates 41,693). Area 6.0 km2 (DCHB Part B). MLA: Narwana (SC) — Krishan Kumar (BJP), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 38-Narwana (SC). FLAGGED basin town: brief-listed, 25.69 km from the centreline — FAILS the 10 km corridor test, included only as a brief-listed town, flagged, not as a river town. 25.69 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.9042326,
+     29.7107922
+    ]
+   },
+   "properties": {
+    "town": "Tohana",
+    "state": "Haryana",
+    "population_2011": 63871,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "13.76",
+    "population_density_per_sqkm": "4641.8",
+    "literacy_pct": "75.5",
+    "sex_ratio": 895,
+    "urban_pct": "19.06",
+    "rural_pct": "80.94",
+    "urban_rural_basis": "Fatehabad district, Census 2011 (urban 19.06%)",
+    "livelihoods": "{\"cultivators_pct\": 35.8, \"agricultural_labourers_pct\": 26.6, \"household_industry_pct\": 1.8, \"other_workers_pct\": 35.8, \"basis\": \"Fatehabad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly two-thirds — cultivators over a third, agricultural labourers over a quarter; other work just over a third.\"}",
+    "mla_name": "Paramvir Singh",
+    "mla_party": "INC",
+    "constituency": "Tohana",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim town point (29.7108, 75.9042)",
+    "notes": "Tohana — Census town Tohana (M Cl), code 800397, Fatehabad district. Population 63,871 (M 33,701 / F 30,170); effective literacy 75.5% (literates 42,244). Area 13.76 km2 (DCHB Part B). MLA: Tohana — Paramvir Singh (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 39-Tohana. Tohana town is in Tohana Tehsil, hence Tohana AC. 8.19 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8912372,
+     29.8200935
+    ]
+   },
+   "properties": {
+    "town": "Moonak",
+    "state": "Punjab",
+    "population_2011": 18141,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "5.5",
+    "population_density_per_sqkm": "3298.4",
+    "literacy_pct": "67.68",
+    "sex_ratio": 915,
+    "urban_pct": "31.17",
+    "rural_pct": "68.83",
+    "urban_rural_basis": "Sangrur district, Census 2011 (urban 31.17%)",
+    "livelihoods": "{\"cultivators_pct\": 27.6, \"agricultural_labourers_pct\": 16.1, \"household_industry_pct\": 3.3, \"other_workers_pct\": 53.0, \"basis\": \"Sangrur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is just over half; cultivators over a quarter, agricultural labourers a sixth.\"}",
+    "mla_name": "Barinder Kumar Goyal",
+    "mla_party": "AAP",
+    "constituency": "Lehra",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim town point (29.8201, 75.8912)",
+    "notes": "Moonak — Census town Moonak (NP), code 800279, Sangrur district. Population 18,141 (M 9,475 / F 8,666); effective literacy 67.68% (literates 10,704). Area 5.5 km2 (DCHB Part B). MLA: Lehra — Barinder Kumar Goyal (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 99-Lehra. Moonak has no AC of its own name: the town is in Moonak Tehsil, which is the extent of Lehra AC (Delimitation Order 2008, Sch. XXIII, 99-Lehra = Moonak Tehsil). No 'Moonak' constituency exists — the name appears only as a candidate surname (Gulzar Singh Moonak, Dirba runner-up 2022). 0.84 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8000781,
+     29.9371188
+    ]
+   },
+   "properties": {
+    "town": "Lehragaga",
+    "state": "Punjab",
+    "population_2011": 22588,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "8.5",
+    "population_density_per_sqkm": "2657.4",
+    "literacy_pct": "75.72",
+    "sex_ratio": 882,
+    "urban_pct": "31.17",
+    "rural_pct": "68.83",
+    "urban_rural_basis": "Sangrur district, Census 2011 (urban 31.17%)",
+    "livelihoods": "{\"cultivators_pct\": 27.6, \"agricultural_labourers_pct\": 16.1, \"household_industry_pct\": 3.3, \"other_workers_pct\": 53.0, \"basis\": \"Sangrur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is just over half; cultivators over a quarter, agricultural labourers a sixth.\"}",
+    "mla_name": "Barinder Kumar Goyal",
+    "mla_party": "AAP",
+    "constituency": "Lehra",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim town point (29.9371, 75.8001)",
+    "notes": "Lehragaga — Census town Lehragaga (M Cl), code 800278, Sangrur district. Population 22,588 (M 12,003 / F 10,585); effective literacy 75.72% (literates 15,052). Area 8.5 km2 (DCHB Part B). MLA: Lehra — Barinder Kumar Goyal (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 99-Lehra. FLAGGED basin town: brief-listed, 16.33 km from the centreline — FAILS the 10 km corridor test, included only as a brief-listed town, flagged, not as a river town. Town Lehragaga; constituency Lehra (99). 16.33 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.833381,
+     29.800768
+    ]
+   },
+   "properties": {
+    "town": "Jakhal Mandi",
+    "state": "Haryana",
+    "population_2011": 7788,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "1.42",
+    "population_density_per_sqkm": "5484.5",
+    "literacy_pct": "85.69",
+    "sex_ratio": 905,
+    "urban_pct": "19.06",
+    "rural_pct": "80.94",
+    "urban_rural_basis": "Fatehabad district, Census 2011 (urban 19.06%)",
+    "livelihoods": "{\"cultivators_pct\": 35.8, \"agricultural_labourers_pct\": 26.6, \"household_industry_pct\": 1.8, \"other_workers_pct\": 35.8, \"basis\": \"Fatehabad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly two-thirds — cultivators over a third, agricultural labourers over a quarter; other work just over a third.\"}",
+    "mla_name": "Paramvir Singh",
+    "mla_party": "INC",
+    "constituency": "Tohana",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Wikipedia town coordinate (29.800768, 75.833381)",
+    "notes": "Jakhal Mandi — Census town Jakhal Mandi (CT), code 060411, Fatehabad district. Population 7,788 (M 4,088 / F 3,700); effective literacy 85.69% (literates 5,900). Area 1.42 km2 (DCHB Part B). MLA: Tohana — Paramvir Singh (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 39-Tohana. DCHB prints Jhakal Mandi (CT), code 060411. Coordinate is the Wikipedia town coordinate; Nominatim has no pick. Jakhal is in Tohana Tehsil, hence Tohana AC. 1.57 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.6815153,
+     30.1005325
+    ]
+   },
+   "properties": {
+    "town": "Cheema",
+    "state": "Punjab",
+    "population_2011": 11615,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "7.5",
+    "population_density_per_sqkm": "1548.7",
+    "literacy_pct": "62.09",
+    "sex_ratio": 861,
+    "urban_pct": "31.17",
+    "rural_pct": "68.83",
+    "urban_rural_basis": "Sangrur district, Census 2011 (urban 31.17%)",
+    "livelihoods": "{\"cultivators_pct\": 27.6, \"agricultural_labourers_pct\": 16.1, \"household_industry_pct\": 3.3, \"other_workers_pct\": 53.0, \"basis\": \"Sangrur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is just over half; cultivators over a quarter, agricultural labourers a sixth.\"}",
+    "mla_name": "Aman Arora",
+    "mla_party": "AAP",
+    "constituency": "Sunam",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim town point (30.1005, 75.6815)",
+    "notes": "Cheema — Census town Cheema (NP), code 800275, Sangrur district. Population 11,615 (M 6,241 / F 5,374); effective literacy 62.09% (literates 6,450). Area 7.5 km2 (DCHB Part B). MLA: Sunam — Aman Arora (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 101-Sunam. FLAGGED basin town: brief-listed, 35.92 km from the centreline — FAILS the 10 km corridor test, included only as a brief-listed town, flagged, not as a river town. Cheema (NP) is named in the Sunam AC extent ('KC Cheema, Cheema (NP), Sunam (MCI+OG) of Sunam Tehsil'), hence Sunam AC — not Lehragaga/Lehra. 35.92 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7292303,
+     29.1562688
+    ]
+   },
+   "properties": {
+    "town": "Hisar",
+    "state": "Haryana",
+    "population_2011": 307024,
+    "population_basis": "Census 2011 (M Cl + OG)",
+    "area_km2": "49.43",
+    "population_density_per_sqkm": "6211.3",
+    "literacy_pct": "84.65",
+    "sex_ratio": 844,
+    "urban_pct": "31.74",
+    "rural_pct": "68.26",
+    "urban_rural_basis": "Hisar district, Census 2011 (urban 31.74%)",
+    "livelihoods": "{\"cultivators_pct\": 37.8, \"agricultural_labourers_pct\": 20.9, \"household_industry_pct\": 2.3, \"other_workers_pct\": 39.1, \"basis\": \"Hisar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly three-fifths — cultivators nearly two-fifths, agricultural labourers a fifth; other work just under two-fifths.\"}",
+    "mla_name": "Savitri Jindal",
+    "mla_party": "IND",
+    "constituency": "Hisar",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim city point (29.1563, 75.7292)",
+    "notes": "Hisar — Census town Hisar (M Cl + OG), code 800405, Hisar district. Population 307,024 (M 166,494 / F 140,530); effective literacy 84.65% (literates 230,648). Area 49.43 km2 (DCHB Part B). MLA: Hisar — Savitri Jindal (IND), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 47-Hisar. FLAGGED basin town: district HQ and the largest city in the Ghaggar belt, 59.16 km from the centreline — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. 59.16 km from the centreline.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.5183068,
+     29.6930173
+    ]
+   },
+   "properties": {
+    "town": "Ratia",
+    "state": "Haryana",
+    "population_2011": 37152,
+    "population_basis": "Census 2011 (MC)",
+    "area_km2": "9.2",
+    "population_density_per_sqkm": "4038.3",
+    "literacy_pct": "72.89",
+    "sex_ratio": 911,
+    "urban_pct": "19.06",
+    "rural_pct": "80.94",
+    "urban_rural_basis": "Fatehabad district, Census 2011 (urban 19.06%)",
+    "livelihoods": "{\"cultivators_pct\": 35.8, \"agricultural_labourers_pct\": 26.6, \"household_industry_pct\": 1.8, \"other_workers_pct\": 35.8, \"basis\": \"Fatehabad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly two-thirds — cultivators over a third, agricultural labourers over a quarter; other work just over a third.\"}",
+    "mla_name": "Jarnail Singh",
+    "mla_party": "INC",
+    "constituency": "Ratia (SC)",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim administrative point (29.6930, 75.5183)",
+    "notes": "Ratia — Census town Ratia (MC), code 800396, Fatehabad district. Population 37,152 (M 19,437 / F 17,715); effective literacy 72.89% (literates 23,667). Area 9.2 km2 (DCHB Part B). MLA: Ratia (SC) — Jarnail Singh (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 41-Ratia (SC). Ratia town is in Ratia Tehsil, hence Ratia (SC) AC. 2.04 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.4022224,
+     29.9946852
+    ]
+   },
+   "properties": {
+    "town": "Mansa",
+    "state": "Punjab",
+    "population_2011": 82956,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "21.67",
+    "population_density_per_sqkm": "3828.1",
+    "literacy_pct": "77.43",
+    "sex_ratio": 882,
+    "urban_pct": "21.25",
+    "rural_pct": "78.75",
+    "urban_rural_basis": "Mansa district, Census 2011 (urban 21.25%)",
+    "livelihoods": "{\"cultivators_pct\": 32.3, \"agricultural_labourers_pct\": 27.5, \"household_industry_pct\": 4.1, \"other_workers_pct\": 36.1, \"basis\": \"Mansa district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is three-fifths — cultivators a third, agricultural labourers over a quarter; other work just over a third.\"}",
+    "mla_name": "Vijay Singla",
+    "mla_party": "AAP",
+    "constituency": "Mansa",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim city point (29.9947, 75.4022)",
+    "notes": "Mansa — Census town Mansa (M Cl), code 800236, Mansa district. Population 82,956 (M 44,089 / F 38,867); effective literacy 77.43% (literates 57,260). Area 21.67 km2 (DCHB Part B). MLA: Mansa — Vijay Singla (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 96-Mansa. FLAGGED basin town: district HQ, 27.53 km from the centreline — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. 27.53 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.4294164,
+     29.5118108
+    ]
+   },
+   "properties": {
+    "town": "Fatehabad",
+    "state": "Haryana",
+    "population_2011": 70777,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "10.36",
+    "population_density_per_sqkm": "6831.8",
+    "literacy_pct": "81.96",
+    "sex_ratio": 896,
+    "urban_pct": "19.06",
+    "rural_pct": "80.94",
+    "urban_rural_basis": "Fatehabad district, Census 2011 (urban 19.06%)",
+    "livelihoods": "{\"cultivators_pct\": 35.8, \"agricultural_labourers_pct\": 26.6, \"household_industry_pct\": 1.8, \"other_workers_pct\": 35.8, \"basis\": \"Fatehabad district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly two-thirds — cultivators over a third, agricultural labourers over a quarter; other work just over a third.\"}",
+    "mla_name": "Balwan Singh Doulatpuria",
+    "mla_party": "INC",
+    "constituency": "Fatehabad",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim administrative point (29.5118, 75.4294)",
+    "notes": "Fatehabad — Census town Fatehabad (M Cl), code 800398, Fatehabad district. Population 70,777 (M 37,320 / F 33,457); effective literacy 81.96% (literates 51,236). Area 10.36 km2 (DCHB Part B). MLA: Fatehabad — Balwan Singh Doulatpuria (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 40-Fatehabad. FLAGGED basin town: district HQ, 21.02 km from the centreline — FAILS the 10 km corridor test, included only as the district HQ, flagged, not as a river town. 21.02 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.23753,
+     29.6934466
+    ]
+   },
+   "properties": {
+    "town": "Sardulgarh",
+    "state": "Punjab",
+    "population_2011": 19219,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": "8.0",
+    "population_density_per_sqkm": "2402.4",
+    "literacy_pct": "72.63",
+    "sex_ratio": 908,
+    "urban_pct": "21.25",
+    "rural_pct": "78.75",
+    "urban_rural_basis": "Mansa district, Census 2011 (urban 21.25%)",
+    "livelihoods": "{\"cultivators_pct\": 32.3, \"agricultural_labourers_pct\": 27.5, \"household_industry_pct\": 4.1, \"other_workers_pct\": 36.1, \"basis\": \"Mansa district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is three-fifths — cultivators a third, agricultural labourers over a quarter; other work just over a third.\"}",
+    "mla_name": "Gurpreet Singh Banawali",
+    "mla_party": "AAP",
+    "constituency": "Sardulgarh",
+    "mla_election_year": "2022",
+    "mla_source": "MyNeta Punjab Assembly Election 2022 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Punjab Assembly Election 2022)",
+    "coord_source": "Nominatim town point (29.6934, 75.2375)",
+    "notes": "Sardulgarh — Census town Sardulgarh (NP), code 800232, Mansa district. Population 19,219 (M 10,072 / F 9,147); effective literacy 72.63% (literates 12,252). Area 8.0 km2 (DCHB Part B). MLA: Sardulgarh — Gurpreet Singh Banawali (AAP), 2022. Delimitation: ECI Delimitation Order 2008 Schedule XXIII, 97-Sardulgarh. Sardulgarh town is in Sardulgarh Tehsil, hence Sardulgarh AC. The closest town to the centreline in the file. 0.62 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.9343591,
+     29.8223648
+    ]
+   },
+   "properties": {
+    "town": "Kalanwali",
+    "state": "Haryana",
+    "population_2011": 22095,
+    "population_basis": "Census 2011 (MC)",
+    "area_km2": "8.5",
+    "population_density_per_sqkm": "2599.4",
+    "literacy_pct": "76.46",
+    "sex_ratio": 890,
+    "urban_pct": "24.65",
+    "rural_pct": "75.35",
+    "urban_rural_basis": "Sirsa district, Census 2011 (urban 24.65%)",
+    "livelihoods": "{\"cultivators_pct\": 32.7, \"agricultural_labourers_pct\": 29.3, \"household_industry_pct\": 2.4, \"other_workers_pct\": 35.6, \"basis\": \"Sirsa district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly two-thirds — cultivators a third, agricultural labourers nearly three-tenths; other work just over a third.\"}",
+    "mla_name": "Shishpal Keharwala",
+    "mla_party": "INC",
+    "constituency": "Kalanwali (SC)",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim administrative point (29.8224, 74.9344)",
+    "notes": "Kalanwali — Census town Kalanwali (MC), code 800400, Sirsa district. Population 22,095 (M 11,690 / F 10,405); effective literacy 76.46% (literates 14,836). Area 8.5 km2 (DCHB Part B). MLA: Kalanwali (SC) — Shishpal Keharwala (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 42-Kalanwali (SC). FLAGGED basin town: brief-listed, 25.94 km from the centreline — FAILS the 10 km corridor test, included only as a brief-listed town, flagged, not as a river town. 25.94 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.0377649,
+     29.5372849
+    ]
+   },
+   "properties": {
+    "town": "Sirsa",
+    "state": "Haryana",
+    "population_2011": 182534,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "24.43",
+    "population_density_per_sqkm": "7471.7",
+    "literacy_pct": "81.36",
+    "sex_ratio": 898,
+    "urban_pct": "24.65",
+    "rural_pct": "75.35",
+    "urban_rural_basis": "Sirsa district, Census 2011 (urban 24.65%)",
+    "livelihoods": "{\"cultivators_pct\": 32.7, \"agricultural_labourers_pct\": 29.3, \"household_industry_pct\": 2.4, \"other_workers_pct\": 35.6, \"basis\": \"Sirsa district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly two-thirds — cultivators a third, agricultural labourers nearly three-tenths; other work just over a third.\"}",
+    "mla_name": "Gokul Setia",
+    "mla_party": "INC",
+    "constituency": "Sirsa",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim city point (29.5373, 75.0378)",
+    "notes": "Sirsa — Census town Sirsa (M Cl), code 800401, Sirsa district. Population 182,534 (M 96,175 / F 86,359); effective literacy 81.36% (literates 131,570). Area 24.43 km2 (DCHB Part B). MLA: Sirsa — Gokul Setia (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 45-Sirsa. MLA verified in only 1 MyNeta sort (candidate); corroborated by Wikipedia (Sirsa Assembly constituency page: incumbent Gokul Setia, INC, elected 2024, 79,020 votes). 6.05 km from the centreline.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.6579499,
+     29.444108
+    ]
+   },
+   "properties": {
+    "town": "Ellenabad",
+    "state": "Haryana",
+    "population_2011": 36623,
+    "population_basis": "Census 2011 (MC)",
+    "area_km2": "2.72",
+    "population_density_per_sqkm": "13464.3",
+    "literacy_pct": "75.19",
+    "sex_ratio": 884,
+    "urban_pct": "24.65",
+    "rural_pct": "75.35",
+    "urban_rural_basis": "Sirsa district, Census 2011 (urban 24.65%)",
+    "livelihoods": "{\"cultivators_pct\": 32.7, \"agricultural_labourers_pct\": 29.3, \"household_industry_pct\": 2.4, \"other_workers_pct\": 35.6, \"basis\": \"Sirsa district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly two-thirds — cultivators a third, agricultural labourers nearly three-tenths; other work just over a third.\"}",
+    "mla_name": "Bharat Singh Beniwal",
+    "mla_party": "INC",
+    "constituency": "Ellenabad",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim station point (29.4441, 74.6579)",
+    "notes": "Ellenabad — Census town Ellenabad (MC), code 800403, Sirsa district. Population 36,623 (M 19,441 / F 17,182); effective literacy 75.19% (literates 24,171). Area 2.72 km2 (DCHB Part B). MLA: Ellenabad — Bharat Singh Beniwal (INC), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 46-Ellenabad. Ellenabad town is in Ellenabad Tehsil, hence Ellenabad AC. CORRECTED at assembly (2026-11-29): 23.23 km from the final river line. The map's centreline ends at Ottu barrage and Ellenabad stands on the Nali course downstream of Ottu, so it is a FLAGGED basin town, not in-corridor. The 8.49 km figure was measured against a provisional line that included the Nali course past Ottu.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.7337535,
+     29.5696836
+    ]
+   },
+   "properties": {
+    "town": "Rania",
+    "state": "Haryana",
+    "population_2011": 25123,
+    "population_basis": "Census 2011 (MC)",
+    "area_km2": "10.63",
+    "population_density_per_sqkm": "2363.4",
+    "literacy_pct": "70.3",
+    "sex_ratio": 892,
+    "urban_pct": "24.65",
+    "rural_pct": "75.35",
+    "urban_rural_basis": "Sirsa district, Census 2011 (urban 24.65%)",
+    "livelihoods": "{\"cultivators_pct\": 32.7, \"agricultural_labourers_pct\": 29.3, \"household_industry_pct\": 2.4, \"other_workers_pct\": 35.6, \"basis\": \"Sirsa district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly two-thirds — cultivators a third, agricultural labourers nearly three-tenths; other work just over a third.\"}",
+    "mla_name": "Arjun Chautala",
+    "mla_party": "INLD",
+    "constituency": "Rania",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim administrative point (29.5697, 74.7338)",
+    "notes": "Rania — Census town Rania (MC), code 800402, Sirsa district. Population 25,123 (M 13,281 / F 11,842); effective literacy 70.3% (literates 15,299). Area 10.63 km2 (DCHB Part B). MLA: Rania — Arjun Chautala (INLD), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 44-Rania. Rania town is in Rania Tehsil, hence Rania AC. CORRECTED at assembly (2026-11-29): 17.83 km from the final river line. The map's centreline ends at Ottu barrage and Rania stands on the Nali course downstream of Ottu, so it is a FLAGGED basin town, not in-corridor. The 6.76 km figure was measured against a provisional line that included the Nali course past Ottu.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.702937,
+     29.9657112
+    ]
+   },
+   "properties": {
+    "town": "Mandi Dabwali",
+    "state": "Haryana",
+    "population_2011": 52873,
+    "population_basis": "Census 2011 (MC)",
+    "area_km2": "12.7",
+    "population_density_per_sqkm": "4163.2",
+    "literacy_pct": "79.58",
+    "sex_ratio": 901,
+    "urban_pct": "24.65",
+    "rural_pct": "75.35",
+    "urban_rural_basis": "Sirsa district, Census 2011 (urban 24.65%)",
+    "livelihoods": "{\"cultivators_pct\": 32.7, \"agricultural_labourers_pct\": 29.3, \"household_industry_pct\": 2.4, \"other_workers_pct\": 35.6, \"basis\": \"Sirsa district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly two-thirds — cultivators a third, agricultural labourers nearly three-tenths; other work just over a third.\"}",
+    "mla_name": "Aditya Devilal",
+    "mla_party": "INLD",
+    "constituency": "Dabwali",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Haryana Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Haryana Assembly Election 2024)",
+    "coord_source": "Nominatim town point (29.9657, 74.7029)",
+    "notes": "Mandi Dabwali — Census town Mandi Dabwali (MC), code 800399, Sirsa district. Population 52,873 (M 27,818 / F 25,055); effective literacy 79.58% (literates 37,386). Area 12.7 km2 (DCHB Part B). MLA: Dabwali — Aditya Devilal (INLD), 2024. Delimitation: ECI Delimitation Order 2008 Schedule X, 43-Dabwali. FLAGGED basin town: brief-listed, 50.53 km from the centreline — FAILS the 10 km corridor test, included only as a brief-listed town, flagged, not as a river town. 50.53 km from the centreline. CORRECTED at assembly (2026-11-29): 50.53 km from the final river line (was 50.53 km against the provisional line). Still a FLAGGED basin town.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2916478,
+     29.6217433
+    ]
+   },
+   "properties": {
+    "town": "Hanumangarh",
+    "state": "Rajasthan",
+    "population_2011": 150958,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "13.42",
+    "population_density_per_sqkm": "11248.7",
+    "literacy_pct": "76.88",
+    "sex_ratio": 894,
+    "urban_pct": "19.75",
+    "rural_pct": "80.25",
+    "urban_rural_basis": "Hanumangarh district, Census 2011 (urban 19.75%)",
+    "livelihoods": "{\"cultivators_pct\": 44.4, \"agricultural_labourers_pct\": 20.0, \"household_industry_pct\": 1.7, \"other_workers_pct\": 34.0, \"basis\": \"Hanumangarh district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — cultivators over two-fifths, agricultural labourers a fifth; other work a third.\"}",
+    "mla_name": "Ganeshraj Bansal",
+    "mla_party": "IND",
+    "constituency": "Hanumangarh",
+    "mla_election_year": "2023",
+    "mla_source": "MyNeta Rajasthan Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Rajasthan Assembly Election 2023)",
+    "coord_source": "Nominatim city point (29.6217, 74.2916)",
+    "notes": "Hanumangarh — Census town Hanumangarh (M Cl), code 800455, Hanumangarh district. Population 150,958 (M 79,709 / F 71,249); effective literacy 76.88% (literates 102,149). Area 13.42 km2 (DCHB Part B). MLA: Hanumangarh — Ganeshraj Bansal (IND), 2023. Delimitation: ECI Delimitation Order 2008 Schedule XXIV, 8-Hanumangarh. Hanumangarh is 2.65 km from the Nali (natural) course of the Ghaggar; it is 17.10 km from the Ghaggar Diversion Channel line that the OSM relation follows south of the town. At Hanumangarh's 24 RD point the river splits: the natural Nali course runs towards Pilibanga-Anupgarh and into Pakistan, the artificial Diversion Channel runs through Rawatsar into desert depressions (Bhaskar). 2.65 km from the centreline. CORRECTED at assembly (2026-11-29): 60.06 km from the final river line. The map's centreline ends at Ottu barrage; Hanumangarh stands on the Nali/Channel course downstream of Ottu, so it is a FLAGGED basin town (district HQ + STP town), not in-corridor. The 2.65 km figure was its distance to the natural Nali course, which is outside the map's river line.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.4016,
+     29.2631
+    ]
+   },
+   "properties": {
+    "town": "Rawatsar",
+    "state": "Rajasthan",
+    "population_2011": 35102,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "6.44",
+    "population_density_per_sqkm": "5450.6",
+    "literacy_pct": "69.16",
+    "sex_ratio": 917,
+    "urban_pct": "19.75",
+    "rural_pct": "80.25",
+    "urban_rural_basis": "Hanumangarh district, Census 2011 (urban 19.75%)",
+    "livelihoods": "{\"cultivators_pct\": 44.4, \"agricultural_labourers_pct\": 20.0, \"household_industry_pct\": 1.7, \"other_workers_pct\": 34.0, \"basis\": \"Hanumangarh district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — cultivators over two-fifths, agricultural labourers a fifth; other work a third.\"}",
+    "mla_name": "Vinod Kumar",
+    "mla_party": "INC",
+    "constituency": "Pilibanga (SC)",
+    "mla_election_year": "2023",
+    "mla_source": "MyNeta Rajasthan Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Rajasthan Assembly Election 2023)",
+    "coord_source": "Nominatim town point (29.2631, 74.4016)",
+    "notes": "Rawatsar — Census town Rawatsar (M), code 800457, Hanumangarh district. Population 35,102 (M 18,308 / F 16,794); effective literacy 69.16% (literates 21,022). Area 6.44 km2 (DCHB Part B). MLA: Pilibanga (SC) — Vinod Kumar (INC), 2023. Delimitation: ECI Delimitation Order 2008 Schedule XXIV, 9-Pilibanga (SC). FLAGGED basin town: 53.74 km from the centreline — just outside the corridor, included as the Ghaggar Diversion Channel town (the Diversion Channel runs through Rawatsar into desert depressions; Bhaskar). MLA: Rawatsar (MB) is named in the Pilibanga (SC) AC extent ('Tehsil Pilibanga; Tehsil Rawatsar (Partly) — (I) ILRC Rawatsar including Municipal Board Rawatsar'). 53.74 km from the centreline. CORRECTED at assembly (2026-11-29): 53.74 km from the final river line (was 53.74 km against the provisional line). Still a FLAGGED basin town.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.0790249,
+     29.4916223
+    ]
+   },
+   "properties": {
+    "town": "Pilibanga",
+    "state": "Rajasthan",
+    "population_2011": 37288,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "29.53",
+    "population_density_per_sqkm": "1262.7",
+    "literacy_pct": "69.86",
+    "sex_ratio": 893,
+    "urban_pct": "19.75",
+    "rural_pct": "80.25",
+    "urban_rural_basis": "Hanumangarh district, Census 2011 (urban 19.75%)",
+    "livelihoods": "{\"cultivators_pct\": 44.4, \"agricultural_labourers_pct\": 20.0, \"household_industry_pct\": 1.7, \"other_workers_pct\": 34.0, \"basis\": \"Hanumangarh district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — cultivators over two-fifths, agricultural labourers a fifth; other work a third.\"}",
+    "mla_name": "Vinod Kumar",
+    "mla_party": "INC",
+    "constituency": "Pilibanga (SC)",
+    "mla_election_year": "2023",
+    "mla_source": "MyNeta Rajasthan Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Rajasthan Assembly Election 2023)",
+    "coord_source": "Nominatim town point (29.4916, 74.0790)",
+    "notes": "Pilibanga — Census town Pilibanga (M), code 800456, Hanumangarh district. Population 37,288 (M 19,697 / F 17,591); effective literacy 69.86% (literates 22,735). Area 29.53 km2 (DCHB Part B). MLA: Pilibanga (SC) — Vinod Kumar (INC), 2023. Delimitation: ECI Delimitation Order 2008 Schedule XXIV, 9-Pilibanga (SC). Pilibanga stands on the Nali (natural) course of the Ghaggar past Hanumangarh — 2.99 km from the Nali line, 17.95 km from the Diversion Channel line in the OSM relation. 78.85 km from the final river line. CORRECTED at assembly (2026-11-29): 78.85 km from the final river line — the furthest flagged inclusion in the project so far (beyond Gandak's Gorakhpur 69.99 km). Pilibanga stands on the Nali course downstream of Ottu, so it is a FLAGGED basin town, not in-corridor. The 2.99 km figure was its distance to the natural Nali course, which is outside the map's river line.",
+    "featured": "False"
+   }
+  }
+ ]
+}

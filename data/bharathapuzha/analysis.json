@@ -1,0 +1,139 @@
+{
+ "river": {
+  "name": "Bharathapuzha",
+  "osm_relation": 20748018,
+  "centreline_length_km": 98.8,
+  "published_length_km": 90.97,
+  "length_note": "OSM centreline (Bharathapuzha proper, Parli to Ponnani mouth) 98.8 km vs published 90.97 km for the same Parli–Ponnani stretch (FOB Nila) (+7.8 km, +8.6%). Published ~209 km (Wikipedia) is the TOTAL including ~116 km of Chitturpuzha/Kannadipuzha headwaters upstream of Parli — NOT comparable with this line; the OSM whole-system total (Aliyar→Ponnani) is 218.0 km, +4.3% vs 209. Line was not clipped. See river_NOTES.md.",
+  "from": {
+   "place": "Parli (Parali Sangamam) confluence of the Kannadipuzha (Chitturpuzha) and Kalpathipuzha, near Parli, Palakkad, Kerala",
+   "coordinates": [
+    76.5565967,
+    10.7952417
+   ]
+  },
+  "to": {
+   "place": "Arabian Sea (Lakshadweep Sea) at the Ponnani mouth (azhi), Ponnani, Malappuram, Kerala",
+   "coordinates": [
+    75.9114273,
+    10.7874003
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 1971
+ },
+ "drains": {
+  "count": 0,
+  "by_data_status": {
+   "measured": 0,
+   "estimated": 0,
+   "unmeasured": 0
+  },
+  "measured": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No measured drain exists for the Bharathapuzha: no flow figure is published for any Bharathapuzha drain in any source checked."
+  },
+  "estimated": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No estimated drains: no town sewage total exists for any Bharathapuzha town, so nothing can be apportioned (Brahmani/Kosi/Pennar precedent). Statewide Kerala generation (3,999 MLD) is not apportionable to a river."
+  },
+  "unmeasured": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No unmeasured drain rows either: not even a named drain without a flow exists in any public source checked. The drain layer is honestly empty."
+  },
+  "note": "The drain layer is empty by design — this is a SHORT entry. No per-drain inventory exists in any public source checked: KSPCB MPRs name no drain and give no flow or BOD; CPCB PRS reports carry stretch/class/BOD only. The KSPCB 'Action Plan for the Rejuvenation of Polluted River Stretch — Bharathapuzha' (23-Jul-2019, item 35 on the KSPCB action-plan page) is the one document that may hold a drain table — it was NOT retrievable in this build (Document column empty on the live page; kspcb.kerala.gov.in refuses connections from this VM; Wayback captures load the listing via AJAX so no PDF link is archived; CDX search found zero archived Bharathapuzha PDFs). Absence of retrieval is not evidence the plan lacks a drain table. The Tirur–Ponnani action plan (June 2019) Table 1 does list 17 named Tirur drains with BOD loads — proof the KSPCB format can carry the needed table, and the reason the Bharathapuzha plan matters. United Breweries Ltd ~0.4 MLD (2016-era, NGT OA 16/2016) is an industrial effluent, not a municipal drain — it lives in the industries layer. No Ganga/Yamuna/Periyar overlaps: zero Bharathapuzha rows in any of those datasets (checked at assembly, recursive grep; the only Periyar hits are the shared CPCB NWMP 2024 raw text files).",
+  "tapped_status": {},
+  "top_by_bod_mg_l": []
+ },
+ "stps": {
+  "count": 3,
+  "physical_plants": 3,
+  "grouped_rows": 0,
+  "by_state": {
+   "Kerala": 3
+  },
+  "capacity_mld_total": 1.63,
+  "operational_status": {
+   "operational": 1,
+   "proposed": 1,
+   "under construction": 1
+  },
+  "utilised_mld_known_plants": 0,
+  "utilised_mld_total": 0.0,
+  "utilised_mld_unknown_plants": 3,
+  "utilised_mld_assessed_capacity": 0.0,
+  "utilisation_pct_of_assessed": null,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 3,
+  "moefcc_compliant": 0,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 3,
+  "budgets": {
+   "undisclosed": 3,
+   "disclosed": 0,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 0,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "0 of 3 plants discloses any money figure: no sanctioned cost, funds released/utilised, or works contractor for any plant. Missing disclosure is itself a finding. An AMRUT portal check found no STP project for Ottappalam (water-supply/water-body only).",
+  "note": "Three rows, 1.63 MLD total — the smallest STP layer of any river built so far, and operational municipal SEWAGE capacity in the basin is 0 MLD. The single 'operational' row is the Yakkara FSTP (0.1 MLD, AMRUT-1.0) — a septage plant, not a sewage STP — flagged as such in the plant name, source string and NOTES so its 0.1 MLD is never summed into sewage capacity. Ottappalam 1.50 MLD (SBR, co-treatment, IMPACT Kerala Ltd) is the basin's only sewage plant in the pipeline: ~50% complete (Dec 2025) → 60% (Feb 2026) → 60% (Mar 2026, unchanged), completion 30.06.2026, vacuum-sewer network design finalised for the taluk-hospital area, PWD NoC pending. Palakkad Municipal Buildings 0.030 MLD (AMRUT-2.0) is at DPR stage (DPR due 15.04.2026, slipped from 31.01.2026) — a 30 KLD municipal-buildings plant only, not a town sewerage scheme. No utilisation figure and no per-plant NGT or MoEFCC grade is published for any plant, so utilisation and compliance are blank throughout. Palakkad town, Shoranur, Pattambi and Kuttippuram have no STP. Guruvayur 3 MLD STP is NOT a Bharathapuzha plant — left out entirely. The KWA Sewerage Plan (2,827 MLD / 534 STPs / Rs 80,351 crore) is a proposal for funds, not built capacity — NOTES context only."
+ },
+ "water_quality": {
+  "stations": 2,
+  "bod_trend": null,
+  "series_years": "2024 annual means/medians/minima only (CPCB NWMP 2024); 0 stations with a genuine multi-year series",
+  "worst_station": {
+   "station_code": "BHA-01",
+   "station": "Bharathapuzha at Pattambi",
+   "bod_latest_mg_l": 2.5
+  },
+  "worst_stretch": "Pattambi to Kuttippuram, Priority V (PRS 2025). Headline max BOD: PRS 2018: 6.6 (IV, 'Along Patambi') → DELISTED 2022 (meeting bathing BOD < 3) → PRS 2025: 3.9 (V). The 2024 maximum, 4.8 mg/l at Pattambi, is ABOVE the 2022–23 stretch maximum — flagged, not smoothed over; still Priority V range (3.1–6.0). Both 2024 annual mean BODs are BELOW the 3 mg/l bathing criterion (Pattambi 2.5, Kuttippuram 2.2) — the pollution story is in the maxima, not the means.",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "do_minimum_mg_l": {
+   "station_code": "BHA-02",
+   "station": "Bharathapuzha at Kuttippuram",
+   "value": 3.9
+  },
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "BHA-01"
+   ],
+   "value": 260.0
+  },
+  "fc_latest_max_note": "Pattambi (BHA-01) FC median 260 MPN/100 ml (2024, n=12, range 110–600); Kuttippuram (BHA-02) 210 (range 100–1,600) — both below the 500 bathing criterion. No per-station FC is published in PRS 2025 (BOD-only classification); the only other FC statement is the 2022 Lok Sabha USQ 740 claim (FC < 500), recorded in NOTES as dated historical context only, never as a row value.",
+  "priority_class": "Priority V in PRS 2025 (Pattambi to Kuttippuram, max BOD 3.9 — Annexure VIII stretch max = Pattambi location max, Annexure II; Kuttippuram 3.7). The verification brief's '3.7 at Pattambi' attribution was swapped: pdftotext -bbox on PRS 2025 p. 70 shows Pattambi 3.9 and Kuttippuram 3.7 — there is NO 0.2 stretch-vs-location discrepancy; that note is withdrawn in wq_NOTES.md. PRS 2018: Priority IV (6.6, 'Along Patambi'); PRS 2022: DELISTED. Net change 2018→2025 is one class of improvement with a delist-and-relist in between — not a steady improvement.",
+  "note": "2 NWMP stations on the main stem (BHA-01 Pattambi 2332, BHA-02 Kuttippuram 2331; CPCB NWMP 2024 published coordinates, not geocoded). Station count stable at 2 for over a decade (PIB 2013). DO annual minima are below the 5.0 mg/l bathing minimum at both stations (Pattambi 4.1, Kuttippuram 3.9) — annual minima are the worst single reading, not the typical level. pH within 6.5–8.5 all year at both; no annual mean published, so ph_latest is blank. FS medians 21 / 30. Tributary PRS rows are kept OUT of the main stem (values parsed and recorded in NOTES only): Kalpathi Puzha (NWMP 3460, PRS V 3.1; 2024 max 7.6 — the basin's highest 2024 reading — mean 3.0, DO min 1.0) and Kannadipuzha (NWMP 5216, PRS V 3.2; 2024 max 4.2, mean 2.8, DO min 2.0). Malampuzha reservoir station (NWMP 2328) parsed but not rowed (reservoir, not a main-stem river station). Turbidity 1–1 at all five parsed stations is published as printed and looks like a reporting floor; not used for any finding."
+ },
+ "people": {
+  "towns": 17,
+  "towns_with_population_2011": 17,
+  "towns_with_mla": 17,
+  "summed_town_population_2011": 659596,
+  "note": "The summed town population is NOT the corridor population; see population below. 14 in-corridor towns (<=10 km: 444,079 people) + 3 flagged basin towns (215,517 people), classified by centreline distance measured at assembly against the 98.8 km centreline and independently re-measured by the coordinator — every figure reproduces exactly. Palakkad (11.31 km) flipped from provisional in-corridor to flagged on measurement — a point call just outside the threshold; the town sits on the headwaters (Kannadipuzha/Kalpathipuzha near Parli), not on the mapped main stem; its edge may straddle the buffer, test the town polygon, not just the point. Mannarkkad (23.66 km, Kunthipuzha/Thuthapuzha) and Perinthalmanna (19.67 km, Thuthapuzha valley — routing unverified) stay flagged. All 17 MLAs verified (Kerala Assembly Election 2026, polling 9 Apr, results 4 May, Gazette No. 308/KL-LA/2026; ECI + IndiaVotes/MapsOfIndia/Entri cross-checks)."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 2445185,
+  "corridor_10km_worldpop_2020": 2334556,
+  "worldpop_status": "computed",
+  "buffer_area_km2": 1971,
+  "cells_in_buffer_ghsl": 2346
+ },
+ "industries": {
+  "rows": 1,
+  "rows_with_effluent_figure": 1,
+  "effluent_mld_total": null,
+  "note": "No basin total exists: ONE row only, and its single figure is a 2016-era total discharge, not a measured river discharge — and it is partly superseded by a later statement in the same judgment. United Breweries Ltd, Kanjikode West, Palakkad: ~0.4 MLD total discharge as published in the 2016 KSPCB report quoted in NGT (SZ) OA 16/2016 (23.05.2016 judgment); ~0.25 MLD reused after treatment + RO, remainder discharged to the river via the Korayar (tributary route, per the NGT committee's July 2016 inspection); pH/BOD violating norms in 2016. The KSPCB action-taken report of 20.04.2022 in the same case states 'United Breweries are not discharging any effluent to the river' (RO + multiple-effect evaporators, maximum reuse, minimum discharge for irrigation), with ZLD directed for Kanjikode industries and continuous KSPCB surveillance since Jan 2017. A 2016 number must never be presented as a current load. Receiving-water naming unresolved: Korayar (NGT record) vs Narugampally River (2013–14 academic study of the same brewery) — flagged, not reconciled. Five other Kanjikode units are named in the 2022 KSPCB report (APJ Grease & Allied Products, APJ Refineries, Best Smelters, Minar Alloys & Forgings, Palakkad Rubber) but NOT rowed: published fact is only consent compliance + monthly monitoring, no discharge volume, no river route. Sand mining (NGT OA 01/2021: 81.45 lakh m3 accumulated / 30.03 lakh m3 mineable in a 29 km stretch, 2020 news report) is context in NOTES only, never a row or a load."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Bharathapuzha drain course can be drawn honestly from the sources available: no published geometry, and no drains at all. No fabricated geometry."
+ }
+}

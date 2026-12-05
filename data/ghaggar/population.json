@@ -1,0 +1,438 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 4021768,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 76.1102E/30.0560N) around the Ghaggar centreline, SOURCE TO OTTU BARRAGE ONLY: OSM relation 5388381 Ghaggar-named main_stream ways, Shivalik Hills near Dagshai/Parwanoo to Ottu barrage, Sirsa, 417.3 km. The desert Ghaggar Channel / Hakra downstream of Ottu is NOT in this corridor. GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 6592,
+  "centreline_length_km": 417.3,
+  "cells_in_buffer": 8878,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": 4218077,
+   "status": "computed",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": 888062
+  }
+ },
+ "towns": [
+  {
+   "town": "Solan",
+   "state": "Himachal Pradesh",
+   "population_2011": 39256,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nahan",
+   "state": "Himachal Pradesh",
+   "population_2011": 28899,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Parwanoo",
+   "state": "Himachal Pradesh",
+   "population_2011": 8758,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kalka",
+   "state": "Haryana",
+   "population_2011": 34134,
+   "basis": "Census 2011 (MC + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pinjore",
+   "state": "Haryana",
+   "population_2011": 35912,
+   "basis": "Census 2011 (MC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "HMT Pinjore",
+   "state": "Haryana",
+   "population_2011": 3873,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bir Ghaghar",
+   "state": "Haryana",
+   "population_2011": 4943,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chandi Mandir",
+   "state": "Haryana",
+   "population_2011": 9051,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Panchkula",
+   "state": "Haryana",
+   "population_2011": 211355,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bhankharpur",
+   "state": "Punjab",
+   "population_2011": 10768,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Zirakpur",
+   "state": "Punjab",
+   "population_2011": 95553,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dera Bassi",
+   "state": "Punjab",
+   "population_2011": 26295,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mohali",
+   "state": "Punjab",
+   "population_2011": 166864,
+   "basis": "Census 2011 (M Cl + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sirhind Fatehgarh Sahib",
+   "state": "Punjab",
+   "population_2011": 58097,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Daper",
+   "state": "Punjab",
+   "population_2011": 5936,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Lalru",
+   "state": "Punjab",
+   "population_2011": 21394,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ambala",
+   "state": "Haryana",
+   "population_2011": 195153,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jandli",
+   "state": "Haryana",
+   "population_2011": 14397,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Rajpura",
+   "state": "Punjab",
+   "population_2011": 92301,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ghanaur",
+   "state": "Punjab",
+   "population_2011": 6985,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Shahbad",
+   "state": "Haryana",
+   "population_2011": 42607,
+   "basis": "Census 2011 (MC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Patiala",
+   "state": "Punjab",
+   "population_2011": 446246,
+   "basis": "Census 2011 (M Corp. + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sanaur",
+   "state": "Punjab",
+   "population_2011": 21201,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Thanesar",
+   "state": "Haryana",
+   "population_2011": 155152,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pehowa",
+   "state": "Haryana",
+   "population_2011": 38853,
+   "basis": "Census 2011 (MC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Cheeka",
+   "state": "Haryana",
+   "population_2011": 38952,
+   "basis": "Census 2011 (MC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Samana",
+   "state": "Punjab",
+   "population_2011": 54072,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dhuri",
+   "state": "Punjab",
+   "population_2011": 55225,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sangrur",
+   "state": "Punjab",
+   "population_2011": 88043,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ghagga",
+   "state": "Punjab",
+   "population_2011": 10162,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kaithal",
+   "state": "Haryana",
+   "population_2011": 144915,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Khanauri",
+   "state": "Punjab",
+   "population_2011": 14096,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jind",
+   "state": "Haryana",
+   "population_2011": 167592,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Narwana",
+   "state": "Haryana",
+   "population_2011": 62090,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Tohana",
+   "state": "Haryana",
+   "population_2011": 63871,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Moonak",
+   "state": "Punjab",
+   "population_2011": 18141,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Lehragaga",
+   "state": "Punjab",
+   "population_2011": 22588,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jakhal Mandi",
+   "state": "Haryana",
+   "population_2011": 7788,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Cheema",
+   "state": "Punjab",
+   "population_2011": 11615,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Hisar",
+   "state": "Haryana",
+   "population_2011": 307024,
+   "basis": "Census 2011 (M Cl + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ratia",
+   "state": "Haryana",
+   "population_2011": 37152,
+   "basis": "Census 2011 (MC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mansa",
+   "state": "Punjab",
+   "population_2011": 82956,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Fatehabad",
+   "state": "Haryana",
+   "population_2011": 70777,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sardulgarh",
+   "state": "Punjab",
+   "population_2011": 19219,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kalanwali",
+   "state": "Haryana",
+   "population_2011": 22095,
+   "basis": "Census 2011 (MC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sirsa",
+   "state": "Haryana",
+   "population_2011": 182534,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ellenabad",
+   "state": "Haryana",
+   "population_2011": 36623,
+   "basis": "Census 2011 (MC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Rania",
+   "state": "Haryana",
+   "population_2011": 25123,
+   "basis": "Census 2011 (MC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mandi Dabwali",
+   "state": "Haryana",
+   "population_2011": 52873,
+   "basis": "Census 2011 (MC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Hanumangarh",
+   "state": "Rajasthan",
+   "population_2011": 150958,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Rawatsar",
+   "state": "Rajasthan",
+   "population_2011": 35102,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pilibanga",
+   "state": "Rajasthan",
+   "population_2011": 37288,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled at assembly (2026-11-29) row for row from people.csv (Census 2011 town-proper figures). 25 in-corridor towns (<=10 km from the final Ottu-clipped centreline) + 27 flagged basin towns (district HQs and brief-listed towns; furthest is Pilibanga at 78.85 km). No town populations are invented here. Hanumangarh (60.06 km), Pilibanga (78.85 km), Rawatsar (53.74 km), Ellenabad (23.23 km) and Rania (17.83 km) are flagged basin towns because the map's river line ends at Ottu barrage — see people_NOTES.md §10."
+}

@@ -1,0 +1,2084 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.0025698,
+     12.7637722
+    ]
+   },
+   "properties": {
+    "town": "Singaperumalkoil",
+    "state": "Tamil Nadu",
+    "population_2011": 13566,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "4.21",
+    "population_density_per_sqkm": "3222.3",
+    "literacy_pct": "86.96",
+    "sex_ratio": 1001,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "S. Thiyagarajan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Chengalpattu",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Nominatim point (12.7637722, 80.0025698)",
+    "notes": "Singaperumalkoil — Census town Singaperumalkoil (CT), code 629571, Kancheepuram district. Population 13,566 (M 6,779 / F 6,787); effective literacy 86.96% (literates 10,347). Area 4.21 km2 (DCHB Part B). MLA: Chengalpattu — S. Thiyagarajan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 32-Chengalpattu. 8.98 km from the centreline. 8.98 km from the centreline — the southernmost in-corridor town, near the river's origin reach (nearest segment 2, at the upstream end of the line).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.025601,
+     12.785185
+    ]
+   },
+   "properties": {
+    "town": "Maraimalainagar",
+    "state": "Tamil Nadu",
+    "population_2011": 81872,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "58.08",
+    "population_density_per_sqkm": "1409.6",
+    "literacy_pct": "88.17",
+    "sex_ratio": 953,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "S. Thiyagarajan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Chengalpattu",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.785185, 80.025601)",
+    "notes": "Maraimalainagar — Census town Maraimalainagar (M), code 803362, Kancheepuram district. Population 81,872 (M 41,920 / F 39,952); effective literacy 88.17% (literates 64,410). Area 58.08 km2 (DCHB Part B). MLA: Chengalpattu — S. Thiyagarajan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 32-Chengalpattu. 7.38 km from the centreline.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.03611111,
+     12.84722222
+    ]
+   },
+   "properties": {
+    "town": "Madambakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 11673,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "12.37",
+    "population_density_per_sqkm": "943.7",
+    "literacy_pct": "87.59",
+    "sex_ratio": 991,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Thennarasu.K",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sriperumbudur (SC)",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikidata coordinate location (P625) (12.84722222, 80.03611111)",
+    "notes": "Madambakkam — Census town Madambakkam (CT), code 629356, Kancheepuram district. Population 11,673 (M 5,863 / F 5,810); effective literacy 87.59% (literates 9,041). Area 12.37 km2 (DCHB Part B). MLA: Sriperumbudur (SC) — Thennarasu.K (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 29-Sriperumbudur (SC). 2.44 km from the centreline. Coordinate CORRECTED (see people_NOTES.md §5): the Cooum merge shared the Tambaram Madambakkam point for both Madambakkams; this (CT) is the Sriperumbudur-taluk village — Wikidata Q110635752 'Madambakkam (Kanchipuram)', P625 (12.84722222, 80.03611111). The Delimitation Order lists 'Madambakkam' village under 29 Sriperumbudur (SC). Distance 2.44 km (was 7.82 km with the wrong point); in-corridor either way.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.0213,
+     12.887
+    ]
+   },
+   "properties": {
+    "town": "Padappai",
+    "state": "Tamil Nadu",
+    "population_2011": 14063,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "9.65",
+    "population_density_per_sqkm": "1457.3",
+    "literacy_pct": "86.59",
+    "sex_ratio": 981,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Thennarasu.K",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sriperumbudur (SC)",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.887, 80.0213)",
+    "notes": "Padappai — Census town Padappai (CT), code 629355, Kancheepuram district. Population 14,063 (M 7,100 / F 6,963); effective literacy 86.59% (literates 10,767). Area 9.65 km2 (DCHB Part B). MLA: Sriperumbudur (SC) — Thennarasu.K (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 29-Sriperumbudur (SC). 1.98 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.05707,
+     12.84506
+    ]
+   },
+   "properties": {
+    "town": "Guduvancheri",
+    "state": "Tamil Nadu",
+    "population_2011": 44098,
+    "population_basis": "Census 2011 (TP)",
+    "area_km2": "8.0",
+    "population_density_per_sqkm": "5512.2",
+    "literacy_pct": "91.13",
+    "sex_ratio": 981,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "S. Thiyagarajan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Chengalpattu",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.84506, 80.05707)",
+    "notes": "Guduvancheri — Census town Guduvancheri (TP), code 803361, Kancheepuram district. Population 44,098 (M 22,264 / F 21,834); effective literacy 91.13% (literates 36,090). Area 8.0 km2 (DCHB Part B). MLA: Chengalpattu — S. Thiyagarajan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 32-Chengalpattu. 3.66 km from the centreline. Origin town: the Adyar rises near Guduvancheri; the OSM centreline starts 3.66 km from this town point (79.9821856, 12.8437178). The Delimitation Order lists the town as 'Nandivaram-Guduvancheri (TP)' under 32 Chengalpattu.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.0699,
+     12.8674
+    ]
+   },
+   "properties": {
+    "town": "Urapakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 29122,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "5.5",
+    "population_density_per_sqkm": "5294.9",
+    "literacy_pct": "91.53",
+    "sex_ratio": 988,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "S. Thiyagarajan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Chengalpattu",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.8674, 80.0699)",
+    "notes": "Urapakkam — Census town Urapakkam (CT), code 629568, Kancheepuram district. Population 29,122 (M 14,647 / F 14,475); effective literacy 91.53% (literates 23,649). Area 5.5 km2 (DCHB Part B). MLA: Chengalpattu — S. Thiyagarajan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 32-Chengalpattu. 2.93 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1089039,
+     12.8796084
+    ]
+   },
+   "properties": {
+    "town": "Nedungundram",
+    "state": "Tamil Nadu",
+    "population_2011": 14390,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "14.92",
+    "population_density_per_sqkm": "964.5",
+    "literacy_pct": "87.0",
+    "sex_ratio": 951,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "S. Thiyagarajan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Chengalpattu",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Nominatim point (12.8796084, 80.1089039)",
+    "notes": "Nedungundram — Census town Nedungundram (CT), code 629567, Kancheepuram district. Population 14,390 (M 7,376 / F 7,014); effective literacy 87.0% (literates 11,072). Area 14.92 km2 (DCHB Part B). MLA: Chengalpattu — S. Thiyagarajan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 32-Chengalpattu. 5.74 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.08,
+     12.89
+    ]
+   },
+   "properties": {
+    "town": "Vandalur",
+    "state": "Tamil Nadu",
+    "population_2011": 16852,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "9.0",
+    "population_density_per_sqkm": "1872.4",
+    "literacy_pct": "90.71",
+    "sex_ratio": 1004,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "S. Thiyagarajan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Chengalpattu",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.89, 80.08)",
+    "notes": "Vandalur — Census town Vandalur (CT), code 629566, Kancheepuram district. Population 16,852 (M 8,410 / F 8,442); effective literacy 90.71% (literates 13,619). Area 9.0 km2 (DCHB Part B). MLA: Chengalpattu — S. Thiyagarajan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 32-Chengalpattu. 2.41 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.0948,
+     12.9051
+    ]
+   },
+   "properties": {
+    "town": "Perungalathur",
+    "state": "Tamil Nadu",
+    "population_2011": 37342,
+    "population_basis": "Census 2011 (TP)",
+    "area_km2": "7.35",
+    "population_density_per_sqkm": "5080.5",
+    "literacy_pct": "91.36",
+    "sex_ratio": 987,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "D.Sarathkumar",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Tambaram",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.9051, 80.0948)",
+    "notes": "Perungalathur — Census town Perungalathur (TP), code 803344, Kancheepuram district. Population 37,342 (M 18,794 / F 18,548); effective literacy 91.36% (literates 30,426). Area 7.35 km2 (DCHB Part B). MLA: Tambaram — D.Sarathkumar (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 31-Tambaram. 2.59 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.103636,
+     12.911126
+    ]
+   },
+   "properties": {
+    "town": "Peerkankaranai",
+    "state": "Tamil Nadu",
+    "population_2011": 29250,
+    "population_basis": "Census 2011 (TP + OG)",
+    "area_km2": "2.29",
+    "population_density_per_sqkm": "12772.9",
+    "literacy_pct": "92.03",
+    "sex_ratio": 983,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "D.Sarathkumar",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Tambaram",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.911126, 80.103636)",
+    "notes": "Peerkankaranai — Census town Peerkankaranai (TP + OG), code 803347, Kancheepuram district. Population 29,250 (M 14,749 / F 14,501); effective literacy 92.03% (literates 24,082). Area 2.29 km2 (DCHB Part B). MLA: Tambaram — D.Sarathkumar (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 31-Tambaram. 2.71 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1,
+     12.92488889
+    ]
+   },
+   "properties": {
+    "town": "Tambaram",
+    "state": "Tamil Nadu",
+    "population_2011": 174787,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "20.42",
+    "population_density_per_sqkm": "8559.6",
+    "literacy_pct": "92.23",
+    "sex_ratio": 963,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "D.Sarathkumar",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Tambaram",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.92488889, 80.1)",
+    "notes": "Tambaram — Census town Tambaram (M), code 803345, Kancheepuram district. Population 174,787 (M 89,060 / F 85,727); effective literacy 92.23% (literates 145,037). Area 20.42 km2 (DCHB Part B). MLA: Tambaram — D.Sarathkumar (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 31-Tambaram. 1.33 km from the centreline. PRS 2022 stretch start town (Tambaram to Nandanam, 30.10 km, Priority I, max BOD 40.0 mg/l — CPCB PRS 2022). Second-largest Adyar-basin town in this dataset after Chennai.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.15861,
+     12.903848
+    ]
+   },
+   "properties": {
+    "town": "Madambakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 31681,
+    "population_basis": "Census 2011 (TP)",
+    "area_km2": "8.02",
+    "population_density_per_sqkm": "3950.2",
+    "literacy_pct": "92.47",
+    "sex_ratio": 971,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "D.Sarathkumar",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Tambaram",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.903848, 80.15861)",
+    "notes": "Madambakkam — Census town Madambakkam (TP), code 803348, Kancheepuram district. Population 31,681 (M 16,073 / F 15,608); effective literacy 92.47% (literates 26,419). Area 8.02 km2 (DCHB Part B). MLA: Tambaram — D.Sarathkumar (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 31-Tambaram. 7.82 km from the centreline. The Delimitation Order places Madambakkam (TP) in Tambaram AC (31); the (CT) of the same name is in Sriperumbudur (SC) (29). The two towns share no coordinate.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.168888888889,
+     12.899166666667
+    ]
+   },
+   "properties": {
+    "town": "Vengavasal",
+    "state": "Tamil Nadu",
+    "population_2011": 13671,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "5.29",
+    "population_density_per_sqkm": "2584.3",
+    "literacy_pct": "94.07",
+    "sex_ratio": 1009,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Ecr P Saravanan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sholinganallur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikidata coordinate location (P625) (12.899166666667, 80.168888888889)",
+    "notes": "Vengavasal — Census town Vengavasal (CT), code 629390, Kancheepuram district. Population 13,671 (M 6,805 / F 6,866); effective literacy 94.07% (literates 11,311). Area 5.29 km2 (DCHB Part B). MLA: Sholinganallur — Ecr P Saravanan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 27-Sholinganallur. 9.05 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.13888889,
+     12.937
+    ]
+   },
+   "properties": {
+    "town": "Chitlapakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 37906,
+    "population_basis": "Census 2011 (TP)",
+    "area_km2": "2.9",
+    "population_density_per_sqkm": "13071.0",
+    "literacy_pct": "94.23",
+    "sex_ratio": 1001,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "D.Sarathkumar",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Tambaram",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.937, 80.13888889)",
+    "notes": "Chitlapakkam — Census town Chitlapakkam (TP), code 803343, Kancheepuram district. Population 37,906 (M 18,940 / F 18,966); effective literacy 94.23% (literates 32,222). Area 2.9 km2 (DCHB Part B). MLA: Tambaram — D.Sarathkumar (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 31-Tambaram. 4.29 km from the centreline. The Delimitation Order lists 'Chittalapakkam' village under 27 Sholinganallur but 'Chitlapakkam (TP)' under 31 Tambaram — the DCHB town goes to Tambaram (31).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1136,
+     12.9625
+    ]
+   },
+   "properties": {
+    "town": "Thiruneermalai",
+    "state": "Tamil Nadu",
+    "population_2011": 30702,
+    "population_basis": "Census 2011 (TP)",
+    "area_km2": "4.8",
+    "population_density_per_sqkm": "6396.2",
+    "literacy_pct": "90.5",
+    "sex_ratio": 998,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "J.Kamatchi",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Pallavaram",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.9625, 80.1136)",
+    "notes": "Thiruneermalai — Census town Thiruneermalai (TP), code 803355, Kancheepuram district. Population 30,702 (M 15,367 / F 15,335); effective literacy 90.5% (literates 24,616). Area 4.8 km2 (DCHB Part B). MLA: Pallavaram — J.Kamatchi (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 30-Pallavaram. 0.5 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.165,
+     12.92638889
+    ]
+   },
+   "properties": {
+    "town": "Sembakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 45356,
+    "population_basis": "Census 2011 (TP)",
+    "area_km2": "6.25",
+    "population_density_per_sqkm": "7257.0",
+    "literacy_pct": "92.52",
+    "sex_ratio": 998,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "D.Sarathkumar",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Tambaram",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.92638889, 80.165)",
+    "notes": "Sembakkam — Census town Sembakkam (TP), code 803346, Kancheepuram district. Population 45,356 (M 22,705 / F 22,651); effective literacy 92.52% (literates 37,335). Area 6.25 km2 (DCHB Part B). MLA: Tambaram — D.Sarathkumar (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 31-Tambaram. 7.17 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.0966,
+     12.9974
+    ]
+   },
+   "properties": {
+    "town": "Kundrathur",
+    "state": "Tamil Nadu",
+    "population_2011": 54986,
+    "population_basis": "Census 2011 (TP + OG)",
+    "area_km2": "9.0",
+    "population_density_per_sqkm": "6109.6",
+    "literacy_pct": "86.0",
+    "sex_ratio": 995,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Thennarasu.K",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sriperumbudur (SC)",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.9974, 80.0966)",
+    "notes": "Kundrathur — Census town Kundrathur (TP + OG), code 803341, Kancheepuram district. Population 54,986 (M 27,562 / F 27,424); effective literacy 86.0% (literates 42,055). Area 9.0 km2 (DCHB Part B). MLA: Sriperumbudur (SC) — Thennarasu.K (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 29-Sriperumbudur (SC). 2.78 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.0762075,
+     12.9955256
+    ]
+   },
+   "properties": {
+    "town": "Sirukalathur",
+    "state": "Tamil Nadu",
+    "population_2011": 6117,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "7.52",
+    "population_density_per_sqkm": "813.4",
+    "literacy_pct": "84.5",
+    "sex_ratio": 911,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Thennarasu.K",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sriperumbudur (SC)",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Nominatim point (12.9955256, 80.0762075)",
+    "notes": "Sirukalathur — Census town Sirukalathur (CT), code 629353, Kancheepuram district. Population 6,117 (M 3,201 / F 2,916); effective literacy 84.5% (literates 4,661). Area 7.52 km2 (DCHB Part B). MLA: Sriperumbudur (SC) — Thennarasu.K (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 29-Sriperumbudur (SC). 4.77 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1,
+     13.02
+    ]
+   },
+   "properties": {
+    "town": "Sikkarayapuram",
+    "state": "Tamil Nadu",
+    "population_2011": 10187,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.47",
+    "population_density_per_sqkm": "4124.3",
+    "literacy_pct": "82.73",
+    "sex_ratio": 903,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Thennarasu.K",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sriperumbudur (SC)",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.02, 80.1)",
+    "notes": "Sikkarayapuram — Census town Sikkarayapuram (CT), code 629349, Kancheepuram district. Population 10,187 (M 5,354 / F 4,833); effective literacy 82.73% (literates 7,416). Area 2.47 km2 (DCHB Part B). MLA: Sriperumbudur (SC) — Thennarasu.K (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 29-Sriperumbudur (SC). 4.34 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.0787,
+     13.0422
+    ]
+   },
+   "properties": {
+    "town": "Nazarathpettai",
+    "state": "Tamil Nadu",
+    "population_2011": 8660,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "1.21",
+    "population_density_per_sqkm": "7157.0",
+    "literacy_pct": "87.56",
+    "sex_ratio": 994,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "Prakasam.R",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Poonamallee (SC)",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikidata coordinate location (P625) (13.0422, 80.0787)",
+    "notes": "Nazarathpettai — Census town Nazarathpettai (CT), code 629156, Thiruvallur district. Population 8,660 (M 4,343 / F 4,317); effective literacy 87.56% (literates 6,689). Area 1.21 km2 (DCHB Part B). MLA: Poonamallee (SC) — Prakasam.R (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 5-Poonamallee (SC). 7.67 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.0603,
+     13.0525
+    ]
+   },
+   "properties": {
+    "town": "Thirumazhisai",
+    "state": "Tamil Nadu",
+    "population_2011": 19733,
+    "population_basis": "Census 2011 (TP)",
+    "area_km2": "6.0",
+    "population_density_per_sqkm": "3288.8",
+    "literacy_pct": "81.42",
+    "sex_ratio": 996,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "Prakasam.R",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Poonamallee (SC)",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.0525, 80.0603)",
+    "notes": "Thirumazhisai — Census town Thirumazhisai (TP), code 803326, Thiruvallur district. Population 19,733 (M 9,884 / F 9,849); effective literacy 81.42% (literates 14,247). Area 6.0 km2 (DCHB Part B). MLA: Poonamallee (SC) — Prakasam.R (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 5-Poonamallee (SC). 9.8 km from the centreline. 9.80 km from the centreline — inside the test by 200 m; within coordinate precision of the boundary.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1264,
+     12.9828
+    ]
+   },
+   "properties": {
+    "town": "Anakaputhur",
+    "state": "Tamil Nadu",
+    "population_2011": 48050,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "4.0",
+    "population_density_per_sqkm": "12012.5",
+    "literacy_pct": "87.92",
+    "sex_ratio": 989,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "J.Kamatchi",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Pallavaram",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.9828, 80.1264)",
+    "notes": "Anakaputhur — Census town Anakaputhur (M), code 803353, Kancheepuram district. Population 48,050 (M 24,158 / F 23,892); effective literacy 87.92% (literates 37,494). Area 4.0 km2 (DCHB Part B). MLA: Pallavaram — J.Kamatchi (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 30-Pallavaram. 0.52 km from the centreline. 0.52 km from the centreline — second-closest town in this dataset.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1328,
+     12.9749
+    ]
+   },
+   "properties": {
+    "town": "Pammal",
+    "state": "Tamil Nadu",
+    "population_2011": 75870,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "13.8",
+    "population_density_per_sqkm": "5497.8",
+    "literacy_pct": "91.05",
+    "sex_ratio": 998,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "J.Kamatchi",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Pallavaram",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.9749, 80.1328)",
+    "notes": "Pammal — Census town Pammal (M), code 803354, Kancheepuram district. Population 75,870 (M 37,971 / F 37,899); effective literacy 91.05% (literates 61,557). Area 13.8 km2 (DCHB Part B). MLA: Pallavaram — J.Kamatchi (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 30-Pallavaram. 1.63 km from the centreline. South-bank town on the Adyar itself, 1.63 km from the centreline; PRS 2022 stretch (Tambaram to Nandanam) passes it.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1177,
+     13.0108
+    ]
+   },
+   "properties": {
+    "town": "Kovur",
+    "state": "Tamil Nadu",
+    "population_2011": 10961,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.9",
+    "population_density_per_sqkm": "3779.7",
+    "literacy_pct": "87.33",
+    "sex_ratio": 972,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "M.Harish",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Alandur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.0108, 80.1177)",
+    "notes": "Kovur — Census town Kovur (CT), code 629350, Kancheepuram district. Population 10,961 (M 5,557 / F 5,404); effective literacy 87.33% (literates 8,506). Area 2.9 km2 (DCHB Part B). MLA: Alandur — M.Harish (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 28-Alandur. 2.49 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.0945,
+     13.0473
+    ]
+   },
+   "properties": {
+    "town": "Poonamallee",
+    "state": "Tamil Nadu",
+    "population_2011": 60607,
+    "population_basis": "Census 2011 (M + OG)",
+    "area_km2": "25.55",
+    "population_density_per_sqkm": "2372.1",
+    "literacy_pct": "88.67",
+    "sex_ratio": 1000,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "Prakasam.R",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Poonamallee (SC)",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.0473, 80.0945)",
+    "notes": "Poonamallee — Census town Poonamallee (M + OG), code 803327, Thiruvallur district. Population 60,607 (M 30,306 / F 30,301); effective literacy 88.67% (literates 47,600). Area 25.55 km2 (DCHB Part B). MLA: Poonamallee (SC) — Prakasam.R (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 5-Poonamallee (SC). 7.24 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.139835,
+     12.985359
+    ]
+   },
+   "properties": {
+    "town": "Polichalur",
+    "state": "Tamil Nadu",
+    "population_2011": 21906,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.5",
+    "population_density_per_sqkm": "8762.4",
+    "literacy_pct": "89.91",
+    "sex_ratio": 982,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "J.Kamatchi",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Pallavaram",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.985359, 80.139835)",
+    "notes": "Polichalur — Census town Polichalur (CT), code 629371, Kancheepuram district. Population 21,906 (M 11,054 / F 10,852); effective literacy 89.91% (literates 17,634). Area 2.5 km2 (DCHB Part B). MLA: Pallavaram — J.Kamatchi (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 30-Pallavaram. 0.87 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.109717,
+     13.039675
+    ]
+   },
+   "properties": {
+    "town": "Mangadu",
+    "state": "Tamil Nadu",
+    "population_2011": 38188,
+    "population_basis": "Census 2011 (TP)",
+    "area_km2": "8.4",
+    "population_density_per_sqkm": "4546.2",
+    "literacy_pct": "86.91",
+    "sex_ratio": 1004,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Thennarasu.K",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sriperumbudur (SC)",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.039675, 80.109717)",
+    "notes": "Mangadu — Census town Mangadu (TP), code 803340, Kancheepuram district. Population 38,188 (M 19,055 / F 19,133); effective literacy 86.91% (literates 29,421). Area 8.4 km2 (DCHB Part B). MLA: Sriperumbudur (SC) — Thennarasu.K (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 29-Sriperumbudur (SC). 5.78 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1305905,
+     13.0219605
+    ]
+   },
+   "properties": {
+    "town": "Paraniputhur",
+    "state": "Tamil Nadu",
+    "population_2011": 15225,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "0.72",
+    "population_density_per_sqkm": "21145.8",
+    "literacy_pct": "87.25",
+    "sex_ratio": 981,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "M.Harish",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Alandur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Nominatim point (13.0219605, 80.1305905)",
+    "notes": "Paraniputhur — Census town Paraniputhur (CT), code 629347, Kancheepuram district. Population 15,225 (M 7,685 / F 7,540); effective literacy 87.25% (literates 11,670). Area 0.72 km2 (DCHB Part B). MLA: Alandur — M.Harish (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 28-Alandur. 3.03 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1267,
+     13.0414
+    ]
+   },
+   "properties": {
+    "town": "Kattupakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 23910,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.52",
+    "population_density_per_sqkm": "9488.1",
+    "literacy_pct": "87.98",
+    "sex_ratio": 970,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "Prakasam.R",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Poonamallee (SC)",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.0414, 80.1267)",
+    "notes": "Kattupakkam — Census town Kattupakkam (CT), code 629157, Thiruvallur district. Population 23,910 (M 12,134 / F 11,776); effective literacy 87.98% (literates 18,695). Area 2.52 km2 (DCHB Part B). MLA: Poonamallee (SC) — Prakasam.R (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 5-Poonamallee (SC). 5.21 km from the centreline. The Delimitation Order lists 'Kattupakkam' village under 29 Sriperumbudur (SC) but the town Kattupakkam (CT) under 5 Poonamallee (SC) — the DCHB town goes to Poonamallee (SC) (5).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1139569,
+     13.0557284
+    ]
+   },
+   "properties": {
+    "town": "Senneerkuppam",
+    "state": "Tamil Nadu",
+    "population_2011": 16237,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.61",
+    "population_density_per_sqkm": "6221.1",
+    "literacy_pct": "87.11",
+    "sex_ratio": 973,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "Prakasam.R",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Poonamallee (SC)",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Nominatim point (13.0557284, 80.1139569)",
+    "notes": "Senneerkuppam — Census town Senneerkuppam (CT), code 629155, Thiruvallur district. Population 16,237 (M 8,229 / F 8,008); effective literacy 87.11% (literates 12,432). Area 2.61 km2 (DCHB Part B). MLA: Poonamallee (SC) — Prakasam.R (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 5-Poonamallee (SC). 7.19 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.143037,
+     13.013304
+    ]
+   },
+   "properties": {
+    "town": "Gerugambakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 11551,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "3.93",
+    "population_density_per_sqkm": "2939.2",
+    "literacy_pct": "88.93",
+    "sex_ratio": 942,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "M.Harish",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Alandur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.013304, 80.143037)",
+    "notes": "Gerugambakkam — Census town Gerugambakkam (CT), code 629351, Kancheepuram district. Population 11,551 (M 5,949 / F 5,602); effective literacy 88.93% (literates 8,987). Area 3.93 km2 (DCHB Part B). MLA: Alandur — M.Harish (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 28-Alandur. 1.82 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.13527777777777,
+     13.0375
+    ]
+   },
+   "properties": {
+    "town": "Ayyappanthangal",
+    "state": "Tamil Nadu",
+    "population_2011": 23808,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "1.4",
+    "population_density_per_sqkm": "17005.7",
+    "literacy_pct": "86.77",
+    "sex_ratio": 992,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "M.Harish",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Alandur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikidata coordinate location (P625) (13.0375, 80.13527777777777)",
+    "notes": "Ayyappanthangal — Census town Ayyappanthangal (CT), code 629345, Kancheepuram district. Population 23,808 (M 11,950 / F 11,858); effective literacy 86.77% (literates 18,213). Area 1.4 km2 (DCHB Part B). MLA: Alandur — M.Harish (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 28-Alandur. 4.57 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1241964,
+     13.0725486
+    ]
+   },
+   "properties": {
+    "town": "Tiruverkadu",
+    "state": "Tamil Nadu",
+    "population_2011": 64698,
+    "population_basis": "Census 2011 (M + OG)",
+    "area_km2": "28.5",
+    "population_density_per_sqkm": "2270.1",
+    "literacy_pct": "83.74",
+    "sex_ratio": 979,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "R.Ramesh Kumar",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Avadi",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Nominatim point (13.0725486, 80.1241964)",
+    "notes": "Tiruverkadu — Census town Tiruverkadu (M + OG), code 803325, Thiruvallur district. Population 64,698 (M 32,695 / F 32,003); effective literacy 83.74% (literates 47,974). Area 28.5 km2 (DCHB Part B). MLA: Avadi — R.Ramesh Kumar (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 6-Avadi. 8.63 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1491,
+     12.9675
+    ]
+   },
+   "properties": {
+    "town": "Pallavaram",
+    "state": "Tamil Nadu",
+    "population_2011": 43795,
+    "population_basis": "Census 2011 (CB)",
+    "area_km2": "12.92",
+    "population_density_per_sqkm": "3389.7",
+    "literacy_pct": "90.74",
+    "sex_ratio": 981,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "J.Kamatchi",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Pallavaram",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.9675, 80.1491)",
+    "notes": "Pallavaram — Census town Pallavaram (CB), code 803350, Kancheepuram district. Population 43,795 (M 22,108 / F 21,687); effective literacy 90.74% (literates 35,732). Area 12.92 km2 (DCHB Part B). MLA: Pallavaram — J.Kamatchi (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 30-Pallavaram. 2.98 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1491,
+     12.9675
+    ]
+   },
+   "properties": {
+    "town": "Pallavaram",
+    "state": "Tamil Nadu",
+    "population_2011": 215417,
+    "population_basis": "Census 2011 (M + OG) (Part)",
+    "area_km2": "18.0",
+    "population_density_per_sqkm": "11967.6",
+    "literacy_pct": "92.86",
+    "sex_ratio": 996,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "J.Kamatchi",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Pallavaram",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.9675, 80.1491)",
+    "notes": "Pallavaram — Census town Pallavaram (M + OG) (Part), code 803356, Kancheepuram district. Population 215,417 (M 107,925 / F 107,492); effective literacy 92.86% (literates 179,375). Area 18.0 km2 (DCHB Part B). MLA: Pallavaram — J.Kamatchi (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 30-Pallavaram. 2.98 km from the centreline. Literates CORRECTED to 179,375 (see people_NOTES.md §1): the DCHB parser took 14,558 from a duplicate row that is the other part of the split municipality (Ward 43 alone, pop 18,567); the town-total row for this (Part) is 179,375, verified by the exact sum of its 42 ward rows (179,375 + 14,558 = 193,933, the full municipality's literates). Largest corridor town after Chennai (215,417).",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.16666666666667,
+     12.958333333333334
+    ]
+   },
+   "properties": {
+    "town": "Koilambakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 27374,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "1.47",
+    "population_density_per_sqkm": "18621.8",
+    "literacy_pct": "86.03",
+    "sex_ratio": 964,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Ecr P Saravanan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sholinganallur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikidata coordinate location (P625) (12.958333333333334, 80.16666666666667)",
+    "notes": "Koilambakkam — Census town Koilambakkam (CT), code 629386, Kancheepuram district. Population 27,374 (M 13,935 / F 13,439); effective literacy 86.03% (literates 20,458). Area 1.47 km2 (DCHB Part B). MLA: Sholinganallur — Ecr P Saravanan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 27-Sholinganallur. 4.28 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.16566,
+     12.98015
+    ]
+   },
+   "properties": {
+    "town": "Tirusulam",
+    "state": "Tamil Nadu",
+    "population_2011": 14086,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.4",
+    "population_density_per_sqkm": "5869.2",
+    "literacy_pct": "81.33",
+    "sex_ratio": 990,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "J.Kamatchi",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Pallavaram",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.98015, 80.16566)",
+    "notes": "Tirusulam — Census town Tirusulam (CT), code 629372, Kancheepuram district. Population 14,086 (M 7,078 / F 7,008); effective literacy 81.33% (literates 9,948). Area 2.4 km2 (DCHB Part B). MLA: Pallavaram — J.Kamatchi (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 30-Pallavaram. 2.01 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1614,
+     13.021
+    ]
+   },
+   "properties": {
+    "town": "Mugalivakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 25117,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "4.76",
+    "population_density_per_sqkm": "5276.7",
+    "literacy_pct": "93.96",
+    "sex_ratio": 967,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "M.Harish",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Alandur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.021, 80.1614)",
+    "notes": "Mugalivakkam — Census town Mugalivakkam (CT), code 629348, Kancheepuram district. Population 25,117 (M 12,768 / F 12,349); effective literacy 93.96% (literates 20,736). Area 4.76 km2 (DCHB Part B). MLA: Alandur — M.Harish (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 28-Alandur. 1.74 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1753,
+     12.9875
+    ]
+   },
+   "properties": {
+    "town": "Meenambakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 7070,
+    "population_basis": "Census 2011 (TP + OG) (Part)",
+    "area_km2": "2.35",
+    "population_density_per_sqkm": "3008.5",
+    "literacy_pct": "88.28",
+    "sex_ratio": 948,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "J.Kamatchi",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Pallavaram",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.9875, 80.1753)",
+    "notes": "Meenambakkam — Census town Meenambakkam (TP + OG) (Part), code 803352, Kancheepuram district. Population 7,070 (M 3,630 / F 3,440); effective literacy 88.28% (literates 5,543). Area 2.35 km2 (DCHB Part B). MLA: Pallavaram — J.Kamatchi (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 30-Pallavaram. 1.55 km from the centreline. Split town: the full Meenambakkam (TP + OG) has literates 19,490 (District PCA table); this (Part) is 5,543, verified by the exact sum of its 13 ward rows (5,543 + 13,947 = 19,490 — the other part's literates are 13,947, wards 14-15).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1833591,
+     12.9693665
+    ]
+   },
+   "properties": {
+    "town": "Moovarasampettai",
+    "state": "Tamil Nadu",
+    "population_2011": 9672,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "0.62",
+    "population_density_per_sqkm": "15600.0",
+    "literacy_pct": "91.85",
+    "sex_ratio": 973,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "M.Harish",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Alandur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Nominatim point (12.9693665, 80.1833591)",
+    "notes": "Moovarasampettai — Census town Moovarasampettai (CT), code 629373, Kancheepuram district. Population 9,672 (M 4,902 / F 4,770); effective literacy 91.85% (literates 7,995). Area 0.62 km2 (DCHB Part B). MLA: Alandur — M.Harish (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 28-Alandur. 3.66 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2033552,
+     12.9738315
+    ]
+   },
+   "properties": {
+    "town": "Puzhithivakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 53322,
+    "population_basis": "Census 2011 (Ullagaram) (M)",
+    "area_km2": "8.5",
+    "population_density_per_sqkm": "6273.2",
+    "literacy_pct": "94.95",
+    "sex_ratio": 992,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Ecr P Saravanan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sholinganallur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Nominatim point (12.9738315, 80.2033552)",
+    "notes": "Puzhithivakkam — Census town Puzhithivakkam (Ullagaram) (M), code 803357, Kancheepuram district. Population 53,322 (M 26,770 / F 26,552); effective literacy 94.95% (literates 45,616). Area 8.5 km2 (DCHB Part B). MLA: Sholinganallur — Ecr P Saravanan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 27-Sholinganallur. 4.18 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1975632,
+     12.9637376
+    ]
+   },
+   "properties": {
+    "town": "Madippakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 35752,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "5.37",
+    "population_density_per_sqkm": "6657.7",
+    "literacy_pct": "96.36",
+    "sex_ratio": 990,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Ecr P Saravanan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sholinganallur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Nominatim point (12.9637376, 80.1975632)",
+    "notes": "Madippakkam — Census town Madippakkam (CT), code 629382, Kancheepuram district. Population 35,752 (M 17,968 / F 17,784); effective literacy 96.36% (literates 31,123). Area 5.37 km2 (DCHB Part B). MLA: Sholinganallur — Ecr P Saravanan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 27-Sholinganallur. 4.75 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2137,
+     12.9349
+    ]
+   },
+   "properties": {
+    "town": "Pallikaranai",
+    "state": "Tamil Nadu",
+    "population_2011": 43493,
+    "population_basis": "Census 2011 (TP)",
+    "area_km2": "17.36",
+    "population_density_per_sqkm": "2505.4",
+    "literacy_pct": "89.78",
+    "sex_ratio": 978,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Ecr P Saravanan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sholinganallur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.9349, 80.2137)",
+    "notes": "Pallikaranai — Census town Pallikaranai (TP), code 803359, Kancheepuram district. Population 43,493 (M 21,990 / F 21,503); effective literacy 89.78% (literates 34,625). Area 17.36 km2 (DCHB Part B). MLA: Sholinganallur — Ecr P Saravanan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 27-Sholinganallur. 8.41 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.19287,
+     12.917158
+    ]
+   },
+   "properties": {
+    "town": "Medavakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 29710,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "5.07",
+    "population_density_per_sqkm": "5860.0",
+    "literacy_pct": "90.16",
+    "sex_ratio": 982,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Ecr P Saravanan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sholinganallur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.917158, 80.19287)",
+    "notes": "Medavakkam — Census town Medavakkam (CT), code 629387, Kancheepuram district. Population 29,710 (M 14,988 / F 14,722); effective literacy 90.16% (literates 23,339). Area 5.07 km2 (DCHB Part B). MLA: Sholinganallur — Ecr P Saravanan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 27-Sholinganallur. 9.55 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.20805556,
+     12.92027778
+    ]
+   },
+   "properties": {
+    "town": "Jalladiampet",
+    "state": "Tamil Nadu",
+    "population_2011": 19100,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.32",
+    "population_density_per_sqkm": "8232.8",
+    "literacy_pct": "86.9",
+    "sex_ratio": 988,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Ecr P Saravanan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sholinganallur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.92027778, 80.20805556)",
+    "notes": "Jalladiampet — Census town Jalladiampet (CT), code 629389, Kancheepuram district. Population 19,100 (M 9,609 / F 9,491); effective literacy 86.9% (literates 14,616). Area 2.32 km2 (DCHB Part B). MLA: Sholinganallur — Ecr P Saravanan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 27-Sholinganallur. 9.65 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2006,
+     12.9975
+    ]
+   },
+   "properties": {
+    "town": "Alandur",
+    "state": "Tamil Nadu",
+    "population_2011": 164430,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "19.5",
+    "population_density_per_sqkm": "8432.3",
+    "literacy_pct": "94.46",
+    "sex_ratio": 997,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "M.Harish",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Alandur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.9975, 80.2006)",
+    "notes": "Alandur — Census town Alandur (M), code 803351, Kancheepuram district. Population 164,430 (M 82,332 / F 82,098); effective literacy 94.46% (literates 140,143). Area 19.5 km2 (DCHB Part B). MLA: Alandur — M.Harish (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 28-Alandur. 2.38 km from the centreline.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.16166667,
+     13.04277778
+    ]
+   },
+   "properties": {
+    "town": "Karambakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 21376,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "3.27",
+    "population_density_per_sqkm": "6537.0",
+    "literacy_pct": "90.47",
+    "sex_ratio": 987,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "Rhevanth Charan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Maduravoyal",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.04277778, 80.16166667)",
+    "notes": "Karambakkam — Census town Karambakkam (CT), code 629175, Thiruvallur district. Population 21,376 (M 10,759 / F 10,617); effective literacy 90.47% (literates 17,148). Area 3.27 km2 (DCHB Part B). MLA: Maduravoyal — Rhevanth Charan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 7-Maduravoyal. 3.61 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1540492,
+     13.0460182
+    ]
+   },
+   "properties": {
+    "town": "Porur",
+    "state": "Tamil Nadu",
+    "population_2011": 46690,
+    "population_basis": "Census 2011 (TP)",
+    "area_km2": "5.0",
+    "population_density_per_sqkm": "9338.0",
+    "literacy_pct": "93.66",
+    "sex_ratio": 991,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "Rhevanth Charan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Maduravoyal",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Nominatim point (13.0460182, 80.1540492)",
+    "notes": "Porur — Census town Porur (TP), code 803331, Thiruvallur district. Population 46,690 (M 23,450 / F 23,240); effective literacy 93.66% (literates 38,940). Area 5.0 km2 (DCHB Part B). MLA: Maduravoyal — Rhevanth Charan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 7-Maduravoyal. 4.44 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1832,
+     13.0213
+    ]
+   },
+   "properties": {
+    "town": "Manapakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 13344,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "6.6",
+    "population_density_per_sqkm": "2021.8",
+    "literacy_pct": "90.47",
+    "sex_ratio": 987,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "M.Harish",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Alandur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.0213, 80.1832)",
+    "notes": "Manapakkam — Census town Manapakkam (CT), code 629352, Kancheepuram district. Population 13,344 (M 6,715 / F 6,629); effective literacy 90.47% (literates 10,623). Area 6.6 km2 (DCHB Part B). MLA: Alandur — M.Harish (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 28-Alandur. 0.34 km from the centreline. 0.34 km from the centreline — the closest town to the Adyar in this dataset.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1911885,
+     13.0166484
+    ]
+   },
+   "properties": {
+    "town": "Nandambakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 11239,
+    "population_basis": "Census 2011 (TP)",
+    "area_km2": "6.5",
+    "population_density_per_sqkm": "1729.1",
+    "literacy_pct": "91.94",
+    "sex_ratio": 1021,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "M.Harish",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Alandur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Nominatim point (13.0166484, 80.1911885)",
+    "notes": "Nandambakkam — Census town Nandambakkam (TP), code 803349, Kancheepuram district. Population 11,239 (M 5,561 / F 5,678); effective literacy 91.94% (literates 9,223). Area 6.5 km2 (DCHB Part B). MLA: Alandur — M.Harish (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 28-Alandur. 0.57 km from the centreline. The Delimitation Order lists 'Nandambakkam' village under 29 Sriperumbudur (SC) but 'Nandambakkam (TP)' under 28 Alandur — the DCHB town goes to Alandur (28). Coordinate is the St Thomas Mount Nandambakkam (13.0166, 80.1912); Wikipedia's coordinates for 'Nandambakkam' (12.9824, 80.0603) point at the Kundrathur-area village of the same name and were rejected (Cooum §5).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.19318,
+     13.0106
+    ]
+   },
+   "properties": {
+    "town": "Ramapuram",
+    "state": "Tamil Nadu",
+    "population_2011": 52295,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.68",
+    "population_density_per_sqkm": "19513.1",
+    "literacy_pct": "91.29",
+    "sex_ratio": 962,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "Rhevanth Charan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Maduravoyal",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.0106, 80.19318)",
+    "notes": "Ramapuram — Census town Ramapuram (CT), code 629176, Thiruvallur district. Population 52,295 (M 26,651 / F 25,644); effective literacy 91.29% (literates 42,301). Area 2.68 km2 (DCHB Part B). MLA: Maduravoyal — Rhevanth Charan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 7-Maduravoyal. 1.21 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.17251,
+     13.04394
+    ]
+   },
+   "properties": {
+    "town": "Valasaravakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 47378,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "8.0",
+    "population_density_per_sqkm": "5922.2",
+    "literacy_pct": "95.89",
+    "sex_ratio": 1004,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "Rhevanth Charan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Maduravoyal",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.04394, 80.17251)",
+    "notes": "Valasaravakkam — Census town Valasaravakkam (M), code 803330, Thiruvallur district. Population 47,378 (M 23,639 / F 23,739); effective literacy 95.89% (literates 40,929). Area 8.0 km2 (DCHB Part B). MLA: Maduravoyal — Rhevanth Charan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 7-Maduravoyal. 2.89 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.16111111,
+     13.05333333
+    ]
+   },
+   "properties": {
+    "town": "Vanagaram",
+    "state": "Tamil Nadu",
+    "population_2011": 19208,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.51",
+    "population_density_per_sqkm": "7652.6",
+    "literacy_pct": "90.2",
+    "sex_ratio": 961,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "Rhevanth Charan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Maduravoyal",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.05333333, 80.16111111)",
+    "notes": "Vanagaram — Census town Vanagaram (CT), code 629174, Thiruvallur district. Population 19,208 (M 9,796 / F 9,412); effective literacy 90.2% (literates 15,261). Area 2.51 km2 (DCHB Part B). MLA: Maduravoyal — Rhevanth Charan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 7-Maduravoyal. 4.5 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1608,
+     13.0656
+    ]
+   },
+   "properties": {
+    "town": "Maduravoyal",
+    "state": "Tamil Nadu",
+    "population_2011": 86195,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "4.0",
+    "population_density_per_sqkm": "21548.8",
+    "literacy_pct": "87.61",
+    "sex_ratio": 993,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "Rhevanth Charan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Maduravoyal",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.0656, 80.1608)",
+    "notes": "Maduravoyal — Census town Maduravoyal (M), code 803329, Thiruvallur district. Population 86,195 (M 43,253 / F 42,942); effective literacy 87.61% (literates 66,408). Area 4.0 km2 (DCHB Part B). MLA: Maduravoyal — Rhevanth Charan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 7-Maduravoyal. 5.53 km from the centreline. 5.53 km from the Adyar centreline; the town sits between the Cooum and the Adyar and is rowed here only because its town point falls within 10 km of the Adyar line, per the corridor rule.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1846,
+     13.0707
+    ]
+   },
+   "properties": {
+    "town": "Nerkunram",
+    "state": "Tamil Nadu",
+    "population_2011": 59790,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.64",
+    "population_density_per_sqkm": "22647.7",
+    "literacy_pct": "87.36",
+    "sex_ratio": 957,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "Rhevanth Charan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Maduravoyal",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.0707, 80.1846)",
+    "notes": "Nerkunram — Census town Nerkunram (CT), code 629173, Thiruvallur district. Population 59,790 (M 30,550 / F 29,240); effective literacy 87.36% (literates 45,381). Area 2.64 km2 (DCHB Part B). MLA: Maduravoyal — Rhevanth Charan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 7-Maduravoyal. 4.84 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1801,
+     13.0805
+    ]
+   },
+   "properties": {
+    "town": "Nolambur",
+    "state": "Tamil Nadu",
+    "population_2011": 21973,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.56",
+    "population_density_per_sqkm": "8583.2",
+    "literacy_pct": "94.67",
+    "sex_ratio": 965,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "Rhevanth Charan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Maduravoyal",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.0805, 80.1801)",
+    "notes": "Nolambur — Census town Nolambur (CT), code 629172, Thiruvallur district. Population 21,973 (M 11,181 / F 10,792); effective literacy 94.67% (literates 18,507). Area 2.56 km2 (DCHB Part B). MLA: Maduravoyal — Rhevanth Charan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 7-Maduravoyal. 6.02 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1923108,
+     13.1182087
+    ]
+   },
+   "properties": {
+    "town": "Puthagaram",
+    "state": "Tamil Nadu",
+    "population_2011": 10263,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "1.92",
+    "population_density_per_sqkm": "5345.3",
+    "literacy_pct": "91.58",
+    "sex_ratio": 961,
+    "urban_pct": "65.1",
+    "rural_pct": "34.9",
+    "urban_rural_basis": "Thiruvallur district, Census 2011 (urban 65.1%)",
+    "livelihoods": "{\"cultivators_pct\": 4.8, \"agricultural_labourers_pct\": 17.6, \"household_industry_pct\": 3.8, \"other_workers_pct\": 73.8, \"basis\": \"Thiruvallur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates — nearly three-quarters; agricultural labourers about a sixth, cultivators under a twentieth.\"}",
+    "mla_name": "M.L.Vijayprabhu",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Madhavaram",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Nominatim point (13.1182087, 80.1923108)",
+    "notes": "Puthagaram — Census town Puthagaram (CT), code 629199, Thiruvallur district. Population 10,263 (M 5,234 / F 5,029); effective literacy 91.58% (literates 8,349). Area 1.92 km2 (DCHB Part B). MLA: Madhavaram — M.L.Vijayprabhu (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 9-Madhavaram. 9.95 km from the centreline. 9.95 km from the centreline — inside the 10 km test by 50 m; the town point is within coordinate precision of the boundary, but the town's southern edge is well inside the corridor.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.24,
+     12.941666666667
+    ]
+   },
+   "properties": {
+    "town": "Oggiyamduraipakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 76600,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "5.91",
+    "population_density_per_sqkm": "12961.1",
+    "literacy_pct": "83.39",
+    "sex_ratio": 993,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Ecr P Saravanan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sholinganallur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikidata coordinate location (P625) (12.941666666667, 80.24)",
+    "notes": "Oggiyamduraipakkam — Census town Oggiyamduraipakkam (CT), code 629385, Kancheepuram district. Population 76,600 (M 38,444 / F 38,156); effective literacy 83.39% (literates 56,397). Area 5.91 km2 (DCHB Part B). MLA: Sholinganallur — Ecr P Saravanan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 27-Sholinganallur. 8.24 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.275,
+     13.0825
+    ]
+   },
+   "properties": {
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "population_2011": 4646732,
+    "population_basis": "Census 2011 (M Corp.)",
+    "area_km2": "175.0",
+    "population_density_per_sqkm": "26552.8",
+    "literacy_pct": "90.18",
+    "sex_ratio": 989,
+    "urban_pct": "100.0",
+    "rural_pct": "0.0",
+    "urban_rural_basis": "Chennai district, Census 2011 (urban 100.0%)",
+    "livelihoods": "{\"cultivators_pct\": 0.8, \"agricultural_labourers_pct\": 0.8, \"household_industry_pct\": 2.1, \"other_workers_pct\": 96.4, \"basis\": \"Chennai district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is nearly everything — over nineteen-twentieths; cultivators, agricultural labourers and household industry together under a twenty-fifth.\"}",
+    "mla_name": "P. K. Sekarbabu",
+    "mla_party": "DMK",
+    "constituency": "Harbour",
+    "mla_election_year": "2026",
+    "mla_source": "ECI-based 2026 results (MyNeta's TN 2026 file covers only 208/234 seats and omits this constituency): IndiaVotes Tamil Nadu MLA list, tnupdates.com 2026 winners list and mapsofindia.com 2026 results — all three agree on the winner named in this row; also confirmed in the ECI List of Successful Candidates, State Election 2026, Tamil Nadu (raw/eci_tn2026_successful_candidates.pdf)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (13.0825, 80.275)",
+    "notes": "Chennai — Census town Chennai (M Corp.), code 803339, Chennai district. Population 4,646,732 (M 2,335,844 / F 2,310,888); effective literacy 90.18% (literates 3,776,276). Area 175.0 km2 (DCHB Part B). MLA: Harbour — P. K. Sekarbabu (DMK), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 18-Harbour. 7.13 km from the centreline. Chennai city spans 16 Assembly constituencies (11 Dr. Radhakrishnan Nagar, 12 Perambur, 13 Kolathur, 14 Villivakkam, 15 Thiru-Vi-Ka-Nagar (SC), 16 Egmore (SC), 17 Royapuram, 18 Harbour, 19 Chepauk-Thiruvallikeni, 20 Thousand Lights, 21 Anna Nagar, 22 Virugampakkam, 23 Saidapet, 24 Thiyagarayanagar, 25 Mylapore, 26 Velachery); the row uses Harbour, the constituency containing the published town coordinate (13.0825, 80.275, Fort/George Town area, north of the Cooum). Population is the Municipal Corporation town-proper figure, not the 8,696,010 urban agglomeration (Census 2011). The town point is 7.13 km from the Adyar centreline (the city-centre point sits north of the Adyar mouth); the river mouth itself is in Chennai.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2461,
+     12.9654
+    ]
+   },
+   "properties": {
+    "town": "Perungudi",
+    "state": "Tamil Nadu",
+    "population_2011": 43111,
+    "population_basis": "Census 2011 (TP)",
+    "area_km2": "4.64",
+    "population_density_per_sqkm": "9291.2",
+    "literacy_pct": "86.22",
+    "sex_ratio": 957,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Ecr P Saravanan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sholinganallur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.9654, 80.2461)",
+    "notes": "Perungudi — Census town Perungudi (TP), code 803358, Kancheepuram district. Population 43,111 (M 22,028 / F 21,083); effective literacy 86.22% (literates 32,704). Area 4.64 km2 (DCHB Part B). MLA: Sholinganallur — Ecr P Saravanan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 27-Sholinganallur. 5.54 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2572,
+     12.9535
+    ]
+   },
+   "properties": {
+    "town": "Palavakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 26766,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.76",
+    "population_density_per_sqkm": "9697.8",
+    "literacy_pct": "90.02",
+    "sex_ratio": 983,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Ecr P Saravanan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sholinganallur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.9535, 80.2572)",
+    "notes": "Palavakkam — Census town Palavakkam (CT), code 629383, Kancheepuram district. Population 26,766 (M 13,499 / F 13,267); effective literacy 90.02% (literates 21,235). Area 2.76 km2 (DCHB Part B). MLA: Sholinganallur — Ecr P Saravanan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 27-Sholinganallur. 6.73 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.258,
+     12.97
+    ]
+   },
+   "properties": {
+    "town": "Kottivakkam",
+    "state": "Tamil Nadu",
+    "population_2011": 20217,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.46",
+    "population_density_per_sqkm": "8218.3",
+    "literacy_pct": "88.23",
+    "sex_ratio": 978,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Ecr P Saravanan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sholinganallur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.97, 80.258)",
+    "notes": "Kottivakkam — Census town Kottivakkam (CT), code 629381, Kancheepuram district. Population 20,217 (M 10,222 / F 9,995); effective literacy 88.23% (literates 16,014). Area 2.46 km2 (DCHB Part B). MLA: Sholinganallur — Ecr P Saravanan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 27-Sholinganallur. 4.89 km from the centreline.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2592,
+     12.9495
+    ]
+   },
+   "properties": {
+    "town": "Neelankarai",
+    "state": "Tamil Nadu",
+    "population_2011": 28458,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "2.71",
+    "population_density_per_sqkm": "10501.1",
+    "literacy_pct": "87.48",
+    "sex_ratio": 967,
+    "urban_pct": "63.5",
+    "rural_pct": "36.5",
+    "urban_rural_basis": "Kancheepuram district, Census 2011 (urban 63.5%)",
+    "livelihoods": "{\"cultivators_pct\": 5.3, \"agricultural_labourers_pct\": 16.3, \"household_industry_pct\": 3.3, \"other_workers_pct\": 75.1, \"basis\": \"Kancheepuram district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is three-quarters; agricultural labourers about a sixth, cultivators about a twentieth.\"}",
+    "mla_name": "Ecr P Saravanan",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sholinganallur",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu Assembly Election 2026 winners list (myneta.info; data/cauvery/work/myneta_winners.json, 'tn')",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (12.9495, 80.2592)",
+    "notes": "Neelankarai — Census town Neelankarai (CT), code 629384, Kancheepuram district. Population 28,458 (M 14,466 / F 13,992); effective literacy 87.48% (literates 21,976). Area 2.71 km2 (DCHB Part B). MLA: Sholinganallur — Ecr P Saravanan (Tamilaga Vettri Kazhagam), 2026. Delimitation: ECI Delimitation Order 2008 Schedule XXVI, Table A, 27-Sholinganallur. 7.17 km from the centreline.",
+    "featured": "False"
+   }
+  }
+ ]
+}

@@ -1,0 +1,600 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.190525,
+     13.07485
+    ]
+   },
+   "properties": {
+    "name": "Thirumangalam causeway",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.07485,
+    "longitude": 80.190525,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 1: Thirumangalam causeway, 13° 4'29.46\"N, 80° 11'25.89\"E, inflow 428 Cum/day (PWD, Chennai) = 0.43 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "0.43",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1987056,
+     13.0779417
+    ]
+   },
+   "properties": {
+    "name": "IRR Bridge",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.0779417,
+    "longitude": 80.1987056,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 2: IRR Bridge, 13° 4'40.59\"N, 80° 11'55.34\"E, inflow 404 Cum/day (PWD, Chennai) = 0.40 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "0.40",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2120528,
+     13.0779556
+    ]
+   },
+   "properties": {
+    "name": "Naduvankarai Bridge",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.0779556,
+    "longitude": 80.2120528,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 3: Naduvankarai Bridge, 13° 4'40.64\"N, 80° 12'43.39\"E, inflow 481 Cum/day (PWD, Chennai) = 0.48 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "0.48",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2176694,
+     13.0806694
+    ]
+   },
+   "properties": {
+    "name": "Annanagar Bridge",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.0806694,
+    "longitude": 80.2176694,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 4: Annanagar Bridge, 13° 4'50.41\"N, 80° 13'3.61\"E, inflow 635 Cum/day (PWD, Chennai) = 0.64 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "0.64",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2220889,
+     13.0739694
+    ]
+   },
+   "properties": {
+    "name": "Amingikarai Bridge",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.0739694,
+    "longitude": 80.2220889,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 5: Amingikarai Bridge, 13° 4'26.29\"N, 80° 13'19.52\"E, inflow 858 Cum/day (PWD, Chennai) = 0.86 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "0.86",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.211875,
+     13.0613056
+    ]
+   },
+   "properties": {
+    "name": "Arumpakkam odai",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Arumbakkam Odai",
+    "latitude": 13.0613056,
+    "longitude": 80.211875,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 6: Arumpakkam odai, 13° 3'40.70\"N, 80° 12'42.75\"E, inflow 530 Cum/day (PWD, Chennai) = 0.53 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates. This inlet is on the Arumbakkam odai, which the paper states joins the Cooum at Metha Nagar, so its flow reaches the Cooum.",
+    "flow_mld": "0.53",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2283833,
+     13.0678861
+    ]
+   },
+   "properties": {
+    "name": "Arumpakkam odai inlet",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Arumbakkam Odai",
+    "latitude": 13.0678861,
+    "longitude": 80.2283833,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 7: Arumpakkam odai inlet, 13° 4'4.39\"N, 80° 13'42.18\"E, inflow 1166 Cum/day (PWD, Chennai) = 1.17 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates. This inlet is on the Arumbakkam odai, which the paper states joins the Cooum at Metha Nagar, so its flow reaches the Cooum.",
+    "flow_mld": "1.17",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2315944,
+     13.0681944
+    ]
+   },
+   "properties": {
+    "name": "Choolaimedu Bridge",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.0681944,
+    "longitude": 80.2315944,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 8: Choolaimedu Bridge, 13° 4'5.50\"N, 80° 13'53.74\"E, inflow 295 Cum/day (PWD, Chennai) = 0.30 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "0.30",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.23345,
+     13.0680306
+    ]
+   },
+   "properties": {
+    "name": "Chetput Mundro Bridge",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.0680306,
+    "longitude": 80.23345,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 9: Chetput Mundro Bridge, 13° 4'4.91\"N, 80° 14'0.42\"E, inflow 194 Cum/day (PWD, Chennai) = 0.19 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "0.19",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2544444,
+     13.0671889
+    ]
+   },
+   "properties": {
+    "name": "College Road Bridge",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.0671889,
+    "longitude": 80.2544444,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 10: College Road Bridge, 13° 4'1.88\"N, 80° 15'16.00\"E, inflow 397 Cum/day (PWD, Chennai) = 0.40 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "0.40",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2603639,
+     13.0636083
+    ]
+   },
+   "properties": {
+    "name": "Com.in chief Bridge",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.0636083,
+    "longitude": 80.2603639,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 11: Com.in chief Bridge, 13° 3'48.99\"N, 80° 15'37.31\"E, inflow 1026 Cum/day (PWD, Chennai) = 1.03 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "1.03",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2690417,
+     13.0682389
+    ]
+   },
+   "properties": {
+    "name": "Harries Bridge",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.0682389,
+    "longitude": 80.2690417,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 12: Harries Bridge, 13° 4'5.66\"N, 80° 16'8.55\"E, inflow 783 Cum/day (PWD, Chennai) = 0.78 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "0.78",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2658111,
+     13.0764333
+    ]
+   },
+   "properties": {
+    "name": "Andrews Bridge",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.0764333,
+    "longitude": 80.2658111,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 13: Andrews Bridge, 13° 4'35.16\"N, 80° 15'56.92\"E, inflow 1338 Cum/day (PWD, Chennai) = 1.34 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "1.34",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.270525,
+     13.0793028
+    ]
+   },
+   "properties": {
+    "name": "Laws Bridge",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.0793028,
+    "longitude": 80.270525,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 14: Laws Bridge, 13° 4'45.49\"N, 80° 16'13.89\"E, inflow 1235 Cum/day (PWD, Chennai) = 1.24 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "1.24",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2840694,
+     13.0682583
+    ]
+   },
+   "properties": {
+    "name": "Napier- South arm",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.0682583,
+    "longitude": 80.2840694,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 15: Napier- South arm, 13° 4'5.73\"N, 80° 17'2.65\"E, inflow 689 Cum/day (PWD, Chennai) = 0.69 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "0.69",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2848139,
+     13.0693306
+    ]
+   },
+   "properties": {
+    "name": "Napier- North arm",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.0693306,
+    "longitude": 80.2848139,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 16: Napier- North arm, 13° 4'9.59\"N, 80° 17'5.33\"E, inflow 317 Cum/day (PWD, Chennai) = 0.32 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "0.32",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2899389,
+     13.0680222
+    ]
+   },
+   "properties": {
+    "name": "Cooum mouth",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "source_type": "",
+    "river": "Cooum",
+    "group": "Cooum",
+    "latitude": 13.0680222,
+    "longitude": 80.2899389,
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Mariappan et al. (2017), Table 1, row 17: Cooum mouth, 13° 4'4.88\"N, 80° 17'23.78\"E, inflow 24 Cum/day (PWD, Chennai) = 0.02 MLD. Academic source, 2017 publication vintage (surface-water samples collected 2011; PWD inflow-data vintage not stated in the paper). No per-inlet BOD is published in the paper (its Table 2 gives only four aggregate sampling-point BODs, incl. Cooum midpoint 71.00 mg/l, 2011 pre-monsoon - not attached to this inlet), so no BOD load is computed. CMWSSB's later interception & diversion programme plugged 37 Cooum outfalls by Nov 2023, but CMWSSB outfalls use a different ID system (CL/CR codes) that cannot be mapped to this named inlet, so tapped status is recorded as at source vintage. Plotted at the paper's published coordinates.",
+    "flow_mld": "0.02",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "V. E. Nethaji Mariappan et al. (2017), 'Water Quality Studies of Cooum Sub Basin, Chennai', Nature Environment and Pollution Technology, Vol. 16, No. 3, pp. 969-974, Table 1 (PWD, Chennai data); transcription in work/drains/mariappan_2017_table1_transcription.txt",
+    "as_of": "2017"
+   }
+  }
+ ]
+}

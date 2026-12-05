@@ -1,0 +1,462 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 8447869,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 80.0354E/13.0777N) around the Cooum centreline, OSM relation 11901885 member ways plus Cooum-named way 164799200 upstream, Kesavaram Anaicut source to Bay of Bengal mouth, 73.1 km. GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 1622,
+  "centreline_length_km": 73.1,
+  "cells_in_buffer": 1935,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": 8062978,
+   "status": "computed",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": 194429
+  }
+ },
+ "towns": [
+  {
+   "town": "Perambakkam",
+   "state": "Tamil Nadu",
+   "population_2011": 6462,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sriperumbudur",
+   "state": "Tamil Nadu",
+   "population_2011": 24864,
+   "basis": "Census 2011 (TP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kadambathur",
+   "state": "Tamil Nadu",
+   "population_2011": 11235,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Thiruvallur",
+   "state": "Tamil Nadu",
+   "population_2011": 56074,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kakkalur",
+   "state": "Tamil Nadu",
+   "population_2011": 14528,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Vengathur",
+   "state": "Tamil Nadu",
+   "population_2011": 23292,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Thozhur",
+   "state": "Tamil Nadu",
+   "population_2011": 5698,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mevalurkuppam",
+   "state": "Tamil Nadu",
+   "population_2011": 3805,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Thirumazhisai",
+   "state": "Tamil Nadu",
+   "population_2011": 19733,
+   "basis": "Census 2011 (TP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nadukuthagai",
+   "state": "Tamil Nadu",
+   "population_2011": 9251,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Thirunindravur",
+   "state": "Tamil Nadu",
+   "population_2011": 37095,
+   "basis": "Census 2011 (TP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nemilicheri",
+   "state": "Tamil Nadu",
+   "population_2011": 5743,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Avadi",
+   "state": "Tamil Nadu",
+   "population_2011": 345996,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kannapalayam",
+   "state": "Tamil Nadu",
+   "population_2011": 4704,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ayappakkam",
+   "state": "Tamil Nadu",
+   "population_2011": 29511,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Poonamallee",
+   "state": "Tamil Nadu",
+   "population_2011": 60607,
+   "basis": "Census 2011 (M + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nazarathpettai",
+   "state": "Tamil Nadu",
+   "population_2011": 8660,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Senneerkuppam",
+   "state": "Tamil Nadu",
+   "population_2011": 16237,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mangadu",
+   "state": "Tamil Nadu",
+   "population_2011": 38188,
+   "basis": "Census 2011 (TP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sikkarayapuram",
+   "state": "Tamil Nadu",
+   "population_2011": 10187,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kundrathur",
+   "state": "Tamil Nadu",
+   "population_2011": 54986,
+   "basis": "Census 2011 (TP + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sirukalathur",
+   "state": "Tamil Nadu",
+   "population_2011": 6117,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kovur",
+   "state": "Tamil Nadu",
+   "population_2011": 10961,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Tiruverkadu",
+   "state": "Tamil Nadu",
+   "population_2011": 64698,
+   "basis": "Census 2011 (M + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kattupakkam",
+   "state": "Tamil Nadu",
+   "population_2011": 23910,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ayyappanthangal",
+   "state": "Tamil Nadu",
+   "population_2011": 23808,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Paraniputhur",
+   "state": "Tamil Nadu",
+   "population_2011": 15225,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Anakaputhur",
+   "state": "Tamil Nadu",
+   "population_2011": 48050,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Gerugambakkam",
+   "state": "Tamil Nadu",
+   "population_2011": 11551,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Polichalur",
+   "state": "Tamil Nadu",
+   "population_2011": 21906,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pammal",
+   "state": "Tamil Nadu",
+   "population_2011": 75870,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Porur",
+   "state": "Tamil Nadu",
+   "population_2011": 46690,
+   "basis": "Census 2011 (TP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Vanagaram",
+   "state": "Tamil Nadu",
+   "population_2011": 19208,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Karambakkam",
+   "state": "Tamil Nadu",
+   "population_2011": 21376,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mugalivakkam",
+   "state": "Tamil Nadu",
+   "population_2011": 25117,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Meenambakkam",
+   "state": "Tamil Nadu",
+   "population_2011": 7070,
+   "basis": "Census 2011 (TP + OG) (Part)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Tirusulam",
+   "state": "Tamil Nadu",
+   "population_2011": 14086,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Maduravoyal",
+   "state": "Tamil Nadu",
+   "population_2011": 86195,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Valasaravakkam",
+   "state": "Tamil Nadu",
+   "population_2011": 47378,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Manapakkam",
+   "state": "Tamil Nadu",
+   "population_2011": 13344,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nandambakkam",
+   "state": "Tamil Nadu",
+   "population_2011": 11239,
+   "basis": "Census 2011 (TP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ramapuram",
+   "state": "Tamil Nadu",
+   "population_2011": 52295,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Alandur",
+   "state": "Tamil Nadu",
+   "population_2011": 164430,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ambattur",
+   "state": "Tamil Nadu",
+   "population_2011": 466205,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nolambur",
+   "state": "Tamil Nadu",
+   "population_2011": 21973,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nerkunram",
+   "state": "Tamil Nadu",
+   "population_2011": 59790,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Soorapattu",
+   "state": "Tamil Nadu",
+   "population_2011": 10444,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Puthagaram",
+   "state": "Tamil Nadu",
+   "population_2011": 10263,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kadhirvedu",
+   "state": "Tamil Nadu",
+   "population_2011": 7580,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Puzhal",
+   "state": "Tamil Nadu",
+   "population_2011": 31665,
+   "basis": "Census 2011 (TP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Madavaram",
+   "state": "Tamil Nadu",
+   "population_2011": 119105,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chinnasekkadu",
+   "state": "Tamil Nadu",
+   "population_2011": 12396,
+   "basis": "Census 2011 (TP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Manali",
+   "state": "Tamil Nadu",
+   "population_2011": 35248,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Tiruvottiyur",
+   "state": "Tamil Nadu",
+   "population_2011": 249446,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chennai",
+   "state": "Tamil Nadu",
+   "population_2011": 4646732,
+   "basis": "Census 2011 (M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled at assembly row for row from people.csv (Census 2011 town-proper figures). No town populations are invented here."
+}

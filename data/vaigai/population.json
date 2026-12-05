@@ -1,0 +1,78 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 4351242,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 78.0633E/9.7661N) around the Vaigai centreline, OSM relation 11546811 main_stream ways, Varusanadu hills source to Palk Bay coast, 304.7 km. GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 5637,
+  "centreline_length_km": 304.7,
+  "cells_in_buffer": 6681,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": 4138469,
+   "status": "computed",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": 668508
+  }
+ },
+ "towns": [
+  {
+   "town": "Madurai",
+   "state": "Tamil Nadu",
+   "population_2011": 1017865,
+   "basis": "Census 2011 (M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": 1465625
+  },
+  {
+   "town": "Theni",
+   "state": "Tamil Nadu",
+   "population_2011": 94453,
+   "basis": "Census 2011 (Municipality)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Andipatti",
+   "state": "Tamil Nadu",
+   "population_2011": 27287,
+   "basis": "Census 2011 (Town Panchayat)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Usilampatti",
+   "state": "Tamil Nadu",
+   "population_2011": 35219,
+   "basis": "Census 2011",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ramanathapuram",
+   "state": "Tamil Nadu",
+   "population_2011": 61440,
+   "basis": "Census 2011",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Manamadurai",
+   "state": "Tamil Nadu",
+   "population_2011": 32257,
+   "basis": "Census 2011",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sholavandan",
+   "state": "Tamil Nadu",
+   "population_2011": 22578,
+   "basis": "Census 2011",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled at assembly (2026-11-28) row for row from people.csv (Census 2011 town-proper figures). 7 towns: Madurai (M Corp. 1,017,865; UA 1,465,625 recorded separately, not summed), Theni 94,453, Andipatti 27,287, Usilampatti 35,219, Ramanathapuram 61,440, Manamadurai 32,257, Sholavandan 22,578. No town populations are invented here. Chakkudi (downstream end of the PRS stretch) is not a Census 2011 town \u2014 no row."
+}

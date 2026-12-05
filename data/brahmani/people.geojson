@@ -1,0 +1,632 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Rourkela",
+    "state": "Odisha",
+    "population_2011": 320040,
+    "population_basis": "Census 2011 (M + OG)",
+    "area_km2": "56.16",
+    "population_density_per_sqkm": "5698.7",
+    "literacy_pct": "86.59",
+    "sex_ratio": 893,
+    "urban_pct": "35.26",
+    "rural_pct": "64.74",
+    "urban_rural_basis": "Sundargarh district, Census 2011 (urban 35.26%)",
+    "livelihoods": "{\"cultivators_pct\": 21.1, \"agricultural_labourers_pct\": 29.0, \"household_industry_pct\": 3.1, \"other_workers_pct\": 46.8, \"basis\": \"Sundargarh district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is half of work — agricultural labourers nearly three-tenths, cultivators a fifth; other work nearly half.\"}",
+    "mla_name": "Sarada Prasad Nayak",
+    "mla_party": "BJD",
+    "constituency": "Rourkela",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (town point; Wikipedia 22.22, 84.85 agrees)",
+    "notes": "Rourkela — Census town code 801819, Sundargarh district, on the main stem (confluence). Population 320,040 (M 169,095 / F 150,945); effective literacy 86.59% (literates 246,402). Area 56.16 km2 (DCHB Part B). MLA: Rourkela — Sarada Prasad Nayak (BJD), 2024. Rourkela (M + OG), Census town code 801819. Town-proper excl. OG 272,721 (M 144,466 / F 128,255; children 29,933; literates 211,189, effective literacy 86.98%). The Rourkela UA (552,239 = M+OG 320,040 + ITS+OG 216,410 + Jalda 15,789) is NOT used; Wikipedia's 536,450 and 552,970 are inconsistent variants of the same UA. Delimitation: 12-Rourkela = Rourkela (M) + Kulunga (OG) of Bisra block (ECI Delimitation Order 2008 Table-A). At the Vedvyas confluence of the Sankh and South Koel, where the Brahmani forms. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 5.74 km — in-corridor (≤10 km).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.87238,
+     22.23304
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Rourkela Industrial Township",
+    "state": "Odisha",
+    "population_2011": 216410,
+    "population_basis": "Census 2011 (ITS + OG)",
+    "area_km2": "94.83",
+    "population_density_per_sqkm": "2282.1",
+    "literacy_pct": "85.62",
+    "sex_ratio": 917,
+    "urban_pct": "35.26",
+    "rural_pct": "64.74",
+    "urban_rural_basis": "Sundargarh district, Census 2011 (urban 35.26%)",
+    "livelihoods": "{\"cultivators_pct\": 21.1, \"agricultural_labourers_pct\": 29.0, \"household_industry_pct\": 3.1, \"other_workers_pct\": 46.8, \"basis\": \"Sundargarh district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is half of work — agricultural labourers nearly three-tenths, cultivators a fifth; other work nearly half.\"}",
+    "mla_name": "Durga Charan Tanti",
+    "mla_party": "BJP",
+    "constituency": "Raghunathpali (SC)",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (township point)",
+    "notes": "Rourkela Industrial Township — Census town code 801820, Sundargarh district, on the main stem (confluence). Population 216,410 (M 112,897 / F 103,513); effective literacy 85.62% (literates 166,178). Area 94.83 km2 (DCHB Part B). MLA: Raghunathpali (SC) — Durga Charan Tanti (BJP), 2024. Rourkela (ITS + OG), Census town code 801820 — the SAIL steel township. Town-proper excl. OG 210,317 (M 109,333 / F 100,984; children 21,778; literates 161,148, effective literacy 85.47%). Delimitation: 11-Raghunathpali (SC) = Rourkela Township + Hatibandha, Lathikata, Mundajore, Ramjodi, Suidihi and Jalda GPs of Lathikata block. Do not confuse the township with the SAIL 30 MLD township STP in the STPs dataset (separate layer). Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 4.27 km — in-corridor (≤10 km).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.86267,
+     22.22239
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Panposh",
+    "state": "Odisha",
+    "population_2011": 9923,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "5.43",
+    "population_density_per_sqkm": "1827.4",
+    "literacy_pct": "78.95",
+    "sex_ratio": 972,
+    "urban_pct": "35.26",
+    "rural_pct": "64.74",
+    "urban_rural_basis": "Sundargarh district, Census 2011 (urban 35.26%)",
+    "livelihoods": "{\"cultivators_pct\": 21.1, \"agricultural_labourers_pct\": 29.0, \"household_industry_pct\": 3.1, \"other_workers_pct\": 46.8, \"basis\": \"Sundargarh district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is half of work — agricultural labourers nearly three-tenths, cultivators a fifth; other work nearly half.\"}",
+    "mla_name": "C.S. Raazen Ekka",
+    "mla_party": "INC",
+    "constituency": "Rajgangpur (ST)",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (town point; Wikipedia 22.25, 84.80 agrees)",
+    "notes": "Panposh — Census town code 384265, Sundargarh district, on the main stem (Vedvyas confluence). Population 9,923 (M 5,032 / F 4,891); effective literacy 78.95% (literates 6,948). Area 5.43 km2 (DCHB Part B). MLA: Rajgangpur (ST) — C.S. Raazen Ekka (INC), 2024. Panposh (CT), Census town code 384265, Panposh GP, Rajgangpur block. Delimitation: Rajgangpur block is wholly in 13-Rajgangpur (ST). NOT the Panposh village (code 384553, Bisra block, pop 1,147) — a different settlement; mapsofindia's 22.1995, 84.6647 point is that rural Panposh, ~14 km west — not used. censusindia2011.com's Panposh page mixes in OCL's 2,397 figure — not used. WQ station Panposh U/s. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 0.44 km — in-corridor (≤10 km).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.80426,
+     22.22299
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Jalda",
+    "state": "Odisha",
+    "population_2011": 15789,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "6.18",
+    "population_density_per_sqkm": "2554.9",
+    "literacy_pct": "75.92",
+    "sex_ratio": 990,
+    "urban_pct": "35.26",
+    "rural_pct": "64.74",
+    "urban_rural_basis": "Sundargarh district, Census 2011 (urban 35.26%)",
+    "livelihoods": "{\"cultivators_pct\": 21.1, \"agricultural_labourers_pct\": 29.0, \"household_industry_pct\": 3.1, \"other_workers_pct\": 46.8, \"basis\": \"Sundargarh district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is half of work — agricultural labourers nearly three-tenths, cultivators a fifth; other work nearly half.\"}",
+    "mla_name": "Durga Charan Tanti",
+    "mla_party": "BJP",
+    "constituency": "Raghunathpali (SC)",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (Jalda Road point; a second lookup gave 22.1855, 84.8427, ~1.8 km away)",
+    "notes": "Jalda — Census town code 384612, Sundargarh district, on the main stem. Population 15,789 (M 7,933 / F 7,856); effective literacy 75.92% (literates 10,599). Area 6.18 km2 (DCHB Part B). MLA: Raghunathpali (SC) — Durga Charan Tanti (BJP), 2024. Jalda (CT), Census town code 384612, Jalda GP, Lathikata block — Jalda GP is named in the 11-Raghunathpali (SC) extent. WQ station Rourkela D/s (Jalda). Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 3.2 km — in-corridor (≤10 km).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.8601,
+     22.18012
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Rajgangpur",
+    "state": "Odisha",
+    "population_2011": 51362,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "20.16",
+    "population_density_per_sqkm": "2547.7",
+    "literacy_pct": "84.32",
+    "sex_ratio": 956,
+    "urban_pct": "35.26",
+    "rural_pct": "64.74",
+    "urban_rural_basis": "Sundargarh district, Census 2011 (urban 35.26%)",
+    "livelihoods": "{\"cultivators_pct\": 21.1, \"agricultural_labourers_pct\": 29.0, \"household_industry_pct\": 3.1, \"other_workers_pct\": 46.8, \"basis\": \"Sundargarh district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is half of work — agricultural labourers nearly three-tenths, cultivators a fifth; other work nearly half.\"}",
+    "mla_name": "C.S. Raazen Ekka",
+    "mla_party": "INC",
+    "constituency": "Rajgangpur (ST)",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (town point)",
+    "notes": "Rajgangpur — Census town code 801816, Sundargarh district, on the Koel tributary. Population 51,362 (M 26,259 / F 25,103); effective literacy 84.32% (literates 37,934). Area 20.16 km2 (DCHB Part B). MLA: Rajgangpur (ST) — C.S. Raazen Ekka (INC), 2024. Rajgangpur (M), Census town code 801816; DCHB spells Rajagangapur. citypopulation.de gives area 26.99 km2 — conflicts with the DCHB 20.16 km2; DCHB used. On the Koel, upstream of the Vedvyas confluence. OCL (ITS), code 801817, pop 2,397, adjoins the town and is in Rajgangpur (ST) AC (the AC extent names OCL Industrial Township) but is excluded from this file — tiny industrial township, no station, no featured role; full row recorded in people_NOTES.md. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 21.45 km — flagged basin town (>10 km).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.59274,
+     22.21178
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bonaigarh",
+    "state": "Odisha",
+    "population_2011": 7080,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "6.3",
+    "population_density_per_sqkm": "1123.8",
+    "literacy_pct": "87.32",
+    "sex_ratio": 916,
+    "urban_pct": "35.26",
+    "rural_pct": "64.74",
+    "urban_rural_basis": "Sundargarh district, Census 2011 (urban 35.26%)",
+    "livelihoods": "{\"cultivators_pct\": 21.1, \"agricultural_labourers_pct\": 29.0, \"household_industry_pct\": 3.1, \"other_workers_pct\": 46.8, \"basis\": \"Sundargarh district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is half of work — agricultural labourers nearly three-tenths, cultivators a fifth; other work nearly half.\"}",
+    "mla_name": "Laxman Munda",
+    "mla_party": "CPI(M)",
+    "constituency": "Bonai (ST)",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (town point)",
+    "notes": "Bonaigarh — Census town code 385209, Sundargarh district, on the main stem (upper reach). Population 7,080 (M 3,696 / F 3,384); effective literacy 87.32% (literates 5,531). Area 6.3 km2 (DCHB Part B). MLA: Bonai (ST) — Laxman Munda (CPI(M)), 2024. Bonaigarh (CT), Census town code 385209; Census/DCHB spelling Banaigarh. Delimitation: 14-Bonai (ST) = Gurundia, Bonaigarh, Lahunipara and Koira blocks. WQ station Bonaigarh. Trap: censusindia2011.com's 78.12% 'literacy' is CRUDE (literates / total pop) — effective literacy is 87.32%. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 1.64 km — in-corridor (≤10 km).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.95039,
+     21.82118
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Rengali Damproject Township",
+    "state": "Odisha",
+    "population_2011": 6345,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "6.25",
+    "population_density_per_sqkm": "1015.2",
+    "literacy_pct": "87.18",
+    "sex_ratio": 899,
+    "urban_pct": "16.21",
+    "rural_pct": "83.79",
+    "urban_rural_basis": "Angul district, Census 2011 (urban 16.21%)",
+    "livelihoods": "{\"cultivators_pct\": 20.4, \"agricultural_labourers_pct\": 32.7, \"household_industry_pct\": 6.7, \"other_workers_pct\": 40.2, \"basis\": \"Angul district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about half of work — agricultural labourers a third, cultivators a fifth; other work two-fifths.\"}",
+    "mla_name": "Ashok Mohanty",
+    "mla_party": "BJP",
+    "constituency": "Pallahara",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (Rengali Dam point; township adjacent)",
+    "notes": "Rengali Damproject Township — Census town code 403727, Angul district, on the main stem (Rengali Dam). Population 6,345 (M 3,342 / F 3,003); effective literacy 87.18% (literates 5,024). Area 6.25 km2 (DCHB Part B). MLA: Pallahara — Ashok Mohanty (BJP), 2024. Rengali Damproject Township (CT), Census town code 403727, Rengali GP, Kaniha block. Delimitation: 59-Pallahara = Pallahara block + 19 Kaniha-block GPs including Rengali and Samal. NOT Rengali (CT) Sambalpur district (pop 10,867, Mahanadi side) — a different town. At the Rengali Dam on the Brahmani; WQ station Rengali. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 0.58 km — in-corridor (≤10 km).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.02787,
+     21.27792
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Talcher",
+    "state": "Odisha",
+    "population_2011": 40841,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "25.46",
+    "population_density_per_sqkm": "1604.1",
+    "literacy_pct": "85.18",
+    "sex_ratio": 876,
+    "urban_pct": "16.21",
+    "rural_pct": "83.79",
+    "urban_rural_basis": "Angul district, Census 2011 (urban 16.21%)",
+    "livelihoods": "{\"cultivators_pct\": 20.4, \"agricultural_labourers_pct\": 32.7, \"household_industry_pct\": 6.7, \"other_workers_pct\": 40.2, \"basis\": \"Angul district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about half of work — agricultural labourers a third, cultivators a fifth; other work two-fifths.\"}",
+    "mla_name": "Braja Kishore Pradhan",
+    "mla_party": "BJD",
+    "constituency": "Talcher",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (town point)",
+    "notes": "Talcher — Census town code 801850, Angul district, on the main stem. Population 40,841 (M 21,774 / F 19,067); effective literacy 85.18% (literates 30,748). Area 25.46 km2 (DCHB Part B). MLA: Talcher — Braja Kishore Pradhan (BJD), 2024. Talcher (M), Census town code 801850. WQ stations Talcher FU/s, Talcher U/s, Talcher D/s and Talcher FD/s bracket the town. The Talcher-cluster CTs (Nalco 19,644; Dera Colliery Township 15,787; Ghantapada 15,169; Gotamara 7,420; Kandasar 6,668; Budhapanka 6,129; Nuahata 5,920; Palalahada 5,749; Jorada 4,428; Kulad 4,256; Danara 4,144; T.T.P.S. Township 3,613; Tipo 2,981; F.C.I. Township 1,359) are excluded — industrial townships, not on the main stem. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 1.76 km — in-corridor (≤10 km).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.22533,
+     20.94783
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Angul",
+    "state": "Odisha",
+    "population_2011": 43795,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "21.71",
+    "population_density_per_sqkm": "2017.3",
+    "literacy_pct": "91.35",
+    "sex_ratio": 866,
+    "urban_pct": "16.21",
+    "rural_pct": "83.79",
+    "urban_rural_basis": "Angul district, Census 2011 (urban 16.21%)",
+    "livelihoods": "{\"cultivators_pct\": 20.4, \"agricultural_labourers_pct\": 32.7, \"household_industry_pct\": 6.7, \"other_workers_pct\": 40.2, \"basis\": \"Angul district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about half of work — agricultural labourers a third, cultivators a fifth; other work two-fifths.\"}",
+    "mla_name": "Pratap Chandra Pradhan",
+    "mla_party": "BJP",
+    "constituency": "Angul",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (town point)",
+    "notes": "Angul — Census town code 801851, Angul district, via tributaries — FLAGGED basin town (16.25 km from the main-stem centreline). Population 43,795 (M 23,474 / F 20,321); effective literacy 91.35% (literates 35,863). Area 21.71 km2 (DCHB Part B). MLA: Angul — Pratap Chandra Pradhan (BJP), 2024. Angul (M), Census town code 801851; DCHB spells Anugul. Wikipedia's 44,390 is a stale variant — use 43,795. Delimitation: 61-Angul extent names ANGUL (NAC) + NALCO (C.T). Included 'via tributaries' per the verification pass (the town is not on the main-stem bank); the Nandira Jhor is NOT a Priority III stretch (clean since 2019). Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 16.25 km — flagged basin town (>10 km).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.10047,
+     20.83925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dhenkanal",
+    "state": "Odisha",
+    "population_2011": 67414,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "24.82",
+    "population_density_per_sqkm": "2716.1",
+    "literacy_pct": "90.83",
+    "sex_ratio": 934,
+    "urban_pct": "9.85",
+    "rural_pct": "90.15",
+    "urban_rural_basis": "Dhenkanal district, Census 2011 (urban 9.85%)",
+    "livelihoods": "{\"cultivators_pct\": 16.4, \"agricultural_labourers_pct\": 37.6, \"household_industry_pct\": 4.0, \"other_workers_pct\": 42.1, \"basis\": \"Dhenkanal district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is over half of work — agricultural labourers nearly two-fifths, cultivators about a sixth; other work over two-fifths.\"}",
+    "mla_name": "Krushna Chandra Patra",
+    "mla_party": "BJP",
+    "constituency": "Dhenkanal",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Wikipedia town coordinate (20.67, 85.60); geocoder returned the district centroid (20.827, 85.531) — not used",
+    "notes": "Dhenkanal — Census town code 801849, Dhenkanal district, on the main stem (7.92 km from the centreline) — in-corridor (district HQ). Population 67,414 (M 34,864 / F 32,550); effective literacy 90.83% (literates 55,149). Area 24.82 km2 (DCHB Part B). MLA: Dhenkanal — Krushna Chandra Patra (BJP), 2024. Dhenkanal (M), Census town code 801849. In-corridor on measurement (7.92 km, inside the 10 km corridor): the town point sits south of the main stem but within the buffer; included as the brief-named district HQ, now also in-corridor. Featured per the brief. The WQ stations Dhenkanal U/s and Dhenkanal D/s are named for the district, not the town. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 7.92 km — in-corridor (≤10 km).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.6,
+     20.67
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bhuban",
+    "state": "Odisha",
+    "population_2011": 22200,
+    "population_basis": "Census 2011 (NAC)",
+    "area_km2": "18.04",
+    "population_density_per_sqkm": "1230.6",
+    "literacy_pct": "83.56",
+    "sex_ratio": 923,
+    "urban_pct": "9.85",
+    "rural_pct": "90.15",
+    "urban_rural_basis": "Dhenkanal district, Census 2011 (urban 9.85%)",
+    "livelihoods": "{\"cultivators_pct\": 16.4, \"agricultural_labourers_pct\": 37.6, \"household_industry_pct\": 4.0, \"other_workers_pct\": 42.1, \"basis\": \"Dhenkanal district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is over half of work — agricultural labourers nearly two-fifths, cultivators about a sixth; other work over two-fifths.\"}",
+    "mla_name": "Satrughan Jena",
+    "mla_party": "BJP",
+    "constituency": "Kamakhyanagar",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (town point)",
+    "notes": "Bhuban — Census town code 801848, Dhenkanal district, on the main stem. Population 22,200 (M 11,545 / F 10,655); effective literacy 83.56% (literates 16,654). Area 18.04 km2 (DCHB Part B). MLA: Kamakhyanagar — Satrughan Jena (BJP), 2024. Bhuban (NAC), Census town code 801848. On the Brahmani bank in Kamakhyanagar subdivision. sujogportal.odisha.gov.in gives 22,187 — a 13-person variant, unresolved; Census 22,200 used. Delimitation: 57-Kamakhyanagar extent names BHUBAN (NAC) explicitly. WQ station Bhuban. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 2.67 km — in-corridor (≤10 km).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.83163,
+     20.88453
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kamakhyanagar",
+    "state": "Odisha",
+    "population_2011": 16810,
+    "population_basis": "Census 2011 (NAC)",
+    "area_km2": "11.15",
+    "population_density_per_sqkm": "1507.6",
+    "literacy_pct": "89.63",
+    "sex_ratio": 903,
+    "urban_pct": "9.85",
+    "rural_pct": "90.15",
+    "urban_rural_basis": "Dhenkanal district, Census 2011 (urban 9.85%)",
+    "livelihoods": "{\"cultivators_pct\": 16.4, \"agricultural_labourers_pct\": 37.6, \"household_industry_pct\": 4.0, \"other_workers_pct\": 42.1, \"basis\": \"Dhenkanal district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is over half of work — agricultural labourers nearly two-fifths, cultivators about a sixth; other work over two-fifths.\"}",
+    "mla_name": "Satrughan Jena",
+    "mla_party": "BJP",
+    "constituency": "Kamakhyanagar",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (town point)",
+    "notes": "Kamakhyanagar — Census town code 801847, Dhenkanal district, on the basin — FLAGGED basin town (subdivision HQ; 16.34 km from the centreline). Population 16,810 (M 8,833 / F 7,977); effective literacy 89.63% (literates 13,540). Area 11.15 km2 (DCHB Part B). MLA: Kamakhyanagar — Satrughan Jena (BJP), 2024. Kamakhyanagar (NAC), Census town code 801847; DCHB spells Kamakshyanagar. FLAGGED basin town: subdivision HQ, 16.34 km from the main-stem centreline — stays flagged on measurement. Delimitation: 57-Kamakhyanagar extent names KAMAKHYANAGAR (NAC) explicitly. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 16.34 km — flagged basin town (>10 km).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.54357,
+     20.93314
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Saranga",
+    "state": "Odisha",
+    "population_2011": 6426,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "9.92",
+    "population_density_per_sqkm": "647.8",
+    "literacy_pct": "92.14",
+    "sex_ratio": 798,
+    "urban_pct": "9.85",
+    "rural_pct": "90.15",
+    "urban_rural_basis": "Dhenkanal district, Census 2011 (urban 9.85%)",
+    "livelihoods": "{\"cultivators_pct\": 16.4, \"agricultural_labourers_pct\": 37.6, \"household_industry_pct\": 4.0, \"other_workers_pct\": 42.1, \"basis\": \"Dhenkanal district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is over half of work — agricultural labourers nearly two-fifths, cultivators about a sixth; other work over two-fifths.\"}",
+    "mla_name": "Bibhuti Bhusan Pradhan",
+    "mla_party": "BJP",
+    "constituency": "Parjanga",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (town point; Wikipedia sculpture coords 20.9287, 85.2469 agree)",
+    "notes": "Saranga — Census town code 402315, Dhenkanal district, on the main stem (left bank). Population 6,426 (M 3,573 / F 2,853); effective literacy 92.14% (literates 5,443). Area 9.92 km2 (DCHB Part B). MLA: Parjanga — Bibhuti Bhusan Pradhan (BJP), 2024. Saranga (CT), Census town code 402315, Sarang GP, Parjang block. On the LEFT BANK of the Brahmani (site of the 9th-century Anantashayana Vishnu rock relief, Wikipedia coords 20.9287, 85.2469). Delimitation: 58-Parjanga = Kankadahada block + Parjanga block + GPs of Kamakhyanagar block; Parjang block is wholly in Parjanga AC. Trap: mapsofindia's M/F literate split (3,552 / 2,287) sums to 5,839, not 5,443 — the DCHB M/F literates 3,151 / 2,292 are used. DCHB area 9.92 km2 (992.00 ha in the Urban PCA). Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 1.61 km — in-corridor (≤10 km).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.26088,
+     20.92815
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Byasanagar",
+    "state": "Odisha",
+    "population_2011": 56946,
+    "population_basis": "Census 2011 (M + OG)",
+    "area_km2": "34.44",
+    "population_density_per_sqkm": "1653.5",
+    "literacy_pct": "86.86",
+    "sex_ratio": 931,
+    "urban_pct": "7.39",
+    "rural_pct": "92.61",
+    "urban_rural_basis": "Jajpur district, Census 2011 (urban 7.39%)",
+    "livelihoods": "{\"cultivators_pct\": 21.9, \"agricultural_labourers_pct\": 33.7, \"household_industry_pct\": 3.8, \"other_workers_pct\": 40.6, \"basis\": \"Jajpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is over half of work — agricultural labourers a third, cultivators over a fifth; other work two-fifths.\"}",
+    "mla_name": "Akash Dasnayak",
+    "mla_party": "BJP",
+    "constituency": "Korei",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (Jajpur Road point)",
+    "notes": "Byasanagar — Census town code 801845, Jajpur district, near the main stem — FLAGGED basin town (10.19 km from the centreline, just outside the 10 km corridor; borderline, within measurement noise of the threshold). Population 56,946 (M 29,498 / F 27,448); effective literacy 86.86% (literates 43,119). Area 34.44 km2 (DCHB Part B). MLA: Korei — Akash Dasnayak (BJP), 2024. Byasanagar (M + OG), Census town code 801845 — Jajpur Road. Town-proper excl. OG 48,911 (M 25,365 / F 23,546) per Vyasanagar Municipality / odiapedia — NOT a separate DCHB row (the DCHB ward table is for M + OG), so the DCHB (M + OG) figure is used with the basis stated. Delimitation (FINAL order): 53-Korei extent names VYASANAGAR (M) and VYASANAGAR (O.G) explicitly. Wikipedia's 37,609 is stale. Municipality area 35.5 km2 is the current municipal area, not 2011 — DCHB 34.44 km2 used. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 10.19 km — flagged basin town (>10 km).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1171,
+     20.95794
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Brahmabarada",
+    "state": "Odisha",
+    "population_2011": 10721,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "4.17",
+    "population_density_per_sqkm": "2571.0",
+    "literacy_pct": "86.74",
+    "sex_ratio": 973,
+    "urban_pct": "7.39",
+    "rural_pct": "92.61",
+    "urban_rural_basis": "Jajpur district, Census 2011 (urban 7.39%)",
+    "livelihoods": "{\"cultivators_pct\": 21.9, \"agricultural_labourers_pct\": 33.7, \"household_industry_pct\": 3.8, \"other_workers_pct\": 40.6, \"basis\": \"Jajpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is over half of work — agricultural labourers a third, cultivators over a fifth; other work two-fifths.\"}",
+    "mla_name": "Biswa Ranjan Mallick",
+    "mla_party": "BJD",
+    "constituency": "Bari",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (town point; mapsofindia 20.7291, 86.2378 agrees)",
+    "notes": "Brahmabarada — Census town code 401372, Jajpur district, on the main stem (Dharmasala reach). Population 10,721 (M 5,433 / F 5,288); effective literacy 86.74% (literates 8,033). Area 4.17 km2 (DCHB Part B). MLA: Bari — Biswa Ranjan Mallick (BJD), 2024. Brahmabarada (CT), Census town code 401372, Brahmabarada GP, Rasulapur block — the only urban unit in Dharmasala tehsil, i.e. the brief's 'Dharmasala' town (Dharmasala itself is NOT a Census town). Delimitation (FINAL order): Brahmabarada GP is in 49-Bari's Rasulapur list — the ECI DRAFT publication had it in Dharmasala; corrected to Bari. WQ stations Dharmasala U/s and Dharmasala D/s are in this reach. MyNeta prints the MLA 'Biswa Ranjan Mallick' (IndiaVotes: 'Biswaranjan Mallick') — MyNeta form used. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 0.85 km — in-corridor (≤10 km).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.24025,
+     20.74106
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kabatabandha",
+    "state": "Odisha",
+    "population_2011": 4080,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "1.34",
+    "population_density_per_sqkm": "3044.8",
+    "literacy_pct": "87.01",
+    "sex_ratio": 964,
+    "urban_pct": "7.39",
+    "rural_pct": "92.61",
+    "urban_rural_basis": "Jajpur district, Census 2011 (urban 7.39%)",
+    "livelihoods": "{\"cultivators_pct\": 21.9, \"agricultural_labourers_pct\": 33.7, \"household_industry_pct\": 3.8, \"other_workers_pct\": 40.6, \"basis\": \"Jajpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is over half of work — agricultural labourers a third, cultivators over a fifth; other work two-fifths.\"}",
+    "mla_name": "Himanshu Sekhar Sahoo",
+    "mla_party": "IND",
+    "constituency": "Dharmasala",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (town point; mapsofindia 20.8739, 86.0186 agrees)",
+    "notes": "Kabatabandha — Census town code 401469, Jajpur district, on the main stem. Population 4,080 (M 2,077 / F 2,003); effective literacy 87.01% (literates 3,167). Area 1.34 km2 (DCHB Part B). MLA: Dharmasala — Himanshu Sekhar Sahoo (IND), 2024. Kabatabandha (CT), Census town code 401469, Kabatabandha GP, Dharmasala block. Delimitation (FINAL order): 51-Dharmasala = Dharmasala block + 9 Rasulapur-block GPs; Dharmasala block is wholly in Dharmasala AC. WQ station Kabatabandha. MyNeta name form is 'Himanshu Sekhar Sahoo S/O Late Ramesh Chandra Sahoo' — shortened to the Gazette form. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 0.7 km — in-corridor (≤10 km).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.02383,
+     20.87583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sayadpur",
+    "state": "Odisha",
+    "population_2011": 8798,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "1.62",
+    "population_density_per_sqkm": "5430.9",
+    "literacy_pct": "86.77",
+    "sex_ratio": 998,
+    "urban_pct": "7.39",
+    "rural_pct": "92.61",
+    "urban_rural_basis": "Jajpur district, Census 2011 (urban 7.39%)",
+    "livelihoods": "{\"cultivators_pct\": 21.9, \"agricultural_labourers_pct\": 33.7, \"household_industry_pct\": 3.8, \"other_workers_pct\": 40.6, \"basis\": \"Jajpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is over half of work — agricultural labourers a third, cultivators over a fifth; other work two-fifths.\"}",
+    "mla_name": "Pramila Mallik",
+    "mla_party": "BJD",
+    "constituency": "Binjharpur (SC)",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (town point)",
+    "notes": "Sayadpur — Census town code 402000, Jajpur district, on the Kharasrota tributary — in-corridor (7.65 km from the main-stem centreline). Population 8,798 (M 4,403 / F 4,395); effective literacy 86.77% (literates 6,579). Area 1.62 km2 (DCHB Part B). MLA: Binjharpur (SC) — Pramila Mallik (BJD), 2024. Sayadpur (CT), Census town code 402000, Sayedpur GP, Binjharpur block — the only Census town in Binjharpur tehsil. In-corridor on measurement (7.65 km from the main-stem centreline): Kharasrota-tributary town within the 10 km buffer. Delimitation (FINAL order): 48-Binjharpur (SC) = Binjharpur block (whole) + 12 Dasarathpur-block GPs. Binjharpur village itself (pop 3,623) is NOT a Census town — no row. Trap: censusindia2011.com's 74.78% 'literacy' is crude — effective is 86.77%. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 7.65 km — in-corridor (≤10 km).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.40375,
+     20.72667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Pattamundai",
+    "state": "Odisha",
+    "population_2011": 36528,
+    "population_basis": "Census 2011 (NAC)",
+    "area_km2": "2.54",
+    "population_density_per_sqkm": "14381.1",
+    "literacy_pct": "86.93",
+    "sex_ratio": 969,
+    "urban_pct": "5.8",
+    "rural_pct": "94.2",
+    "urban_rural_basis": "Kendrapara district, Census 2011 (urban 5.8%)",
+    "livelihoods": "{\"cultivators_pct\": 32.0, \"agricultural_labourers_pct\": 30.8, \"household_industry_pct\": 3.5, \"other_workers_pct\": 33.7, \"basis\": \"Kendrapara district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly two-thirds of work — cultivators nearly a third, agricultural labourers nearly a third; other work a third.\"}",
+    "mla_name": "Dhruba Charan Sahoo",
+    "mla_party": "BJD",
+    "constituency": "Rajanagar",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (town point)",
+    "notes": "Pattamundai — Census town code 801837, Kendrapara district, on the main stem (delta). Population 36,528 (M 18,549 / F 17,979); effective literacy 86.93% (literates 28,256). Area 2.54 km2 (DCHB Part B). MLA: Rajanagar — Dhruba Charan Sahoo (BJD), 2024. Pattamundai (NAC), Census town code 801837. There is NO Pattamundai Assembly constituency in the 2008 delimitation — Pattamundai (NAC) is named in the 99-Rajanagar extent (ECI Delimitation Order 2008 Table-A). MLA verified in the merged MyNeta file under the key 'RAJANAGAR' and corroborated by ECI Gazette No. 1206, 5 June 2024 (99-Rajanagar: Dhruba Charan Sahoo, BJD). govserv.org's 37,527 is an inconsistent variant — not used. WQ station Pottamundai. Constituency also spelled Rajnagar. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 3.05 km — in-corridor (≤10 km).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.56196,
+     20.58345
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kendrapara",
+    "state": "Odisha",
+    "population_2011": 47006,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "10.77",
+    "population_density_per_sqkm": "4364.5",
+    "literacy_pct": "89.32",
+    "sex_ratio": 941,
+    "urban_pct": "5.8",
+    "rural_pct": "94.2",
+    "urban_rural_basis": "Kendrapara district, Census 2011 (urban 5.8%)",
+    "livelihoods": "{\"cultivators_pct\": 32.0, \"agricultural_labourers_pct\": 30.8, \"household_industry_pct\": 3.5, \"other_workers_pct\": 33.7, \"basis\": \"Kendrapara district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly two-thirds of work — cultivators nearly a third, agricultural labourers nearly a third; other work a third.\"}",
+    "mla_name": "Ganeswar Behera",
+    "mla_party": "BJD",
+    "constituency": "Kendrapara (SC)",
+    "mla_election_year": "2024",
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (town point)",
+    "notes": "Kendrapara — Census town code 801838, Kendrapara district, on the Gobari tidal river — FLAGGED basin town (district HQ in the delta; not on the main stem). Population 47,006 (M 24,212 / F 22,794); effective literacy 89.32% (literates 37,524). Area 10.77 km2 (DCHB Part B). MLA: Kendrapara (SC) — Ganeswar Behera (BJD), 2024. Kendrapara (M), Census town code 801838. FLAGGED basin town: district HQ in the Brahmani delta; the town stands on the Gobari tidal river, not the Brahmani or the Kharasrota — it FAILS the 10 km corridor test and is included only as the delta district HQ, flagged, not as a river town. The Kharasrota (a Brahmani tributary/distributary) meanders through Pattamundai and Aul blocks. Delimitation: 97-Kendrapara (SC) extent names KENDRAPARA (M) explicitly. Centreline distance (measured at assembly, 2026-11-29, against brahmani_river.geojson, 503.5 km centreline, point-to-segment on the simplified 644-pt line): 11.08 km — flagged basin town (>10 km).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.42107,
+     20.50612
+    ]
+   }
+  }
+ ]
+}

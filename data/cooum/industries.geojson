@@ -1,0 +1,29 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chennai industrial cluster (aggregate — no unit breakdown published)",
+    "industry_type": "mixed — mechanical, steel, plastics, fibre, textile, surgical instruments, petrochemical, car workshops (types as listed in the citing paper; no per-unit breakdown published)",
+    "town": "Chennai",
+    "state": "Tamil Nadu",
+    "drain_name": "Cooum River via Chennai city drains (158 sewage/storm-water outlets, per the same source)",
+    "effluent_mld": 0.4,
+    "effluent_source": "Saravanan et al. 2019 (Minerals/MDPI), §3.1: ‘The Cooum river receives 0.4 MLD of industrial effluent…’ citing Gowri et al. 2008, Environ. Monit. Assess. 138, 41–49, ref. 66. The 0.4 MLD figure was NOT verified against the full text of Gowri et al. 2008 (closed-access; abstract only) — it rests on the MDPI paper’s citation of it. Vintage is the Gowri study period (published March 2008), not a current measurement.",
+    "coord_status": "Town point for Chennai (13.0827N, 80.2707E); aggregate covers the city’s industrial units discharging to the Cooum — no unit names, no unit-gate coordinates and no per-outlet breakdown are published.",
+    "source_name": "Saravanan, R. et al., ‘Geochemical Footprint of Megacities on River Sediments: A Case Study of the Fourth Most Populous Area in India, Chennai’, Minerals 9(11), 688 (2019), §3.1, citing Gowri, V.S. et al., ‘Application of GIS in the study of mass transport of pollutants by Adyar and Cooum Rivers in Chennai, Tamilnadu’, Environ. Monit. Assess. 138, 41–49 (2008)",
+    "source_url": "https://www.mdpi.com/2075-163X/9/11/688",
+    "as_of": "2008-03",
+    "notes": "ONLY published Cooum industrial-effluent volume found. The same source puts the Cooum’s domestic sewage at 80 MLD — 200× the industrial figure — i.e. the river’s load is overwhelmingly municipal sewage, not industrial effluent. The 80 MLD is a same-source comparator, not an industry figure. No current (2020s) industrial discharge figure for the Cooum exists in any source read: TN MPR July 2026 §V gives statewide industry totals only and states all 29,817 ETP-equipped units are ZLD with ‘no discharge into the water bodies’. Do NOT present 0.4 MLD as today’s discharge; it is an ~18-year-old aggregate. No basin total is claimed: this single stale aggregate is not a current basin total."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2707,
+     13.0827
+    ]
+   }
+  }
+ ]
+}

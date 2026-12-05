@@ -1,0 +1,158 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 2445185,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 76.2167E/10.7917N) around the Bharathapuzha centreline, Bharathapuzha proper only: OSM relation 20748018 (27 of 49 member ways), Parli confluence of the Kannadipuzha and Kalpathipuzha to the Ponnani mouth on the Arabian Sea, 98.8 km. GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 1971,
+  "centreline_length_km": 98.8,
+  "cells_in_buffer": 2346,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": 2334556,
+   "status": "computed",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": 234548
+  }
+ },
+ "towns": [
+  {
+   "town": "Palakkad",
+   "state": "Kerala",
+   "population_2011": 130955,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ottappalam",
+   "state": "Kerala",
+   "population_2011": 53792,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Shoranur",
+   "state": "Kerala",
+   "population_2011": 43533,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Vaniyamkulam-II",
+   "state": "Kerala",
+   "population_2011": 16085,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Cheruthuruthi",
+   "state": "Kerala",
+   "population_2011": 13828,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Thrithala",
+   "state": "Kerala",
+   "population_2011": 27796,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Thirumittacode-II",
+   "state": "Kerala",
+   "population_2011": 12855,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pattambi",
+   "state": "Kerala",
+   "population_2011": 28632,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ongallur-I",
+   "state": "Kerala",
+   "population_2011": 16998,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ongallur-II",
+   "state": "Kerala",
+   "population_2011": 26273,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Muthuthala",
+   "state": "Kerala",
+   "population_2011": 24861,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kuttippuram",
+   "state": "Kerala",
+   "population_2011": 25750,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Irimbiliyam",
+   "state": "Kerala",
+   "population_2011": 30635,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Edappal",
+   "state": "Kerala",
+   "population_2011": 32550,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ponnani",
+   "state": "Kerala",
+   "population_2011": 90491,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mannarkkad",
+   "state": "Kerala",
+   "population_2011": 34839,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Perinthalmanna",
+   "state": "Kerala",
+   "population_2011": 49723,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled at the river build (2026-11-29) row for row from people.csv (Census 2011 town-proper figures), in the Gandak population.json schema; urban_agglomeration_2011 is null on every row (town-proper only — the Palakkad UA figure 293,533 is NEVER used). 14 in-corridor towns (town point inside the 10 km buffer), Census 2011 town-proper sum 444,079; 3 flagged basin towns (point outside the buffer): Palakkad 11.31 km, Mannarkkad 23.66 km, Perinthalmanna 19.67 km. Distances are town-point to OSM centreline in LAEA (same projection as the river build), measured by fill_towns_bharathapuzha.py — this is the corridor measurement the towns worker deferred (\"Distance from the Bharathapuzha centreline: PENDING — the river line is not ready\"). Palakkad (11.31 km) is just outside: a point call, and the town sits on the headwaters (Kannadipuzha/Kalpathipuzha near Parli), not on the mapped main stem — its edge may straddle the buffer, test the town polygon, not just the point. Distances for every town: Palakkad 11.31 km, Ottappalam 0.52 km, Shoranur 0.55 km, Vaniyamkulam-II 3.65 km, Cheruthuruthi 0.6 km, Thrithala 0.32 km, Thirumittacode-II 1.09 km, Pattambi 1.17 km, Ongallur-I 2.3 km, Ongallur-II 2.3 km, Muthuthala 4.66 km, Kuttippuram 0.77 km, Irimbiliyam 2.34 km, Edappal 5.37 km, Ponnani 2.86 km, Mannarkkad 23.66 km, Perinthalmanna 19.67 km."
+}

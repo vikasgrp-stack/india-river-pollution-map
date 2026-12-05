@@ -1,0 +1,95 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-KOS-001",
+    "plant_name": "Supaul I&D STP 12.1 MLD",
+    "town": "Supaul",
+    "state": "Bihar",
+    "technology": "",
+    "capacity_mld": "12.1",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.1186598",
+    "longitude": "86.6008021",
+    "geocode_display_name": "Supaul, Bihar, India",
+    "source": "Bihar MPR in NGT OA 673/2018, Jan 2026 (NMCG) — under-construction STP table ('STP & I&DS to be Completed (in 2 years)') #3 (Supaul I&D STP, 12.1 MLD, 10.00% physical progress, due OCT-2026) and project table #13 (sanctioned Rs 57.09 crore, AA 07.09.2022, contract Rs 73.97 crore, M/s SG Construction & M/s SN Invirotech Pvt. Ltd. (JV), LoA issued 22.10.2024, agreement done, completion 4.05.2026, physical progress 08%, financial Rs 0.0 crore); Sep 2025 MPR: 6.0% physical progress; Jul 2025 MPR: 0.00%; Feb–Mar 2025 MPR project table confirms the same sanction and contract figures; the Kosi 'flows through the western parts of the district' of Supaul (Bihar Forest Department, 'Status of Ganges River dolphins in Kosi River in Supaul District, Bihar', Jan 2019) — see NOTES",
+    "as_of": "2026-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.6008021,
+     26.1186598
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-KOS-002",
+    "plant_name": "Madhepura I&D STP 10.73 MLD",
+    "town": "Madhepura",
+    "state": "Bihar",
+    "technology": "",
+    "capacity_mld": "10.73",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "25.9174142",
+    "longitude": "86.7915907",
+    "geocode_display_name": "Madhepura, Bihar, India",
+    "source": "Bihar MPR in NGT OA 673/2018, Jan 2026 (NMCG) — DPR table #4 (Madhepura I&D and STP, 10.73 MLD; 'NMCG returned DPR with some observations because of low priority stretches. (Non-Ganga Town)'); DPR-table estimate Rs 26.51 crore — see stp_budgets_NOTES.md; Sep 2025 MPR: DPR returned 27.02.2025, sent to BUIDCo for compliance 10.03.2025; Jul 2025 MPR: DPR Submitted to NMCG, under TPA at NIT Patna; Madhepura town 'stands at the centre of the Kosi ravine' (Wikipedia, Madhepura) — see NOTES",
+    "as_of": "2026-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.7915907,
+     25.9174142
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-KOS-003",
+    "plant_name": "Saharsa I&D STP 18.69 MLD",
+    "town": "Saharsa",
+    "state": "Bihar",
+    "technology": "",
+    "capacity_mld": "18.69",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "25.8758962",
+    "longitude": "86.5926702",
+    "geocode_display_name": "Saharsa, Kahara, Saharsa, Bihar, 852201, India",
+    "source": "Bihar MPR in NGT OA 673/2018, Jan 2026 (NMCG) — DPR table #2 (Saharsha I&D and STP, 18.69 MLD; 'NMCG returned DPR with some observations because of low priority stretches. (Non-Ganga Town)'); DPR-table estimate Rs 123.23 crore — see stp_budgets_NOTES.md; Sep 2025 MPR: DPR returned 27.02.2025, sent to BUIDCo for compliance vide BGCMS letter no.88 dated 10.03.25; Jul 2025 MPR: DPR Submitted to NMCG, under TPA at NIT Patna; Saharsa 'is situated near the eastern banks of the Kosi River' (Wikipedia, Saharsa) and its district 'falls in the Kosi Sub-basin' and is 'by and large drained by Kosi and its tributaries' (Saharsa District Environment Plan) — see NOTES",
+    "as_of": "2026-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.5926702,
+     25.8758962
+    ]
+   }
+  }
+ ]
+}

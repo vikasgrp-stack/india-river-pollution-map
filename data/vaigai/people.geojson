@@ -1,0 +1,236 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Madurai",
+    "state": "Tamil Nadu",
+    "population_2011": "1017865",
+    "population_basis": "Census 2011 (M Corp.)",
+    "area_km2": "147.97",
+    "population_density_per_sqkm": "6878.6",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Madhar Badhurudeen S",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Madurai Central",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu 2026 winners (data/cauvery/work/myneta_winners.json, 'tn'; ADR Tamil Nadu Assembly Elections 2026 report corroborates the party picture: TVK 108, DMK 59)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (9.9252, 78.1198)",
+    "notes": "Madurai city spans four Assembly constituencies (Central, East, South, West); the town row uses Madurai Central, whose MLA is Madhar Badhurudeen S (TVK, 2026). Population is the Municipal Corporation town-proper figure, not the 1,465,625 urban agglomeration. Featured town.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.1198,
+     9.9252
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Theni",
+    "state": "Tamil Nadu",
+    "population_2011": "94453",
+    "population_basis": "Census 2011 (Municipality)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Sabari Iyngaran G",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Periyakulam",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu 2026 winners (data/cauvery/work/myneta_winners.json, 'tn'; ADR Tamil Nadu Assembly Elections 2026 report corroborates the party picture: TVK 108, DMK 59)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (10.0119, 77.4786)",
+    "notes": "Town is Theni Allinagaram municipality. There is NO Theni Assembly constituency \u2014 Theni district has only four ACs (Andipatti, Periyakulam, Bodinayakkanur, Cumbum); Periyakulam AC \"includes the two major towns Theni and Periyakulam\" (Wikipedia, Periyakulam Assembly constituency). MLA Sabari Iyngaran G (TVK, 2026), also corroborated by the ADR TN 2026 youngest-winners list (Periyakulam, age 28).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.47861111,
+     10.01194444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Andipatti",
+    "state": "Tamil Nadu",
+    "population_2011": "27287",
+    "population_basis": "Census 2011 (Town Panchayat)",
+    "area_km2": "5.89",
+    "population_density_per_sqkm": "4632.8",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Maharajan.A",
+    "mla_party": "DMK",
+    "constituency": "Andipatti",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu 2026 winners (data/cauvery/work/myneta_winners.json, 'tn'; ADR Tamil Nadu Assembly Elections 2026 report corroborates the party picture: TVK 108, DMK 59)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (10.0015, 77.6164)",
+    "notes": "Town Panchayat is Andipatti Jakkampatti (Census 2011 27,287; citypopulation.de / Census 2011). The 17,959 figure in some listings is the Andipatti village, not the town panchayat \u2014 not used.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6164,
+     10.0015
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Usilampatti",
+    "state": "Tamil Nadu",
+    "population_2011": "35219",
+    "population_basis": "Census 2011",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Vijay. M",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Usilampatti",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu 2026 winners (data/cauvery/work/myneta_winners.json, 'tn'; ADR Tamil Nadu Assembly Elections 2026 report corroborates the party picture: TVK 108, DMK 59)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (9.9651, 77.7885)",
+    "notes": "MyNeta prints the MLA name as \"Vijay. M\".",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7885,
+     9.9651
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Ramanathapuram",
+    "state": "Tamil Nadu",
+    "population_2011": "61440",
+    "population_basis": "Census 2011",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Katharbatcha Muthuramalingam",
+    "mla_party": "DMK",
+    "constituency": "Ramanathapuram",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu 2026 winners (data/cauvery/work/myneta_winners.json, 'tn'; ADR Tamil Nadu Assembly Elections 2026 report corroborates the party picture: TVK 108, DMK 59)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (9.3639, 78.8395)",
+    "notes": "Mouth town: the Vaigai discharges into the Ramnad Big Tank here; the tank surplus reaches the Palk Strait. The town point is 4.48 km off the OSM centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.8395,
+     9.3639
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Manamadurai",
+    "state": "Tamil Nadu",
+    "population_2011": "32257",
+    "population_basis": "Census 2011",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Elangovan.D",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Manamadurai",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu 2026 winners (data/cauvery/work/myneta_winners.json, 'tn'; ADR Tamil Nadu Assembly Elections 2026 report corroborates the party picture: TVK 108, DMK 59)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (9.689, 78.4581)",
+    "notes": "Manamadurai (SC) constituency.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4581,
+     9.689
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sholavandan",
+    "state": "Tamil Nadu",
+    "population_2011": "22578",
+    "population_basis": "Census 2011",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "",
+    "mla_name": "Karuppaiah.M.V",
+    "mla_party": "Tamilaga Vettri Kazhagam",
+    "constituency": "Sholavandan",
+    "mla_election_year": "2026",
+    "mla_source": "MyNeta Tamil Nadu 2026 winners (data/cauvery/work/myneta_winners.json, 'tn'; ADR Tamil Nadu Assembly Elections 2026 report corroborates the party picture: TVK 108, DMK 59)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Tamil Nadu Assembly Election 2026)",
+    "coord_source": "Wikipedia town coordinate (10.0167, 77.9667)",
+    "notes": "Upstream end of the CPCB polluted stretch: Solavandan to Chakkudi, 42 km, Priority V (TN MPR Aug 2026). Spelled \"Sholavandan\" in Census/Wikipedia; \"Solavandan\" in the MPR. Town point is 0.63 km off the OSM centreline.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.9667,
+     10.0167
+    ]
+   }
+  }
+ ]
+}

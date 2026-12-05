@@ -1,0 +1,148 @@
+{
+ "river": {
+  "name": "Cooum",
+  "osm_relation": 11901885,
+  "centreline_length_km": 73.1,
+  "published_length_km": 72,
+  "length_note": "OSM centreline 73.1 km vs published 72 km (+1.1 km, +1.6%) — the closest agreement of any river built so far; no clip applied. Relation 11901885 has only 2 member ways covering the lower ~2/3; Cooum-named way 164799200 upstream chains onto it by exact endpoint matching (0.0 km gap). Alternates: Wikipedia infobox 64 km; CRRT / SWAT modelling paper ~65 km (main course counted from Sattarai village, not the full Kesavaram-to-sea line). Line start 0.08 km from the published source, Kesavaram Anaicut; line end 0.03 km from Napier Bridge at the Bay of Bengal mouth. See river_NOTES.md.",
+  "from": {
+   "place": "Kesavaram Anaicut, Cooum village, Tiruvallur district, Tamil Nadu (source)",
+   "coordinates": [
+    79.7598584,
+    13.0211546
+   ]
+  },
+  "to": {
+   "place": "Bay of Bengal, south of Fort St George (Napier Bridge), Chennai, Tamil Nadu (mouth)",
+   "coordinates": [
+    80.2912636,
+    13.0668058
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 1622
+ },
+ "drains": {
+  "count": 17,
+  "by_data_status": {
+   "measured": 17,
+   "estimated": 0,
+   "unmeasured": 0
+  },
+  "measured": {
+   "count": 17,
+   "flow_mld": 10.8,
+   "bod_tpd": null,
+   "note": "17 measured inlets from Nethaji Mariappan et al. (2017), Table 1 (PWD, Chennai data), flows in m3/day. Exact total 10,800 m3/day = 10.80 MLD; the flow_mld column sums to 10.82 only because each inlet is rounded to 2 dp. No BOD total: the paper gives BOD only as four aggregate sampling-point values, not per-inlet effluent BODs, so bod_mg_l/bod_load_tpd are blank on all rows rather than imputed."
+  },
+  "estimated": {
+   "count": 0,
+   "flow_mld": 0,
+   "bod_tpd": 0,
+   "note": "No estimated rows: the Ganga v1.1 estimation method needs NAMED drains to apportion a town sewage total across, and the Cooum has none — the 325 counted outfalls (TN MPR July 2026 §X) are unnamed. The 680 MLD Chennai-city sewage total was NOT apportioned across invented drain rows."
+  },
+  "unmeasured": {
+   "count": 0
+  },
+  "note": "Only 17 of the 325 counted outfalls have a published name/location/flow. The verification pass glossed the Mariappan table as 31 Cooum inlets; the paper itself states Table 1 covers \"the Cooum river, Otteri nalla canal, Arumpakkam odai and Buckingham canal\" with no per-row waterway label. Rows were assigned by the paper's own published coordinates + geography text: 17 rowed (Thirumangalam causeway → Cooum mouth, incl. Arumbakkam odai rows 6–7, which join the Cooum at Metha Nagar), 14 excluded (19.724 MLD) — Otteri Nullah rows, named canals, Buckingham South Canal rows, and the two largest inlets, Elephant Gate Bridge (3,039 m3/day) and Annai Kasthuriba Nagar (2,651), which are Buckingham Canal / Adyar-zone, not Cooum. Rowing all 31 would have misattributed ~19.7 MLD of canal flows to the Cooum. Neer Vazhvu's 30,708 m3/day total does not reproduce from the printed table (printed values sum to 30,524) and is not used. Tapped status is as at source vintage (2017 publication; samples 2011): CMWSSB's later plugging of 37 Cooum outfalls (Nov 2023) uses CL/CR IDs that cannot be mapped to these named inlets.",
+  "tapped_status": {
+   "tapped": 0,
+   "partially_tapped": 0,
+   "untapped": 17
+  },
+  "top_by_load_tpd": null,
+  "top_by_bod_mg_l": null
+ },
+ "stps": {
+  "count": 6,
+  "physical_plants": 6,
+  "grouped_rows": 0,
+  "by_state": {
+   "Tamil Nadu": 6
+  },
+  "capacity_mld_total": 226.2,
+  "capacity_by_state": {
+   "Tamil Nadu": 226.2
+  },
+  "operational_status": {
+   "operational": 5,
+   "non-operational": 1
+  },
+  "operational_capacity_mld": 192.2,
+  "under_construction_capacity_mld": 0,
+  "proposed_capacity_mld": 0,
+  "utilised_mld_known_plants": 6,
+  "utilised_mld_total": 181.35,
+  "utilised_mld_unknown_plants": 0,
+  "utilised_mld_assessed_capacity": 226.2,
+  "utilisation_pct_of_assessed": 80.2,
+  "utilisation_note": "Utilised 181.35 MLD of 226.2 MLD total capacity (80.2%); 181.35 of 192.2 MLD operating capacity (94.4%) — the gap is almost entirely the one dead 34 MLD unit (Koyambedu Zone–III 34 MLD, non-operational, flow diverted to the 120 + 60 MLD units in the same compound). Utilised figures are monthly snapshots (Mar 177.91 → Apr 184.16 → May 187.42 → Jul 181.35 MLD); July 2026 is the rowed value, not an annual mean.",
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 6,
+  "moefcc_compliant": 0,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 6,
+  "budgets": {
+   "undisclosed": 6,
+   "disclosed": 0,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 0,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "0 of 6 plants discloses a sanctioned cost, funds released/utilised, contractor, or award date in any source read — missing disclosure is itself a finding. The CRRT ₹735.08 cr admin sanction (plus ₹604.77 cr 2015 G.O., ₹735 cr also reported as spent — sanctioned vs spent unresolved) is scheme-level, recorded in stp_budgets_NOTES.md, never as a plant cost.",
+  "note": "River-tagged list from TN MPR July 2026 §IV (newest full MPR with a river-tagged §IV table; the Aug 2026 file is the gist only). CPCB National Inventory 2021 §4.30 corroborates the Koyambedu trio exactly (60/120/34 MLD, ASP, commissioned 2005/2014/1978); the three CRRT modular units appear nowhere in the 2021 inventory (under construction then). One status change recorded, not a conflict: the 34 MLD unit was Operational in 2021, non-operational by July 2026. MPR \"Complied\" is general TNPCB status only — ngt_compliant/moefcc_compliant are blank on every row (Vaigai/Cauvery precedent). Buckingham Canal plants (588 MLD) kept out. Two small plants the CPCB 2021 inventory links to the Cooum (Tiruvallur 6.208 MLD, Thiruverkadu/Thirumazhisai 3 MLD) are NOT rowed — the July 2026 MPR does not river-tag them to the Cooum, so the published 226.2 MLD subtotal stands; flagged in stps_NOTES.md."
+ },
+ "water_quality": {
+  "stations": 7,
+  "bod_trend": "No trend: 2024 annual means only (CPCB NWMP 2024); the three PRS maxima (2019+2021, 2022–23, 2024) are maxima at three different worst stations, not a series.",
+  "series_years": "2024 annual means/medians/minima only (CPCB NWMP 2024); PRS station BOD maxima for 2019+2021, 2022–23 and 2024 in each row's source",
+  "worst_station": {
+   "station_code": "COO-06",
+   "station": "Cooum near Central Jail",
+   "bod_latest_mg_l": 26.8
+  },
+  "worst_stretch": "Avadi to Sathya Nagar (31.70 km), Priority I (PRS 2022, max BOD 345 mg/l) / Poonamalle to near Central Jail, Priority I (PRS 2025, max BOD 180 mg/l at Arumbakkam).",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "do_minimum_mg_l": {
+   "station_code": "COO-06",
+   "station": "Cooum near Central Jail",
+   "value": 0.3
+  },
+  "do_minimum_note": "DO annual minimum 0.3 mg/l at five of seven stations; Central Jail is min 0.3 AND max 0.3 — every 2024 sample at the 0.3 floor, effectively anoxic all year. Amanjikarai DO maximum 26.0 mg/l is as published and implausible (likely a CPCB data-entry error; it equals the station's BOD max) — only the DO minimum (1.3) is rowed; the suspect max is flagged in the source text.",
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "COO-07"
+   ],
+   "value": 1516.0
+  },
+  "fc_latest_max_note": "Napier Bridge FC median 1,516 MPN/100 ml (3.0× the 500 bathing criterion); every station's FC median exceeds 500 (1,021–1,516). Neer Vazhvu's secondary figures (Central Jail BOD 35, FC 1,139) are NOT rowed: they are (min+max)/2 midpoints, not CPCB means/medians. No FS or E.coli values for any station (blank in the NWMP 2024 bacteriological table).",
+  "priority_class": "Priority I (both editions, PRS 2022 and PRS 2025). Class unchanged; stretch redefined; max BOD fell 345 → 180 → 54 across the three vintages.",
+  "note": "Worst BOD annual mean (NWMP 2024): Central Jail 26.8 mg/l (8.9× the 3 mg/l bathing criterion); all 7 stations' means are 14.5–26.8, all failing. Worst BOD by vintage (all MAXIMA, never means): 345 mg/l at Amanjikarai (2019+2021, PRS 2022 — the highest BOD among all 603 rivers assessed in 2022); 180 mg/l at Arumbakkam (2022–23, PRS 2025); 54 mg/l at Central Jail (2024, PRS 2025 Annexure XIV). The 345 figure is a dated headline only — never today's level. NWMP 2024 BOD max equals PRS 2025 Annexure XIV max for all 7 stations (two CPCB documents agree exactly). Central Jail has no published coordinates (CPCB prints 0,0 in both NWMP 2024 tables) — geocoded flagged place point on the river at the jail's longitude. CPCB spells it \"COLLAGE ROAD\" in all sources; the file uses College Road."
+ },
+ "people": {
+  "towns": 55,
+  "towns_with_population_2011": 55,
+  "towns_with_mla": 55,
+  "summed_town_population_2011": 7268227,
+  "note": "The summed town population is NOT the corridor population; see population below. 54 in-corridor towns (<=10 km) + 1 flagged basin town (Sriperumbudur, taluk HQ, 14.62 km). Chennai alone is 4,646,732 (M Corp. town-proper, not the 8,696,010 UA). MLAs 55/55 verified, all Tamil Nadu Assembly Election 2026 (polling 23 Apr 2026, results 4 May 2026) across 11 distinct ACs — 54 TVK, 1 DMK (Chennai/Harbour). MyNeta's TN 2026 file covers only 208/234 seats and omits Thiruvallur and Harbour; both were verified against three independent ECI-based lists each. Coordinator correction at assembly: Perambakkam distance corrected 3.31 → 0.28 km after re-measurement against the final 73.1 km centreline; zero in/out status changes among all 134 candidate towns. Marginal towns: Puzhal IN at 9.96 km, Kottivakkam OUT at 10.12 km."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 8447869,
+  "corridor_10km_worldpop_2020": 8062978,
+  "worldpop_status": "computed",
+  "buffer_area_km2": 1622,
+  "cells_in_buffer_ghsl": 1935
+ },
+ "industries": {
+  "rows": 1,
+  "rows_with_effluent_figure": 1,
+  "effluent_mld_total": null,
+  "note": "No basin total: the single row is a 2008-vintage aggregate (0.4 MLD industrial effluent, Saravanan et al. 2019 citing Gowri et al. 2008 — second-hand provenance, Gowri 2008 closed-access and not read in full) and is explicitly NOT claimed as a current basin total. The same source puts Cooum domestic sewage at 80 MLD — 200× the industrial figure. The Cooum is overwhelmingly a municipal-sewage river. No per-unit inventory exists anywhere found; the regulator's current account is effectively \"zero discharge\" via ZLD, which sits uneasily with the NGT record of continuing illegal discharges and heavy metals in Cooum sediments. Excluded deliberately: JBR electroplating CETP (consented quantity, not a river discharge), Pallavaram/Chromepet CETPs (Adyar catchment, for the future Adyar build), Ennore/Manali units (Buckingham Canal side), \"67 industries discharging untreated effluents (CPCB 2022)\" (single-sourced to an unsourced art-project site, no CPCB document found), TN MPR July 2026 §V statewide \"56,914.25 MLD\" effluent generation (implausible, ~10× the state's sewage generation, almost certainly a unit/decimal error in the MPR)."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Cooum drain course can be drawn honestly from the sources available: no published geometry. No fabricated geometry."
+ }
+}
