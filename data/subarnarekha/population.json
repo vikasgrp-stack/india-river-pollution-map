@@ -1,0 +1,158 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 7118127,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 86.3825E/22.6463N) around the Subarnarekha centreline: OSM relation 330736 (Piska/Nagri near Ranchi, Jharkhand to the Bay of Bengal near Kirtania, Odisha, 489.3 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 8402,
+  "centreline_length_km": 489.3,
+  "cells_in_buffer": 10626,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": null,
+   "status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": null
+  }
+ },
+ "towns": [
+  {
+   "town": "Ranchi",
+   "state": "Jharkhand",
+   "population_2011": 1073427,
+   "basis": "Census 2011 (M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chakradharpur",
+   "state": "Jharkhand",
+   "population_2011": 56531,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chaibasa",
+   "state": "Jharkhand",
+   "population_2011": 69565,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Seraikela",
+   "state": "Jharkhand",
+   "population_2011": 14252,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chandil",
+   "state": "Jharkhand",
+   "population_2011": 4839,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Adityapur",
+   "state": "Jharkhand",
+   "population_2011": 174355,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jamshedpur",
+   "state": "Jharkhand",
+   "population_2011": 677350,
+   "basis": "Census 2011 (NAC + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mango",
+   "state": "Jharkhand",
+   "population_2011": 223805,
+   "basis": "Census 2011 (NAC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jugsalai",
+   "state": "Jharkhand",
+   "population_2011": 49660,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Musabani",
+   "state": "Jharkhand",
+   "population_2011": 31035,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jadugora",
+   "state": "Jharkhand",
+   "population_2011": 18563,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ghatshila",
+   "state": "Jharkhand",
+   "population_2011": 40624,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dhalbhumgarh",
+   "state": "Jharkhand",
+   "population_2011": 415,
+   "basis": "Census 2011 (village; Palashbani code 364062)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chakulia",
+   "state": "Jharkhand",
+   "population_2011": 16306,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Baharagora",
+   "state": "Jharkhand",
+   "population_2011": 1132,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Gopiballavpur",
+   "state": "West Bengal",
+   "population_2011": 4061,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jaleswar",
+   "state": "Odisha",
+   "population_2011": 25747,
+   "basis": "Census 2011 (NAC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled row for row from people.csv (17 towns, Census 2011 town-proper figures). No urban agglomeration figure is recorded for any town in this file (the Jamshedpur UA 1,337,131 and Ranchi UA 1,126,741 are noted in people_NOTES.md only, not used here). Balasore is excluded from people.csv (see people_NOTES.md) and so is not in this towns list either."
+}

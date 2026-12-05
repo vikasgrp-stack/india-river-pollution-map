@@ -1,0 +1,202 @@
+{
+ "river": {
+  "name": "Mahanadi",
+  "osm_relation": 7517721,
+  "centreline_length_km": 903.7,
+  "published_length_km": 857,
+  "length_note": "OSM centreline 903.7 km vs published ~857 km (+46.7 km, +5.4%). Published figures range 851 km (CWC) to 900 km (Wikipedia/Britannica). See river_NOTES.md.",
+  "from": {
+   "place": "Sihawa, Dhamtari district, Chhattisgarh (source)",
+   "coordinates": [
+    81.7797649,
+    20.3063482
+   ]
+  },
+  "to": {
+   "place": "Bay of Bengal near Paradeep / False Point, Jagatsinghpur district, Odisha (mouth)",
+   "coordinates": [
+    86.7100641,
+    20.2944543
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 17292
+ },
+ "drains": {
+  "count": 19,
+  "by_data_status": {
+   "measured": 10,
+   "unmeasured": 9
+  },
+  "measured": {
+   "count": 10,
+   "flow_mld": 107.25,
+   "bod_tpd": 10.06,
+   "note": "10 Gangua (Bhubaneswar) drains from the Odisha MPR Mar-Apr 2020 Annexure-2 (2019 averages): published flow x published BOD. Biggest by load: Patia Drain, 17.00 MLD x 160 mg/l = 2.72 TPD; biggest by flow: Ghatikia Drain, 28.8 MLD -> 1.73 TPD."
+  },
+  "estimated": {
+   "count": 0,
+   "flow_mld": 0,
+   "bod_tpd": 0,
+   "note": "0 estimated drains: no population apportionment was applied — the Annexure-2 flows already ARE the town totals (Gangua 107.25 MLD vs Bhubaneswar generation 114.97 MLD), so apportioning on top would double-count (Subarnarekha/Damodar precedent)."
+  },
+  "unmeasured": {
+   "count": 9,
+   "flow_mld": 0,
+   "bod_tpd": 0,
+   "note": "9 rows: 3 Kathajodi points with a published BOD but no flow (CDA-Bidanasi 5.02, Khannagar 42.9, Mattagajpur 11.4 mg/l) + Gangua Nallah to Daya (10.4 mg/l); 4 Sambalpur nallahs named with no numbers (Tangana, Dhobijhore, Haradajhor, Malatijhor) + Kharkhari Nallah (Bheden, via Ib)."
+  },
+  "note": "There is NO published per-drain inventory for the Mahanadi main stem: the only per-drain flow+BOD table in any source retrieved is the Odisha MPR Mar-Apr 2020 Annexure-2, and it covers only the Gangua. Later MPRs drop the Quantity column to '-' for every drain and report only monthly BOD/FC. Cuttack's drains never got a flow; Sambalpur's four nallahs are named with zero numbers; Chhattisgarh upstream names no drains at all. Measured and estimated totals are separate and are never summed into a single total-pollution figure.",
+  "tapped_status": {
+   "Untapped": 19
+  },
+  "top_10_by_bod_mg_l": [
+   {
+    "drain": "Patia Drain",
+    "town": "Bhubaneswar",
+    "bod_mg_l": 160.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Baragada Area Drain",
+    "town": "Bhubaneswar",
+    "bod_mg_l": 140.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Kedargouri Drain",
+    "town": "Bhubaneswar",
+    "bod_mg_l": 140.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Sainik School Drain",
+    "town": "Bhubaneswar",
+    "bod_mg_l": 127.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "OAP Area Drain",
+    "town": "Bhubaneswar",
+    "bod_mg_l": 120.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Laxmisagar Area Drain",
+    "town": "Bhubaneswar",
+    "bod_mg_l": 120.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Vani Vihar Drain",
+    "town": "Bhubaneswar",
+    "bod_mg_l": 100.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Nicco Park Drain",
+    "town": "Bhubaneswar",
+    "bod_mg_l": 100.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Ghatikia Drain",
+    "town": "Bhubaneswar",
+    "bod_mg_l": 60.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Khannagar Sluice Gate Discharge",
+    "town": "Cuttack",
+    "bod_mg_l": 42.9,
+    "data_status": "unmeasured"
+   }
+  ]
+ },
+ "stps": {
+  "count": 40,
+  "physical_plants": 40,
+  "grouped_rows": 0,
+  "by_state": {
+   "Odisha": 4,
+   "Chhattisgarh": 36
+  },
+  "capacity_mld_total": 893.2,
+  "operational_status": {
+   "operational": 27,
+   "not in operation": 1,
+   "under construction": 2,
+   "under trial run": 1,
+   "proposed": 9
+  },
+  "utilised_mld_known_plants": 28,
+  "utilised_mld_total": 355.71,
+  "utilised_mld_unknown_plants": 12,
+  "utilised_mld_assessed_capacity": 525.3,
+  "utilisation_pct_of_assessed": 67.7,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 40,
+  "moefcc_compliant": 0,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 40,
+  "budgets": {
+   "undisclosed": 37,
+   "disclosed": 3,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 688.29,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "3 of 40 plants disclose a sanctioned cost: Sambalpur Rs 394.32 crore, Bhilai 150 MLD Rs 189.57 crore, Korba 33 MLD Rs 104.40 crore (all whole-scheme totals, STP + network). Zero rows disclose funds released/utilised or a contractor.",
+  "note": "A third of capacity (308.90 MLD, 34.6%) is still proposed, concentrated in cities with no working plant: Bhilai 150, Durg 77, Rajnandgaon 41 MLD. Utilisation 67.7% is of operational capacity (355.71 of 525.30 MLD); the shut-down Mattagajpur 33 MLD plant (utilised 0) is excluded from that denominator. Cuttack Mattagajpur 33 MLD (2006 WSP) is 'not in operation' per the Jul + Feb 2026 MPRs (shut down, utilised 0), superseding CPCB 2021's 'operational, utilised 33'. Paradeep has no confirmed STP (2026 MPRs list it as FSTP-only). Subarnapur (Sonepur) has never had an STP proposal. Bhubaneswar's 5 plants / 183.5 MLD are excluded on basin grounds (Daya/Chilika, not the Mahanadi)."
+ },
+ "water_quality": {
+  "stations": 87,
+  "bod_trend": null,
+  "series_years": "2024 annual means/medians/minima only (NWMP 2024); 0 stations with a genuine multi-year series. No annual values for any other year in the per-year columns.",
+  "worst_station": {
+   "station_code": "MAH-66",
+   "station": "Gangua at Samantarapur (tributary)",
+   "bod_latest_mg_l": 12.9
+  },
+  "worst_stretch": "Gangua along Bhubaneswar, Priority I (CPCB PRS 2022, max BOD 39.2, 2019 & 2021), Priority III (CPCB PRS 2025, max 18, 2022-23). By current PRS 2025 class the worst is Seonath (Priority II, max 28 at Jhinghri). Main stem Odisha Sambalpur-Paradeep was Priority V in 2018 (max 3.6) and is delisted by PRS 2025.",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "MAH-64",
+    "MAH-65",
+    "MAH-66",
+    "MAH-67"
+   ],
+   "value": 160000.0
+  },
+  "fc_latest_max_note": "All four Gangua stations, FC median 160,000 MPN/100 ml (2024) — the MPN reporting ceiling; true values may be higher. The Dec 2023 single-month reading at Gangua Rajdhani is also 160,000 (MPR Dec 2023 Annexure-6) — a station reading, NOT the Suryapet (Krishna) figure.",
+  "priority_class": "Gangua Priority I (PRS 2022) / Priority III (PRS 2025); Seonath Priority II (PRS 2025)",
+  "note": "The worst station by BOD is on a tributary: MAH-66 Gangua at Samantarapur, 12.9 mg/l (2024 annual mean, n=8, range 10.0-16.0), DO min 0.3 mg/l. Highest main-stem mean is Sheorinarayan 3.0 mg/l; all other main-stem means 1.0-2.7. No FC for 14 Chhattisgarh stations (TC-only); FS blank on 53 of 87 rows."
+ },
+ "people": {
+  "towns": 25,
+  "towns_with_population_2011": 25,
+  "towns_with_mla": 25,
+  "summed_town_population_2011": 3241335,
+  "note": "The summed town population is NOT the corridor population; see population below. 25 towns: 9 Chhattisgarh, 16 Odisha. Raipur is a flagged basin town (on the Kharun, 35.5 km from the main stem — fails the corridor test, included only as the brief-named capital). Angul (39.4 km) and Talcher (54.3 km, on the Brahmani) both fail the corridor test and are excluded."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 7964406,
+  "corridor_10km_worldpop_2020": null,
+  "worldpop_status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+  "buffer_area_km2": 17292,
+  "cells_in_buffer_ghsl": 21582
+ },
+ "industries": {
+  "rows": 19,
+  "rows_with_effluent_figure": 1,
+  "effluent_mld_total": null,
+  "note": "No basin total exists and bases are never blended: the only reported discharge is the Paradeep fertiliser cluster (PPL + IFFCO), 5.28 MLD into Atharbanki Creek (Das et al. 2019, secondary academic source). Everything else is a consented cap, generation, ZLD, or blank. Most of the Talcher/Angul cluster drains to the Brahmani, not the Mahanadi — NALCO, NTPC Talcher, Tata Steel Meramandali, JSPL Angul and MCL Talcher are excluded from this file and documented in industries_NOTES.md."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Mahanadi drain course can be drawn honestly from the sources available: no published drain-course geometry was found for any drain in the basin."
+ }
+}

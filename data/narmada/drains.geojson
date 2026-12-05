@@ -1,0 +1,1556 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gayatri Nallah",
+    "town": "Amarkantak",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 0.98 MLD for Amarkantak town, apportioned equally across its 2 named nallahs (0.49 MLD each); STP of 1.2 MLD under construction; untreated sewage discharges to the Narmada. [plotted at Amarkantak town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.49",
+    "bod_load_tpd": "0.12",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 2 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.758842,
+     22.670465
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Savitri Nallah",
+    "town": "Amarkantak",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 0.98 MLD for Amarkantak town, apportioned equally across its 2 named nallahs (0.49 MLD each); STP of 1.2 MLD under construction; untreated sewage discharges to the Narmada. [plotted at Amarkantak town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.49",
+    "bod_load_tpd": "0.12",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 2 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.758842,
+     22.670465
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sanbara Nallah",
+    "town": "Dindori",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 2.49 MLD for Dindori town, apportioned equally across its 3 listed discharge points (0.83 MLD each); STP of 3.8 MLD under construction; untreated sewage discharges to the Narmada. named as the town's STP/nallah in the table. [plotted at Dindori town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.83",
+    "bod_load_tpd": "0.21",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 3 listed discharge points; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.884692,
+     22.907087
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ward No. 3 Nallah (near Abadhiya Lodge)",
+    "town": "Dindori",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 2.49 MLD for Dindori town, apportioned equally across its 3 listed discharge points (0.83 MLD each); STP of 3.8 MLD under construction; untreated sewage discharges to the Narmada. discharge point listed as 'near Abadhiya Lodge, ward No. 3'. [plotted at Dindori town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.83",
+    "bod_load_tpd": "0.21",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 3 listed discharge points; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.884692,
+     22.907087
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Samsan Ghat Nallah (wards 7-8)",
+    "town": "Dindori",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 2.49 MLD for Dindori town, apportioned equally across its 3 listed discharge points (0.83 MLD each); STP of 3.8 MLD under construction; untreated sewage discharges to the Narmada. discharge point listed as 'Samsan ghat, ward No. 7, 8'. [plotted at Dindori town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.83",
+    "bod_load_tpd": "0.21",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 3 listed discharge points; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.884692,
+     22.907087
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Navghat Nallah (Tankighat)",
+    "town": "Mandla",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 0.5 MLD; 0.5 MLD STP not working at present; untreated sewage discharges to the Narmada. [plotted at Mandla town — published coordinates 22.59778, 80.37139; the Nominatim 'Mandla' hit (22.687, 80.582) is a wrong point ~25 km NE and was rejected]",
+    "flow_mld": "0.5",
+    "bod_load_tpd": "0.12",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published per-drain sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) x 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "True",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.37139,
+     22.59778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rangrej Ghat Nallah",
+    "town": "Mandla",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 2.0 MLD; STP of 2 MLD under construction; untreated sewage discharges to the Narmada. The 2015 Nirmalya study names the Dhobi Ghat Nalla as joining the Narmada at Rangrej Ghat, plus 16 other small nallas (unnamed, not listed separately). [plotted at Mandla town — ghat not resolved in the geocoder]",
+    "flow_mld": "2",
+    "bod_load_tpd": "0.5",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published per-drain sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) x 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "True",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.37139,
+     22.59778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khai Nallah",
+    "town": "Mandla",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 7.75 MLD ('Mandla khai Nallah' in the table); STP of 7.75 MLD under construction; untreated sewage discharges to the Narmada. [plotted at Mandla town — nallah not resolved in the geocoder]",
+    "flow_mld": "7.75",
+    "bod_load_tpd": "1.94",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published per-drain sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) x 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "True",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.37139,
+     22.59778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khandari Nallah",
+    "town": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 60 MLD; STP under construction (34 MLD at Lalpur + 29 MLD at Tewar); in-situ bioremediation in the meantime; treated sewage discharges to the Narmada downstream of Jabalpur town. The largest single drain in this file. The 2015 Nirmalya study also names Khandari Nalla among Jabalpur's three Narmada-joining nallas. [plotted at Khandari (reservoir locality) — the outfall downstream of town is unpublished]",
+    "flow_mld": "60",
+    "bod_load_tpd": "15",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published per-drain sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) x 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.016016,
+     23.165831
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shah Nallah",
+    "town": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 0.55 MLD near Gwarighat Road; STP working (0.55 MLD); treated sewage partially discharges to the Narmada. Load at 250 mg/l is an upper bound — treated-effluent BOD is unpublished. The 2015 Nirmalya study also names Shah Nalla among Jabalpur's three Narmada-joining nallas. [plotted at Gwarighat]",
+    "flow_mld": "0.55",
+    "bod_load_tpd": "0.14",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published per-drain sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) x 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.937756,
+     23.109993
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Omti Nallah",
+    "town": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "Hiran",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 50 MLD; STP working (50 MLD); treated sewage discharges into the Omti nala, which joins the Pariyat River; the Pariyat meets the Hiran, and the Hiran meets the Narmada near Barmanghat after ~100 km. Load at 250 mg/l is an upper bound — treated-effluent BOD is unpublished. [plotted at Jabalpur town — Omti nala not resolved in the geocoder]",
+    "flow_mld": "50",
+    "bod_load_tpd": "12.5",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published per-drain sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) x 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.932451,
+     23.170152
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Moti Nallah",
+    "town": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "Hiran",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 32 MLD near Gohalpur police station; STP working (32 MLD); treated sewage discharges into the Omti nala, which joins the Pariyat River and then the Hiran to the Narmada near Barmanghat. SUBSIDIARY of Omti Nallah: its flow joins another drain, not the river, so it is EXCLUDED from the direct estimated total (Hindon precedent) — its 8.00 TPD is kept separate. [plotted at Jabalpur town — Gohalpur not resolved in the geocoder]",
+    "flow_mld": "32",
+    "bod_load_tpd": "8",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published per-drain sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) x 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.932451,
+     23.170152
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Daroga Ghat Nallah",
+    "town": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Named in the 2015 Nirmalya study as one of Jabalpur's three nallas joining the Narmada (with Shah Nalla and Khandari Nalla); no flow or BOD published for it, and it does not appear in the CPCB table — so no load is computed. [plotted at Daroga Ghat]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Sharma et al., Assessment of Pollution Load from worship remains disposal (Nirmalya Visarjan) in River Narmada, Global Journal for Research Analysis 4(4), April 2015",
+    "as_of": "2015"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.923831,
+     23.107219
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Panchwati Ghat Nallah",
+    "town": "Bheraghat",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 0.43 MLD; 5 small STPs working (0.88 MLD total); part of the treated sewage discharges to the Narmada at Saraswati Ghat, the rest is used in land application. Listed under Jabalpur in the CPCB table but the court case cited is against Nagar Parishad Bhedaghat (Case No. 4039/2015), so it is filed here as Bheraghat. The 2015 Nirmalya study gives the alternate figure of 0.13 MLD discharge at BOD 60 mg/l (see notes). [plotted at Bhedaghat town — ghat not resolved in the geocoder]",
+    "flow_mld": "0.43",
+    "bod_load_tpd": "0.11",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published per-drain sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) x 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.800987,
+     23.131746
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Barmanghat Nallah",
+    "town": "Barmanghat",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 0.7 MLD; STP of 0.7 MLD proposed; 'no discharge found into River Narmada except rainy season'. The CPCB table text reads 'Barmanghat Nana' — the nallah name is uncertain. No load is computed (no dry-season discharge). [plotted at Barman Ghat, the published landmark at the Hiran-Narmada confluence — Barmanghat itself is not resolved in the geocoder]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "True",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.017461,
+     23.032285
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kisanpura Nallah (Sanjay Nagar, Khojanpur)",
+    "town": "Narmadapuram",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 12 MLD for Narmadapuram town, apportioned equally across its 2 named nallahs (6.0 MLD each); STP of 21 MLD proposed; untreated sewage discharges to the Narmada. localities Sanjay Nagar, Khojanpur. [plotted at Sethani Ghat — the nallah outfalls are unpublished; the Nominatim 'Narmadapuram' town hit (22.600, 77.927) is a wrong point and was rejected]",
+    "flow_mld": "6",
+    "bod_load_tpd": "1.5",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 2 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.715591,
+     22.760893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bhilpura Nallah (Landiya, Itwara, Korighat, Raj Ghat)",
+    "town": "Narmadapuram",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 12 MLD for Narmadapuram town, apportioned equally across its 2 named nallahs (6.0 MLD each); STP of 21 MLD proposed; untreated sewage discharges to the Narmada. localities Landiya, Itwara, Korighat, Raj Ghat. [plotted at Sethani Ghat — the nallah outfalls are unpublished; the Nominatim 'Narmadapuram' town hit (22.600, 77.927) is a wrong point and was rejected]",
+    "flow_mld": "6",
+    "bod_load_tpd": "1.5",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 2 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.715591,
+     22.760893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shantinagar Nallah",
+    "town": "Budhni",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "True",
+    "tapped_status": "Tapped",
+    "flow_raw": "Sewage generation 2.2 MLD; STP working (2.2 MLD); treated sewage is used in gardening and construction, not discharged to the river — no load is assigned (tapped drains get no load, Hindon precedent). [plotted at Budhni town — nallah not resolved in the geocoder]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.681475,
+     22.786886
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shahganj Nallah",
+    "town": "Budhni",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "True",
+    "tapped_status": "Tapped",
+    "flow_raw": "Sewage generation 0.015 MLD; STP working (0.15 MLD); treated sewage does not reach the river — no load is assigned. [plotted at Budhni town — nallah not resolved in the geocoder]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.681475,
+     22.786886
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Satavas Road Nallah",
+    "town": "Kannod",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 2.129 MLD; no STP; untreated sewage discharges to the Narmada. Listed in the CPCB table under the Nemawar item. [plotted at Kannod town — nallah not resolved in the geocoder]",
+    "flow_mld": "2.129",
+    "bod_load_tpd": "0.53",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published per-drain sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) x 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.694453,
+     22.908351
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khategaon City Nallah",
+    "town": "Khategaon",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 2.744 MLD; no STP; untreated sewage discharges to the Narmada. Listed in the CPCB table under the Nemawar item. [plotted at Khategaon town — nallah not resolved in the geocoder]",
+    "flow_mld": "2.744",
+    "bod_load_tpd": "0.69",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published per-drain sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) x 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.916648,
+     22.597517
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Badi Khayi Nallah (Ward No. 6)",
+    "town": "Nemawar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 0.016 MLD; STP of 1 MLD proposed; untreated sewage discharges to the Narmada. [plotted at Nemawar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.016",
+    "bod_load_tpd": "0",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published per-drain sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) x 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.982918,
+     22.504155
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Siddhghat Nallah (Ward No. 4)",
+    "town": "Nemawar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 0.024 MLD; STP of 1 MLD proposed; untreated sewage discharges to the Narmada. [plotted at Nemawar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.024",
+    "bod_load_tpd": "0.01",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published per-drain sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) x 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.982918,
+     22.504155
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gomukh Ghat Nallah",
+    "town": "Omkareshwar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 1.0866 MLD for Omkareshwar town, apportioned equally across its 7 named nallahs (0.1552 MLD each); 4 STPs working (0.65 MLD) with 2 more under construction (0.045 + 0.55 MLD); treated sewage used in gardening and flushing, the remainder discharges to the Narmada. The table spells two names 'Wradhashram' and 'Chakrtirthghat'. [plotted at Omkareshwar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.1552",
+    "bod_load_tpd": "0.04",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 7 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.163597,
+     22.245187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Omkarnath Nallah",
+    "town": "Omkareshwar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 1.0866 MLD for Omkareshwar town, apportioned equally across its 7 named nallahs (0.1552 MLD each); 4 STPs working (0.65 MLD) with 2 more under construction (0.045 + 0.55 MLD); treated sewage used in gardening and flushing, the remainder discharges to the Narmada. The table spells two names 'Wradhashram' and 'Chakrtirthghat'. [plotted at Omkareshwar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.1552",
+    "bod_load_tpd": "0.04",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 7 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.163597,
+     22.245187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "J P Chowk Nallah",
+    "town": "Omkareshwar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 1.0866 MLD for Omkareshwar town, apportioned equally across its 7 named nallahs (0.1552 MLD each); 4 STPs working (0.65 MLD) with 2 more under construction (0.045 + 0.55 MLD); treated sewage used in gardening and flushing, the remainder discharges to the Narmada. The table spells two names 'Wradhashram' and 'Chakrtirthghat'. [plotted at Omkareshwar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.1552",
+    "bod_load_tpd": "0.04",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 7 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.163597,
+     22.245187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jullaha Pul Nallah",
+    "town": "Omkareshwar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 1.0866 MLD for Omkareshwar town, apportioned equally across its 7 named nallahs (0.1552 MLD each); 4 STPs working (0.65 MLD) with 2 more under construction (0.045 + 0.55 MLD); treated sewage used in gardening and flushing, the remainder discharges to the Narmada. The table spells two names 'Wradhashram' and 'Chakrtirthghat'. [plotted at Omkareshwar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.1552",
+    "bod_load_tpd": "0.04",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 7 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.163597,
+     22.245187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Vriddhashram Nallah",
+    "town": "Omkareshwar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 1.0866 MLD for Omkareshwar town, apportioned equally across its 7 named nallahs (0.1552 MLD each); 4 STPs working (0.65 MLD) with 2 more under construction (0.045 + 0.55 MLD); treated sewage used in gardening and flushing, the remainder discharges to the Narmada. The table spells two names 'Wradhashram' and 'Chakrtirthghat'. [plotted at Omkareshwar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.1552",
+    "bod_load_tpd": "0.04",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 7 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.163597,
+     22.245187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chakratirth Ghat Nallah",
+    "town": "Omkareshwar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 1.0866 MLD for Omkareshwar town, apportioned equally across its 7 named nallahs (0.1552 MLD each); 4 STPs working (0.65 MLD) with 2 more under construction (0.045 + 0.55 MLD); treated sewage used in gardening and flushing, the remainder discharges to the Narmada. The table spells two names 'Wradhashram' and 'Chakrtirthghat'. [plotted at Omkareshwar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.1552",
+    "bod_load_tpd": "0.04",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 7 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.163597,
+     22.245187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nagarghat Nallah",
+    "town": "Omkareshwar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 1.0866 MLD for Omkareshwar town, apportioned equally across its 7 named nallahs (0.1552 MLD each); 4 STPs working (0.65 MLD) with 2 more under construction (0.045 + 0.55 MLD); treated sewage used in gardening and flushing, the remainder discharges to the Narmada. The table spells two names 'Wradhashram' and 'Chakrtirthghat'. [plotted at Omkareshwar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.1552",
+    "bod_load_tpd": "0.04",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 7 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.163597,
+     22.245187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nurani Masjid Nallah",
+    "town": "Barwaha",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 3.481 MLD; STP of 3.75 MLD under construction; untreated sewage discharges to the Narmada. [plotted at Barwaha town — nallah not resolved in the geocoder]",
+    "flow_mld": "3.481",
+    "bod_load_tpd": "0.87",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published per-drain sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) x 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.030994,
+     22.256132
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Morghadi Nallah",
+    "town": "Sanawad",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 5.097 MLD ('Morghadi nallha atmortakka' in the table); STP of 7.02 MLD under construction; untreated sewage discharges to the Narmada. [plotted at Sanawad town — nallah not resolved in the geocoder]",
+    "flow_mld": "5.097",
+    "bod_load_tpd": "1.27",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Published per-drain sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) x 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.073791,
+     22.177778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sonia Nagar Nallah",
+    "town": "Mandleshwar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 1.624 MLD for Mandleshwar town, apportioned equally across its 2 named nallahs (0.812 MLD each); STP of 3 MLD under construction; untreated sewage discharges to the Narmada. Sonia Nagar locality. [plotted at Mandleshwar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.812",
+    "bod_load_tpd": "0.2",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 2 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.6565,
+     22.178281
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gangajha Nallah (behind jail)",
+    "town": "Mandleshwar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 1.624 MLD for Mandleshwar town, apportioned equally across its 2 named nallahs (0.812 MLD each); STP of 3 MLD under construction; untreated sewage discharges to the Narmada. behind the jail. [plotted at Mandleshwar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.812",
+    "bod_load_tpd": "0.2",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 2 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.6565,
+     22.178281
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kamani Ghat Nallah",
+    "town": "Maheshwar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 3.212 MLD for Maheshwar town, apportioned equally across its 4 named nallahs (0.803 MLD each); STP of 4.91 MLD under construction; untreated sewage discharges to the Narmada. The table spells the first 'Kamanighat'. [plotted at Maheshwar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.803",
+    "bod_load_tpd": "0.2",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 4 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.587351,
+     22.177435
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ward No. 11 Nallah",
+    "town": "Maheshwar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 3.212 MLD for Maheshwar town, apportioned equally across its 4 named nallahs (0.803 MLD each); STP of 4.91 MLD under construction; untreated sewage discharges to the Narmada. The table spells the first 'Kamanighat'. [plotted at Maheshwar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.803",
+    "bod_load_tpd": "0.2",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 4 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.587351,
+     22.177435
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bus Stand Nallah",
+    "town": "Maheshwar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 3.212 MLD for Maheshwar town, apportioned equally across its 4 named nallahs (0.803 MLD each); STP of 4.91 MLD under construction; untreated sewage discharges to the Narmada. The table spells the first 'Kamanighat'. [plotted at Maheshwar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.803",
+    "bod_load_tpd": "0.2",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 4 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.587351,
+     22.177435
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ward No. 4 Nallah",
+    "town": "Maheshwar",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 3.212 MLD for Maheshwar town, apportioned equally across its 4 named nallahs (0.803 MLD each); STP of 4.91 MLD under construction; untreated sewage discharges to the Narmada. The table spells the first 'Kamanighat'. [plotted at Maheshwar town — nallah not resolved in the geocoder]",
+    "flow_mld": "0.803",
+    "bod_load_tpd": "0.2",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 4 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.587351,
+     22.177435
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Anjad Nallah",
+    "town": "Badwani",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 7.303 MLD for Badwani town, apportioned equally across its 2 named nallahs (3.6515 MLD each); STP of 9 MLD under construction; untreated sewage discharges to the Narmada. Anjad locality. [plotted at Badwani (Barwani) town — published coordinates 22.03, 74.9; the Nominatim 'Barwani' hit (21.751, 74.892) is a wrong point ~30 km south and was rejected]",
+    "flow_mld": "3.6515",
+    "bod_load_tpd": "0.91",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 2 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "True",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.9,
+     22.03
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tirchipulliya Nallah (near Rajghat)",
+    "town": "Badwani",
+    "state": "Madhya Pradesh",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Sewage generation 7.303 MLD for Badwani town, apportioned equally across its 2 named nallahs (3.6515 MLD each); STP of 9 MLD under construction; untreated sewage discharges to the Narmada. near Rajghat. [plotted at Badwani (Barwani) town — published coordinates 22.03, 74.9; the Nominatim 'Barwani' hit (21.751, 74.892) is a wrong point ~30 km south and was rejected]",
+    "flow_mld": "3.6515",
+    "bod_load_tpd": "0.91",
+    "bod_mg_l": 250.0,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Town sewage generation (CPCB table, NGT OA 71/2023 order 01.09.2025) apportioned equally across the town's 2 named nallahs; load at 250 mg/l raw-sewage BOD (Ganga v1.1 method)",
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "True",
+    "source": "CPCB, Status of Sewage Generation & Treatment at Bank of River Narmada, as reproduced in NGT order 01.09.2025, OA 71/2023(CZ) (Kirtikumar Sadashiv Bhatt vs Narmada Water Resource & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.9,
+     22.03
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Vejalpur River Bank Outfall",
+    "town": "Bharuch",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "One of five domestic outfalls identified by GPCB on 26.12.2025; untreated sewage water found discharging into the north bank of the Narmada. GPCB sampled at the nearest approachable point (21.686975, 72.972447): BOD 47 mg/l, COD 313 mg/l, faecal coliform >1600 MPN/100 ml. Flow is estimated (no flow published). [plotted at the GPCB-published outfall GPS]",
+    "flow_mld": "5.0026",
+    "bod_load_tpd": "0.24",
+    "bod_mg_l": 47.0,
+    "cod_mg_l": 313.0,
+    "data_status": "estimated",
+    "estimation_method": "Estimated (v1.1): town sewage = Census 2011 population 169,007 x 185 lpcd water supply x 0.8 = 25.01 MLD, apportioned equally across the town's 5 outfalls (5.0026 MLD each); BOD load at the MEASURED GPCB BOD for this outfall (samples 26.12.2025), not the 250 mg/l default — the samples were taken at the nearest approachable point, so the BOD is diluted sewage and the load is a lower bound",
+    "population_2011": "169007",
+    "population_source": "Census of India 2011 — Bharuch Municipality",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "GPCB Bharuch, Inspection Report No. GPCB/BHARUCH/PCBID-32988/34001-20/01/2026 (visit 26.12.2025; lab reports 08.01.2026), filed in NGT OA 103/2025(WZ) (Hasmukhbhai Bahecharbhai Parmar vs Hon. Secretary (Water Resources) & Ors.)",
+    "as_of": "2025-12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.969168,
+     21.678053
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bharuch Fort Wall Outfall",
+    "town": "Bharuch",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "One of five domestic outfalls identified by GPCB on 26.12.2025; untreated sewage water found discharging into the north bank of the Narmada. GPCB sampled at the nearest approachable point (21.697148, 72.993726): BOD 28 mg/l, COD 163 mg/l, faecal coliform >1600 MPN/100 ml. Flow is estimated (no flow published). [plotted at the GPCB-published outfall GPS]",
+    "flow_mld": "5.0026",
+    "bod_load_tpd": "0.14",
+    "bod_mg_l": 28.0,
+    "cod_mg_l": 163.0,
+    "data_status": "estimated",
+    "estimation_method": "Estimated (v1.1): town sewage = Census 2011 population 169,007 x 185 lpcd water supply x 0.8 = 25.01 MLD, apportioned equally across the town's 5 outfalls (5.0026 MLD each); BOD load at the MEASURED GPCB BOD for this outfall (samples 26.12.2025), not the 250 mg/l default — the samples were taken at the nearest approachable point, so the BOD is diluted sewage and the load is a lower bound",
+    "population_2011": "169007",
+    "population_source": "Census of India 2011 — Bharuch Municipality",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "GPCB Bharuch, Inspection Report No. GPCB/BHARUCH/PCBID-32988/34001-20/01/2026 (visit 26.12.2025; lab reports 08.01.2026), filed in NGT OA 103/2025(WZ) (Hasmukhbhai Bahecharbhai Parmar vs Hon. Secretary (Water Resources) & Ors.)",
+    "as_of": "2025-12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.99679,
+     21.691371
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chaddar Sahib Gurudwara Outfall",
+    "town": "Bharuch",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "One of five domestic outfalls identified by GPCB on 26.12.2025; untreated sewage water found discharging into the north bank of the Narmada. GPCB sampled at the nearest approachable point (21.701738, 73.003380): BOD 31 mg/l, COD 179 mg/l, faecal coliform >1600 MPN/100 ml. Flow is estimated (no flow published). [plotted at the GPCB-published outfall GPS]",
+    "flow_mld": "5.0026",
+    "bod_load_tpd": "0.16",
+    "bod_mg_l": 31.0,
+    "cod_mg_l": 179.0,
+    "data_status": "estimated",
+    "estimation_method": "Estimated (v1.1): town sewage = Census 2011 population 169,007 x 185 lpcd water supply x 0.8 = 25.01 MLD, apportioned equally across the town's 5 outfalls (5.0026 MLD each); BOD load at the MEASURED GPCB BOD for this outfall (samples 26.12.2025), not the 250 mg/l default — the samples were taken at the nearest approachable point, so the BOD is diluted sewage and the load is a lower bound",
+    "population_2011": "169007",
+    "population_source": "Census of India 2011 — Bharuch Municipality",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "GPCB Bharuch, Inspection Report No. GPCB/BHARUCH/PCBID-32988/34001-20/01/2026 (visit 26.12.2025; lab reports 08.01.2026), filed in NGT OA 103/2025(WZ) (Hasmukhbhai Bahecharbhai Parmar vs Hon. Secretary (Water Resources) & Ors.)",
+    "as_of": "2025-12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.003474,
+     21.700676
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sardar Smarak School Outfall (Maktumpur)",
+    "town": "Bharuch",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "One of five domestic outfalls identified by GPCB on 26.12.2025; untreated sewage water found discharging into the north bank of the Narmada. GPCB sampled at the nearest approachable point (21.706515, 73.018124): BOD 21 mg/l, COD 182 mg/l, faecal coliform >1600 MPN/100 ml. Flow is estimated (no flow published). [plotted at the GPCB-published outfall GPS]",
+    "flow_mld": "5.0026",
+    "bod_load_tpd": "0.11",
+    "bod_mg_l": 21.0,
+    "cod_mg_l": 182.0,
+    "data_status": "estimated",
+    "estimation_method": "Estimated (v1.1): town sewage = Census 2011 population 169,007 x 185 lpcd water supply x 0.8 = 25.01 MLD, apportioned equally across the town's 5 outfalls (5.0026 MLD each); BOD load at the MEASURED GPCB BOD for this outfall (samples 26.12.2025), not the 250 mg/l default — the samples were taken at the nearest approachable point, so the BOD is diluted sewage and the load is a lower bound",
+    "population_2011": "169007",
+    "population_source": "Census of India 2011 — Bharuch Municipality",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "GPCB Bharuch, Inspection Report No. GPCB/BHARUCH/PCBID-32988/34001-20/01/2026 (visit 26.12.2025; lab reports 08.01.2026), filed in NGT OA 103/2025(WZ) (Hasmukhbhai Bahecharbhai Parmar vs Hon. Secretary (Water Resources) & Ors.)",
+    "as_of": "2025-12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.017694,
+     21.705455
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Maktumpur Sub Post Office Outfall",
+    "town": "Bharuch",
+    "state": "Gujarat",
+    "source_type": "Domestic",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "One of five domestic outfalls identified by GPCB on 26.12.2025; untreated sewage water found discharging into the north bank of the Narmada. GPCB sampled at the nearest approachable point (21.706334, 73.017778): BOD 20 mg/l, COD 104 mg/l, faecal coliform >1600 MPN/100 ml. Flow is estimated (no flow published). [plotted at the GPCB-published outfall GPS]",
+    "flow_mld": "5.0026",
+    "bod_load_tpd": "0.1",
+    "bod_mg_l": 20.0,
+    "cod_mg_l": 104.0,
+    "data_status": "estimated",
+    "estimation_method": "Estimated (v1.1): town sewage = Census 2011 population 169,007 x 185 lpcd water supply x 0.8 = 25.01 MLD, apportioned equally across the town's 5 outfalls (5.0026 MLD each); BOD load at the MEASURED GPCB BOD for this outfall (samples 26.12.2025), not the 250 mg/l default — the samples were taken at the nearest approachable point, so the BOD is diluted sewage and the load is a lower bound",
+    "population_2011": "169007",
+    "population_source": "Census of India 2011 — Bharuch Municipality",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "GPCB Bharuch, Inspection Report No. GPCB/BHARUCH/PCBID-32988/34001-20/01/2026 (visit 26.12.2025; lab reports 08.01.2026), filed in NGT OA 103/2025(WZ) (Hasmukhbhai Bahecharbhai Parmar vs Hon. Secretary (Water Resources) & Ors.)",
+    "as_of": "2025-12"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.024738,
+     21.70798
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Amlakhadi",
+    "town": "Ankleshwar",
+    "state": "Gujarat",
+    "source_type": "Industrial",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Industrial khadi (tributary of the Narmada, ~10 km to the confluence). Receives waste from Ankleshwar, Jhagadia and Panoli GIDC estates via Bharuch Enviro Aqua Infrastructure Ltd.; the Narmada Clean Tech FETP pipeline to the sea (52.76 km) has repeatedly broken, spilling effluent into the Amlakhadi and on to the Narmada and farmland. No flow or BOD published for the khadi itself — no load is computed. [plotted at Ankleshwar town — the khadi is not resolved in the geocoder]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB Annual Report 2010-11, ch. 10 (Ankleshwar FETP/CETP; Amlakhadi and Chhaprakhadi meet the Narmada); Pure Earth, 'Amlakhadi River' project page; Land Conflict Watch, 'In Ankleshwar, Activists Demand Closure of Effluent Treatment Plant' (2018)",
+    "as_of": "2018"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.99451,
+     21.629321
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chhaprakhadi",
+    "town": "Ankleshwar",
+    "state": "Gujarat",
+    "source_type": "Industrial",
+    "river": "Narmada",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Industrial khadi north-west of the Ankleshwar industrial area, monitored by CPCB with the Amlakhadi; meets the Narmada. No flow or BOD published — no load is computed. [plotted at Ankleshwar town — the khadi is not resolved in the geocoder]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB Annual Report 2010-11, ch. 10 (Ankleshwar FETP/CETP; Amlakhadi and Chhaprakhadi meet the Narmada); Pure Earth, 'Amlakhadi River' project page; Land Conflict Watch, 'In Ankleshwar, Activists Demand Closure of Effluent Treatment Plant' (2018)",
+    "as_of": "2018"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.99451,
+     21.629321
+    ]
+   }
+  }
+ ]
+}

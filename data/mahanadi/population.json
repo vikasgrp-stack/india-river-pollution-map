@@ -1,0 +1,222 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 7964406,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 83.7155E/20.9466N) around the Mahanadi centreline: OSM relation 7517721 (Sihawa, Dhamtari district, Chhattisgarh to the Bay of Bengal near Paradeep, Odisha, 903.7 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 17292,
+  "centreline_length_km": 903.7,
+  "cells_in_buffer": 21582,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": null,
+   "status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": null
+  }
+ },
+ "towns": [
+  {
+   "town": "Sihawa",
+   "state": "Chhattisgarh",
+   "population_2011": 3359,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dhamtari",
+   "state": "Chhattisgarh",
+   "population_2011": 101677,
+   "basis": "Census 2011 (M + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Rajim",
+   "state": "Chhattisgarh",
+   "population_2011": 14090,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Arang",
+   "state": "Chhattisgarh",
+   "population_2011": 19091,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sirpur",
+   "state": "Chhattisgarh",
+   "population_2011": 1467,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Shivrinarayan",
+   "state": "Chhattisgarh",
+   "population_2011": 9707,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chandrapur",
+   "state": "Chhattisgarh",
+   "population_2011": 7688,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bilaigarh",
+   "state": "Chhattisgarh",
+   "population_2011": 5544,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Raipur",
+   "state": "Chhattisgarh",
+   "population_2011": 1027264,
+   "basis": "Census 2011 (M Corp. + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sambalpur",
+   "state": "Odisha",
+   "population_2011": 189366,
+   "basis": "Census 2011 (M + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Burla",
+   "state": "Odisha",
+   "population_2011": 46698,
+   "basis": "Census 2011 (NAC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Hirakud",
+   "state": "Odisha",
+   "population_2011": 30207,
+   "basis": "Census 2011 (NAC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sonepur",
+   "state": "Odisha",
+   "population_2011": 20770,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Boudh",
+   "state": "Odisha",
+   "population_2011": 20424,
+   "basis": "Census 2011 (NAC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Athmallik",
+   "state": "Odisha",
+   "population_2011": 12298,
+   "basis": "Census 2011 (NAC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kantilo",
+   "state": "Odisha",
+   "population_2011": 9181,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Banki",
+   "state": "Odisha",
+   "population_2011": 17521,
+   "basis": "Census 2011 (NAC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Athagarh",
+   "state": "Odisha",
+   "population_2011": 17304,
+   "basis": "Census 2011 (NAC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Choudwar",
+   "state": "Odisha",
+   "population_2011": 52999,
+   "basis": "Census 2011 (M + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Cuttack",
+   "state": "Odisha",
+   "population_2011": 610189,
+   "basis": "Census 2011 (M Corp. + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jagatsinghpur",
+   "state": "Odisha",
+   "population_2011": 33631,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Paradeep",
+   "state": "Odisha",
+   "population_2011": 68585,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bhubaneswar",
+   "state": "Odisha",
+   "population_2011": 885363,
+   "basis": "Census 2011 (M Corp. + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pipili",
+   "state": "Odisha",
+   "population_2011": 17623,
+   "basis": "Census 2011 (NAC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nimapara",
+   "state": "Odisha",
+   "population_2011": 19289,
+   "basis": "Census 2011 (NAC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns NOT filled yet: people.csv does not exist for the Mahanadi (the people worker builds it). Fill the towns array at assembly, row for row from people.csv (Census 2011 town-proper figures), as in the Subarnarekha population.json. No town populations are invented here."
+}

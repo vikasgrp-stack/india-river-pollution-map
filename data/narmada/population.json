@@ -1,0 +1,262 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 7215292,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 77.5914E/22.5280N) around the Narmada centreline: OSM relation 5405552 (Amarkantak, Madhya Pradesh to the Gulf of Khambhat near Bharuch, Gujarat, 1382.7 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 24429,
+  "centreline_length_km": 1382.7,
+  "cells_in_buffer": 30884,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": null,
+   "status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": null
+  }
+ },
+ "towns": [
+  {
+   "town": "Amarkantak",
+   "state": "Madhya Pradesh",
+   "population_2011": 8416,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dindori",
+   "state": "Madhya Pradesh",
+   "population_2011": 21323,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mandla",
+   "state": "Madhya Pradesh",
+   "population_2011": 55133,
+   "basis": "Census 2011 (M + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Narsinghpur",
+   "state": "Madhya Pradesh",
+   "population_2011": 59966,
+   "basis": "Census 2011 (M + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jabalpur",
+   "state": "Madhya Pradesh",
+   "population_2011": 1081677,
+   "basis": "Census 2011 (M Corp. + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bhedaghat",
+   "state": "Madhya Pradesh",
+   "population_2011": 6657,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Hoshangabad",
+   "state": "Madhya Pradesh",
+   "population_2011": 117988,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Babai",
+   "state": "Madhya Pradesh",
+   "population_2011": 16741,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Budhni",
+   "state": "Madhya Pradesh",
+   "population_2011": 16808,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Harda",
+   "state": "Madhya Pradesh",
+   "population_2011": 74268,
+   "basis": "Census 2011 (M + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nemawar",
+   "state": "Madhya Pradesh",
+   "population_2011": 5978,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Khandwa",
+   "state": "Madhya Pradesh",
+   "population_2011": 200738,
+   "basis": "Census 2011 (M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Omkareshwar",
+   "state": "Madhya Pradesh",
+   "population_2011": 10063,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Barwaha",
+   "state": "Madhya Pradesh",
+   "population_2011": 26459,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sanawad",
+   "state": "Madhya Pradesh",
+   "population_2011": 38740,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Maheshwar",
+   "state": "Madhya Pradesh",
+   "population_2011": 24411,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mandleshwar",
+   "state": "Madhya Pradesh",
+   "population_2011": 12343,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kasrawad",
+   "state": "Madhya Pradesh",
+   "population_2011": 22750,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dharampuri",
+   "state": "Madhya Pradesh",
+   "population_2011": 16363,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dhamnod",
+   "state": "Madhya Pradesh",
+   "population_2011": 32093,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Barwani",
+   "state": "Madhya Pradesh",
+   "population_2011": 55504,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Khargone",
+   "state": "Madhya Pradesh",
+   "population_2011": 116150,
+   "basis": "Census 2011 (M + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Rajpipla",
+   "state": "Gujarat",
+   "population_2011": 34845,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kevadia",
+   "state": "Gujarat",
+   "population_2011": 6788,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jhagadia",
+   "state": "Gujarat",
+   "population_2011": 5446,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ankleshwar",
+   "state": "Gujarat",
+   "population_2011": 89457,
+   "basis": "Census 2011 (M + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bharuch",
+   "state": "Gujarat",
+   "population_2011": 169007,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dabhoi",
+   "state": "Gujarat",
+   "population_2011": 51240,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Karjan",
+   "state": "Gujarat",
+   "population_2011": 30405,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sinor",
+   "state": "Gujarat",
+   "population_2011": 8041,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled by the assembler from people.csv (30 rows); town populations are Census 2011 town-proper figures, not the corridor total."
+}

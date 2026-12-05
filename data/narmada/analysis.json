@@ -1,0 +1,196 @@
+{
+ "river": {
+  "name": "Narmada",
+  "osm_relation": 5405552,
+  "centreline_length_km": 1382.7,
+  "published_length_km": 1312,
+  "length_note": "OSM centreline 1,382.7 km vs published ~1,312 km (+70.7 km, +5.4%); OSM follows every meander at full node density and extends ~0.2 deg further west into the estuary than the published mouth point. See river_NOTES.md.",
+  "from": "Amarkantak, Madhya Pradesh (81.7595E, 22.6726N)",
+  "to": "Gulf of Khambhat near Bharuch, Gujarat (72.5963E, 21.5930N)",
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 24429
+ },
+ "drains": {
+  "count": 47,
+  "by_data_status": {
+   "measured": 0,
+   "estimated": 41,
+   "unmeasured": 6
+  },
+  "measured": {
+   "count": 0,
+   "flow_mld": 0,
+   "bod_tpd": 0,
+   "note": "No named Narmada drain has both a published flow and a published BOD, so there is no measured flow or BOD-load total. Bharuch has measured BOD but no flow; the CPCB drains have flow but no BOD."
+  },
+  "estimated": {
+   "count": 40,
+   "flow_mld": 188.43,
+   "bod_tpd": 41.6,
+   "note": "Published per-drain flow x 250 mg/l Ganga v1.1 default, except Bharuch which uses measured BOD. The Moti Nallah subsidiary row (32 MLD / 8.00 TPD) is kept separate below — it discharges into the Omti nala, not the river (Hindon precedent)."
+  },
+  "subsidiary_kept_separate": {
+   "count": 1,
+   "flow_mld": 32.0,
+   "bod_tpd": 8.0,
+   "note": "Moti Nallah, Jabalpur, 32 MLD / 8.00 TPD: discharges into the Omti nala, not directly into the Narmada. Never added to the estimated total."
+  },
+  "unmeasured": {
+   "count": 6,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "6 rows: 2 Jabalpur (Daroga Ghat, name only), Barmanghat, 2 Budhni (tapped, no flow published), 2 Ankleshwar khadis (Amlakhadi, Chhaprakhadi — no flow or BOD published)."
+  },
+  "note": "The NGT order of 01.09.2025 (OA 71/2023) reproduces a full CPCB per-drain sewage table for the 14 MP towns — the named per-nallah list the backlog pass thought did not exist. Town sums reconcile exactly to the CPCB table: the file's Jabalpur-town rows sum 142.55 MLD; with Panchwati Ghat 0.43 (filed under Bheraghat) and Barmanghat 0.7 (no dry-season discharge, no flow in the file) the CPCB Jabalpur total is 143.68 MLD. Mandla 10.25; Narmadapuram 12; Badwani 7.303. The 102-nallah figure is still not fully mappable: ~55 nallahs have no published names (Mandla 16 small nallas, Bharuch 12 petition drains, Dhar/Dharmapuri unnamed outfall). No names invented. Measured and estimated totals are separate and are never summed into a single total-pollution figure.",
+  "tapped_status": {
+   "Untapped": 45,
+   "Tapped": 2
+  },
+  "top_10_by_bod_mg_l": [
+   {
+    "drain": "Gayatri Nallah",
+    "town": "Amarkantak",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Savitri Nallah",
+    "town": "Amarkantak",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Sanbara Nallah",
+    "town": "Dindori",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Ward No. 3 Nallah (near Abadhiya Lodge)",
+    "town": "Dindori",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Samsan Ghat Nallah (wards 7-8)",
+    "town": "Dindori",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Navghat Nallah (Tankighat)",
+    "town": "Mandla",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Rangrej Ghat Nallah",
+    "town": "Mandla",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Khai Nallah",
+    "town": "Mandla",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Khandari Nallah",
+    "town": "Jabalpur",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Shah Nallah",
+    "town": "Jabalpur",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   }
+  ]
+ },
+ "stps": {
+  "count": 52,
+  "physical_plants": 62,
+  "grouped_rows": 1,
+  "by_state": {
+   "Madhya Pradesh": 44,
+   "Gujarat": 7,
+   "Maharashtra": 1
+  },
+  "capacity_mld_total": 554.32,
+  "operational_status": {
+   "operational": 32,
+   "not in operation": 1,
+   "under trial run": 4,
+   "under construction": 14,
+   "proposed": 1
+  },
+  "utilised_mld_known_plants": 32,
+  "utilised_mld_total": 159.95,
+  "utilised_mld_unknown_plants": 0,
+  "utilised_mld_assessed_capacity": 294.27,
+  "utilisation_pct_of_assessed": 54.4,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 52,
+  "moefcc_compliant": 0,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 52,
+  "budgets": {
+   "undisclosed": 52,
+   "disclosed": 0,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 0,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "0 of 52 plants discloses a per-plant sanctioned cost. The NRCP Jabalpur/Hoshangabad figure (Rs 14.33 cr sanctioned / Rs 4.85 cr utilised) could NOT be verified against any published source read and is recorded as unverified at scheme level in stp_budgets_NOTES.md, never attributed to a plant. Only verified scheme-level money: JNNURM Jabalpur sewerage Phase-I Rs 78.01 cr + Phase-II Rs 70.81 cr (Rajya Sabha USQ 1631, 2010, city-level, historical).",
+  "note": "The brief's \"44 STPs, 1,136.41 MLD, gap 1,047.24 MLD, Dec 2021\" is verified — but it is statewide Madhya Pradesh, not the Narmada basin. The Narmada subset of that MPR is 4 plants / 51.55 MLD (+ Khargone 17.6 on the Kunda tributary). Primary vintage is the newer MP MPR Mar 2026. Three plants vanish from the MPRs without explanation and are kept as flagged legacy rows (as_of 2022-12): Jabalpur Kathonda 50 MLD, Jabalpur Gulauatal 0.5 MLD (utilised 1.43 > capacity — artefact), Mandla old 0.5 MLD (not in operation per the NGT 01/09/2025 order). Hoshangabad/Narmadapuram 21 MLD is the missed deadline: 43.58% complete Mar 2026, contractor stopped work Jul 2022, past the NGT's 31/12/2025 completion deadline. Biggest town: Jabalpur 280.05 MLD (9 rows)."
+ },
+ "water_quality": {
+  "stations": 63,
+  "bod_trend": null,
+  "series_years": "CPCB 2014 means (17 rows) + NWMP 2024 means; 10 years apart — snapshots, not a series. The one genuine series is the 3 Gujarat stations' GPCB monthly data (Jun 2021–Jan 2026).",
+  "worst_station": {
+   "station_code": "NAR-62",
+   "station": "Hiran river after mixing Pariyat river, Ganiyari",
+   "bod_latest_mg_l": 3.1
+  },
+  "worst_stretch": "Narmada at Hanuwantia, Priority IV (PRS 2025, max BOD 7.4 in 2022–23). Tributaries worse: Hiran-after-Pariyat Priority III (max 14), Kunda Priority IV (max 10), Gour Priority V (max 3.5). Garudeshwar–Bharuch (Priority V in 2018) delisted by 2022.",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "NAR-51"
+   ],
+   "value": 110.0
+  },
+  "fc_latest_max_note": "Navagam (NAR-51) FC median 110 MPN/100 ml is n=1 — flagged, not ranked first. Worst with a real sample count: Bharuch / Zadeshwar (NAR-55) FC median 53 (n=12, range 40–120). Lowest DO annual minima: Shastradhara (Mandla) 0.4, Sethanighat 1.2, Puskar Dam 1.7 — spot minima, flagged as such. NWMP BOD means floored at 1.0; FC median 2 is the reporting floor (33 of 63 stations).",
+  "priority_class": "Main stem: Hanuwantia Priority IV (PRS 2025). Tributaries: Hiran-after-Pariyat Priority III, Kunda Priority IV, Gour Priority V.",
+  "note": "All 56 main-stem 2024 BOD means <= 1.9 mg/l; highest single 2024 main-stem reading 2.9 (NAR-29 Shahganj). The main stem looks mild on BOD — the pollution story is the 102 nallahs and the 24 untreated cities, not the main-stem means. bod_trend blank throughout. No MPPCB annual data for 2021–2023 (reports could not be retrieved). No estuary station — the dataset ends at Zanor (river-km ~1,331 of 1,384)."
+ },
+ "people": {
+  "towns": 30,
+  "towns_with_population_2011": 30,
+  "towns_with_mla": 30,
+  "summed_town_population_2011": 2415798,
+  "note": "The summed town population is NOT the corridor population; see population below. 22 Madhya Pradesh + 8 Gujarat towns, Amarkantak to Sinor. MLAs 30/30 verified (BJP 25 / INC 5; MP 2023, Gujarat 2022, Budhni by-election 2024 — Ramakant Bhargava, BJP; Shivraj Singh Chouhan is NOT the current MLA). Town areas blank for 28 of 30 towns. No Maharashtra towns (no Census town on the main stem there). Town name trap: drains use \"Narmadapuram\" (current official name, renamed 2022) while people.csv / stps.csv use \"Hoshangabad\" (Census 2011 name) — same town; see COVERAGE_AND_GAPS.md."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 7215292,
+  "corridor_10km_worldpop_2020": null,
+  "worldpop_status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+  "buffer_area_km2": 24429,
+  "cells_in_buffer_ghsl": 30884
+ },
+ "industries": {
+  "rows": 21,
+  "rows_with_effluent_figure": 19,
+  "effluent_mld_total": null,
+  "note": "No basin total exists and bases are never blended: generation (13 rows), consented capacity (4), discharge (1), published zero (1). The Ankleshwar/Panoli/Jhagadia chemical belt does NOT discharge to the Narmada — treated effluent goes to the Arabian Sea via the Narmada Clean Tech pipeline (FETP Ankleshwar 40 MLD + FETP Jhagadia 35 MLD consented; combined conveyance 75 MLD, being enhanced to 105 MLD). River-relevant numbers: ~42 MLD in-house treated effluent to drains/rivers (cNarmada 2025), GNFC 21.1 MLD generation to the Bhukhi (2015 vintage), unquantified storm-drain/khadi leakage. Narsinghpur 1,006 MLD is an extreme outlier (~20x the next-largest MP district in the same compilation), reproduced exactly as published with a flag — most plausibly NTPC Gadarwara cooling water counted as industrial generation, or a data error; never use as a river load. No per-plant measured discharge to the Narmada is published anywhere found."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Narmada drain course can be drawn honestly from the sources available: no published drain-course geometry or verifiable OSM way exists for any Narmada drain."
+ }
+}

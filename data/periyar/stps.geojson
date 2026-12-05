@@ -1,0 +1,335 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.26143,
+     9.93602
+    ]
+   },
+   "properties": {
+    "id": "STP-PER-001",
+    "plant_name": "Marine Drive GCDA STP 0.9 MLD",
+    "town": "Kochi",
+    "state": "Kerala",
+    "technology": "ASP",
+    "capacity_mld": "0.9",
+    "operational_status": "operational",
+    "utilised_mld": "0.9",
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2024-11-14",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "9.93602",
+    "longitude": "76.26143",
+    "geocode_display_name": "Kochi, Kerala, India",
+    "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) Common STPs #6 (0.9 MLD ASP, utilised 0.9, Operational); cPeriyar, Pollution Load & Pollution Mapping \u2014 Periyar (NRCD, Ministry of Jal Shakti), Sep 2025 Table 10 #1 (0.9 MLD ASP, utilised 0.9, Operational, proposed to augment to 2 MLD; analysis report 14.11.2024: pH 7.2, TSS 18, BOD 17.9, oil & grease BDL \u2014 graded in NOTES); Kerala MPR in NGT OA 673/2018, Jul 2020 (NMCG) (GCDA Kadavanthra 0.45 MLD \u2014 same plant, superseded capacity, see NOTES)",
+    "as_of": "2026-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.26143,
+     9.93602
+    ]
+   },
+   "properties": {
+    "id": "STP-PER-002",
+    "plant_name": "Elamkulam STP 5 MLD",
+    "town": "Kochi",
+    "state": "Kerala",
+    "technology": "MBBR",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "4",
+    "ngt_compliant": "True",
+    "moefcc_compliant": "True",
+    "inspection_date": "2024-10-19",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "9.93602",
+    "longitude": "76.26143",
+    "geocode_display_name": "Kochi, Kerala, India",
+    "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) Common STPs #7 (5 MLD MBBR, utilised 4, Operational, co-treatment 50 KLD, AMRUT); cPeriyar, Pollution Load & Pollution Mapping \u2014 Periyar (NRCD, Ministry of Jal Shakti), Sep 2025 Table 10 #2 (5 MLD MBBR, co-treatment 24 KLD, utilised 4, co-treatment temporarily stopped due to choking; analysis report 19.10.2024: pH 6.9, TSS 11, BOD 7.5, COD 16, ammoniacal nitrogen 3.88 \u2014 graded in NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Ernakulam 4.5 MLD ASP, utilised 3.5, Mar 2021 \u2014 superseded capacity, see NOTES); Kerala MPR in NGT OA 673/2018, Oct 2021 (NMCG) (4.5 MLD, utilised 3, commissioned 1959)",
+    "as_of": "2026-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.26143,
+     9.93602
+    ]
+   },
+   "properties": {
+    "id": "STP-PER-003",
+    "plant_name": "Kaloor International Stadium GCDA STP 0.75 MLD",
+    "town": "Kochi",
+    "state": "Kerala",
+    "technology": "ASP",
+    "capacity_mld": "0.75",
+    "operational_status": "operational",
+    "utilised_mld": "0.05",
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2024-12-11",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "9.93602",
+    "longitude": "76.26143",
+    "geocode_display_name": "Kochi, Kerala, India",
+    "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) Common STPs #8 (0.75 MLD ASP, utilised 0.05, Operational); cPeriyar, Pollution Load & Pollution Mapping \u2014 Periyar (NRCD, Ministry of Jal Shakti), Sep 2025 Table 10 #3 (0.75 MLD ASP, utilised 0.05, Operational; analysis report 11.12.2024: pH 7.51, TSS 21.5, BOD 4.6, oil & grease 5 \u2014 graded in NOTES)",
+    "as_of": "2026-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.26143,
+     9.93602
+    ]
+   },
+   "properties": {
+    "id": "STP-PER-004",
+    "plant_name": "Edakochi Ambedkar Colony STP 1.1 MLD",
+    "town": "Kochi",
+    "state": "Kerala",
+    "technology": "",
+    "capacity_mld": "1.1",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "9.93602",
+    "longitude": "76.26143",
+    "geocode_display_name": "Kochi, Kerala, India",
+    "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) under-construction table #10 (1.1 MLD, 88% complete, completion 30.08.2026, Kochi Corporation / AMRUT-1.0); cPeriyar, Pollution Load & Pollution Mapping \u2014 Periyar (NRCD, Ministry of Jal Shakti), Sep 2025 Table 11 #1 (1.1 MLD, 1,500 sewer connections envisaged, timeline 30.06.2025 \u2014 superseded)",
+    "as_of": "2026-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.26143,
+     9.93602
+    ]
+   },
+   "properties": {
+    "id": "STP-PER-005",
+    "plant_name": "Fort Kochi RAY Flats STP 0.105 MLD",
+    "town": "Kochi",
+    "state": "Kerala",
+    "technology": "",
+    "capacity_mld": "0.105",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "9.93602",
+    "longitude": "76.26143",
+    "geocode_display_name": "Kochi, Kerala, India",
+    "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) under-construction table #11 (0.105 MLD, 92% complete, completion 30.06.2026, Kochi Corporation / AMRUT-2.0); cPeriyar, Pollution Load & Pollution Mapping \u2014 Periyar (NRCD, Ministry of Jal Shakti), Sep 2025 Table 11 #3 (0.105 MLD, DPR stage \u2014 superseded)",
+    "as_of": "2026-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.26143,
+     9.93602
+    ]
+   },
+   "properties": {
+    "id": "STP-PER-006",
+    "plant_name": "Elamkulam IURWTS STP 55 MLD",
+    "town": "Kochi",
+    "state": "Kerala",
+    "technology": "",
+    "capacity_mld": "55",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "9.93602",
+    "longitude": "76.26143",
+    "geocode_display_name": "Kochi, Kerala, India",
+    "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) proposed-STP table #9 (KMRL Integrated Water Transport System project: Elamkulam 17.5 MLD revised to 55 MLD, Vennala 24 MLD clubbed with Elamkulam, Muttar 16.5 MLD revised to 50 MLD, Perandur 19 MLD clubbed with Muttar; group total 105 MLD, DPR stage, KWA); KSPCB denied consent to establish at the Elamkulam site, Jan 2026 (30 m vs 74 m residential distance norm; KWA seeking exemption / alternate site) \u2014 see NOTES",
+    "as_of": "2026-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.26143,
+     9.93602
+    ]
+   },
+   "properties": {
+    "id": "STP-PER-007",
+    "plant_name": "Muttar IURWTS STP 50 MLD",
+    "town": "Kochi",
+    "state": "Kerala",
+    "technology": "",
+    "capacity_mld": "50",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "9.93602",
+    "longitude": "76.26143",
+    "geocode_display_name": "Kochi, Kerala, India",
+    "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) proposed-STP table #9 (KMRL Integrated Water Transport System project: Muttar 16.5 MLD revised to 50 MLD, Perandur 19 MLD clubbed with Muttar; group total 105 MLD with Elamkulam 55 MLD, DPR stage, KWA) \u2014 see NOTES",
+    "as_of": "2026-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.26143,
+     9.93602
+    ]
+   },
+   "properties": {
+    "id": "STP-PER-008",
+    "plant_name": "Elamkulam AMRUT 2.0 STP 5 MLD",
+    "town": "Kochi",
+    "state": "Kerala",
+    "technology": "",
+    "capacity_mld": "5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "9.93602",
+    "longitude": "76.26143",
+    "geocode_display_name": "Kochi, Kerala, India",
+    "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) proposed-STP table #10 (STP with septage co-treatment at Elamkulam, Kochi Corporation, 5 MLD, KWA, retendering stage, STP expected to be awarded by 30.04.2026, AMRUT-2.0); cPeriyar, Pollution Load & Pollution Mapping \u2014 Periyar (NRCD, Ministry of Jal Shakti), Sep 2025 Table 11 #5 (5 MLD, tendered, KWA directed to proceed under AMRUT-2.0, 31.12.2026); a NEW plant, distinct from the existing 5 MLD Elamkulam STP \u2014 see NOTES; AMRUT portal (MoHUA) lists the project at Rs 193.319 crore, Contract Awarded \u2014 see stp_budgets_NOTES.md",
+    "as_of": "2026-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.32617,
+     10.0578
+    ]
+   },
+   "properties": {
+    "id": "STP-PER-009",
+    "plant_name": "Kalamassery STP 2.6 MLD",
+    "town": "Kalamassery",
+    "state": "Kerala",
+    "technology": "",
+    "capacity_mld": "2.6",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "10.0578",
+    "longitude": "76.32617",
+    "geocode_display_name": "Kalamassery, Ernakulam, Kerala, India",
+    "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) Proposed Sewerage System table #8 (DER for Sewerage Scheme in Kalamassery Municipality Phase-1, 2.6 MLD, DPR Approved); town on the Periyar (Eloor\u2013Kalamassery stretch)",
+    "as_of": "2026-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.36417,
+     10.10714
+    ]
+   },
+   "properties": {
+    "id": "STP-PER-010",
+    "plant_name": "Aluva Zone 1 STP 1.72 MLD",
+    "town": "Aluva",
+    "state": "Kerala",
+    "technology": "",
+    "capacity_mld": "1.72",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "10.10714",
+    "longitude": "76.36417",
+    "geocode_display_name": "Aluva, Kerala, India",
+    "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) Proposed Sewerage System table #9 (Sewerage System for Aluva \u2013 Zone 1, 1.72 MLD, DPR Approved); cPeriyar, Pollution Load & Pollution Mapping \u2014 Periyar (NRCD, Ministry of Jal Shakti), Sep 2025 (Aluva sewerage scheme, KWA 2021: Zone-1 Thottakkattukara West + Zone-2 Thottakkattukara East; three collection wells, one on the STP premises)",
+    "as_of": "2026-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.11578,
+     9.75436
+    ]
+   },
+   "properties": {
+    "id": "STP-PER-011",
+    "plant_name": "Kattappana STP 1.76 MLD",
+    "town": "Kattappana",
+    "state": "Kerala",
+    "technology": "",
+    "capacity_mld": "1.76",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "9.75436",
+    "longitude": "77.11578",
+    "geocode_display_name": "Kattappana, Udumbanchola, Kerala, India",
+    "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) Proposed Sewerage System table #7 (Sewerage System for Kattappana Municipality, 1.76 MLD, DPR Approved); cPeriyar, Pollution Load & Pollution Mapping \u2014 Periyar (NRCD, Ministry of Jal Shakti), Sep 2025 (Kattappana lies within the Periyar River Basin; one STP network planned for the town)",
+    "as_of": "2026-03"
+   }
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "river": {
+  "name": "Periyar",
+  "osm_relation": 11778217,
+  "centreline_length_km": 260.7,
+  "published_length_km": 244,
+  "length_note": "OSM centreline 260.7 km vs published ~244 km (+16.7 km, +6.9%). See river_NOTES.md.",
+  "from": {
+   "place": "Sivagiri hills, Periyar Tiger Reserve area, Idukki district, Kerala (source)",
+   "coordinates": [
+    77.2579867,
+    9.2867093
+   ]
+  },
+  "to": {
+   "place": "Arabian Sea near Munambam, Ernakulam district, Kerala (mouth)",
+   "coordinates": [
+    76.1628372,
+    10.1768979
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 4500
+ },
+ "drains": {
+  "count": 44,
+  "by_data_status": {
+   "measured": 9,
+   "unmeasured": 35
+  },
+  "measured": {
+   "count": 9,
+   "flow_mld": 27.95,
+   "bod_tpd": 6.21,
+   "note": "9 drains with both a published flow and a published BOD, all from the KSPCB 2019 Action Plan as reproduced in cPeriyar, Pollution Load & Pollution Mapping: Periyar (NRCD, Sept 2025, rev. July 2026), Table 3. The CSV 2-dp loads sum to 6.21 TPD; the Action Plan's own 3-dp loads sum to 6.222 TPD. This is a lower bound, not a basin total: 32 drains carry a BOD but no flow, including all the worst Eloor/Edayar industrial drains."
+  },
+  "estimated": {
+   "count": 0,
+   "flow_mld": 0,
+   "bod_tpd": 0,
+   "note": "Deliberately zero. Town sewage totals exist (Kochi MC 93.17 MLD, Kalamassery 8.25 MLD) but there are no named unmeasured DOMESTIC drains to apportion them across, and the named Eloor/Edayar drains are industrial — apportioning domestic sewage to them would be wrong. The Ganga v1.1 method was considered and not applied."
+  },
+  "unmeasured": {
+   "count": 35,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "35 rows: 30 KSPCB-monitored drains with a published BOD but no flow (Annexure 1 of cPeriyar), 3 Idukki resort drains, Kuzhikandam Thodu and Pallipuram Chal (the two most litigated thodus in the NGT case — no flow or BOD published for either). 32 of the 35 carry a BOD value; highest is E-Drain, FACT PD, 640 mg/l (COD 2,160)."
+  },
+  "note": "The drains layer is thin because the pollution here is industrial: Kochi has limited sewerage (mostly septic tanks), the NGT records \">30 effluent pipes\" from Eloor industries that are not individually named in any source retrieved, and the belt's industrial effluent (~17.35 MLD by the Kerala University study) is a belt total, not a row. No names invented. Measured and estimated totals are separate and are never summed into a single total-pollution figure. Six same-drain BOD disagreements are recorded as alternates in drains_NOTES.md (e.g. Pathalam Bridge 360 vs 305 vs 240 mg/l; Aluva Market 420 vs 4.2).",
+  "tapped_status": {
+   "Untapped": 44
+  },
+  "top_10_by_bod_mg_l": [
+   {
+    "drain": "E-Drain, FACT PD",
+    "town": "Eloor",
+    "bod_mg_l": 640.0,
+    "data_status": "unmeasured"
+   },
+   {
+    "drain": "Storm Water Drain of IRE",
+    "town": "Eloor",
+    "bod_mg_l": 560.0,
+    "data_status": "unmeasured"
+   },
+   {
+    "drain": "O4-Drain, TCC",
+    "town": "Eloor",
+    "bod_mg_l": 540.0,
+    "data_status": "unmeasured"
+   },
+   {
+    "drain": "Edayattuchal",
+    "town": "Edayar",
+    "bod_mg_l": 500.0,
+    "data_status": "unmeasured"
+   },
+   {
+    "drain": "Drain near Methanamkadavu",
+    "town": "Eloor",
+    "bod_mg_l": 500.0,
+    "data_status": "unmeasured"
+   },
+   {
+    "drain": "Storm Water Drain of Indogerman",
+    "town": "Edayar",
+    "bod_mg_l": 440.0,
+    "data_status": "unmeasured"
+   },
+   {
+    "drain": "Aluva Market Drain (Jewel River Woods Flat)",
+    "town": "Aluva",
+    "bod_mg_l": 420.0,
+    "data_status": "measured"
+   },
+   {
+    "drain": "Drain between Alpha Crumb Rubber & Malaya Rubtech",
+    "town": "Edayar",
+    "bod_mg_l": 420.0,
+    "data_status": "unmeasured"
+   },
+   {
+    "drain": "Stream near Pallathunadupalam (Adichilikadavu)",
+    "town": "Eloor",
+    "bod_mg_l": 420.0,
+    "data_status": "unmeasured"
+   },
+   {
+    "drain": "D-Drain, FACT UD",
+    "town": "Eloor",
+    "bod_mg_l": 420.0,
+    "data_status": "unmeasured"
+   }
+  ]
+ },
+ "stps": {
+  "count": 11,
+  "physical_plants": 11,
+  "grouped_rows": 0,
+  "by_state": {
+   "Kerala": 11
+  },
+  "capacity_mld_total": 123.94,
+  "operational_status": {
+   "operational": 3,
+   "under construction": 2,
+   "proposed": 6
+  },
+  "utilised_mld_known_plants": 3,
+  "utilised_mld_total": 4.95,
+  "utilised_mld_unknown_plants": 0,
+  "utilised_mld_assessed_capacity": 6.65,
+  "utilisation_pct_of_assessed": 74.4,
+  "ngt_compliant": 1,
+  "ngt_non_compliant": 2,
+  "ngt_compliance_null": 8,
+  "moefcc_compliant": 3,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 8,
+  "budgets": {
+   "undisclosed": 10,
+   "disclosed": 1,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 193.32,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "1 of 11 plants discloses a per-plant sanctioned cost: Elamkulam AMRUT 2.0 5 MLD, Rs 193.32 crore, flagged as STP + network + allied works, not the STP alone. Scheme-level money that cannot be attributed to one plant (IURWTS Rs 1,300->1,700 cr unapproved revision; Idukki scheme Rs 1,142.02 cr for 4 STPs; KWA state-wide Rs 80,351 cr) is in stp_budgets_NOTES.md only.",
+  "note": "Kochi, the basin's biggest city, has just 6.65 MLD of operational municipal STP capacity (Elamkulam 5, Marine Drive 0.9, Kaloor 0.75); its sewerage covers ~5% of the Corporation. Aluva, Kalamassery, Eloor, Perumbavoor, Angamaly and Kothamangalam have zero operational municipal STPs. 105 of the 116.08 proposed MLD (90%) is the two IURWTS plants at DPR stage — and the 55 MLD Elamkulam one was refused consent by KSPCB in Jan 2026 (30 m vs 74 m residential norm). Compliance grades rest only on published per-plant lab values in the cPeriyar mapping report (Oct-Dec 2024), graded on NGT 2019 vs MoEFCC 2017 limits."
+ },
+ "water_quality": {
+  "stations": 14,
+  "bod_trend": null,
+  "series_years": "2024 annual means only (NWMP 2024); 0 stations with a genuine multi-year series. No annual values for 2021-2023 for any station; no 2014 snapshot (the CPCB 2014 table as retrieved contains no Kerala stations). bod_trend is blank for all 14.",
+  "worst_station": {
+   "station_code": "PER-07",
+   "station": "Periyar at Azhikode Ferry, Kodungallur",
+   "bod_latest_mg_l": 2.2
+  },
+  "worst_stretch": "Periyar from Pathalam to Kodungallur, Priority IV (CPCB PRS 2025, max BOD 6.4 mg/l in 2022-23 at Kodungallur). In PRS 2022 it was three Priority V stretches (Alwaye-Eloor 3.3, Kalamassery 3.6, Purappallikavu 3.9); the class rose because the recorded maximum rose, not because the river got cleaner.",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "PER-08"
+   ],
+   "value": 1400.0
+  },
+  "fc_latest_max_note": "PER-08 Sewage Discharge Point, Aluva, FC median 1,400 MPN/100 ml (n=12, range 490-3,900). 6 of 14 stations exceed 500 MPN/100 ml as medians. Lowest DO annual minimum: Kalamassery (PER-11) 3.8 mg/l; 7 of 14 stations have a DO annual minimum below 5 mg/l. All 14 BOD annual means are within the 3 mg/l bathing limit (worst 2.2) — the river's story is faecal coliform and DO, not BOD.",
+  "priority_class": "Priority IV (Pathalam to Kodungallur, PRS 2025)",
+  "note": "No numeric heavy-metal concentrations: the Kerala University 2025 study (Ti, Ga, Ba, Sr, Ag above limits; water unfit even for irrigation; ~17.35 MLD effluent/day) is recorded qualitatively from the Times of India report (25 Sep 2025) — the paper itself was not retrieved. Pathalam 2024 max BOD: NWMP 2024 and PRS 2025 Annexure XIV agree on 3.5 mg/l; cPeriyar (2026) quotes 3.4 — kept as the alternate in PER-10's source text."
+ },
+ "people": {
+  "towns": 15,
+  "towns_with_population_2011": 15,
+  "towns_with_mla": 15,
+  "summed_town_population_2011": 1077284,
+  "note": "The summed town population is NOT the corridor population; see population below. 15 Kerala towns, Sivagiri to Munambam. MLAs 15/15 verified (INC 10 / Kerala Congress 3 / IUML 2) — Kerala Assembly election 2026 (9 Apr 2026, results 4 May 2026), NOT 2021: 6 of the 10 constituencies changed hands. The 2021 winners are listed in people_NOTES.md for reference. Edayar is not a separate row (industrial area within Eloor). Muvattupuzha and Thodupuzha are tributary towns, labelled as such. Town areas blank for 3 of 15 towns."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 2999672,
+  "corridor_10km_worldpop_2020": null,
+  "worldpop_status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+  "buffer_area_km2": 4500,
+  "cells_in_buffer_ghsl": 5329
+ },
+ "industries": {
+  "rows": 39,
+  "rows_with_effluent_figure": 34,
+  "effluent_mld_total": null,
+  "note": "No basin total exists and bases are never blended: reported generation (29 rows: 6 permitted-outlet units 23.45 MLD + 23 Edayar IDA sector aggregates 1.169515 MLD), CETP treatment capacity (3 rows, 1.65 MLD), three non-additive belt estimates (24.8 MLD press-reported, 17.35 MLD Kerala University study, ~260 MLD Earth5R NGO estimate — the last conflicts with every KSPCB-based figure and exceeds the belt's own reported abstraction of ~189.3 MLD/day), 5 rows with no published volume. Table 6 + Table 7 generation sums to 24.619515 MLD, numerically close to 24.8 but a coincidence of different scopes/years, not a corroboration or a total. The prescribed norm is ZERO discharge; ~55 units are reported discharging after primary treatment only. No per-unit measured discharge to the river is published anywhere found. Ambalamugal units (BPCL refinery, HOCL, FACT Ambalamugal) are excluded — they drain via Chitrapuzha to Vembanad, not the Periyar."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Periyar drain course can be drawn honestly from the sources available: no published drain-course geometry or verifiable OSM way exists for any Periyar drain."
+ }
+}

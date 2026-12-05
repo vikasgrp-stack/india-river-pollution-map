@@ -1,0 +1,566 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.31377,
+     23.3507
+    ]
+   },
+   "properties": {
+    "town": "Ranchi",
+    "state": "Jharkhand",
+    "population_2011": 1073427,
+    "population_basis": "Census 2011 (M Corp.)",
+    "area_km2": 175.12,
+    "population_density_per_sqkm": 6129.7,
+    "literacy_pct": 87.37,
+    "sex_ratio": 921,
+    "urban_pct": 43.14,
+    "rural_pct": 56.86,
+    "urban_rural_basis": "Ranchi district, Census 2011 (urban 43.14%)",
+    "livelihoods": "{\"cultivators_pct\": 27.8, \"agricultural_labourers_pct\": 23.4, \"household_industry_pct\": 3.4, \"other_workers_pct\": 45.5, \"basis\": \"Ranchi district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about half of work \\u2014 cultivators over a quarter, agricultural labourers nearly a quarter; other work just under half.\"}",
+    "mla_name": "Chandreshwar Prasad Singh",
+    "mla_party": "BJP",
+    "constituency": "Ranchi",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Jharkhand Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Jharkhand Assembly Election 2024)",
+    "coord_source": "Geocode lookup (CITY match)",
+    "notes": "Ranchi (M Corp.), Census town code 801794, Jharkhand \u2014 headwaters town; the Subarnarekha rises ~15 km SW of Ranchi at Nagri/Piska (23.300\u00b0N, 85.183\u00b0E). Population 1,073,427 (M 558,872 / F 514,555); effective literacy 87.37%. Area 175.12 km2 (DCHB Ranchi Part B). MLA: Ranchi \u2014 C. P. Singh (BJP) re-elected 2024.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.62049,
+     22.67237
+    ]
+   },
+   "properties": {
+    "town": "Chakradharpur",
+    "state": "Jharkhand",
+    "population_2011": 56531,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": 13.87,
+    "population_density_per_sqkm": 4075.8,
+    "literacy_pct": 85.77,
+    "sex_ratio": 954,
+    "urban_pct": 14.51,
+    "rural_pct": 85.49,
+    "urban_rural_basis": "Pashchimi Singhbhum district, Census 2011 (urban 14.51%)",
+    "livelihoods": "{\"cultivators_pct\": 35.1, \"agricultural_labourers_pct\": 38.5, \"household_industry_pct\": 3.6, \"other_workers_pct\": 22.8, \"basis\": \"Pashchimi Singhbhum district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates \\u2014 cultivators over a third, agricultural labourers nearly two-fifths; other work under a quarter.\"}",
+    "mla_name": "Sukhram Oraon",
+    "mla_party": "JMM",
+    "constituency": "Chakradharpur (ST)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Jharkhand Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Jharkhand Assembly Election 2024)",
+    "coord_source": "Geocode lookup (CITY match)",
+    "notes": "Chakradharpur (Nagar Parishad; Census spells Chakardharpur), Census town code 801799, Pashchimi Singhbhum \u2014 on the Sanjay River, a tributary of the Kharkai. Population 56,531 (M 28,932 / F 27,599); effective literacy 85.77% (literates 42,940; crude 75.96% \u2014 do not use). Area 13.87 km2 (DCHB Pashchimi Singhbhum Part B). MLA: Chakradharpur (ST) \u2014 Sukhram Oraon (JMM), 2024.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.82,
+     22.57
+    ]
+   },
+   "properties": {
+    "town": "Chaibasa",
+    "state": "Jharkhand",
+    "population_2011": 69565,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": 9.2,
+    "population_density_per_sqkm": 7561.4,
+    "literacy_pct": 86.93,
+    "sex_ratio": 918,
+    "urban_pct": 14.51,
+    "rural_pct": 85.49,
+    "urban_rural_basis": "Pashchimi Singhbhum district, Census 2011 (urban 14.51%)",
+    "livelihoods": "{\"cultivators_pct\": 35.1, \"agricultural_labourers_pct\": 38.5, \"household_industry_pct\": 3.6, \"other_workers_pct\": 22.8, \"basis\": \"Pashchimi Singhbhum district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates \\u2014 cultivators over a third, agricultural labourers nearly two-fifths; other work under a quarter.\"}",
+    "mla_name": "Deepak Birua",
+    "mla_party": "JMM",
+    "constituency": "Chaibasa (ST)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Jharkhand Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Jharkhand Assembly Election 2024)",
+    "coord_source": "Wikipedia",
+    "notes": "Chaibasa (Nagar Parishad), Census town code 801800, Pashchimi Singhbhum district HQ \u2014 on the Roro River, a tributary of the Subarnarekha. Population 69,565 (M 36,273 / F 33,292); effective literacy 86.93% (literates 53,481; crude 76.88% \u2014 do not use). Area 9.20 km2 (DCHB Pashchimi Singhbhum Part B; Wikipedia agrees). Coordinates: Wikipedia 22.57\u00b0N, 85.82\u00b0E (geocode point 22.54584, 85.80501 is ~3 km SW). MLA: Chaibasa (ST) \u2014 Deepak Birua (JMM), 2024.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.93242,
+     22.70233
+    ]
+   },
+   "properties": {
+    "town": "Seraikela",
+    "state": "Jharkhand",
+    "population_2011": 14252,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": 5.62,
+    "population_density_per_sqkm": 2535.9,
+    "literacy_pct": 83.8,
+    "sex_ratio": 913,
+    "urban_pct": 24.29,
+    "rural_pct": 75.71,
+    "urban_rural_basis": "Saraikela-Kharsawan district, Census 2011 (urban 24.29%)",
+    "livelihoods": "{\"cultivators_pct\": 27.1, \"agricultural_labourers_pct\": 33.2, \"household_industry_pct\": 2.4, \"other_workers_pct\": 37.2, \"basis\": \"Saraikela-Kharsawan district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is three-fifths of work \\u2014 cultivators over a quarter, agricultural labourers a third; other work over a third.\"}",
+    "mla_name": "Champai Soren",
+    "mla_party": "BJP",
+    "constituency": "Seraikela (ST)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Jharkhand Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Jharkhand Assembly Election 2024)",
+    "coord_source": "Geocode lookup (CITY match)",
+    "notes": "Seraikela (Nagar Parishad), Census town code 801802, Saraikela-Kharsawan district HQ \u2014 on the Kharkai River. Population 14,252 (M 7,450 / F 6,802); effective literacy 83.8% (crude 73.95% \u2014 do not use). Area 5.62 km2 (DCHB Saraikela Kharsawan Part B). MLA: Seraikela (ST) \u2014 Champai Soren (BJP), 2024. Note: the Wikipedia Seraikela block coordinate (22.8012\u00b0N, 85.9444\u00b0E) is Sini CT, not Seraikela town \u2014 do not use.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.03873,
+     22.96868
+    ]
+   },
+   "properties": {
+    "town": "Chandil",
+    "state": "Jharkhand",
+    "population_2011": 4839,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 1.11,
+    "population_density_per_sqkm": 4359.5,
+    "literacy_pct": 78.83,
+    "sex_ratio": 936,
+    "urban_pct": 24.29,
+    "rural_pct": 75.71,
+    "urban_rural_basis": "Saraikela-Kharsawan district, Census 2011 (urban 24.29%)",
+    "livelihoods": "{\"cultivators_pct\": 27.1, \"agricultural_labourers_pct\": 33.2, \"household_industry_pct\": 2.4, \"other_workers_pct\": 37.2, \"basis\": \"Saraikela-Kharsawan district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is three-fifths of work \\u2014 cultivators over a quarter, agricultural labourers a third; other work over a third.\"}",
+    "mla_name": "Sabita Mahato",
+    "mla_party": "JMM",
+    "constituency": "Ichagarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Jharkhand Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Jharkhand Assembly Election 2024)",
+    "coord_source": "Geocode lookup (CITY match)",
+    "notes": "Chandil (CT), Census town code 378866, Saraikela-Kharsawan \u2014 on the main stem at the Chandil dam. Population 4,839 (M 2,500 / F 2,339); effective literacy 78.83%. Area 1.11 km2 (DCHB Saraikela Kharsawan Part B). MLA: Ichagarh \u2014 Sabita Mahato (JMM), 2024; Ichagarh AC covers Ichagarh, Chandil and Nimdih police stations (Delimitation Order 2008).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1657,
+     22.7901
+    ]
+   },
+   "properties": {
+    "town": "Adityapur",
+    "state": "Jharkhand",
+    "population_2011": 174355,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": 49.0,
+    "population_density_per_sqkm": 3558.3,
+    "literacy_pct": 81.93,
+    "sex_ratio": 902,
+    "urban_pct": 24.29,
+    "rural_pct": 75.71,
+    "urban_rural_basis": "Saraikela-Kharsawan district, Census 2011 (urban 24.29%)",
+    "livelihoods": "{\"cultivators_pct\": 27.1, \"agricultural_labourers_pct\": 33.2, \"household_industry_pct\": 2.4, \"other_workers_pct\": 37.2, \"basis\": \"Saraikela-Kharsawan district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is three-fifths of work \\u2014 cultivators over a quarter, agricultural labourers a third; other work over a third.\"}",
+    "mla_name": "Champai Soren",
+    "mla_party": "BJP",
+    "constituency": "Seraikela (ST)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Jharkhand Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Jharkhand Assembly Election 2024)",
+    "coord_source": "Wikipedia",
+    "notes": "Adityapur (Nagar Parishad), Census town code 801801, Saraikela-Kharsawan \u2014 on the Kharkai at its confluence with the Subarnarekha (Domuhani/Sonari); part of the Jamshedpur Urban Agglomeration. Population 174,355 (M 91,664 / F 82,691); effective literacy 81.93% (literates 123,158). Area 49.00 km2 (DCHB Saraikela Kharsawan Part B). MLA: Seraikela (ST) \u2014 Champai Soren (BJP), 2024; constituency per Wikipedia Adityapur infobox (Vidhan Sabha: Seraikella).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.21234,
+     22.78163
+    ]
+   },
+   "properties": {
+    "town": "Jamshedpur",
+    "state": "Jharkhand",
+    "population_2011": 677350,
+    "population_basis": "Census 2011 (NAC + OG)",
+    "area_km2": 99.75,
+    "population_density_per_sqkm": 6790.5,
+    "literacy_pct": 86.4,
+    "sex_ratio": 918,
+    "urban_pct": 55.56,
+    "rural_pct": 44.44,
+    "urban_rural_basis": "Purbi Singhbhum district, Census 2011 (urban 55.56%)",
+    "livelihoods": "{\"cultivators_pct\": 13.4, \"agricultural_labourers_pct\": 25.1, \"household_industry_pct\": 2.6, \"other_workers_pct\": 59.0, \"basis\": \"Purbi Singhbhum district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Industry and services dominate \\u2014 other work nearly three-fifths; farming is just over a third.\"}",
+    "mla_name": "Purnima Sahu",
+    "mla_party": "BJP",
+    "constituency": "Jamshedpur East",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Jharkhand Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Jharkhand Assembly Election 2024)",
+    "coord_source": "Geocode lookup (CITY match)",
+    "notes": "Jamshedpur (NAC + OG), Census town code 801781, Purbi Singhbhum \u2014 main stem, at the Kharkai confluence (Domuhani). Population 677,350 (M 353,212 / F 324,138) is the PCA primary row for Jamshedpur NAC + outgrowths; town-proper excl. OG is 631,364 and the Urban Agglomeration is 1,337,131 \u2014 neither used (see people_NOTES.md). Effective literacy 86.4%. Area 99.75 km2 (DCHB Purbi Singhbhum Part B). MLA: Jamshedpur East \u2014 Purnima Sahu (BJP), 2024 (107,191 votes, 54.39%); also styled Purnima Das Sahu.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.21639,
+     22.8275
+    ]
+   },
+   "properties": {
+    "town": "Mango",
+    "state": "Jharkhand",
+    "population_2011": 223805,
+    "population_basis": "Census 2011 (NAC)",
+    "area_km2": 9.5,
+    "population_density_per_sqkm": 23558.4,
+    "literacy_pct": 85.81,
+    "sex_ratio": 930,
+    "urban_pct": 55.56,
+    "rural_pct": 44.44,
+    "urban_rural_basis": "Purbi Singhbhum district, Census 2011 (urban 55.56%)",
+    "livelihoods": "{\"cultivators_pct\": 13.4, \"agricultural_labourers_pct\": 25.1, \"household_industry_pct\": 2.6, \"other_workers_pct\": 59.0, \"basis\": \"Purbi Singhbhum district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Industry and services dominate \\u2014 other work nearly three-fifths; farming is just over a third.\"}",
+    "mla_name": "Mangal Kalindi",
+    "mla_party": "JMM",
+    "constituency": "Jugsalai (SC)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Jharkhand Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Jharkhand Assembly Election 2024)",
+    "coord_source": "Wikipedia",
+    "notes": "Mango (NAC), Census town code 801780, Purbi Singhbhum \u2014 main stem, north bank of the Subarnarekha opposite Jamshedpur; part of the Jamshedpur Urban Agglomeration. Population 223,805 (M 115,970 / F 107,835); effective literacy 85.81%. Area 9.50 km2 (DCHB Purbi Singhbhum Part B) \u2014 the 18.03 km2 figure in ULB lists is the later Municipal Corporation area, not the 2011 NAC area; do not use. MLA: Jugsalai (SC) \u2014 Mangal Kalindi (JMM), 2024; mapping via Delimitation Order 2008 (Jugsalai AC covers Golmuri and Patamda police stations) + Mango in Golmuri-cum-Jugsalai block \u2014 no single source states the Mango mapping in one sentence (see NOTES).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.18028,
+     22.76944
+    ]
+   },
+   "properties": {
+    "town": "Jugsalai",
+    "state": "Jharkhand",
+    "population_2011": 49660,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 1.29,
+    "population_density_per_sqkm": 38496.1,
+    "literacy_pct": 84.36,
+    "sex_ratio": 907,
+    "urban_pct": 55.56,
+    "rural_pct": 44.44,
+    "urban_rural_basis": "Purbi Singhbhum district, Census 2011 (urban 55.56%)",
+    "livelihoods": "{\"cultivators_pct\": 13.4, \"agricultural_labourers_pct\": 25.1, \"household_industry_pct\": 2.6, \"other_workers_pct\": 59.0, \"basis\": \"Purbi Singhbhum district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Industry and services dominate \\u2014 other work nearly three-fifths; farming is just over a third.\"}",
+    "mla_name": "Mangal Kalindi",
+    "mla_party": "JMM",
+    "constituency": "Jugsalai (SC)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Jharkhand Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Jharkhand Assembly Election 2024)",
+    "coord_source": "Wikipedia",
+    "notes": "Jugsalai (M), Census town code 801782, Purbi Singhbhum \u2014 main stem, part of the Jamshedpur Urban Agglomeration. Population 49,660 (M 26,036 / F 23,624); effective literacy 84.36%. Area 1.29 km2 (DCHB Purbi Singhbhum Part B). MLA: Jugsalai (SC) \u2014 Mangal Kalindi (JMM), 2024.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.45812,
+     22.51473
+    ]
+   },
+   "properties": {
+    "town": "Musabani",
+    "state": "Jharkhand",
+    "population_2011": 31035,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 10.99,
+    "population_density_per_sqkm": 2823.9,
+    "literacy_pct": 79.2,
+    "sex_ratio": 932,
+    "urban_pct": 55.56,
+    "rural_pct": 44.44,
+    "urban_rural_basis": "Purbi Singhbhum district, Census 2011 (urban 55.56%)",
+    "livelihoods": "{\"cultivators_pct\": 13.4, \"agricultural_labourers_pct\": 25.1, \"household_industry_pct\": 2.6, \"other_workers_pct\": 59.0, \"basis\": \"Purbi Singhbhum district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Industry and services dominate \\u2014 other work nearly three-fifths; farming is just over a third.\"}",
+    "mla_name": "Somesh Chandra Soren",
+    "mla_party": "JMM",
+    "constituency": "Ghatsila (ST)",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Jharkhand 2024 winners list (by-election row); Ghatsila by-election 11 Nov 2025",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Ghatsila by-election, Nov 2025)",
+    "coord_source": "Geocode lookup (CITY match)",
+    "notes": "Musabani (CT), Census town code 363955, Purbi Singhbhum \u2014 main stem, copper-mining town. Population 31,035 (M 16,063 / F 14,972); effective literacy 79.2% (literates 21,778). Area 10.99 km2 (DCHB Purbi Singhbhum Part B). MLA: Ghatsila (ST) \u2014 Somesh Chandra Soren (JMM), 2025 by-election (see NOTES).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.36,
+     22.65
+    ]
+   },
+   "properties": {
+    "town": "Jadugora",
+    "state": "Jharkhand",
+    "population_2011": 18563,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 6.94,
+    "population_density_per_sqkm": 2674.8,
+    "literacy_pct": 84.06,
+    "sex_ratio": 948,
+    "urban_pct": 55.56,
+    "rural_pct": 44.44,
+    "urban_rural_basis": "Purbi Singhbhum district, Census 2011 (urban 55.56%)",
+    "livelihoods": "{\"cultivators_pct\": 13.4, \"agricultural_labourers_pct\": 25.1, \"household_industry_pct\": 2.6, \"other_workers_pct\": 59.0, \"basis\": \"Purbi Singhbhum district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Industry and services dominate \\u2014 other work nearly three-fifths; farming is just over a third.\"}",
+    "mla_name": "Somesh Chandra Soren",
+    "mla_party": "JMM",
+    "constituency": "Ghatsila (ST)",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Jharkhand 2024 winners list (by-election row); Ghatsila by-election 11 Nov 2025",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Ghatsila by-election, Nov 2025)",
+    "coord_source": "Wikipedia",
+    "notes": "Jadugora (CT), Census town code 363954, Purbi Singhbhum \u2014 near-bank census town ~2\u20133 km from the river; uranium township (UCIL HQ). Population 18,563 (M 9,531 / F 9,032); effective literacy 84.06% (literates 13,851 \u2014 Wikipedia's '1,385' is a typo). Area 6.94 km2 (DCHB Purbi Singhbhum Part B; Wikipedia agrees). MLA: Ghatsila (ST) \u2014 Somesh Chandra Soren (JMM), 2025 by-election.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.46807,
+     22.5913
+    ]
+   },
+   "properties": {
+    "town": "Ghatshila",
+    "state": "Jharkhand",
+    "population_2011": 40624,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 15.97,
+    "population_density_per_sqkm": 2543.8,
+    "literacy_pct": 85.03,
+    "sex_ratio": 943,
+    "urban_pct": 55.56,
+    "rural_pct": 44.44,
+    "urban_rural_basis": "Purbi Singhbhum district, Census 2011 (urban 55.56%)",
+    "livelihoods": "{\"cultivators_pct\": 13.4, \"agricultural_labourers_pct\": 25.1, \"household_industry_pct\": 2.6, \"other_workers_pct\": 59.0, \"basis\": \"Purbi Singhbhum district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Industry and services dominate \\u2014 other work nearly three-fifths; farming is just over a third.\"}",
+    "mla_name": "Somesh Chandra Soren",
+    "mla_party": "JMM",
+    "constituency": "Ghatsila (ST)",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Jharkhand 2024 winners list (by-election row); Ghatsila by-election 11 Nov 2025",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Ghatsila by-election, Nov 2025)",
+    "coord_source": "Geocode lookup (CITY match)",
+    "notes": "Ghatshila (CT), Census town code 363618, Purbi Singhbhum \u2014 main stem. Population 40,624 (M 20,912 / F 19,712); effective literacy 85.03% (literates 30,892). Area 15.97 km2 (DCHB Purbi Singhbhum Part B; citypopulation.de agrees). MLA: Ghatsila (ST) \u2014 Somesh Chandra Soren (JMM), 2025 by-election (see NOTES).",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.5543,
+     22.5161
+    ]
+   },
+   "properties": {
+    "town": "Dhalbhumgarh",
+    "state": "Jharkhand",
+    "population_2011": 415,
+    "population_basis": "Census 2011 (village; Palashbani code 364062)",
+    "area_km2": 3.02,
+    "population_density_per_sqkm": 137.4,
+    "literacy_pct": 60.89,
+    "sex_ratio": 1107,
+    "urban_pct": 55.56,
+    "rural_pct": 44.44,
+    "urban_rural_basis": "Purbi Singhbhum district, Census 2011 (urban 55.56%)",
+    "livelihoods": "{\"cultivators_pct\": 13.4, \"agricultural_labourers_pct\": 25.1, \"household_industry_pct\": 2.6, \"other_workers_pct\": 59.0, \"basis\": \"Purbi Singhbhum district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Industry and services dominate \\u2014 other work nearly three-fifths; farming is just over a third.\"}",
+    "mla_name": "Somesh Chandra Soren",
+    "mla_party": "JMM",
+    "constituency": "Ghatsila (ST)",
+    "mla_election_year": 2025,
+    "mla_source": "MyNeta Jharkhand 2024 winners list (by-election row); Ghatsila by-election 11 Nov 2025",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Ghatsila by-election, Nov 2025)",
+    "coord_source": "Wikipedia",
+    "notes": "Dhalbhumgarh village, Purbi Singhbhum \u2014 main stem; block HQ. No separate Census village row named Dhalbhumgarh exists: the census unit used is Palashbani village/mouza (code 364062, Dhalbhumgarh block), in which Dhalbhumgarh is shown on the block map (Wikipedia Dhalbhumgarh, citing DCHB). Population 415 (M 197 / F 218); effective literacy 60.89% (literates 218). Area 3.02 km2 (302.00 ha, DCHB Purbi Singhbhum Part B). Do NOT use the 314 figure previously recorded \u2014 DCHB code 364189, pop 314, is Namulepa village. MLA: Ghatsila (ST) \u2014 Somesh Chandra Soren (JMM), 2025 by-election; mapping per Dhalbhumgarh block infobox + IndiaStat Ghatsila Factbook (Jan 2026) \u2014 the 2008 delimitation PS-extent wording does not name Dhalbhumgarh PS (see NOTES).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.71763,
+     22.47899
+    ]
+   },
+   "properties": {
+    "town": "Chakulia",
+    "state": "Jharkhand",
+    "population_2011": 16306,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": 15.12,
+    "population_density_per_sqkm": 1078.4,
+    "literacy_pct": 78.88,
+    "sex_ratio": 952,
+    "urban_pct": 55.56,
+    "rural_pct": 44.44,
+    "urban_rural_basis": "Purbi Singhbhum district, Census 2011 (urban 55.56%)",
+    "livelihoods": "{\"cultivators_pct\": 13.4, \"agricultural_labourers_pct\": 25.1, \"household_industry_pct\": 2.6, \"other_workers_pct\": 59.0, \"basis\": \"Purbi Singhbhum district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Industry and services dominate \\u2014 other work nearly three-fifths; farming is just over a third.\"}",
+    "mla_name": "Samir Kumar Mohanty",
+    "mla_party": "JMM",
+    "constituency": "Baharagora",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Jharkhand Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Jharkhand Assembly Election 2024)",
+    "coord_source": "Geocode lookup (CITY match)",
+    "notes": "Chakulia (Nagar Parishad; Census spells Chakuliya), Census town code 801783, Purbi Singhbhum \u2014 main stem. Population 16,306 (M 8,352 / F 7,954); effective literacy 78.88%. Area 15.12 km2 (DCHB Purbi Singhbhum Part B). MLA: Baharagora \u2014 Samir Kumar Mohanty (JMM), 2024; Baharagora AC covers Baharagora + Chakulia police stations (Delimitation Order 2008).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.74914,
+     22.28338
+    ]
+   },
+   "properties": {
+    "town": "Baharagora",
+    "state": "Jharkhand",
+    "population_2011": 1132,
+    "population_basis": "Census 2011 (village)",
+    "area_km2": 0.3671,
+    "population_density_per_sqkm": 3083.6,
+    "literacy_pct": 89.54,
+    "sex_ratio": 982,
+    "urban_pct": 55.56,
+    "rural_pct": 44.44,
+    "urban_rural_basis": "Purbi Singhbhum district, Census 2011 (urban 55.56%)",
+    "livelihoods": "{\"cultivators_pct\": 13.4, \"agricultural_labourers_pct\": 25.1, \"household_industry_pct\": 2.6, \"other_workers_pct\": 59.0, \"basis\": \"Purbi Singhbhum district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Industry and services dominate \\u2014 other work nearly three-fifths; farming is just over a third.\"}",
+    "mla_name": "Samir Kumar Mohanty",
+    "mla_party": "JMM",
+    "constituency": "Baharagora",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Jharkhand Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Jharkhand Assembly Election 2024)",
+    "coord_source": "Geocode lookup (CITY match)",
+    "notes": "Baharagora village, Census village code 364876, Purbi Singhbhum \u2014 block HQ; the Subarnarekha flows ~7 km away (Wikipedia Baharagora), within the 10 km corridor. Population 1,132 (M 571 / F 561); effective literacy 89.54% (literates 899; crude 79.42% \u2014 do not use). Area 0.3671 km2 (36.71 ha). Coordinates: geocode 22.28338\u00b0N, 86.74914\u00b0E; Wikipedia gives 22.2833\u00b0N, 86.7167\u00b0E (~3.5 km west). MLA: Baharagora \u2014 Samir Kumar Mohanty (JMM), 2024 (96,870 votes, margin 18,125).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.85354,
+     22.12471
+    ]
+   },
+   "properties": {
+    "town": "Gopiballavpur",
+    "state": "West Bengal",
+    "population_2011": 4061,
+    "population_basis": "Census 2011 (village)",
+    "area_km2": 0.2018,
+    "population_density_per_sqkm": 20123.9,
+    "literacy_pct": 85.0,
+    "sex_ratio": 976,
+    "urban_pct": 12.22,
+    "rural_pct": 87.78,
+    "urban_rural_basis": "Paschim Medinipur district (2011 geography), Census 2011 (urban 12.22%)",
+    "livelihoods": "{\"cultivators_pct\": 22.81, \"agricultural_labourers_pct\": 44.05, \"household_industry_pct\": 5.68, \"other_workers_pct\": 27.46, \"basis\": \"Paschim Medinipur district (2011 geography), Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is two-thirds of work \\u2014 agricultural labourers over two-fifths, cultivators nearly a quarter; other work over a quarter.\"}",
+    "mla_name": "Rajesh Mahata",
+    "mla_party": "BJP",
+    "constituency": "Gopiballavpur",
+    "mla_election_year": 2026,
+    "mla_source": "Wikipedia Gopiballavpur Assembly constituency; IndiaVotes West Bengal Assembly Election 2026 results (as of 27 Nov 2026)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (West Bengal Assembly Election 2026)",
+    "coord_source": "Geocode lookup (CITY match)",
+    "notes": "Gopiballavpur village, Census village code 340725, Gopiballavpur-I block \u2014 main stem, West Bengal; in 2011 the district was Paschim Medinipur (Jhargram district was carved out later). Population 4,061 (M 2,055 / F 2,006); effective literacy 85.0% (literates 3,111; the 76.61% figure is CRUDE \u2014 Wikipedia's parenthetical '(76.61% of the population over 6 years)' is arithmetically wrong, do not copy). Area 0.2018 km2 (20.18 hectares, DCHB Paschim Medinipur Part B) \u2014 the resulting density (~20,124/km2) is an outlier vs neighbouring villages (Naya Basan 1,244/km2); the DCHB figure is used as published, flagged. MLA: Gopiballavpur (AC 221) \u2014 Rajesh Mahata (BJP), 2026 (114,683 votes, margin 26,675); 2021 winner was Dr. Khagendra Nath Mahata (AITC).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.217,
+     21.817
+    ]
+   },
+   "properties": {
+    "town": "Jaleswar",
+    "state": "Odisha",
+    "population_2011": 25747,
+    "population_basis": "Census 2011 (NAC)",
+    "area_km2": 17.9,
+    "population_density_per_sqkm": 1438.4,
+    "literacy_pct": 81.46,
+    "sex_ratio": 966,
+    "urban_pct": 10.92,
+    "rural_pct": 89.08,
+    "urban_rural_basis": "Baleshwar district, Census 2011 (urban 10.92%)",
+    "livelihoods": "{\"cultivators_pct\": 31.0, \"agricultural_labourers_pct\": 38.4, \"household_industry_pct\": 3.1, \"other_workers_pct\": 27.5, \"basis\": \"Baleshwar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is over two-thirds of work \\u2014 agricultural labourers nearly two-fifths, cultivators nearly a third; other work over a quarter.\"}",
+    "mla_name": "Aswini Kumar Patra",
+    "mla_party": "BJD",
+    "constituency": "Jaleswar",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info); ECI Odisha Gazette No. 1206, 5 June 2024",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Wikipedia",
+    "notes": "Jaleswar (NAC; Census spells Jaleshwar), Census town code 801829, Baleshwar district, Odisha \u2014 main stem, last town on the river before the sea; the Subarnarekha flows near Jaleswar. Population 25,747 (M 13,095 / F 12,652); effective literacy 81.46%. Area 17.90 km2 (DCHB Baleshwar Part B). Coordinates: Wikipedia 21.817\u00b0N, 87.217\u00b0E (geocode 21.79835, 87.22006 is ~2 km SSW). MLA: Jaleswar (AC 35) \u2014 Aswini Kumar Patra (BJD, NOT BJP), 2024 (83,105 votes, won by 319); name is 'Aswini', not 'Ashwini'.",
+    "featured": "True"
+   }
+  }
+ ]
+}

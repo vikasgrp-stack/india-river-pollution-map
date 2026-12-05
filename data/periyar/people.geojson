@@ -1,0 +1,500 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.0906,
+     9.57
+    ]
+   },
+   "properties": {
+    "town": "Vandiperiyar",
+    "state": "Kerala",
+    "population_2011": 22978,
+    "population_basis": "Census 2011 (village)",
+    "area_km2": 50.98,
+    "population_density_per_sqkm": 450.7,
+    "literacy_pct": 86.39,
+    "sex_ratio": 1016,
+    "urban_pct": 4.69,
+    "rural_pct": 95.31,
+    "urban_rural_basis": "Idukki district, Census 2011 (urban 4.69%)",
+    "livelihoods": "{\"cultivators_pct\": 19.5, \"agricultural_labourers_pct\": 28.2, \"household_industry_pct\": 1.3, \"other_workers_pct\": 50.9, \"basis\": \"Idukki district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly half of work \\u2014 cultivators a fifth, agricultural labourers over a quarter; other work just over half.\"}",
+    "mla_name": "Adv. Cyriac Thomas",
+    "mla_party": "INC",
+    "constituency": "Peerumade",
+    "mla_election_year": 2026,
+    "mla_source": "ECI Kerala Assembly Election 2026 results (4 May 2026), via Data of India / IndiaVotes compilations; MyNeta Kerala 2026 winners table missing this row (serving gap \u2014 see people_NOTES.md)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Wikipedia (geocoordinates API)",
+    "notes": "Vandiperiyar \u2014 Census village name is Periyar (code 628109), Peerumade taluk, Idukki district, on the Periyar in the high ranges near Thekkady. Population 22,978 (M 11,397 / F 11,581); effective literacy 86.39% (literates 17,988; crude 78.3% \u2014 do not use). Area 50.98 km2. MLA: Peerumade (92) \u2014 Periyar village is in Peerumade taluk. 2026 winner Cyriac Thomas (INC, 69,672 votes, margin 27,634 over K. Salimkumar, CPI); 2021 winner was Vazhoor Soman (CPI).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.73986,
+     10.05311
+    ]
+   },
+   "properties": {
+    "town": "Neriamangalam",
+    "state": "Kerala",
+    "population_2011": 15994,
+    "population_basis": "Census 2011 (village)",
+    "area_km2": 27.3,
+    "population_density_per_sqkm": 585.9,
+    "literacy_pct": 84.63,
+    "sex_ratio": 995,
+    "urban_pct": 68.07,
+    "rural_pct": 31.93,
+    "urban_rural_basis": "Ernakulam district, Census 2011 (urban 68.07%)",
+    "livelihoods": "{\"cultivators_pct\": 4.0, \"agricultural_labourers_pct\": 5.7, \"household_industry_pct\": 1.9, \"other_workers_pct\": 88.3, \"basis\": \"Ernakulam district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services, trade and industry dominate \\u2014 nearly nine in ten workers are in other work; farming is under a tenth.\"}",
+    "mla_name": "Shibu Theckumpuram",
+    "mla_party": "Kerala Congress",
+    "constituency": "Kothamangalam",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta Kerala Assembly Election 2026 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Wikipedia (geocoordinates API)",
+    "notes": "Neriamangalam village, Census village code 628044, Kothamangalam taluk, Ernakulam district \u2014 the Periyar flows along its north side. Population 15,994 (M 8,017 / F 7,977); 3,952 households. Literacy 84.63% is CRUDE (literates 13,536 / total population) \u2014 effective age-7+ basis NOT confirmed, flagged. Area 27.3 km2. MLA: Kothamangalam (87) \u2014 Neriamangalam is in Kothamangalam taluk.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.59542,
+     10.0683
+    ]
+   },
+   "properties": {
+    "town": "Kothamangalam",
+    "state": "Kerala",
+    "population_2011": 38837,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 40.04,
+    "population_density_per_sqkm": 970.0,
+    "literacy_pct": 95.96,
+    "sex_ratio": 1041,
+    "urban_pct": 68.07,
+    "rural_pct": 31.93,
+    "urban_rural_basis": "Ernakulam district, Census 2011 (urban 68.07%)",
+    "livelihoods": "{\"cultivators_pct\": 4.0, \"agricultural_labourers_pct\": 5.7, \"household_industry_pct\": 1.9, \"other_workers_pct\": 88.3, \"basis\": \"Ernakulam district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services, trade and industry dominate \\u2014 nearly nine in ten workers are in other work; farming is under a tenth.\"}",
+    "mla_name": "Shibu Theckumpuram",
+    "mla_party": "Kerala Congress",
+    "constituency": "Kothamangalam",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta Kerala Assembly Election 2026 winners list; ECI Kerala Assembly Election 2026 results (4 May 2026) via Data of India / ADR compilations",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Wikipedia (geocoordinates API)",
+    "notes": "Kothamangalam (M), Census town code 803292, Ernakulam district, at the foot of the Western Ghats on the Periyar. Population 38,837 (M 19,029 / F 19,808). Effective literacy 95.96%. Area 40.04 km2. 2026 winner Shibu Theckumpuram (Kerala Congress, 73,479 votes, margin 16,859 over Antony John, CPI(M)); 2021 winner was Antony John (CPI(M)).",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.7192,
+     9.89998
+    ]
+   },
+   "properties": {
+    "town": "Thodupuzha",
+    "state": "Kerala",
+    "population_2011": 52045,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 35.43,
+    "population_density_per_sqkm": 1469.0,
+    "literacy_pct": 95.6,
+    "sex_ratio": 1036,
+    "urban_pct": 4.69,
+    "rural_pct": 95.31,
+    "urban_rural_basis": "Idukki district, Census 2011 (urban 4.69%)",
+    "livelihoods": "{\"cultivators_pct\": 19.5, \"agricultural_labourers_pct\": 28.2, \"household_industry_pct\": 1.3, \"other_workers_pct\": 50.9, \"basis\": \"Idukki district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is nearly half of work \\u2014 cultivators a fifth, agricultural labourers over a quarter; other work just over half.\"}",
+    "mla_name": "Apu John Joseph",
+    "mla_party": "Kerala Congress",
+    "constituency": "Thodupuzha",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta Kerala Assembly Election 2026 winners list; ECI Kerala Assembly Election 2026 results (4 May 2026) via Data of India / ADR compilations",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Wikipedia (geocoordinates API)",
+    "notes": "Thodupuzha (M), Census town code 803293, Idukki district \u2014 TRIBUTARY town: on the Thodupuzha River, which joins the Muvattupuzha River, which joins the Periyar; included as the largest town of the Periyar basin's Idukki headwaters, not a main-stem town. Population 52,045 (M 25,563 / F 26,482). Effective literacy 95.6%. Area 35.43 km2. The 325,951 figure sometimes quoted is the Thodupuzha TALUK, not the town \u2014 do not use. 2026 winner Apu John Joseph (Kerala Congress, 84,796 votes, margin 44,291); 2021 winner was P. J. Joseph (Kerala Congress).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.57891,
+     9.99051
+    ]
+   },
+   "properties": {
+    "town": "Muvattupuzha",
+    "state": "Kerala",
+    "population_2011": 30397,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 13.18,
+    "population_density_per_sqkm": 2306.3,
+    "literacy_pct": 96.11,
+    "sex_ratio": 1025,
+    "urban_pct": 68.07,
+    "rural_pct": 31.93,
+    "urban_rural_basis": "Ernakulam district, Census 2011 (urban 68.07%)",
+    "livelihoods": "{\"cultivators_pct\": 4.0, \"agricultural_labourers_pct\": 5.7, \"household_industry_pct\": 1.9, \"other_workers_pct\": 88.3, \"basis\": \"Ernakulam district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services, trade and industry dominate \\u2014 nearly nine in ten workers are in other work; farming is under a tenth.\"}",
+    "mla_name": "Dr. Mathew Kuzhalnadan",
+    "mla_party": "INC",
+    "constituency": "Muvattupuzha",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta Kerala Assembly Election 2026 winners list; ECI Kerala Assembly Election 2026 results (4 May 2026) via Data of India / ADR compilations",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Wikipedia (geocoordinates API)",
+    "notes": "Muvattupuzha (M), Census town code 803291, Ernakulam district \u2014 TRIBUTARY town: on the Muvattupuzha River, a tributary that joins the Periyar; included as a named tributary town. Population 30,397 (M 15,010 / F 15,387); children 0-6 = 2,945. Effective literacy 96.11%. Area 13.18 km2. 2026 winner Mathew Kuzhalnadan (INC) re-elected (margin 42,829); he also won in 2021.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.47749,
+     10.11422
+    ]
+   },
+   "properties": {
+    "town": "Perumbavoor",
+    "state": "Kerala",
+    "population_2011": 28110,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 13.61,
+    "population_density_per_sqkm": 2065.4,
+    "literacy_pct": 96.01,
+    "sex_ratio": 1041,
+    "urban_pct": 68.07,
+    "rural_pct": 31.93,
+    "urban_rural_basis": "Ernakulam district, Census 2011 (urban 68.07%)",
+    "livelihoods": "{\"cultivators_pct\": 4.0, \"agricultural_labourers_pct\": 5.7, \"household_industry_pct\": 1.9, \"other_workers_pct\": 88.3, \"basis\": \"Ernakulam district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services, trade and industry dominate \\u2014 nearly nine in ten workers are in other work; farming is under a tenth.\"}",
+    "mla_name": "Manoj Moothedan",
+    "mla_party": "INC",
+    "constituency": "Perumbavoor",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta Kerala Assembly Election 2026 winners list; ECI Kerala Assembly Election 2026 results (4 May 2026) via Data of India / ADR compilations",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Wikipedia (geocoordinates API)",
+    "notes": "Perumbavoor (M), Census town code 803284, Ernakulam district, on the banks of the Periyar. Population 28,110 (M 13,775 / F 14,335). Effective literacy 96.01%. Area 13.61 km2. The separate Perumbavoor CT (9,185) is a different Census row, not added. 2026 winner Manoj Moothedan (INC, margin 28,434 over Basil Paul, KC(M)); 2021 winner was Eldhose P. Kunnappillil (INC).",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.50394,
+     10.18629
+    ]
+   },
+   "properties": {
+    "town": "Malayattoor",
+    "state": "Kerala",
+    "population_2011": 14494,
+    "population_basis": "Census 2011 (village)",
+    "area_km2": 23.93,
+    "population_density_per_sqkm": 605.7,
+    "literacy_pct": 94.46,
+    "sex_ratio": 1009,
+    "urban_pct": 68.07,
+    "rural_pct": 31.93,
+    "urban_rural_basis": "Ernakulam district, Census 2011 (urban 68.07%)",
+    "livelihoods": "{\"cultivators_pct\": 4.0, \"agricultural_labourers_pct\": 5.7, \"household_industry_pct\": 1.9, \"other_workers_pct\": 88.3, \"basis\": \"Ernakulam district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services, trade and industry dominate \\u2014 nearly nine in ten workers are in other work; farming is under a tenth.\"}",
+    "mla_name": "Roji M. John",
+    "mla_party": "INC",
+    "constituency": "Angamaly",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta Kerala Assembly Election 2026 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Nominatim geocode (OpenStreetMap)",
+    "notes": "Malayattoor village, Census village code 627969, Aluva taluk, Ernakulam district \u2014 St Thomas pilgrim village on the Periyar's north bank, opposite Kodanad. Population 14,494 (M 7,215 / F 7,279); 3,681 households. Effective literacy 94.46% (literates 12,489; crude 86.2%). Area 23.93 km2 (2,393 ha). censusindia2011.com's 14,253 figure is a different/wrong unit \u2014 do not use. MLA: Angamaly (75) \u2014 Malayattoor-Neeleswaram panchayat is in Angamaly AC (Delimitation Order 2008).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.4389,
+     10.1661
+    ]
+   },
+   "properties": {
+    "town": "Kalady",
+    "state": "Kerala",
+    "population_2011": 20380,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 95.02,
+    "sex_ratio": 1021,
+    "urban_pct": 68.07,
+    "rural_pct": 31.93,
+    "urban_rural_basis": "Ernakulam district, Census 2011 (urban 68.07%)",
+    "livelihoods": "{\"cultivators_pct\": 4.0, \"agricultural_labourers_pct\": 5.7, \"household_industry_pct\": 1.9, \"other_workers_pct\": 88.3, \"basis\": \"Ernakulam district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services, trade and industry dominate \\u2014 nearly nine in ten workers are in other work; farming is under a tenth.\"}",
+    "mla_name": "Roji M. John",
+    "mla_party": "INC",
+    "constituency": "Angamaly",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta Kerala Assembly Election 2026 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Wikipedia (geocoordinates API)",
+    "notes": "Kalady (CT), Census town code 627971, Aluva taluk, Ernakulam district \u2014 birthplace of Adi Shankaracharya, on the Periyar's east bank. Population 20,380 (M 10,086 / F 10,294). Effective literacy 95.02%. There is a SECOND Kalady CT in Malappuram district (code 627562, 25,872) \u2014 do not use it. censusindia2011.com's headline 22,428 for Kalady is Aluva's figure copied in error \u2014 do not use. MLA: Angamaly (75) \u2014 Kalady panchayat is in Angamaly AC.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.386,
+     10.196
+    ]
+   },
+   "properties": {
+    "town": "Angamaly",
+    "state": "Kerala",
+    "population_2011": 33465,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 20.45,
+    "population_density_per_sqkm": 1636.4,
+    "literacy_pct": 96.47,
+    "sex_ratio": 1022,
+    "urban_pct": 68.07,
+    "rural_pct": 31.93,
+    "urban_rural_basis": "Ernakulam district, Census 2011 (urban 68.07%)",
+    "livelihoods": "{\"cultivators_pct\": 4.0, \"agricultural_labourers_pct\": 5.7, \"household_industry_pct\": 1.9, \"other_workers_pct\": 88.3, \"basis\": \"Ernakulam district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services, trade and industry dominate \\u2014 nearly nine in ten workers are in other work; farming is under a tenth.\"}",
+    "mla_name": "Roji M. John",
+    "mla_party": "INC",
+    "constituency": "Angamaly",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta Kerala Assembly Election 2026 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Wikipedia (geocoordinates API)",
+    "notes": "Angamaly (M), Census town code 803285, Ernakulam district \u2014 near-bank town just north of the Periyar (Manjally River crosses its west side), gateway to Kalady/Malayattoor. Population 33,465 (M 16,547 / F 16,918). Effective literacy 96.47%. Area 20.45 km2. censusindia2011.com's headline 22,428 for Angamaly is Aluva's figure copied in error \u2014 do not use. 2026 winner Roji M. John (INC) re-elected; he also won in 2021.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.35,
+     10.1167
+    ]
+   },
+   "properties": {
+    "town": "Aluva",
+    "state": "Kerala",
+    "population_2011": 22428,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 7.14,
+    "population_density_per_sqkm": 3141.2,
+    "literacy_pct": 97.9,
+    "sex_ratio": 1033,
+    "urban_pct": 68.07,
+    "rural_pct": 31.93,
+    "urban_rural_basis": "Ernakulam district, Census 2011 (urban 68.07%)",
+    "livelihoods": "{\"cultivators_pct\": 4.0, \"agricultural_labourers_pct\": 5.7, \"household_industry_pct\": 1.9, \"other_workers_pct\": 88.3, \"basis\": \"Ernakulam district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services, trade and industry dominate \\u2014 nearly nine in ten workers are in other work; farming is under a tenth.\"}",
+    "mla_name": "Anwar Sadath",
+    "mla_party": "INC",
+    "constituency": "Aluva",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta Kerala Assembly Election 2026 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Wikipedia (geocoordinates API)",
+    "notes": "Aluva (M), Census town code 803286, Ernakulam district, on the Periyar (Shivaratri festival town; the river splits into its distributaries just below Aluva). Population 22,428 (M 11,031 / F 11,397). Effective literacy 97.9%. Area 7.14 km2. 2026 winner Anwar Sadath (INC) re-elected; he also won in 2021.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2834,
+     10.06897
+    ]
+   },
+   "properties": {
+    "town": "Cheranalloor",
+    "state": "Kerala",
+    "population_2011": 30594,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 10.59,
+    "population_density_per_sqkm": 2889.0,
+    "literacy_pct": 97.52,
+    "sex_ratio": 1018,
+    "urban_pct": 68.07,
+    "rural_pct": 31.93,
+    "urban_rural_basis": "Ernakulam district, Census 2011 (urban 68.07%)",
+    "livelihoods": "{\"cultivators_pct\": 4.0, \"agricultural_labourers_pct\": 5.7, \"household_industry_pct\": 1.9, \"other_workers_pct\": 88.3, \"basis\": \"Ernakulam district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services, trade and industry dominate \\u2014 nearly nine in ten workers are in other work; farming is under a tenth.\"}",
+    "mla_name": "T. J. Vinod",
+    "mla_party": "INC",
+    "constituency": "Ernakulam",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta Kerala Assembly Election 2026 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Nominatim geocode (OpenStreetMap)",
+    "notes": "Cheranalloor (CT \u2014 Census spells it 'Cheranallur', code 628009), Kanayannur taluk, Ernakulam district, on the Periyar's south bank opposite Eloor. Population 30,594 (M 15,157 / F 15,437); 7,619 households. Effective literacy 97.52%. Area 10.59 km2 (panchayat). There is a SECOND Cheranalloor in Kunnathunad taluk near Koovappady (10.176N, 76.473E) \u2014 this row is the western, Kanayannur one (code 628009). Coordinates are the Nominatim 'Cheranalloor' bus-stop point on Cheranallur Road, inside the panchayat; no Wikipedia coordinates exist for it. MLA: Ernakulam (82) \u2014 Cheranalloor panchayat is in Ernakulam AC (Delimitation Order 2008).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.31577,
+     10.05197
+    ]
+   },
+   "properties": {
+    "town": "Kalamassery",
+    "state": "Kerala",
+    "population_2011": 71038,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 27.0,
+    "population_density_per_sqkm": 2631.0,
+    "literacy_pct": 95.87,
+    "sex_ratio": 1011,
+    "urban_pct": 68.07,
+    "rural_pct": 31.93,
+    "urban_rural_basis": "Ernakulam district, Census 2011 (urban 68.07%)",
+    "livelihoods": "{\"cultivators_pct\": 4.0, \"agricultural_labourers_pct\": 5.7, \"household_industry_pct\": 1.9, \"other_workers_pct\": 88.3, \"basis\": \"Ernakulam district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services, trade and industry dominate \\u2014 nearly nine in ten workers are in other work; farming is under a tenth.\"}",
+    "mla_name": "Adv. V. E. Abdul Gafoor",
+    "mla_party": "IUML",
+    "constituency": "Kalamassery",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta Kerala Assembly Election 2026 winners list; ECI Kerala Assembly Election 2026 results (4 May 2026) via Data of India / ADR compilations",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Wikipedia (geocoordinates API)",
+    "notes": "Kalamassery (M), Census town code 803289, Ernakulam district \u2014 industrial/education hub on the Periyar's south bank, across from Eloor. Population 71,038 (M 35,331 / F 35,707). Effective literacy 95.87%. Area 27.00 km2. Wikipedia's infobox 70,776 is wrong \u2014 do not use. 2026 winner V. E. Abdul Gafoor (IUML, margin 16,312); 2021 winner was P. Rajeeve (CPI(M)).",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3,
+     10.06667
+    ]
+   },
+   "properties": {
+    "town": "Eloor",
+    "state": "Kerala",
+    "population_2011": 31468,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 96.78,
+    "sex_ratio": 1023,
+    "urban_pct": 68.07,
+    "rural_pct": 31.93,
+    "urban_rural_basis": "Ernakulam district, Census 2011 (urban 68.07%)",
+    "livelihoods": "{\"cultivators_pct\": 4.0, \"agricultural_labourers_pct\": 5.7, \"household_industry_pct\": 1.9, \"other_workers_pct\": 88.3, \"basis\": \"Ernakulam district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services, trade and industry dominate \\u2014 nearly nine in ten workers are in other work; farming is under a tenth.\"}",
+    "mla_name": "Adv. V. E. Abdul Gafoor",
+    "mla_party": "IUML",
+    "constituency": "Kalamassery",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta Kerala Assembly Election 2026 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Wikipedia (geocoordinates API)",
+    "notes": "Eloor (CT), Census town code 627992, Paravur taluk, Ernakulam district \u2014 the Eloor\u2013Edayar industrial belt on the Periyar (Edayar is the industrial area within/around Eloor, not a separate Census town). Population 31,468 (M 15,557 / F 15,911). Effective literacy 96.78% (literates age 7+ 27,682). Area BLANK: citypopulation.de gives 10.71 km2 for the CT while Wikipedia gives 14.21 km2 for the (post-2010) municipality \u2014 unresolved conflict, so no area is stated. The 25,297 figure in Wikipedia's urban-local-bodies list is a different (municipality) boundary \u2014 do not use. censusindia2011.com's headline 47,329 is Alangad CT's figure copied in error \u2014 do not use. MLA: Kalamassery (77) \u2014 Eloor municipality is in Kalamassery AC.",
+    "featured": "True"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.23,
+     10.15
+    ]
+   },
+   "properties": {
+    "town": "North Paravur",
+    "state": "Kerala",
+    "population_2011": 31503,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 9.02,
+    "population_density_per_sqkm": 3492.6,
+    "literacy_pct": 96.75,
+    "sex_ratio": 1092,
+    "urban_pct": 68.07,
+    "rural_pct": 31.93,
+    "urban_rural_basis": "Ernakulam district, Census 2011 (urban 68.07%)",
+    "livelihoods": "{\"cultivators_pct\": 4.0, \"agricultural_labourers_pct\": 5.7, \"household_industry_pct\": 1.9, \"other_workers_pct\": 88.3, \"basis\": \"Ernakulam district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services, trade and industry dominate \\u2014 nearly nine in ten workers are in other work; farming is under a tenth.\"}",
+    "mla_name": "Adv. V. D. Satheesan",
+    "mla_party": "INC",
+    "constituency": "Paravur",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta Kerala Assembly Election 2026 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Wikipedia (geocoordinates API)",
+    "notes": "North Paravur (M \u2014 Census town name 'Paravur', code 803287), Ernakulam district, near the Periyar's mouth distributaries. Population 31,503 (M 15,060 / F 16,443). Effective literacy 96.75%. Area 9.02 km2. Wikipedia's urban-local-bodies list gives 31,493 (10 fewer \u2014 a list typo); citypopulation.de and the town page give 31,503. 2026 winner V. D. Satheesan (INC) re-elected \u2014 he is now Chief Minister (Satheesan ministry, from 18 May 2026); he also won in 2021.",
+    "featured": "False"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.26731,
+     9.93119
+    ]
+   },
+   "properties": {
+    "town": "Kochi",
+    "state": "Kerala",
+    "population_2011": 633553,
+    "population_basis": "Census 2011 (M Corp. + OG)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 97.31,
+    "sex_ratio": 1028,
+    "urban_pct": 68.07,
+    "rural_pct": 31.93,
+    "urban_rural_basis": "Ernakulam district, Census 2011 (urban 68.07%)",
+    "livelihoods": "{\"cultivators_pct\": 4.0, \"agricultural_labourers_pct\": 5.7, \"household_industry_pct\": 1.9, \"other_workers_pct\": 88.3, \"basis\": \"Ernakulam district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services, trade and industry dominate \\u2014 nearly nine in ten workers are in other work; farming is under a tenth.\"}",
+    "mla_name": "T. J. Vinod",
+    "mla_party": "INC",
+    "constituency": "Ernakulam",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta Kerala Assembly Election 2026 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Kerala Assembly Election 2026)",
+    "coord_source": "Wikipedia (geocoordinates API)",
+    "notes": "Kochi (M Corp. + OG), Census town code 803288, Ernakulam district \u2014 the Periyar's mouth city at the Arabian Sea / Vembanad Lake. Population 633,553 (M 312,358 / F 321,195). Effective literacy 97.31%. M Corp. alone is 601,574 (Kudumbashree/citypopulation) \u2014 census2011.co.in gives 602,046 for the same unit, a 472-person discrepancy between secondary sources, so the unambiguous M Corp. + OG row (633,553) is used and NEITHER M-Corp-only figure is. The UA is 2,119,724 \u2014 NOT used. Wikipedia's infobox 677,381 matches no Census 2011 unit \u2014 do not use. Area BLANK: 94.88 km2 is the M Corp. area, not the M Corp. + OG area. Kochi M Corp. spans 3 assembly seats: Ernakulam (T. J. Vinod, INC \u2014 city-centre seat shown), Kochi (Mohammed Shiyas, INC, 2026) and Thrippunithura (2026 winner not verified in this layer).",
+    "featured": "True"
+   }
+  }
+ ]
+}

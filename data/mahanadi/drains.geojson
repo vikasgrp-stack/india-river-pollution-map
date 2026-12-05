@@ -1,0 +1,632 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Patia Drain",
+    "town": "Bhubaneswar",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "Gangua",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 17.00 MLD, BOD 160 mg/l, FC not reported ('-'). Average data for 2019. Drain length 4.32 km, drainage area 16.93 sq km (May 2020 MPR, Annexure-6, 'Details of wastewater drain characteristics in Bhubaneswar falling on Gangua nalla').",
+    "flow_mld": "17.0",
+    "bod_load_tpd": "2.72",
+    "bod_mg_l": 160.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.84101,
+     20.26893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sainik School Drain",
+    "town": "Bhubaneswar",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "Gangua",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.55 MLD, BOD 127 mg/l, FC not reported ('-'). Average data for 2019. Drain length 1.13 km, drainage area 1.44 sq km (May 2020 MPR, Annexure-6, Gangua table).",
+    "flow_mld": "1.55",
+    "bod_load_tpd": "0.2",
+    "bod_mg_l": 127.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.84101,
+     20.26893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "OAP Area Drain",
+    "town": "Bhubaneswar",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "Gangua",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 3.55 MLD, BOD 120 mg/l, FC not reported ('-'). Average data for 2019. Drain length 2.42 km, drainage area 3.31 sq km (May 2020 MPR, Annexure-6, Gangua table). Dropped from the drain list by Apr 2021 (replaced by Sundarpada) - see notes.",
+    "flow_mld": "3.55",
+    "bod_load_tpd": "0.43",
+    "bod_mg_l": 120.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.84101,
+     20.26893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Vani Vihar Drain",
+    "town": "Bhubaneswar",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "Gangua",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 16.40 MLD, BOD 100 mg/l, FC not reported ('-'). Average data for 2019. Drain length 5.63 km, drainage area 13.67 sq km (May 2020 MPR, Annexure-6, Gangua table).",
+    "flow_mld": "16.4",
+    "bod_load_tpd": "1.64",
+    "bod_mg_l": 100.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.84101,
+     20.26893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Laxmisagar Area Drain",
+    "town": "Bhubaneswar",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "Gangua",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 4.45 MLD, BOD 120 mg/l, FC not reported ('-'). Average data for 2019. Drain length 3.13 km, drainage area 3.66 sq km (May 2020 MPR, Annexure-6, Gangua table).",
+    "flow_mld": "4.45",
+    "bod_load_tpd": "0.53",
+    "bod_mg_l": 120.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.84101,
+     20.26893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Baragada Area Drain",
+    "town": "Bhubaneswar",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "Gangua",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 3.45 MLD, BOD 140 mg/l, FC not reported ('-'). Average data for 2019. Drain length 2.16 km, drainage area 2.89 sq km (May 2020 MPR, Annexure-6, Gangua table).",
+    "flow_mld": "3.45",
+    "bod_load_tpd": "0.48",
+    "bod_mg_l": 140.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.84101,
+     20.26893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kedargouri Drain",
+    "town": "Bhubaneswar",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "Gangua",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 5.45 MLD, BOD 140 mg/l, FC not reported ('-'). Average data for 2019. Drain length 4.34 km, drainage area 9.46 sq km (May 2020 MPR, Annexure-6, Gangua table).",
+    "flow_mld": "5.45",
+    "bod_load_tpd": "0.76",
+    "bod_mg_l": 140.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.84101,
+     20.26893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Airport Area Drain",
+    "town": "Bhubaneswar",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "Gangua",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 14.30 MLD, BOD 24 mg/l, FC not reported ('-'). Average data for 2019. Lowest BOD of the 10 Gangua drains. Drain length 4.33 km, drainage area 12.99 sq km (May 2020 MPR, Annexure-6, Gangua table).",
+    "flow_mld": "14.3",
+    "bod_load_tpd": "0.34",
+    "bod_mg_l": 24.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.84101,
+     20.26893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ghatikia Drain",
+    "town": "Bhubaneswar",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "Gangua",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 28.8 MLD, BOD 60 mg/l, FC not reported ('-'). Average data for 2019. Largest flow of the 10 Gangua drains. Drain length 4.24 km, drainage area 12.55 sq km (May 2020 MPR, Annexure-6, Gangua table).",
+    "flow_mld": "28.8",
+    "bod_load_tpd": "1.73",
+    "bod_mg_l": 60.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.84101,
+     20.26893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nicco Park Drain",
+    "town": "Bhubaneswar",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "Gangua",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 12.3 MLD, BOD 100 mg/l, FC not reported ('-'). Average data for 2019. Drain length 5.48 km, drainage area 10.28 sq km (May 2020 MPR, Annexure-6, Gangua table).",
+    "flow_mld": "12.3",
+    "bod_load_tpd": "1.23",
+    "bod_mg_l": 100.0,
+    "cod_mg_l": "",
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.84101,
+     20.26893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "STP Outlet, CDA-Bidanasi",
+    "town": "Cuttack",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "Kathajodi",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Outlet of STP at CDA-Bidanasi area discharging to the Kathajodi. Quantity '-' in Annexure-2 (no flow published); BOD 5.02 mg/l, FC 29,692 MPN/100 ml (average data for 2019). Treated-effluent outlet, not a tapped drain - see notes. The 36 MLD STP capacity (Odisha MPR Aug 2023, section III) is a plant capacity, NOT the discharge flow, so no load is computed.",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 5.02,
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.89614,
+     20.46656
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khannagar Sluice Gate Discharge",
+    "town": "Cuttack",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "Kathajodi",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Wastewater discharge to the Kathajodi river through the sluice gate at Khannagar. Quantity '-' in Annexure-2 (no flow published); BOD 42.9 mg/l, FC 160,000 MPN/100 ml (average data for 2019). Raw wastewater - the highest BOD of the 3 Kathajodi points. No load is computed without a flow.",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 42.9,
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.89614,
+     20.46656
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "STP Outlet, Mattagajpur",
+    "town": "Cuttack",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "Kathajodi",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Outlet of STP at Mattagajpur discharging to the Kathajodi. Quantity '-' in Annexure-2 (no flow published); BOD 11.4 mg/l, FC 160,000 MPN/100 ml (average data for 2019). Treated-effluent outlet, not a tapped drain - see notes. The 33 MLD STP at Mattagajpur was under shutdown by Aug 2023 (Odisha MPR Aug 2023: 'At present there is no wastewater discharge from 33 MLD STP at Mattagajpur'), and a 16 MLD STP there started functioning Mar 2022 - so the 2019-average BOD does not describe the current discharge. No load is computed without a flow.",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 11.4,
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.89614,
+     20.46656
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gangua Nallah",
+    "town": "Bhubaneswar",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "Daya",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Gangua nallah, a natural storm water drain carrying domestic wastewater, discharging to the Daya (Bhubaneswar to Bargarh stretch). Quantity '-' in Annexure-2 (no flow published); BOD 10.4 mg/l, FC 160,000 MPN/100 ml (average data for 2019). NOTE: this is the Gangua nallah itself - its water is the same water carried by the 10 Gangua drains above, so its load would NOT be additive to theirs even if a flow existed. No load is computed.",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 10.4,
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.84101,
+     20.26893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tangana Nallah",
+    "town": "Sambalpur",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "One of four natural streams through which domestic wastewater of Sambalpur Municipal Corporation flows to the Mahanadi (Annexure-2, stretch 12). No flow and no BOD published for this nallah.",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.97523,
+     21.47795
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dhobijhore Nallah",
+    "town": "Sambalpur",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "One of four natural streams through which domestic wastewater of Sambalpur Municipal Corporation flows to the Mahanadi (Annexure-2, stretch 12). No flow and no BOD published for this nallah.",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.97523,
+     21.47795
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Haradajhor Nallah",
+    "town": "Sambalpur",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "One of four natural streams through which domestic wastewater of Sambalpur Municipal Corporation flows to the Mahanadi (Annexure-2, stretch 12). No flow and no BOD published for this nallah.",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.97523,
+     21.47795
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Malatijhor Nallah",
+    "town": "Sambalpur",
+    "state": "Odisha",
+    "source_type": "Domestic",
+    "river": "Mahanadi",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "One of four natural streams through which domestic wastewater of Sambalpur Municipal Corporation flows to the Mahanadi (Annexure-2, stretch 12). No flow and no BOD published for this nallah.",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.97523,
+     21.47795
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kharkhari Nallah",
+    "town": "Bheden",
+    "state": "Odisha",
+    "source_type": "Mixed",
+    "river": "Mahanadi",
+    "group": "Ib",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Kharkhari nallah, a natural storm water drain carrying treated industrial and domestic wastewater to the Bheden (Annexure-2, stretch 8). The Bheden is a tributary of the Ib, which joins the Mahanadi - so this drain is in the Mahanadi basin. No flow and no BOD published. Outside the official 18-drain set (see notes); included because the source names the drain.",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "",
+    "coords_corrected": "False",
+    "source": "Odisha Monthly Progress Report (MPR) Mar-Apr 2020 under NGT OA 673/2018 (NMCG), Annexure-2, 'Details of drains contributing to polluted river stretches (River stretch-wise)' - average data for 2019",
+    "as_of": "2020-04"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.74464,
+     21.19574
+    ]
+   }
+  }
+ ]
+}

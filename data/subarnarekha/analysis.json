@@ -1,0 +1,197 @@
+{
+ "river": {
+  "name": "Subarnarekha",
+  "osm_relation": 330736,
+  "centreline_length_km": 489.3,
+  "published_length_km": 395,
+  "length_note": "OSM centreline 489.3 km vs published ~395 km (+94.3 km, +23.9%). See river_NOTES.md.",
+  "from": {
+   "place": "Piska/Nagri (Rani Chuan) near Ranchi, Chota Nagpur Plateau, Jharkhand (source)",
+   "coordinates": [
+    85.2123105,
+    23.3166612
+   ]
+  },
+  "to": {
+   "place": "Bay of Bengal near Kirtania port, Odisha (mouth)",
+   "coordinates": [
+    87.3658153,
+    21.567435
+   ]
+  },
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 8402
+ },
+ "drains": {
+  "count": 27,
+  "by_data_status": {
+   "estimated": 25,
+   "unmeasured": 2
+  },
+  "measured": {
+   "count": 0,
+   "flow_mld": 0,
+   "bod_tpd": 0,
+   "note": "0 drains with both a published flow and a published BOD: no drain in the basin has both. The NEERI site-visit reports give flows but no BOD; the Tata Steel works drains have neither."
+  },
+  "estimated": {
+   "count": 25,
+   "flow_mld": 178.5,
+   "bod_tpd": 44.63,
+   "note": "25 NEERI site-visit drains: published NEERI approximate flow x 250 mg/l raw-sewage BOD (Ganga v1.1 load assumption; Damodar precedent). By town: Ranchi 35.5 MLD / 8.88 TPD; Adityapur (Kharkai) 28 MLD / 7.00 TPD; Jamshedpur 82 MLD / 20.50 TPD; Mango 33 MLD / 8.25 TPD. The 250 mg/l is applied even to the five drains NEERI says also carry industrial effluent (Tupudana, Dhurwa, Patel Nagar, Hetu, Kumariya Nallah) — for those rows it is a raw-sewage placeholder, not a measured effluent BOD. All 25 flows are labelled \"approx.\" in the source, so the loads inherit that approximation."
+  },
+  "unmeasured": {
+   "count": 2,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "2 rows: the Tata Steel works drains (Susungharia Drain and Garam Nala Drain), named with no published flow and no BOD. The works-level treated-effluent totals (31.3 MLD to the Subarnarekha, 1.364 MLD to the Kharkai, EC compliance Oct 2017-Mar 2018) are context only, not per-drain flows."
+  },
+  "note": "There is NO published per-drain inventory for the Subarnarekha: the JSPCB action plan names no drain, the NGT filings count drains but do not name them, and the only named, located, flowed drains in any source retrieved are the 25 NEERI site-visit drains plus the 2 Tata Steel works drains. Measured and estimated totals are separate and are never summed into a single total-pollution figure (there is no measured total here to sum with). The Ganga v1.1 population apportionment was considered and deliberately NOT applied: the NEERI flows already ARE the town totals (Mango 5 drains sum to exactly the MPR gap table 33 MLD; Jamshedpur 8 sum to exactly its 82 MLD), so apportioning population sewage on top would double-count the same sewage. Biggest drain by flow and load: East Plant Basti Drain, Jamshedpur, 30 MLD -> 7.50 TPD.",
+  "tapped_status": {
+   "Untapped": 27
+  },
+  "top_10_by_bod_mg_l": [
+   {
+    "drain": "Tupudana Industrial Area Drain (Hatia)",
+    "town": "Ranchi",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Hatia Town Drain",
+    "town": "Ranchi",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Dhurwa Drain",
+    "town": "Ranchi",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Patel Nagar Drain (Ward No. 52)",
+    "town": "Ranchi",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Hetu Drain",
+    "town": "Ranchi",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Ghaghra Nallah",
+    "town": "Ranchi",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "JRDCL Drain",
+    "town": "Adityapur",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Nagina Puri Drain",
+    "town": "Adityapur",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Ram Madaiya Nallah",
+    "town": "Adityapur",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Road No. 32 Drain",
+    "town": "Adityapur",
+    "bod_mg_l": 250.0,
+    "data_status": "estimated"
+   }
+  ]
+ },
+ "stps": {
+  "count": 14,
+  "physical_plants": 27,
+  "grouped_rows": 5,
+  "by_state": {
+   "Jharkhand": 14
+  },
+  "capacity_mld_total": 532.02,
+  "operational_status": {
+   "operational": 3,
+   "under trial run": 2,
+   "under construction": 1,
+   "proposed": 8
+  },
+  "utilised_mld_known_plants": 2,
+  "utilised_mld_total": 69.98,
+  "utilised_mld_unknown_plants": 1,
+  "utilised_mld_assessed_capacity": 89.02,
+  "utilisation_pct_of_assessed": 78.6,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 14,
+  "moefcc_compliant": 0,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 14,
+  "budgets": {
+   "undisclosed": 13,
+   "disclosed": 1,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 255.15,
+   "funds_utilised_crore_disclosed": 0
+  },
+  "budgets_note": "1 of 14 plants discloses a per-plant sanctioned cost: Adityapur 4-STP scheme, Rs 255.15 crore (Jun 2020 MPR) — the total project cost of the whole Adityapur Sewerage Scheme (STPs + sewerage network), not the STPs alone, and at the 2020 34 MLD capacity, not the current 36 MLD. No funds released / utilised figure exists for any plant. The Rs 72 crore Jamshedpur stalled-project figure (31.5 MLD, Avenue Mail / Prabhat Khabar Mar 2026 via NGT OA 129/2026) is scheme-level money for a plant that does not exist; it is NOT attributed to any budget row. See stp_budgets_NOTES.md.",
+  "note": "The Jamshedpur contradiction: the Jul-Aug 2026 MPR counts 3 STPs totalling 71.22 MLD at 80% utilisation for Jamshedpur (56.98 MLD \"treated\"), but the NGT OA 144/2023 record says the Jamshedpur Notified Area Committee's 18 drains discharge 122.05 MLD, ALL of it untreated, and its 45 MLD STP + 11 PSTPs (4.8 MLD) \"are not functioning\". The 71.22 MLD is (mostly) the Tata Steel / JUSCO township system (Bara 30 + Kharkai 10 MLD named; ~31 MLD and one plant unexplained), a different estate from the JNAC municipal area the NGT order describes — so the row stays \"operational\" per the MPR with the NGT finding carried in its source string, and the 71.22 MLD must NOT be presented as \"Jamshedpur's sewage is treated\". Mango (30.24 MLD), Jugsalai (5.4 MLD) and Kapali (unquantified) have no treatment at all; the Odisha and West Bengal stretches have no municipal STP. 354 of the 532.02 MLD (66.5%) is proposed, including the 265 MLD Ranchi Zones 2-4 scheme at inception-report stage. The 532.02 MLD total may double-count up to 1.2 MLD (Mango Phase One vs the 24.8 MLD Mango scheme). Utilised figures are derived from published percentages (100% / 80% / 16%), not published MLD; including the trial-run Ranchi Zone-1 plant (5.92 MLD), the total with a published basis is 75.90 MLD. No per-plant effluent lab value is published for any plant, so NGT and MoEFCC compliance cannot be graded at all — the MPR's self-reported \"40 complying / 0 non-complying\" statewide flag is recorded as an artefact in stps_NOTES.md, not as a grade."
+ },
+ "water_quality": {
+  "stations": 28,
+  "bod_trend": null,
+  "series_years": "2024 annual means only (NWMP 2024); 0 stations with a genuine multi-year series. No annual values for 2021-2023 for any station; no 2014 snapshot (the CPCB 2014 table as retrieved contains no Subarnarekha stations). bod_trend is blank for all 28. A 2012 snapshot (11 stations) is in wq_NOTES.md only — no 2012 column exists in the schema.",
+  "worst_station": {
+   "station_code": "SUB-28",
+   "station": "Harmu River before meeting Subarnarekha (tributary)",
+   "bod_latest_mg_l": 9.3
+  },
+  "worst_stretch": "Subarnarekha from Hatia Road Bridge, Ranchi to Ghatshila Bridge, Priority IV (CPCB PRS 2025, max BOD 6.1 mg/l in 2022-23 at Namkum Road Bridge). Same Priority IV in PRS 2022 (max BOD 10.0 mg/l in 2019 & 2021, at D/S Jamshedpur) and in PRS 2018 (Hatia Dam to Jamshedpur, 3.4-10 mg/l). The class stayed IV across all three assessments; the recorded maximum fell (10.0 -> 6.1), but the stretch is still listed because Namkum's 2022-23 maximum (6.1) sits just inside the Priority IV band (6.1-10.0).",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "fc_latest_max_mpn_100ml": {
+   "station_codes": [
+    "SUB-24"
+   ],
+   "value": 9200.0
+  },
+  "fc_latest_max_note": "SUB-24 Lakhannath, Odisha, FC median 9,200 MPN/100 ml (n=3 only, range 140-920,000; the maximum single reading is 1,840x the 500 bathing criterion — but with n=3 the median is the middle of three readings, so treat 9,200 as \"very high, thinly sampled\", not a precise level). Only 4 of 28 stations have any FC value at all: the NWMP 2024 bectological table contains NO Jharkhand Subarnarekha station, so no faecal reading exists in this file for Ranchi, Jamshedpur or Ghatshila. Lowest DO annual minimum: SUB-03 Hatia Road Bridge 2.9 mg/l — its whole 2024 DO range was 2.9-3.4 mg/l, so it never once reached the 4 mg/l bathing criterion in 2024. 7 of 28 stations have a DO annual minimum below 5 mg/l. Every main-stem 2024 BOD annual mean is within the 3 mg/l bathing limit (worst 2.6) — the story is in the maxima, the tributaries (Harmu 9.3 and 7.6 mg/l), the dissolved oxygen and the faecal counts, not in the main-stem means.",
+  "priority_class": "Priority IV (Hatia Road Bridge, Ranchi to Ghatshila Bridge, PRS 2025)",
+  "note": "The worst station by BOD is on a tributary: SUB-28 Harmu before meeting Subarnarekha, 9.3 mg/l (SUB-27 Harmu near Harmu Bridge is next at 7.6). The worst MAIN-STEM station is SUB-01 Ring Road Bridge, Sembo, Nagri, 2.6 mg/l. No numeric heavy-metal concentrations in the CSV: the CSIR-NML 2016 study (Pb not detected in surface water at Domohani/Mango/Baridih; sediment Pb 70-88 ug/g) and the Giri & Singh 2014 seasonal means are in wq_NOTES.md only; Banerjee et al. 2016 is abstract-only (Pb/Ni/Cd above drinking-water standards, qualitative). The 2023 JSPCB lead figure (0.61-2.85 mg/l, cited second-hand in the Acta Biology Forum 2026 paper) is unverified and NOT used. PRS maxima are maxima over two-year windows, not yearly values, and never go in bod_20xx cells. The 1 Apr 2026 mass fish kill at Babudih Lal Bhatta Jamshedpur (>4 quintals, then >6 quintals) is a dated event in the notes only — no cause published, no industry named responsible."
+ },
+ "people": {
+  "towns": 17,
+  "towns_with_population_2011": 17,
+  "towns_with_mla": 17,
+  "summed_town_population_2011": 2481667,
+  "note": "The summed town population is NOT the corridor population; see population below. 17 towns: 15 Jharkhand, 1 West Bengal (Gopiballavpur), 1 Odisha (Jaleswar). Ranchi 1,073,427 (43%) and Jamshedpur 677,350 (27%) dominate. MLAs 17/17 verified: Jharkhand 2024 (Ghatsila rows use the 2025 by-election winner Somesh Chandra Soren, not the 2024 winner Ramdas Soren who died Aug 2025), Odisha 2024 (Jaleswar: Aswini Kumar Patra, BJD, not BJP), West Bengal 2026 (Gopiballavpur: Rajesh Mahata, BJP — the brief's \"2021\" is stale, as in Kerala/Assam 2026). Balasore is EXCLUDED: it is on the Budhabalanga, ~44 km from the nearest Subarnarekha reach, failing the 10 km corridor test — see people_NOTES.md. Jamshedpur uses NAC + OG (677,350), not town-proper, UA or NAC-only."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 7118127,
+  "corridor_10km_worldpop_2020": null,
+  "worldpop_status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+  "buffer_area_km2": 8402,
+  "cells_in_buffer_ghsl": 10626
+ },
+ "industries": {
+  "rows": 13,
+  "rows_with_effluent_figure": 6,
+  "effluent_mld_total": null,
+  "note": "No basin total exists and bases are never blended: DERIVED actual discharge (Tata Steel Main Works 11.3 MLD — load / concentration from Tata Steel's own Form V FY 2024-25; the works TOTAL to both rivers, not Subarnarekha-only); REPORTED discharge (Jamshedpur Region 92.743 MLD across 149 industries; Ranchi Region 5.5 MLD across 41; Adityapur CETP 0.045 MLD); REPORTED generation (Jamshedpur city ~40 MLD, trade press 2018); TREATMENT CAPACITY (Tupudana CETP 3.5 MLD). The regional figures overlap the plant rows — never add a regional figure to its member plants. The 92.743 vs 40 MLD conflict is real and unresolved: reported regional discharge is more than double reported city generation; the 92.743 figure is repeated verbatim in three MPRs with the industry count moving 141 -> 149 while the discharge stays identical (carried forward, not re-measured). JSPCB (2023) lists exactly five industries discharging treated effluent to the river (Tata Steel, Tata Motors, Tinplate, UCIL Jaduguda, HCL Moubhandar — the last closed since 2019, a historical marker). UCIL Jaduguda is rowed with NO effluent figure and NO health or radiation claim, sourced only to JSPCB's NGT filing and UCIL/CPCB/AERB-class primary material — see industries_NOTES.md. No per-unit measured discharge to the river is published anywhere found."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Subarnarekha drain course can be drawn honestly from the sources available: no published drain-course geometry or verifiable OSM way exists for any Subarnarekha drain — the NEERI reports give only point GPS and treatment-installation lengths, not drain courses."
+ }
+}

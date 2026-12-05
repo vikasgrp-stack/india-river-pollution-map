@@ -1,0 +1,941 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sud Chemie India Pvt Ltd",
+    "industry_type": "chemical catalyst industry (Red, Large)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "River Periyar downstream of the Pathalam bund / regulator",
+    "effluent_mld": 0.45,
+    "effluent_source": "REPORTED sewage/effluent GENERATION 450,000 L/day (0.45 MLD) (cPeriyar 2025, Table 6, KSPCB data); unit holds a permitted outlet to the Periyar — this is generation, not a measured river discharge",
+    "coord_status": "unit coordinates published in the source table (10.07894479N, 76.3038147E)",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "One of the five companies permitted direct discharge of treated effluent into the Periyar (NGT report, May 2024, via cPeriyar Industrial Profile 2025 §5.1). Water consumption 450,000 L/day = effluent generation 450,000 L/day as published. ETP: oil traps, equalization tank, flash mixer, clarifier, filter press, delay tank. Discharge point: downstream of the Pathalam bund."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3038147,
+     10.07894479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cochin Minerals and Rutile Ltd (CMRL)",
+    "industry_type": "mining and ore beneficiation — synthetic rutile from ilmenite (Red, Large)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "River Periyar downstream of the Pathalam bund / regulator",
+    "effluent_mld": 0.659,
+    "effluent_source": "REPORTED sewage/effluent GENERATION 659,000 L/day (0.659 MLD) (cPeriyar 2025, Table 6, KSPCB data); unit holds a permitted outlet to the Periyar — this is generation, not a measured river discharge",
+    "coord_status": "unit coordinates published in the source table (10.08150540N, 76.31107811E)",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "One of the five permitted dischargers. Water consumption 1,995,000 L/day; effluent generation 659,000 L/day. ETP: neutralisation, equalisation, flash mixer, secondary clarifier, vacuum belt filter, filter press. The unit was the subject of NGT OA 242/2016 (K. Muhammed Iqbal): the Local Area Environment Committee found suspicious connection points and \"T\" joints into effluent outlet pipes and clandestine pipelines bypassing the ETP to discharge directly into the river (NGT order 27 May 2022, §9). Manufactures 140 TPD synthetic rutile from ilmenite, coke, hydrochloric acid, lime and chlorine."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.31107811,
+     10.0815054
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "TMS Leathers",
+    "industry_type": "leather — tannery (Red, Large)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "River Periyar upstream of the Pathalam bund (and reuse)",
+    "effluent_mld": 0.101,
+    "effluent_source": "REPORTED sewage/effluent GENERATION 101,000 L/day (0.101 MLD) (cPeriyar 2025, Table 6, KSPCB data); unit holds a permitted outlet to the Periyar — this is generation, not a measured river discharge, and part is reused, so the river fraction is smaller and unpublished",
+    "coord_status": "unit coordinates published in the source table (10.08082N, 76.31335E)",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "One of the five permitted dischargers. Water consumption 123,600 L/day; effluent generation 101,000 L/day. ETP: solar evaporation beds, chrome recovery plant, collection tank, equalisation tank, chemical precipitation tank, primary settling tank, aeration tank, secondary settling tank, sludge drying bed. Disposal: to the Periyar upstream of the Pathalam bund AND reuse — the split between river discharge and reuse is not published."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.31335,
+     10.08082
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "FACT Ltd — Udyogamandal Division",
+    "industry_type": "chemical fertilizer — ammonium phosphate / sulphate, ammonia, sulphuric acid (Red, Large)",
+    "town": "Eloor",
+    "state": "Kerala",
+    "drain_name": "River Periyar — permitted outlet (outfall detail not stated in the source table)",
+    "effluent_mld": 16.8,
+    "effluent_source": "REPORTED sewage/effluent GENERATION 16,800,000 L/day (16.8 MLD) (cPeriyar 2025, Table 6, KSPCB data); unit is a permitted discharger — this is generation, not a measured river discharge",
+    "coord_status": "unit coordinates published in the source table (10.07468N, 76.29784E)",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "The largest single effluent figure in this file — 16.8 MLD of 19,075,000 L/day water consumption. VERIFIED against a rendered image of report p.36: the table wraps the value across two lines as \"1680000 / 0\"; it is 16,800,000 L/day, not 1,680,000. One of the five permitted dischargers (NGT report, May 2024, via cPeriyar Industrial Profile 2025 §5.1). The source table gives no ETP details and no disposal details (\"-\") for this row. The KSPCB Greater Kochi Action Plan (2010, Annexure 2B) records a time-bound proposal for FACT (Udyogamandal Division + Petrochemical Division combined) to attain zero effluent discharge status by 31.12.2011 at Rs 62 crore — whether that was achieved is not published anywhere found, and the 2025 table still lists the division among the permitted outlets. FACT (est. 1943/1947) is the oldest large unit on the river. Do NOT add the 16.8 MLD to the 5.04 MLD Petrochemical Division figure as a \"FACT total\" for the river: both are generation figures for separate divisions, and neither is a measured discharge."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.29784,
+     10.07468
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "FACT Ltd — Petrochemical Division",
+    "industry_type": "petrochemical unit (Red, Large)",
+    "town": "Eloor",
+    "state": "Kerala",
+    "drain_name": "River Periyar — permitted outlet (outfall detail not stated in the source table)",
+    "effluent_mld": 5.04,
+    "effluent_source": "REPORTED sewage/effluent GENERATION 5,040,000 L/day (5.04 MLD) (cPeriyar 2025, Table 6, KSPCB data); unit is a permitted discharger — this is generation, not a measured river discharge",
+    "coord_status": "unit coordinates published in the source table (10.07373N, 76.29362E)",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Water consumption 13,970,000 L/day; effluent generation 5,040,000 L/day. The source table gives no ETP details and no disposal details (\"--\") for this row. Covered by the same KSPCB Action Plan zero-discharge proposal as the Udyogamandal Division (target 31.12.2011, Rs 62 crore combined); outcome unpublished. Separate division from FACT Udyogamandal — see that row; do not merge the two generation figures into a river discharge."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.29362,
+     10.07373
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Indian Rare Earths Ltd (IREL)",
+    "industry_type": "chemical — rare earths / minerals separation (Red, Large)",
+    "town": "Eloor",
+    "state": "Kerala",
+    "drain_name": "River Periyar — permitted outlet (outfall detail not stated in the source table)",
+    "effluent_mld": 0.4,
+    "effluent_source": "REPORTED sewage/effluent GENERATION 400,000 L/day (0.4 MLD) (cPeriyar 2025, Table 6, KSPCB data); unit is a permitted discharger — this is generation, not a measured river discharge",
+    "coord_status": "unit coordinates published in the source table (10.08053N, 76.29667E)",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "One of the five permitted dischargers. Water consumption 422,000 L/day; effluent generation 400,000 L/day. The source table gives no ETP details and no disposal details (\"-\") for this row. IREL (a Government of India undertaking) processes beach-sand minerals; the KSPCB Greater Kochi Action Plan (2010, Annexure 2B) lists it among the Eloor–Edayar red-category units."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.29667,
+     10.08053
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Eloor–Edayar industrial belt — effluent let out after primary treatment only (~55 units)",
+    "industry_type": "aggregate — ~55 industrial units, Eloor and Edayar (chemical, fertilizer, metals, others)",
+    "town": "Eloor",
+    "state": "Kerala",
+    "drain_name": "River Periyar (Eloor–Edayar stretch)",
+    "effluent_mld": 24.8,
+    "effluent_source": "REPORTED effluent GENERATION/DISCHARGE 2.48 crore litres/day (24.8 MLD) from ~55 units in Eloor and Edayar, let out into the Periyar daily after PRIMARY TREATMENT ONLY (The Hindu, Kochi, via CSE). A press-reported estimate, not a measured discharge; year not stated on the source page",
+    "coord_status": "aggregate — plotted at the Eloor town point (Nominatim 10.0670N, 76.2989E); the belt spans ~5 km of river bank north of this point",
+    "source_name": "Centre for Science and Environment (CSE) — \"Periyar turns dumping yard for effluents\", repost of The Hindu (Kochi, June 27)",
+    "source_url": "https://www.cseindia.org/periyar-turns-dumping-yard-for-effluents-4303",
+    "as_of": "n.d.",
+    "notes": "THE zero-discharge row: \"against the prescribed norm of zero discharge by industries to prevent pollution of rivers\" — the effluent was let out after primary treatment only, against a ZERO-DISCHARGE norm. This is the oldest belt figure in this file and the one the task brief cites; its year could not be established (the CSE repost gives \"Kochi, June 27\" with no year, and The Hindu original is paywalled) — as_of is \"n.d.\" rather than a guessed year. Do NOT add to the 17.35 MLD or the ~260 MLD rows: different sources, different years, different definitions. The Table 6 + Table 7 generation sums in this file total ~24.62 MLD, numerically close to 24.8 — that is a coincidence of different scopes/years, NOT a corroboration, and is not presented as one total."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2989276,
+     10.0669964
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Eloor–Edayar / Aluva–Kochi industrial belt — highly polluted chemical effluent (Kerala University study)",
+    "industry_type": "aggregate — chemical industries, Eloor–Ambalamugal–Brahmapuram belt",
+    "town": "Eloor",
+    "state": "Kerala",
+    "drain_name": "River Periyar (industrial belt stretch)",
+    "effluent_mld": 17.35,
+    "effluent_source": "STUDY ESTIMATE: approximately 17.35 MLD of highly polluted effluent discharged daily into the river by chemical industries (Kerala University study, reported Times of India 25 Sep 2025). An academic estimate, not a measured discharge",
+    "coord_status": "aggregate — plotted at the Eloor town point (Nominatim 10.0670N, 76.2989E)",
+    "source_name": "Kerala University study, reported by The Times of India, 25 September 2025 (published in the Journal of Geointerface)",
+    "source_url": "https://www.newspointapp.com/english/city/eloor-industrial-region-study-shows-critical-water-changes-toi/articleshow/1450482070915881fefd5106564cf490a4c07043",
+    "as_of": "2025-09",
+    "notes": "Kerala University researchers, post-monsoon sampling at 50 points across Eloor, Ambalamugal and Brahmapuram (industrial belt) and downstream urban pockets (Edappally, Palarivattom, Thrikkakara). Found increased sodium, chloride and bicarbonate and heavy metals (titanium, gallium, barium, strontium, silver) exceeding permissible limits in industrial areas; urban pockets comparatively low — \"the main hazard remains concentrated within the industrial zones\". Published in the Journal of Geointerface. The 17.35 MLD is a DIFFERENT estimate from the 24.8 MLD and the ~260 MLD rows — do not add them. Note the study sampled Ambalamugal and Brahmapuram as well as Eloor, so its belt is wider than Eloor–Edayar alone."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2989276,
+     10.0669964
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kochi industrial belt — industrial effluents entering the Periyar (Earth5R estimate)",
+    "industry_type": "aggregate — Kochi industrial belt (all sectors)",
+    "town": "Eloor",
+    "state": "Kerala",
+    "drain_name": "River Periyar (Kochi industrial belt)",
+    "effluent_mld": 260,
+    "effluent_source": "NGO ESTIMATE: \"around 260 million litres of industrial effluents enter the Periyar River daily from the Kochi industrial belt\" (Earth5R, cited in cPeriyar Industrial Profile 2025 §1.1). An advocacy estimate, NOT a measured discharge and NOT KSPCB data — conflicts with every KSPCB-based figure in this file",
+    "coord_status": "aggregate — plotted at the Eloor town point (Nominatim 10.0670N, 76.2989E)",
+    "source_name": "Earth5R estimate, cited in cPeriyar Industrial Profile Report: Periyar (December 2025), section 1.1",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Industrial-Profile-Report-Periyar_20260728.pdf",
+    "as_of": "2025-12",
+    "notes": "FLAG — CONFLICT. 260 MLD is ~10x the 24.8 MLD belt figure, ~15x the 17.35 MLD study estimate, and ~10x the Table 6 + Table 7 generation sums in this file (24.62 MLD). It also exceeds the belt's own reported river abstraction of ~189,343 m3/day (~189.3 MLD), of which \"nearly 75%\" is discharged as wastewater (~142 MLD, same Earth5R passage) — so even Earth5R's own abstraction figure does not support 260 MLD of process effluent from the belt alone; the 260 MLD may sweep in other Kochi-belt flows (Ambalamugal, cooling water, storm water) that the source does not itemise. Reproduced exactly as attributed so the conflict is visible. Do NOT use as a river load and do NOT add to any other row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2989276,
+     10.0669964
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — activated carbon units (sector aggregate)",
+    "industry_type": "aggregate — activated carbon manufacturing (Red)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "No trade effluent to the river stated — percolation pit / irrigation and percolation pit; no ETP at Cochin Surfactants.",
+    "effluent_mld": 0.0196,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 3 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 19,600 L/day (0.0196 MLD) across 3 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Largest: Indo German Carbon Ltd 8,600 L/day; Active Char Product Pvt Ltd 4,500; Cochin Surfactants Pvt Ltd 6,500. No trade effluent to the river stated — percolation pit / irrigation and percolation pit; no ETP at Cochin Surfactants. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — bone meal / rendering / fish meal & oil units (sector aggregate)",
+    "industry_type": "aggregate — bone meal, rendering, fish meal & fish oil (Red/Orange)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Mostly no river outlet: effluent mixed with lime and sold as manure; Alliance Marine reuse & soak pit (100 KLD ETP). Alliance Marine is the unit KSPCB closed on 3 Sep 2026 after its discharge turned the Periyar white and frothy on 1 Sep 2026 — see NOTES.",
+    "effluent_mld": 0.1391,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 9 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 139,100 L/day (0.1391 MLD) across 16 units in this sector; 6 unit(s) report \"Not Available\" and are NOT in the sum; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Largest: Marksmen Marine Products 52,000 L/day (effluent EXCEEDS its 35,000 L/day water consumption as published — flag, unexplained in the source); Alliance Marine Products 45,000; Organo Fertilizers 20,000; Ashan Exports 12,000. Six units report \"Not Available\": Biocon Industries, National Industries, Nelkadhir Bone Industries, Panchami Agro Industries, Sigma Fertilizers, Five Star Industries. Mostly no river outlet: effluent mixed with lime and sold as manure; Alliance Marine reuse & soak pit (100 KLD ETP). Alliance Marine is the unit KSPCB closed on 3 Sep 2026 after its discharge turned the Periyar white and frothy on 1 Sep 2026 — see NOTES. 6 of the 16 units in this sector report no effluent figure (\"Not Available\") — the sector total is a lower bound, not a complete sector load. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — paint / thinner units (sector aggregate)",
+    "industry_type": "aggregate — water-based & solvent-based paints, thinner, turpentine, wall primer (Orange/Red)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Soak pit / reuse / floor-cleaning reuse; no river outlet stated.",
+    "effluent_mld": 0.00135,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 3 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 1,350 L/day (0.00135 MLD) across 3 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Allied Coating Industries 750 L/day; Amcos XL Paints 500; Cochin Petromins 100. Soak pit / reuse / floor-cleaning reuse; no river outlet stated. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — rubber units, crumb / crepe / centrifuged latex (sector aggregate)",
+    "industry_type": "aggregate — crumb rubber, crepe rubber, centrifuged latex (Orange)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Treated water reused in the process at all four units; no river outlet stated.",
+    "effluent_mld": 0.845,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 4 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 845,000 L/day (0.845 MLD) across 4 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Largest single small-unit figure in Table 7: Malaya Rub Tech Industries 710,000 L/day (0.71 MLD), Large, reuse; Alpharub Crumb Rubber 85,000; Sunrise TSR 45,000; Essar Enterprises 5,000. Treated water reused in the process at all four units; no river outlet stated. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — compound rubber units (sector aggregate)",
+    "industry_type": "aggregate — compound rubber manufacturing (Orange)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Soak pit / reuse; Rubber O Malabar notes bathroom wastewater \"not connected to STP and directly disposed to the nearby land\".",
+    "effluent_mld": 0.0035,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 2 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 3,500 L/day (0.0035 MLD) across 2 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "JBS Intermix and Rubber Products 2,500 L/day; Rubber O Malabar Products 1,000. Soak pit / reuse; Rubber O Malabar notes bathroom wastewater \"not connected to STP and directly disposed to the nearby land\". Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — electroplating / powder coating units (sector aggregate)",
+    "industry_type": "aggregate — electroplating, powder coating, anodising, aluminium powder coating, printing rollers (Red/Orange)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Mostly reuse / soak pit. Two units dispose DIRECTLY TO DRAIN: Bright Powder Coatings (200 L/day, no ETP) and New Aluminium and Allied Industries (250 L/day) — receiving drain not named. Popular Industries effluent goes to a nearby service station's treatment system, which the source says is also not adequate.",
+    "effluent_mld": 0.00818,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 11 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 8,180 L/day (0.00818 MLD) across 11 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Largest: Exelon Hi-Fabs (Matson Electrocoats) 3,000 L/day; Poly-Coat Industries 2,000; Wisdom Associates 1,000. Kemo Gravures: ETP \"was not properly operated. An augmentation is directed.\" Success Spinning: treatment \"not adequate\". Mostly reuse / soak pit. Two units dispose DIRECTLY TO DRAIN: Bright Powder Coatings (200 L/day, no ETP) and New Aluminium and Allied Industries (250 L/day) — receiving drain not named. Popular Industries effluent goes to a nearby service station's treatment system, which the source says is also not adequate. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — oleo resins units (sector aggregate)",
+    "industry_type": "aggregate — oleo resins manufacturing, herbal extracts (Orange)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Land percolation and reuse / soak pit; no river outlet stated.",
+    "effluent_mld": 0.021,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 2 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 21,000 L/day (0.021 MLD) across 2 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Arjuna Natural Ltd 20,000 L/day (Medium, triple-effect evaporator + agitated thin-film dryer); TMV Natural Oils and Extracts 1,000. Land percolation and reuse / soak pit; no river outlet stated. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — nitrous oxide unit",
+    "industry_type": "nitrous oxide manufacturing (Green, Small)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Reuse — recirculated in the process; no river outlet.",
+    "effluent_mld": 0.0012,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 1 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 1,200 L/day (0.0012 MLD) across 1 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Atchuth Nitrous Company 1,200 L/day — condensed steam and scrubbed water. Reuse — recirculated in the process; no river outlet. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — oil recycler unit",
+    "industry_type": "oil re-refining (Orange, Small)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Oil trap in the storm water drain; discharge to public drain after settling.",
+    "effluent_mld": 0,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 1 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 0 L/day (0 MLD) across 1 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Cee Jee Lubricants — source states \"No effluent generation\"; cooling water completely recirculated. Recorded as 0 (a published zero), not blank. Oil trap in the storm water drain; discharge to public drain after settling. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — warehouse / godown unit",
+    "industry_type": "warehouse / godown (Orange, Medium)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Soak pit; domestic effluent only.",
+    "effluent_mld": 0.02,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 1 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 20,000 L/day (0.02 MLD) across 1 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Cella Space Ltd 20,000 L/day — DOMESTIC effluent (25 KLD ETP for domestic effluent), not trade effluent. Soak pit; domestic effluent only. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — gold purification unit",
+    "industry_type": "gold purification (Red, Small)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Treated water reused for gold washing; no river outlet.",
+    "effluent_mld": 5e-05,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 1 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 50 L/day (0.00005 MLD) across 1 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "CGR Metalloys Pvt Ltd (Chemmanur Gold Refinery) 50 L/day. Treated water reused for gold washing; no river outlet. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — dyeing unit",
+    "industry_type": "dyeing unit (Red, Small)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Soak pit; no river outlet stated.",
+    "effluent_mld": 0.034,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 1 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 34,000 L/day (0.034 MLD) across 1 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Classic Concepts Home India Pvt Ltd 34,000 L/day. Soak pit; no river outlet stated. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — formaldehyde resin / chemical units (sector aggregate)",
+    "industry_type": "aggregate — urea formaldehyde resin, formalin, chemicals (Red)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Treated effluent reused in the process / soak pit; no river outlet stated.",
+    "effluent_mld": 0.012985,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 9 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 12,985 L/day (0.012985 MLD) across 9 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Cloud Chemicals 2,000; Deccan Industries 2,000; one unnamed urea-formaldehyde unit 2,000 (ETP \"was not operational\"); Ridha Polymers 2,500 (15.8 KL/day water); Vinayaka Industries 350; Gayathri Industries 1,035; Euro Polymers, Hi Power Industries and KVS Polymers 1,000–1,100 each. Treated effluent reused in the process / soak pit; no river outlet stated. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — fabrication unit (partial record)",
+    "industry_type": "fabrication unit (Orange, Medium)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Reuse; no river outlet stated.",
+    "effluent_mld": 0.00015,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 1 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 150 L/day (0.00015 MLD) across 1 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Inter Decore Industries 150 L/day — this row is numbered 10 in the source table, but its section header and rows 1–9 are NOT legible in the source PDF (a table split across pages 43–44); the section is therefore incomplete and no sector total is claimed. Reuse; no river outlet stated. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — readymix / concrete / M-sand units (sector aggregate)",
+    "industry_type": "aggregate — readymix concrete, concrete products, M-sand (Green/Red)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Mostly reuse / soak pit; Ultra Tech overflow to a nearby drain (drain not named).",
+    "effluent_mld": 0.0356,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 6 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 35,600 L/day (0.0356 MLD) across 6 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Unipack (India) M-Sand 12,800 L/day; Ultra Tech Cement RMC 7,000 (overflow \"disposed to the drain nearby\"); Duratech, Neptune Readymix and Prism Cement 5,000 each; S.M. Industries 800. Mostly reuse / soak pit; Ultra Tech overflow to a nearby drain (drain not named). Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — service station units (sector aggregate)",
+    "industry_type": "aggregate — service stations (Orange)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Soak pit / collection tank; no river outlet stated.",
+    "effluent_mld": 0.0015,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 2 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 1,500 L/day (0.0015 MLD) across 2 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Popular Industries 1,000 L/day; The Edayar Industries Centre 500 — \"No treatment system provided... Only a collection tank provided\". Soak pit / collection tank; no river outlet stated. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — battery unit",
+    "industry_type": "battery unit (Red, Small)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Disposed to an underground tank covered with a concrete slab.",
+    "effluent_mld": 0.0005,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 1 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 500 L/day (0.0005 MLD) across 1 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "National Battery Industries 500 L/day — wastewater from the battery case. Disposed to an underground tank covered with a concrete slab. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — steel unit",
+    "industry_type": "steel industry (Red, Medium)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Scrubber water collected in settling tank and recirculated; no river outlet.",
+    "effluent_mld": 0.02,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 1 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 20,000 L/day (0.02 MLD) across 1 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Premium Ferro Alloys Ltd 20,000 L/day — scrubber water. Scrubber water collected in settling tank and recirculated; no river outlet. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — cleaning materials unit",
+    "industry_type": "cleaning materials (Green, Small)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Soak pit; no river outlet stated.",
+    "effluent_mld": 0.0015,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 1 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 1,500 L/day (0.0015 MLD) across 1 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Jonarin Jaliz & Company 1,500 L/day. Soak pit; no river outlet stated. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — barrel cleaning unit",
+    "industry_type": "cleaning and storage of plastic barrels and cans (Green, Small)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Soak pit; no river outlet stated.",
+    "effluent_mld": 0.002,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 1 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 2,000 L/day (0.002 MLD) across 1 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Global Traders 2,000 L/day (2 KLD ETP). Soak pit; no river outlet stated. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — cattle feed unit",
+    "industry_type": "cattle feed (Orange, Medium)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Reuse; no river outlet stated.",
+    "effluent_mld": 0.002,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 1 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 2,000 L/day (0.002 MLD) across 1 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Prima Agro Ltd 2,000 L/day. Reuse; no river outlet stated. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — copper oxy chloride unit",
+    "industry_type": "chemical — copper oxy chloride (Red, Small)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Reuse; no river outlet stated.",
+    "effluent_mld": 0.0003,
+    "effluent_source": "REPORTED sewage/effluent GENERATION summed from 1 unit figures in cPeriyar 2025, Table 7 (KSPCB data): 300 L/day (0.0003 MLD) across 1 units in this sector; generation, not a measured river discharge — most of these units reuse or soak-pit their effluent",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Chemical Manufacturing Corporation 300 L/day. Reuse; no river outlet stated. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar IDA — distillation of solvents / chemical packing unit",
+    "industry_type": "chemical — distillation of solvents / chemical packing (Red, Small)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "Reuse; no river outlet stated.",
+    "effluent_mld": "",
+    "effluent_source": "No published effluent figure: the source table records effluent generation as \"NA\" for this unit",
+    "coord_status": "sector aggregate — plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the units in this sector are spread across Edayar IDA and share this point",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "Sterling Industrial Chemical & Allied Industries — effluent generation \"NA\" in the source table; cooling water completely recirculated. Reuse; no river outlet stated. 1 of the 1 units in this sector report no effluent figure (\"Not Available\") — the sector total is a lower bound, not a complete sector load. Sector aggregate: plotted at the Edayar IDA point; the individual units are not separately plotted, so this row must not be added to any per-unit row."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "KINFRA Small Industries Park CETP, Nellad (Mazhuvanoor)",
+    "industry_type": "common effluent treatment plant (CETP) — KINFRA Small Industries Park",
+    "town": "Nellad",
+    "state": "Kerala",
+    "drain_name": "Receiving water body not named in the source",
+    "effluent_mld": 0.4,
+    "effluent_source": "CETP TREATMENT CAPACITY 0.4 MLD, operational capacity 0.4 MLD (cPeriyar 2025 §5.3.1 / Table 12, KSPCB data); a capacity, not a discharge to the Periyar",
+    "coord_status": "coordinates published in the source (10°0'40.99\"N, 76°31'40.33\"E)",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "15 member units. Operational; most parameters within limits, exceedances in total suspended solids and sulphides reported in the analysis dated 18.12.2024, action initiated. The source places this CETP \"within the Ernakulam district in the Periyar River Basin region\" but does not name the receiving water body — do not assume its treated effluent reaches the Periyar."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.52787,
+     10.011386
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rubber Park India Pvt Ltd CETP, Valayanchirangara",
+    "industry_type": "common effluent treatment plant (CETP) — Rubber Park India Pvt Ltd",
+    "town": "Valayanchirangara",
+    "state": "Kerala",
+    "drain_name": "Receiving water body not named in the source",
+    "effluent_mld": 0.25,
+    "effluent_source": "CETP TREATMENT CAPACITY 0.25 MLD (cPeriyar 2025 §5.3.1 / Table 12, KSPCB data); a capacity, not a discharge to the Periyar",
+    "coord_status": "coordinates published in the source (10°3'9.34\"N, 76°30'7.76\"E)",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "17 industrial units plus dormitory and canteen wastewater. Operational; general compliance except high sulphide (38 mg/L) in the analysis dated 18.12.2024, corrective measures underway. Receiving water body not named in the source."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.502156,
+     10.052594
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cochin Special Economic Zone (CSEZ) CETP, Kakkanad",
+    "industry_type": "common effluent treatment plant (CETP) — Cochin Special Economic Zone",
+    "town": "Kakkanad",
+    "state": "Kerala",
+    "drain_name": "Receiving water body not named in the source",
+    "effluent_mld": 1.0,
+    "effluent_source": "CETP TREATMENT CAPACITY 1 MLD (cPeriyar 2025 §5.3.1 / Table 12, KSPCB data); a capacity, not a discharge to the Periyar",
+    "coord_status": "coordinates published in the source (10°1'4.54\"N, 76°23'55.86\"E)",
+    "source_name": "Centre for Periyar River Basin Management and Studies (cPeriyar), IIT Palakkad & NIT Calicut — Pollution Load & Pollution Mapping: Periyar (September 2025, revised July 2026), submitted to the National River Conservation Directorate (NRCD)",
+    "source_url": "https://cperiyar.org/wp-content/uploads/2026/07/Pollution-Load-Pollution-Mapping-Periyar-Revised-July-2026.pdf",
+    "as_of": "2025-09",
+    "notes": "14 member units. Operational; previous exceedances in nitrates and phosphates; latest report 27.08.2024 shows sulphide above standards and unusually high residual chlorine (216 mg/L); tertiary units (softener, degasser, RO, MEE) on trial after a Board inspection on 14.02.2024. Kakkanad drains via the Kadambrayar/Chitrapuzha system toward Vembanad, not the Periyar main stem — the source lists it among Ernakulam CETPs in the basin region, but its treated effluent is NOT a Periyar discharge on the evidence in this file. Receiving water body not named in the source."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.399406,
+     10.017928
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hindustan Insecticides Ltd (HIL), Udyogamandal (CLOSED)",
+    "industry_type": "pesticides — DDT, endosulfan, HCH/BHC (closed; Government of India undertaking)",
+    "town": "Eloor",
+    "state": "Kerala",
+    "drain_name": "Kuzhikandam thodu (tributary stream to the Periyar)",
+    "effluent_mld": "",
+    "effluent_source": "No published effluent volume found; plant permanently shut down — its load is legacy contamination, not a current discharge",
+    "coord_status": "plotted at the Udyogamandal locality point (Nominatim 10.0673N, 76.3091E); the plant stands in the Eloor–Udyogamandal industrial area",
+    "source_name": "Kerala High Court, Periyar Malineekarana Virudha Samithi v State of Kerala (Live Law report, 18 December 2025: Centre's permission for a temporary ETP on HIL land)",
+    "source_url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-temporary-etp-udyogamandal-continued-pollution-of-periyar-513776",
+    "as_of": "2025-12",
+    "notes": "CLOSED — operations permanently shut down. Greenpeace investigation of the HIL plant found \"substantial contamination of the Kuzhikandam thodu creek with DDT, Endosulfan, HCH (BHC) and a wide range of other hazardous organo-chlorine chemicals\" with ongoing release (NGT order 27 May 2022, §7). KSPCB sample tests of 14 Oct 2006 found DDT and endosulfan in Kuzhikandam creek 15–20x the permissible limit (NGT order, §8). On 18 December 2025 the Kerala High Court recorded that the Centre (Ministry of Chemicals & Fertilisers, order 15 Dec 2025) has permitted Kerala to use 75 cents (0.75 acre) of HIL land at Udyogamandal for a TEMPORARY ETP for 10 years to clean Kuzhikandam thodu; KSPCB has ~Rs 60 crore available but the Centre's ~40% share has lapsed. The court noted the Periyar \"still remains polluted and contaminated\". No effluent volume for the plant's operating years is published anywhere found — effluent_mld blank."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3091207,
+     10.0672964
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Travancore Cochin Chemicals Ltd (TCC), Udyogamandal",
+    "industry_type": "caustic soda / chlorine — sodium hydroxide, chlorine, HCl, sodium hypochlorite (Red, Large)",
+    "town": "Eloor",
+    "state": "Kerala",
+    "drain_name": "River Periyar at Eloor (discharge status per the 2010 action plan — see notes)",
+    "effluent_mld": "",
+    "effluent_source": "No published effluent volume found; the KSPCB Action Plan (2010, Annexure 2B) records the unit's water-pollution control but no effluent quantity in the pages read",
+    "coord_status": "plotted at the Udyogamandal locality point (Nominatim 10.0673N, 76.3091E); the plant stands in the Eloor–Udyogamandal industrial area",
+    "source_name": "Kerala State Pollution Control Board — Action Plan for Greater Kochi Area (2010), Annexure 2B (industries in Eloor–Edayar area)",
+    "source_url": "https://www.yumpu.com/en/document/view/32657995/kerala-state-pollution-control-board-central-pollution-/61",
+    "as_of": "2010",
+    "notes": "Products: sodium hydroxide 175 t/day, chlorine 48 t/day, HCl 376 t/day, sodium hypochlorite 45 t/day. Action Plan Annexure 2B row 1: membrane cell process; settling tank, pH correction, septic tank and soak pit for sewage; \"satisfactory\". The action plan table records \"Nil\" against a chlorine/sodium-chloride discharge column in the pages read — that \"Nil\" is a single garbled OCR cell, NOT relied on here as a zero-discharge claim. No effluent volume is published for TCC anywhere found — effluent_mld blank. TCC is one of the oldest Eloor units and appears in the 2007 writ petition's list of polluters."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3091207,
+     10.0672964
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayar Zinc Ltd (formerly Binani Zinc Ltd), Binanipuram (CLOSED)",
+    "industry_type": "metallurgical — zinc production (closed / abandoned plant)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "River Periyar bank at Binanipuram (no discharge figure; the risk is the stockpiled hazardous waste)",
+    "effluent_mld": "",
+    "effluent_source": "No published effluent volume found; plant closed/abandoned — its load is stockpiled hazardous waste, not a current discharge",
+    "coord_status": "plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the plant stands at Binanipuram on the Periyar bank",
+    "source_name": "Kerala High Court, P.E. Shamsudheen v Kerala State Pollution Control Board, WP(C) 22772/2018, judgment 13 December 2021",
+    "source_url": "http://indiankanoon.org/doc/37689619/",
+    "as_of": "2021-12",
+    "notes": "CLOSED / virtually abandoned zinc plant on the banks of the Periyar at Binanipuram. Kerala High Court WP(C) 22772/2018 (P.E. Shamsudheen, public interest litigation, judgment 13 Dec 2021) sought removal and disposal of hazardous substances stored in the abandoned plant \"posing danger to the life and safety of neighborhood, public, and environment\". No effluent volume is published anywhere found — effluent_mld blank. The plant's operating-era discharges are not quantified in the sources read."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sree Sakthi Paper Mills Ltd, Edayar (CLOSED by KSPCB)",
+    "industry_type": "pulp & paper — kraft paper, 180 TPD (65700 TPA)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "drain_name": "River Periyar at Edayar (closure notice for effluent discharge to the Periyar)",
+    "effluent_mld": "",
+    "effluent_source": "No published effluent volume found; KSPCB closure notice for effluent discharge to the Periyar",
+    "coord_status": "plotted at the Binanipuram (Edayar IDA) town point (Nominatim 10.0842N, 76.3065E); the mill stands at Edayar",
+    "source_name": "Kerala State Pollution Control Board — closure notice to Sree Sakthi Paper Mills Ltd, Edayar (reported, India Environment Portal); Kerala High Court, K.K. Muhammed Iqbal v KSPCB, judgment 7 July 2022",
+    "source_url": "",
+    "as_of": "n.d.",
+    "notes": "KSPCB ordered the unit to close down and halt all process/production activities resulting in effluents discharging into the Periyar, rejecting the company's explanation (closure notice, reported by India Environment Portal — the notice date was not established from the sources read, so as_of is \"n.d.\"). The mill was engaged in kraft paper manufacture at 180 TPD; consent orders in 2007, 2010 and 2013 classed it \"Medium Scale\", renewed 6 Apr 2016 as \"Large Scale\" (Kerala HC, K.K. Muhammed Iqbal, 7 Jul 2022). Pulp and paper (30 TPD and above) is one of the 17 categories of highly polluting industries. No effluent volume is published anywhere found — effluent_mld blank."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3064567,
+     10.0842233
+    ]
+   }
+  }
+ ]
+}

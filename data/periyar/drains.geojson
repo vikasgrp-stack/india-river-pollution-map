@@ -1,0 +1,1457 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Amrutha Sag Pharma Drain",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1,382,400 L/day; BOD 100 mg/l, COD 320 mg/l (KSPCB Action Plan 2019, Table 3). KSPCB later monitoring at the same facility drain (Table 5) gives BOD 120 mg/l — recorded as the alternate in the notes. [plotted at the KSPCB-published Table 5 sampling point for this facility drain]",
+    "flow_mld": "1.3824",
+    "bod_load_tpd": "0.14",
+    "bod_mg_l": 100.0,
+    "cod_mg_l": 320.0,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Action Plan for the Rejuvenation of Polluted River Stretch of River Periyar — Alwaye-Eloor to Kalamassery (Priority V), 30 May 2019, Table 3 (Drains — Domestic & Industrial), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), p. 26",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.312,
+     10.07461
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pathalam Bridge Drain",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 617,143 L/day; BOD 360 mg/l, COD 1,120 mg/l (KSPCB Action Plan 2019, Table 3). Two further KSPCB readings at Pathalam Bridge give BOD 305 mg/l (sewerage pipe, Table 4) and 240 mg/l (Eloor side, Table 5) — recorded as alternates in the notes; they may be the same or adjacent outfalls sampled at different times. [plotted at the KSPCB-published Table 5 Eloor-side point at the bridge]",
+    "flow_mld": "0.617143",
+    "bod_load_tpd": "0.22",
+    "bod_mg_l": 360.0,
+    "cod_mg_l": 1120.0,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Action Plan for the Rejuvenation of Polluted River Stretch of River Periyar — Alwaye-Eloor to Kalamassery (Priority V), 30 May 2019, Table 3 (Drains — Domestic & Industrial), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), p. 26",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.31786,
+     10.08097
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Aluva Thoittumugham Drain",
+    "town": "Aluva",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 5,456,842 L/day; BOD 160 mg/l, COD 480 mg/l (KSPCB Action Plan 2019, Table 3). [plotted at Aluva town — outfall not resolved in the geocoder]",
+    "flow_mld": "5.456842",
+    "bod_load_tpd": "0.87",
+    "bod_mg_l": 160.0,
+    "cod_mg_l": 480.0,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Action Plan for the Rejuvenation of Polluted River Stretch of River Periyar — Alwaye-Eloor to Kalamassery (Priority V), 30 May 2019, Table 3 (Drains — Domestic & Industrial), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), p. 26",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.36417,
+     10.10714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Asramam Road Drain",
+    "town": "Aluva",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1,944,000 L/day; BOD 280 mg/l, COD 880 mg/l (KSPCB Action Plan 2019, Table 3). [plotted at Aluva town — outfall not resolved in the geocoder]",
+    "flow_mld": "1.944",
+    "bod_load_tpd": "0.54",
+    "bod_mg_l": 280.0,
+    "cod_mg_l": 880.0,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Action Plan for the Rejuvenation of Polluted River Stretch of River Periyar — Alwaye-Eloor to Kalamassery (Priority V), 30 May 2019, Table 3 (Drains — Domestic & Industrial), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), p. 26",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.36417,
+     10.10714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Aluva Market Drain (Jewel River Woods Flat)",
+    "town": "Aluva",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1,024,000 L/day; BOD 420 mg/l, COD 1,280 mg/l (KSPCB Action Plan 2019, Table 3). KSPCB later monitoring 'near Aluva Market' (Table 4) gives BOD 4.2 mg/l at the same published coordinates — recorded as the alternate in the notes. [plotted at the KSPCB-published Table 4 sampling point near Aluva Market]",
+    "flow_mld": "1.024",
+    "bod_load_tpd": "0.43",
+    "bod_mg_l": 420.0,
+    "cod_mg_l": 1280.0,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Action Plan for the Rejuvenation of Polluted River Stretch of River Periyar — Alwaye-Eloor to Kalamassery (Priority V), 30 May 2019, Table 3 (Drains — Domestic & Industrial), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), p. 26",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3493685,
+     10.1116841
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hotel Periyar Drain",
+    "town": "Aluva",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 315,977 L/day; BOD 340 mg/l, COD 1,040 mg/l (KSPCB Action Plan 2019, Table 3). [plotted at Aluva town — outfall not resolved in the geocoder]",
+    "flow_mld": "0.315977",
+    "bod_load_tpd": "0.11",
+    "bod_mg_l": 340.0,
+    "cod_mg_l": 1040.0,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Action Plan for the Rejuvenation of Polluted River Stretch of River Periyar — Alwaye-Eloor to Kalamassery (Priority V), 30 May 2019, Table 3 (Drains — Domestic & Industrial), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), p. 26",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.36417,
+     10.10714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Puthalam Kadavu Drain",
+    "town": "Aluva",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 348,365 L/day; BOD 120 mg/l, COD 400 mg/l (KSPCB Action Plan 2019, Table 3). [plotted at Aluva town — outfall not resolved in the geocoder]",
+    "flow_mld": "0.348365",
+    "bod_load_tpd": "0.04",
+    "bod_mg_l": 120.0,
+    "cod_mg_l": 400.0,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Action Plan for the Rejuvenation of Polluted River Stretch of River Periyar — Alwaye-Eloor to Kalamassery (Priority V), 30 May 2019, Table 3 (Drains — Domestic & Industrial), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), p. 26",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.36417,
+     10.10714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Thoombungal Thodu",
+    "town": "Kalamassery",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "Muttar",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 6,912,000 L/day; BOD 300 mg/l, COD 960 mg/l (KSPCB Action Plan 2019, Table 3). The largest BOD load in this file (2.07 TPD). KSPCB monitoring at the SCMS School point on this thodu (Table 4) gives BOD 5 mg/l — recorded as the alternate in the notes. [plotted at the KSPCB-published Table 4 SCMS School monitoring point on this thodu]",
+    "flow_mld": "6.912",
+    "bod_load_tpd": "2.07",
+    "bod_mg_l": 300.0,
+    "cod_mg_l": 960.0,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Action Plan for the Rejuvenation of Polluted River Stretch of River Periyar — Alwaye-Eloor to Kalamassery (Priority V), 30 May 2019, Table 3 (Drains — Domestic & Industrial), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), p. 26",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3242,
+     10.0661
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edapally Thodu",
+    "town": "Edappally",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 9,953,280 L/day; BOD 180 mg/l, COD 560 mg/l (KSPCB Action Plan 2019, Table 3). The largest flow in this file (9.95 MLD). The Action Plan lists it among the drains of the Alwaye-Eloor to Kalamassery stretch, but its exact confluence with the Periyar is not stated in the plan — recorded as a gap. [plotted at Edappally town — outfall not resolved in the geocoder]",
+    "flow_mld": "9.95328",
+    "bod_load_tpd": "1.79",
+    "bod_mg_l": 180.0,
+    "cod_mg_l": 560.0,
+    "data_status": "measured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Action Plan for the Rejuvenation of Polluted River Stretch of River Periyar — Alwaye-Eloor to Kalamassery (Priority V), 30 May 2019, Table 3 (Drains — Domestic & Industrial), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), p. 26",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.30918,
+     10.02674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pathalam Bridge - Sewerage Pipe",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Domestic",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 305 mg/l, DO 9.1 mg/l, pH 6.5, EC 161 uS/cm, total coliform 800 MPN/100 ml (KSPCB monitoring, Table 4; Edayar stretch). No flow published, so no load is computed. Possibly the same or an adjacent outfall to the Table 3 Pathalam Bridge drain (BOD 360) — see notes. [plotted at KSPCB-published coordinates; note these lie ~4 km south of Pathalam Bridge as geocoded — taken as published]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 305.0,
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB drain-outfall monitoring, Table 4 (Drains — Discharge quality), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), p. 28",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3185,
+     10.0413
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayattu Chaal",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "Muttar",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 120 mg/l, DO 7.9 mg/l, pH 5.8, total coliform 300 MPN/100 ml (KSPCB monitoring, Table 4; Muttar River stretch). No flow published, so no load is computed. The Table 5 entry 'Edayattuchal' at different coordinates gives BOD 500 mg/l — recorded as the alternate in the notes. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 120.0,
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB drain-outfall monitoring, Table 4 (Drains — Discharge quality), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), p. 28",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3181,
+     10.0531
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "SCMS School Drain (Thumbungal Thodu)",
+    "town": "Kalamassery",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "Muttar",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 5 mg/l, DO 7.4 mg/l, pH 6, total coliform 200 MPN/100 ml (KSPCB monitoring, Table 4; Muttar River stretch). Monitoring point on the Thumbungal (Thoombungal) Thodu — the Table 3 Thoombungal Thodu row carries that thodu's flow and load. No flow published for this point, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 5.0,
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB drain-outfall monitoring, Table 4 (Drains — Discharge quality), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), p. 28",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3242,
+     10.0661
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain near Aluva Market",
+    "town": "Aluva",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 4.2 mg/l, COD 56 mg/l, DO 6.1 mg/l, pH 6.93, total coliform >100 MPN/100 ml (KSPCB monitoring, Table 4; Kalady stretch). No flow published, so no load is computed. Sharply lower BOD than the Table 3 Aluva Market drain (420 mg/l) at the same published coordinates — recorded as the alternate in the notes; the two samples are evidently from different rounds or points. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 4.2,
+    "cod_mg_l": 56.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB drain-outfall monitoring, Table 4 (Drains — Discharge quality), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), p. 28",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3493685,
+     10.1116841
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Onji Thodu",
+    "town": "Aluva",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 4 mg/l, DO 7 mg/l, pH 6.51, total coliform >100 MPN/100 ml (KSPCB monitoring, Table 4; Kalady stretch). No flow published, so no load is computed. The Table 5 'Onjithodu' at different coordinates gives BOD 220 mg/l — recorded as the alternate in the notes; the two may be two points on one thodu system. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 4.0,
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB drain-outfall monitoring, Table 4 (Drains — Discharge quality), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), p. 28",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3186315,
+     10.1012377
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain between Alpha Crumb Rubber & Malaya Rubtech",
+    "town": "Edayar",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 420 mg/l, COD 1,680 mg/l, DO 0 mg/l, pH 6.9, EC 13,790 uS/cm, chloride 3,500 mg/l, total coliform 7,000 CFU/100 ml, faecal coliform 1,000 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Annexure remark: 'Industrial drain joining Periyar (U/S Pathalam Bund)'. No flow published, so no load is computed. [plotted at KSPCB-published coordinates — the same published coordinates as the Drain at Pazhampillythuruth Bridge; taken as published]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 420.0,
+    "cod_mg_l": 1680.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.31517,
+     10.07989
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain inside CMRL (East Side)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No water-quality data published at all (all parameters '–' in Table 5 / Annexure 1). Annexure remark: 'Only sediment sample collected'. No flow or BOD, so no load is computed. [plotted at KSPCB-published coordinates — the same published coordinates as the Drain at Ryan School; taken as published]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.31364,
+     10.07803
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain inside Srisakthi Paper Mill Compound (East Side)",
+    "town": "Edayar",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No water-quality data published at all (all parameters '–' in Table 5 / Annexure 1). Annexure remark: 'Sediment sample only; red coloured sediments'. No flow or BOD, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.31492,
+     10.07933
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain joining upstream near Navigation Channel, Pathalam Bund",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 180 mg/l, COD 720 mg/l, DO 0.9 mg/l, pH 6.1, EC 14,330 uS/cm, chloride 4,200 mg/l, total coliform 2,400 CFU/100 ml, faecal coliform 700 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Nature of water body: irrigation canal. Annexure remark: 'Connects Periyar River & Edayattuchal paddy fields'. No flow published, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 180.0,
+    "cod_mg_l": 720.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.30903,
+     10.07703
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain near Marksmen Marine Products (Downstream of Pathalam Bund)",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No BOD or COD published ('–' in Table 5 / Annexure 1); chloride 4,800 mg/l, total coliform 3,000 CFU/100 ml, faecal coliform 800 CFU/100 ml. Annexure remark: 'Storm water drain of IDA'. No flow or BOD, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.30858,
+     10.07706
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Storm Water Drain of Indogerman",
+    "town": "Edayar",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 440 mg/l, COD 1,760 mg/l, DO 0 mg/l, pH 6.3, EC 3,594 uS/cm, chloride 750 mg/l (KSPCB, Table 5 / Annexure 1). Annexure remark: 'Sample collected from delay pond'. No flow published, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 440.0,
+    "cod_mg_l": 1760.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.30197,
+     10.07811
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Edayattuchal",
+    "town": "Edayar",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 500 mg/l, COD 1,840 mg/l, DO 3.6 mg/l, pH 6.5, EC 2,433 uS/cm, chloride 920 mg/l, total coliform 1,700 CFU/100 ml, faecal coliform 300 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Small stream. Annexure remark: 'Originates from paddy fields; industrial influence'. No flow published, so no load is computed. The Table 4 'Edayattu Chaal' at different coordinates gives BOD 120 mg/l — recorded as the alternate in the notes. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 500.0,
+    "cod_mg_l": 1840.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.30133,
+     10.09186
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Onjithodu",
+    "town": "Edayar",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 220 mg/l, COD 880 mg/l, DO 4.2 mg/l, pH 6.4, EC 3,902 uS/cm, chloride 980 mg/l, total coliform 1,700 CFU/100 ml, faecal coliform 200 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Medium stream. Annexure remark: 'Flows through residential areas'. No flow published, so no load is computed. The Table 4 'Onji Thodu' at different coordinates gives BOD 4 mg/l — recorded as the alternate in the notes; the two may be two points on one thodu system. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 220.0,
+    "cod_mg_l": 880.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.29017,
+     10.09947
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Stream near Pallathunadupalam (Adichilikadavu)",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 420 mg/l, COD 1,600 mg/l, DO 2.6 mg/l, pH 6.5, EC 21,050 uS/cm, chloride 5,800 mg/l, total coliform 3,500 CFU/100 ml, faecal coliform 400 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Small stream. Annexure remark: 'Reverse flow during high tide'. No flow published, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 420.0,
+    "cod_mg_l": 1600.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.27986,
+     10.09364
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "D-Drain, FACT UD",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 420 mg/l, COD 1,680 mg/l, DO 1.9 mg/l, pH 6.8, EC 4,897 uS/cm, chloride 1,500 mg/l, phosphate 2.555 mg/l (KSPCB, Table 5 / Annexure 1). Storm water drain. Annexure remark: 'Sample from delay pond'. No flow published, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 420.0,
+    "cod_mg_l": 1680.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.30214,
+     10.07633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "C-Drain, FACT UD",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 320 mg/l, COD 1,040 mg/l, DO 2.3 mg/l, pH 5.1, EC 3,281 uS/cm, chloride 890 mg/l, total coliform 3,800 CFU/100 ml, faecal coliform 600 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Storm water drain. Annexure remark: 'No flow; delay pond sample'. No flow published, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 320.0,
+    "cod_mg_l": 1040.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.30017,
+     10.07828
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "O4-Drain, TCC",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 540 mg/l, COD 1,840 mg/l, DO 2.8 mg/l, pH 6.2, EC 14,340 uS/cm, chloride 3,400 mg/l (KSPCB, Table 5 / Annexure 1). Storm water drain. Annexure remark: 'Authorised discharge; zero liquid discharge unit'. No flow published, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 540.0,
+    "cod_mg_l": 1840.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.30639,
+     10.0755
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain at Pathalam Bridge - Eloor Side",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 240 mg/l, COD 880 mg/l, DO 0 mg/l, pH 6.2, EC 10,930 uS/cm, chloride 3,100 mg/l, phosphate 2.491 mg/l, total coliform 4,100 CFU/100 ml, faecal coliform 700 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Storm water drain. Annexure remark: 'Domestic sewage influence'. No flow published, so no load is computed. Possibly the same or an adjacent outfall to the Table 3 Pathalam Bridge drain (BOD 360) — see notes. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 240.0,
+    "cod_mg_l": 880.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.31786,
+     10.08097
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "E-Drain, FACT PD",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "Muttar",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 640 mg/l, COD 2,160 mg/l, DO 1.3 mg/l, pH 5.1, EC 11,100 uS/cm, chloride 3,600 mg/l, total coliform 2,600 CFU/100 ml, faecal coliform 400 CFU/100 ml (KSPCB, Table 5 / Annexure 1). The highest BOD of any drain in this file. Storm water drain. Annexure remark: 'Joins Muttar River'. No flow published, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 640.0,
+    "cod_mg_l": 2160.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.29072,
+     10.07006
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Unthithodu",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "Muttar",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 80 mg/l, COD 224 mg/l, DO 3 mg/l, pH 6, EC 6,022 uS/cm, chloride 1,800 mg/l, total coliform 1,900 CFU/100 ml, faecal coliform 300 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Stream / drain. Annexure remark: 'Major tributary to Muttar River'. One of the four thodus in NGT OA 396/2013; also called Panachithodu — the two names are one thodu, so there is no separate Panachithodu row. No flow published, so no load is computed. [plotted at KSPCB-published coordinates — the same published coordinates as the Drain at Eloor Ferry Road; taken as published]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 80.0,
+    "cod_mg_l": 224.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.28697,
+     10.07292
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain at Eloor Ferry Road",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 140 mg/l, COD 336 mg/l, DO 2.7 mg/l, pH 6.2, EC 7,883 uS/cm, chloride 3,300 mg/l, total coliform 4,300 CFU/100 ml, faecal coliform 700 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Storm water drain. No flow published, so no load is computed. [plotted at KSPCB-published coordinates — the same published coordinates as Unthithodu; taken as published]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 140.0,
+    "cod_mg_l": 336.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.28697,
+     10.07292
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Stream at Palliyattukarakadavu",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "Muttar",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 120 mg/l, COD 360 mg/l, DO 2 mg/l, pH 6.3, EC 20,590 uS/cm, chloride 5,800 mg/l, total coliform 4,700 CFU/100 ml, faecal coliform 700 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Small stream. Annexure remark: 'Branch of Unthithodu'. No flow published, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 120.0,
+    "cod_mg_l": 360.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.28447,
+     10.07661
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain at Periyar Road, Varapoli",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 180 mg/l, COD 408 mg/l, DO 2.1 mg/l, pH 6.3, EC 19,620 uS/cm, chloride 5,200 mg/l, total coliform 3,600 CFU/100 ml, faecal coliform 500 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Annexure remark: 'Urban runoff'. No flow published, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 180.0,
+    "cod_mg_l": 408.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.28614,
+     10.07825
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain near Methanamkadavu",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 500 mg/l, COD 1,680 mg/l, DO 2.9 mg/l, pH 6.4, EC 19,560 uS/cm, chloride 6,100 mg/l, total coliform 3,600 CFU/100 ml, faecal coliform 500 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Annexure remark: 'Downstream of Pathalam Bund'. No flow published, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 500.0,
+    "cod_mg_l": 1680.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.28947,
+     10.09547
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain near Popular Lime Shell",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 160 mg/l, COD 368 mg/l, DO 1.2 mg/l, pH 6.9, EC 3,423 uS/cm, chloride 910 mg/l, total coliform 3,200 CFU/100 ml, faecal coliform 600 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Annexure remark: 'Industrial storm water'. No flow published, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 160.0,
+    "cod_mg_l": 368.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.29453,
+     10.06506
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "B-Drain, FACT PD",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 120 mg/l, COD 560 mg/l, DO 2 mg/l, pH 6, EC 4,030 uS/cm, chloride 1,100 mg/l, total coliform 1,900 CFU/100 ml, faecal coliform 300 CFU/100 ml (KSPCB, Table 5 / Annexure 1). No flow published, so no load is computed; its receiving water is not stated in the source. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 120.0,
+    "cod_mg_l": 560.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.29056,
+     10.06914
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Storm Water Drain of IRE",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 560 mg/l, COD 1,840 mg/l, DO 3.1 mg/l, pH 6.9, EC 35,470 uS/cm, chloride 6,500 mg/l (KSPCB, Table 5 / Annexure 1). No flow published, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 560.0,
+    "cod_mg_l": 1840.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2985,
+     10.08258
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain at Manjali Bridge",
+    "town": "Manjali",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 200 mg/l, COD 720 mg/l, DO 3.9 mg/l, pH 5.5, EC 2,121 uS/cm, chloride 790 mg/l, total coliform 900 CFU/100 ml, faecal coliform 100 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Annexure remark: 'Industrial storm water'. The northernmost drain in this file, on the Periyar upstream of Angamaly. No flow published, so no load is computed. [plotted at KSPCB-published coordinates]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 200.0,
+    "cod_mg_l": 720.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.46156,
+     10.28455
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain at Pazhampillythuruth Bridge",
+    "town": "Edayar",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 360 mg/l, COD 1,280 mg/l, DO 4.2 mg/l, pH 6, EC 53,310 uS/cm, chloride 13,900 mg/l, total coliform 2,100 CFU/100 ml, faecal coliform 200 CFU/100 ml (KSPCB, Table 5 / Annexure 1). Annexure remark: 'Industrial storm water'. No flow published, so no load is computed. [plotted at KSPCB-published coordinates — the same published coordinates as the drain between Alpha Crumb Rubber & Malaya Rubtech; taken as published]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 360.0,
+    "cod_mg_l": 1280.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.31517,
+     10.07989
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain at Ryan School",
+    "town": "Edayar",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "Muttar",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 160 mg/l, COD 640 mg/l, DO 4.4 mg/l, pH 6.3, EC 1,736 uS/cm, chloride 350 mg/l, total coliform 200 CFU/100 ml, faecal coliform NIL (KSPCB, Table 5 / Annexure 1). Annexure remark: 'Branch of Unthithodu'. No flow published, so no load is computed. [plotted at KSPCB-published coordinates — the same published coordinates as the Drain inside CMRL; taken as published]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 160.0,
+    "cod_mg_l": 640.0,
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "KSPCB, Water Quality of Additional Drains and Channels in Ernakulam District, Table 5 + Annexure 1 (Detailed Water Quality Analysis of Drains and Streams in Ernakulam District), as reproduced in cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), pp. 29-30, 128-129",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.31364,
+     10.07803
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kuzhikandam Thodu",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Industrial",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "One of the four thodus in NGT OA 396/2013 (with Panachithodu / Unthithodu and Pallipuram Chal) that lead to the Periyar. Greenpeace's investigation found the thodu heavily contaminated with DDT, endosulfan and HCH from Hindustan Insecticides Ltd., Udyogamandal; a CPCB preliminary study found DDT, endosulfan, chlorobenzenes and metals (Mn, V, Zn, Cr) in its soil, groundwater, sediments and surface water, and the thodu was one of four contaminated areas in the CPCB/NCEF remediation scope. No flow or BOD is published for the thodu itself — no load is computed. [plotted at Eloor town — outfall not resolved in the geocoder]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT, Southern Zone, Chennai, OA 396/2013 (SZ) (Shibu Manuel, Secretary, Green Action Force vs Govt. of India & Ors.) with OA 242/2016 & OA 262/2017 — orders 24.07.2020 and 27.05.2022",
+    "as_of": "2022"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3082,
+     10.06888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pallipuram Chal",
+    "town": "Eloor",
+    "state": "Kerala",
+    "source_type": "Mixed",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "One of the four thodus in NGT OA 396/2013 (with Kuzhikandam Thodu, Panachithodu and Unthithodu) that lead to the Periyar. No flow or BOD is published for the chal — no load is computed. [plotted at Eloor town — the exact outfall is unresolved; the geocoder's 'Pallipuram, Ernakulam' hit is Vypin Pallipuram, a different place, and was rejected]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "True",
+    "source": "NGT, Southern Zone, Chennai, OA 396/2013 (SZ) (Shibu Manuel, Secretary, Green Action Force vs Govt. of India & Ors.) with OA 242/2016 & OA 262/2017 — orders 24.07.2020 and 27.05.2022",
+    "as_of": "2022"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3082,
+     10.06888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nadayar Drain near Silver Spoon Restaurant",
+    "town": "Munnar",
+    "state": "Kerala",
+    "source_type": "Domestic",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 6.6 mg/l, coliform 1,600 CFU/100 ml (KSPCB; 'Room for Periyar' report, Irrigation Department, Kerala). In Munnar Grama Panchayat, near a resort establishment. No flow published and no coordinates published — no load is computed. [plotted at Munnar town — outfall not resolved in the geocoder]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 6.6,
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), section 4.5.2 (Details of Drains: Idukki District), p. 32; water quality from KSPCB and 'Room for Periyar' report (Irrigation Department, Kerala)",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.06252,
+     10.07426
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain behind Broad Bean Resort",
+    "town": "Munnar",
+    "state": "Kerala",
+    "source_type": "Domestic",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 1.8 mg/l, coliform 8,400 CFU/100 ml (KSPCB; 'Room for Periyar' report, Irrigation Department, Kerala). In Munnar Grama Panchayat, behind a resort establishment. No flow published and no coordinates published — no load is computed. [plotted at Munnar town — outfall not resolved in the geocoder]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 1.8,
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), section 4.5.2 (Details of Drains: Idukki District), p. 32; water quality from KSPCB and 'Room for Periyar' report (Irrigation Department, Kerala)",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.06252,
+     10.07426
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drain at Periyar River near Springdale Resort",
+    "town": "Vandiperiyar",
+    "state": "Kerala",
+    "source_type": "Domestic",
+    "river": "Periyar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "BOD 5.4 mg/l, coliform 4,200 CFU/100 ml (KSPCB; 'Room for Periyar' report, Irrigation Department, Kerala). In Vandiperiyar Grama Panchayat, at the Periyar near a resort establishment. No flow published and no coordinates published — no load is computed. [plotted at Vandiperiyar town — outfall not resolved in the geocoder]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 5.4,
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": null,
+    "population_2011": "",
+    "population_source": null,
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "cPeriyar (IIT Palakkad & NIT Calicut), Pollution Load & Pollution Mapping: Periyar, submitted to the National River Conservation Directorate (NRCD), September 2025 (revised July 2026), section 4.5.2 (Details of Drains: Idukki District), p. 32; water quality from KSPCB and 'Room for Periyar' report (Irrigation Department, Kerala)",
+    "as_of": "2025"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.08943,
+     9.57182
+    ]
+   }
+  }
+ ]
+}

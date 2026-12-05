@@ -1,0 +1,142 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 2999672,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 76.8760E/9.8258N) around the Periyar centreline: OSM relation 11778217 (Sivagiri hills, Idukki district to the Arabian Sea near Munambam, Ernakulam district, 260.7 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 4500,
+  "centreline_length_km": 260.7,
+  "cells_in_buffer": 5329,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": null,
+   "status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": null
+  }
+ },
+ "towns": [
+  {
+   "town": "Vandiperiyar",
+   "state": "Kerala",
+   "population_2011": 22978,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Neriamangalam",
+   "state": "Kerala",
+   "population_2011": 15994,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kothamangalam",
+   "state": "Kerala",
+   "population_2011": 38837,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Thodupuzha",
+   "state": "Kerala",
+   "population_2011": 52045,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Muvattupuzha",
+   "state": "Kerala",
+   "population_2011": 30397,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Perumbavoor",
+   "state": "Kerala",
+   "population_2011": 28110,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Malayattoor",
+   "state": "Kerala",
+   "population_2011": 14494,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kalady",
+   "state": "Kerala",
+   "population_2011": 20380,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Angamaly",
+   "state": "Kerala",
+   "population_2011": 33465,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Aluva",
+   "state": "Kerala",
+   "population_2011": 22428,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Cheranalloor",
+   "state": "Kerala",
+   "population_2011": 30594,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kalamassery",
+   "state": "Kerala",
+   "population_2011": 71038,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Eloor",
+   "state": "Kerala",
+   "population_2011": 31468,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "North Paravur",
+   "state": "Kerala",
+   "population_2011": 31503,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kochi",
+   "state": "Kerala",
+   "population_2011": 633553,
+   "basis": "Census 2011 (M Corp. + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": 2119724
+  }
+ ],
+ "towns_note": "Towns filled row for row from people.csv (15 towns, Census 2011 town-proper figures). Kochi urban_agglomeration_2011 is the Kochi UA total (2,119,724) for reference; the town row itself uses the M Corp. + OG figure (633,553), not the UA. All other towns have no urban agglomeration figure recorded."
+}

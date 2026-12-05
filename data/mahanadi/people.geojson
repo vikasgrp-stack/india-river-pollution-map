@@ -1,0 +1,830 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sihawa",
+    "state": "Chhattisgarh",
+    "population_2011": 3359,
+    "population_basis": "Census 2011 (village)",
+    "area_km2": 5.51,
+    "population_density_per_sqkm": 609.6,
+    "literacy_pct": 79.78,
+    "sex_ratio": 1062,
+    "urban_pct": 0.0,
+    "rural_pct": 100.0,
+    "urban_rural_basis": "Census 2011 (village; rural)",
+    "livelihoods": "{\"cultivators_pct\": 33.6, \"agricultural_labourers_pct\": 45.3, \"household_industry_pct\": 1.8, \"other_workers_pct\": 19.2, \"basis\": \"Dhamtari district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators a third; other work about a fifth.\"}",
+    "mla_name": "Ambika Markam",
+    "mla_party": "INC",
+    "constituency": "Sihawa (ST)",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta Chhattisgarh Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Chhattisgarh Assembly Election 2023)",
+    "coord_source": "Geocode lookup (Nominatim village match)",
+    "notes": "Sihawa — Census town code 447273, Dhamtari district (2011 geography where noted), on the main stem (source village). Population 3,359 (M 1,629 / F 1,730); effective literacy 79.78% (literates 2,340). Area 5.51 km2 (DCHB Part B). MLA: Sihawa (ST) — Ambika Markam (INC), 2023. Sihawa is the village at the Mahanadi's source (Sihawa Hills, Nagri tehsil); ~0.3 km from the river. SC 352, ST 936. Area 551.16 ha (DCHB Dhamtari Part B village PCA). MLA: Sihawa (ST) covers the Nagri/Sihawa area — Tier 2 mapping (block reasoning; no single source names the village's AC).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.9154,
+     20.3107
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dhamtari",
+    "state": "Chhattisgarh",
+    "population_2011": 101677,
+    "population_basis": "Census 2011 (M + OG)",
+    "area_km2": 34.94,
+    "population_density_per_sqkm": 2910.0,
+    "literacy_pct": 85.31,
+    "sex_ratio": 1001,
+    "urban_pct": 18.65,
+    "rural_pct": 81.35,
+    "urban_rural_basis": "Dhamtari district, Census 2011 (urban 18.65%)",
+    "livelihoods": "{\"cultivators_pct\": 33.6, \"agricultural_labourers_pct\": 45.3, \"household_industry_pct\": 1.8, \"other_workers_pct\": 19.2, \"basis\": \"Dhamtari district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators a third; other work about a fifth.\"}",
+    "mla_name": "Onkar Sahu",
+    "mla_party": "INC",
+    "constituency": "Dhamtari",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta Chhattisgarh Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Chhattisgarh Assembly Election 2023)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Dhamtari — Census town code 802052, Dhamtari district (2011 geography where noted), on the main stem. Population 101,677 (M 50,807 / F 50,870); effective literacy 85.31% (literates 76,800). Area 34.94 km2 (DCHB Part B). MLA: Dhamtari — Onkar Sahu (INC), 2023. Dhamtari (M + OG), Census town code 802052; town-proper excl. OG 89,860. On the Mahanadi main stem. Area 34.94 km2 (DCHB Dhamtari Part B). Nominatim first hit (~20.53, 81.72) is ~20 km off — Wikipedia used.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.55,
+     20.71
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Rajim",
+    "state": "Chhattisgarh",
+    "population_2011": 14090,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": 10.07,
+    "population_density_per_sqkm": 1399.2,
+    "literacy_pct": 82.1,
+    "sex_ratio": 1010,
+    "urban_pct": 36.5,
+    "rural_pct": 63.5,
+    "urban_rural_basis": "Raipur district, Census 2011 (urban 36.5%)",
+    "livelihoods": "{\"cultivators_pct\": 21.8, \"agricultural_labourers_pct\": 40.3, \"household_industry_pct\": 1.9, \"other_workers_pct\": 35.9, \"basis\": \"Raipur district (2011 geography), Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about three-fifths of work — agricultural labourers two-fifths, cultivators a fifth; other work just over a third.\"}",
+    "mla_name": "Rohit Sahu",
+    "mla_party": "BJP",
+    "constituency": "Rajim",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta Chhattisgarh Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Chhattisgarh Assembly Election 2023)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Rajim — Census town code 802037, Raipur district (2011 geography where noted), on the main stem. Population 14,090 (M 7,011 / F 7,079); effective literacy 82.1% (literates 10,046). Area 10.07 km2 (DCHB Part B). MLA: Rajim — Rohit Sahu (BJP), 2023. Rajim (NP), Census town code 802037, Raipur district (2011 geography; Gariaband district formed 2012). At the Mahanadi-Mahanadi/Pairi confluence (Triveni Sangam). Area 10.07 km2 (DCHB Raipur Part B).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.8817,
+     20.965
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Arang",
+    "state": "Chhattisgarh",
+    "population_2011": 19091,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": 23.49,
+    "population_density_per_sqkm": 812.7,
+    "literacy_pct": 80.39,
+    "sex_ratio": 978,
+    "urban_pct": 36.5,
+    "rural_pct": 63.5,
+    "urban_rural_basis": "Raipur district, Census 2011 (urban 36.5%)",
+    "livelihoods": "{\"cultivators_pct\": 21.8, \"agricultural_labourers_pct\": 40.3, \"household_industry_pct\": 1.9, \"other_workers_pct\": 35.9, \"basis\": \"Raipur district (2011 geography), Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about three-fifths of work — agricultural labourers two-fifths, cultivators a fifth; other work just over a third.\"}",
+    "mla_name": "Guru Khushwant Saheb",
+    "mla_party": "BJP",
+    "constituency": "Arang (SC)",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta Chhattisgarh Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Chhattisgarh Assembly Election 2023)",
+    "coord_source": "Geocode lookup (Nominatim town match)",
+    "notes": "Arang — Census town code 802029, Raipur district (2011 geography where noted), on the main stem. Population 19,091 (M 9,651 / F 9,440); effective literacy 80.39% (literates 13,349). Area 23.49 km2 (DCHB Part B). MLA: Arang (SC) — Guru Khushwant Saheb (BJP), 2023. Arang (NP), Census town code 802029, Raipur district. On the Mahanadi main stem, ~0.4 km. Area 23.49 km2 (DCHB Raipur Part B). No Wikipedia coordinate — Nominatim town match used.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.966,
+     21.1986
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sirpur",
+    "state": "Chhattisgarh",
+    "population_2011": 1467,
+    "population_basis": "Census 2011 (village)",
+    "area_km2": 3.73,
+    "population_density_per_sqkm": 393.3,
+    "literacy_pct": 72.83,
+    "sex_ratio": 961,
+    "urban_pct": 0.0,
+    "rural_pct": 100.0,
+    "urban_rural_basis": "Census 2011 (village; rural)",
+    "livelihoods": "{\"cultivators_pct\": 27.9, \"agricultural_labourers_pct\": 55.7, \"household_industry_pct\": 1.2, \"other_workers_pct\": 15.2, \"basis\": \"Mahasamund district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers over half, cultivators over a quarter; other work about a sixth.\"}",
+    "mla_name": "Yogeshwar Raju Sinha",
+    "mla_party": "BJP",
+    "constituency": "Mahasamund",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta Chhattisgarh Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Chhattisgarh Assembly Election 2023)",
+    "coord_source": "Geocode lookup (Nominatim village match)",
+    "notes": "Sirpur — Census town code 446093, Mahasamund district (2011 geography where noted), on the main stem. Population 1,467 (M 748 / F 719); effective literacy 72.83% (literates 914). Area 3.73 km2 (DCHB Part B). MLA: Mahasamund — Yogeshwar Raju Sinha (BJP), 2023. Sirpur village, Mahasamund tehsil, Census village code 446093 — site of the Laxman Temple, on the Mahanadi main stem. Area 373.22 ha (DCHB Mahasamund Part B village PCA). A different Sirpur village in Saraipali tehsil (pop 619) and censusindia2011.com's 1,362 figure are NOT this village — 1,467 is agreed by Wikipedia, vill.co.in, census2011.co.in and onefivenine.com. MLA: Mahasamund AC covers Mahasamund block — Tier 2 mapping.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.1847,
+     21.347
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Shivrinarayan",
+    "state": "Chhattisgarh",
+    "population_2011": 9707,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": 7.69,
+    "population_density_per_sqkm": 1262.3,
+    "literacy_pct": 81.08,
+    "sex_ratio": 941,
+    "urban_pct": 13.9,
+    "rural_pct": 86.1,
+    "urban_rural_basis": "Janjgir-Champa district, Census 2011 (urban 13.9%)",
+    "livelihoods": "{\"cultivators_pct\": 33.2, \"agricultural_labourers_pct\": 47.5, \"household_industry_pct\": 1.9, \"other_workers_pct\": 17.4, \"basis\": \"Janjgir-Champa district (2011 geography), Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators a third; other work under a fifth.\"}",
+    "mla_name": "Sheshraj Harvansh",
+    "mla_party": "INC",
+    "constituency": "Pamgarh (SC)",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta Chhattisgarh Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Chhattisgarh Assembly Election 2023)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Shivrinarayan — Census town code 801954, Janjgir-Champa district (2011 geography where noted), on the main stem. Population 9,707 (M 5,001 / F 4,706); effective literacy 81.08% (literates 6,850). Area 7.69 km2 (DCHB Part B). MLA: Pamgarh (SC) — Sheshraj Harvansh (INC), 2023. Shivrinarayan (NP), also spelled Sheorinarayan / Seorinarayan, Census town code 801954, Janjgir-Champa district. At the Triveni Dhara confluence of the Mahanadi, Shivnath and Jonk. Area 7.69 km2 (DCHB Janjgir-Champa Part B — row matches populationindia exactly). MLA: Shivrinarayan-tehsil villages (Singhul, Nagaridih) fall in Pamgarh AC — Tier 2 mapping. Nawagarh (NP, code 801953, pop 8,118) is a DIFFERENT town in the same tehsil and is excluded (inland).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.58,
+     21.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Chandrapur",
+    "state": "Chhattisgarh",
+    "population_2011": 7688,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": 6.32,
+    "population_density_per_sqkm": 1216.5,
+    "literacy_pct": 77.95,
+    "sex_ratio": 996,
+    "urban_pct": 13.9,
+    "rural_pct": 86.1,
+    "urban_rural_basis": "Janjgir-Champa district, Census 2011 (urban 13.9%)",
+    "livelihoods": "{\"cultivators_pct\": 33.2, \"agricultural_labourers_pct\": 47.5, \"household_industry_pct\": 1.9, \"other_workers_pct\": 17.4, \"basis\": \"Janjgir-Champa district (2011 geography), Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators a third; other work under a fifth.\"}",
+    "mla_name": "Ramkumar Yadav",
+    "mla_party": "INC",
+    "constituency": "Chandrapur",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta Chhattisgarh Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Chhattisgarh Assembly Election 2023)",
+    "coord_source": "Approximate (no Nominatim/Wikipedia coordinate found)",
+    "notes": "Chandrapur — Census town code 801962, Janjgir-Champa district (2011 geography where noted), on the main stem. Population 7,688 (M 3,852 / F 3,836); effective literacy 77.95% (literates 5,199). Area 6.32 km2 (DCHB Part B). MLA: Chandrapur — Ramkumar Yadav (INC), 2023. Chandrapur (NP), Census town code 801962, Janjgir-Champa district. On the Mahanadi main stem at the Mand confluence (Chandrahasini temple town). Area 6.32 km2 (DCHB Janjgir-Champa Part B — row matches populationindia exactly). Coordinate is approximate: Nominatim returns nothing and Wikipedia has no coordinate for this town; 21.73, 83.30 is the confluence position — verify on the map before use. MyNeta spells the MLA 'Ramkumar Yadav' (Wikipedia: 'Ram Kumar Yadav').",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.3,
+     21.73
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bilaigarh",
+    "state": "Chhattisgarh",
+    "population_2011": 5544,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": 3.68,
+    "population_density_per_sqkm": 1506.5,
+    "literacy_pct": 79.68,
+    "sex_ratio": 993,
+    "urban_pct": 16.49,
+    "rural_pct": 83.51,
+    "urban_rural_basis": "Raigarh district, Census 2011 (urban 16.49%)",
+    "livelihoods": "{\"cultivators_pct\": 30.2, \"agricultural_labourers_pct\": 46.9, \"household_industry_pct\": 1.4, \"other_workers_pct\": 21.5, \"basis\": \"Raigarh district (2011 geography), Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators nearly a third; other work about a fifth.\"}",
+    "mla_name": "Kavita Pran Lahrey",
+    "mla_party": "INC",
+    "constituency": "Bilaigarh (SC)",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta Chhattisgarh Assembly Election 2023 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Chhattisgarh Assembly Election 2023)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Bilaigarh — Census town code 802028, Raigarh district (2011 geography where noted), on the main stem (borderline, 8.8 km). Population 5,544 (M 2,782 / F 2,762); effective literacy 79.68% (literates 3,866). Area 3.68 km2 (DCHB Part B). MLA: Bilaigarh (SC) — Kavita Pran Lahrey (INC), 2023. Bilaigarh (NP), Census town code 802028, Raigarh district in 2011 (Sarangarh-Bilaigarh district formed 2022). ~8.8 km from the main stem (hand-drawn polyline, approximate) — borderline PASS of the 10 km corridor test; record the measurement. Area 3.68 km2 (DCHB Raigarh Part B).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     82.7167,
+     21.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Raipur",
+    "state": "Chhattisgarh",
+    "population_2011": 1027264,
+    "population_basis": "Census 2011 (M Corp. + OG)",
+    "area_km2": 155.7,
+    "population_density_per_sqkm": 6597.7,
+    "literacy_pct": 85.94,
+    "sex_ratio": 948,
+    "urban_pct": 36.5,
+    "rural_pct": 63.5,
+    "urban_rural_basis": "Raipur district, Census 2011 (urban 36.5%)",
+    "livelihoods": "{\"cultivators_pct\": 21.8, \"agricultural_labourers_pct\": 40.3, \"household_industry_pct\": 1.9, \"other_workers_pct\": 35.9, \"basis\": \"Raipur district (2011 geography), Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about three-fifths of work — agricultural labourers two-fifths, cultivators a fifth; other work just over a third.\"}",
+    "mla_name": "Sunil Kumar Soni",
+    "mla_party": "BJP",
+    "constituency": "Raipur City South",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia — Raipur City South Assembly constituency; by-election 13 Nov 2024 (ECI results via Wikipedia/UNI, 23 Nov 2024)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (2024 by-election)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Raipur — Census town code 802034, Raipur district (2011 geography where noted), on the Kharun tributary — FLAGGED basin town (35.5 km from main stem). Population 1,027,264 (M 527,365 / F 499,899); effective literacy 85.94% (literates 770,112). Area 155.7 km2 (DCHB Part B). MLA: Raipur City South — Sunil Kumar Soni (BJP), 2024. Raipur (M Corp. + OG), Census town code 802034. FLAGGED basin town: it sits on the Kharun tributary, ~35.5 km from the Mahanadi main stem — it FAILS the 10 km corridor test and is included only as the brief-named state-capital basin town, flagged, not as a river town. Town-proper excl. OG 1,010,433 (populationindia) vs 1,010,087 (Wikipedia) — 346-person variant, unresolved. Area 155.70 km2 (DCHB Raipur Part B). MLA: the city spans Raipur City North/South/West + Raipur Rural; City South is used. MyNeta 2023 winner Brijmohan Agrawal (BJP) resigned Jun 2024 after election to Lok Sabha; by-election 13 Nov 2024 won by Sunil Kumar Soni (BJP, 89,220 votes, margin 46,167).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.6306,
+     21.2444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sambalpur",
+    "state": "Odisha",
+    "population_2011": 189366,
+    "population_basis": "Census 2011 (M + OG)",
+    "area_km2": 49.75,
+    "population_density_per_sqkm": 3806.4,
+    "literacy_pct": 85.41,
+    "sex_ratio": 943,
+    "urban_pct": 29.59,
+    "rural_pct": 70.41,
+    "urban_rural_basis": "Sambalpur district, Census 2011 (urban 29.59%)",
+    "livelihoods": "{\"cultivators_pct\": 17.2, \"agricultural_labourers_pct\": 31.8, \"household_industry_pct\": 11.7, \"other_workers_pct\": 39.3, \"basis\": \"Sambalpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about half of work — agricultural labourers nearly a third, cultivators under a fifth; household industry about an eighth, other work nearly two-fifths.\"}",
+    "mla_name": "Jayanarayan Mishra",
+    "mla_party": "BJP",
+    "constituency": "Sambalpur",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Sambalpur — Census town code 801813, Sambalpur district (2011 geography where noted), on the main stem. Population 189,366 (M 97,460 / F 91,906); effective literacy 85.41% (literates 144,316). Area 49.75 km2 (DCHB Part B). MLA: Sambalpur — Jayanarayan Mishra (BJP), 2024. Sambalpur (M + OG), Census town code 801813. Town-proper excl. OG 184,000. On the Mahanadi main stem just below the Hirakud Dam. Area 49.75 km2 (DCHB Sambalpur Part B). Do NOT use Wikipedia's 335,761 (urban agglomeration) or the stale 183,383. Nominatim first hit (21.557, 84.153) is ~19 km east — Wikipedia used.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.97,
+     21.47
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Burla",
+    "state": "Odisha",
+    "population_2011": 46698,
+    "population_basis": "Census 2011 (NAC)",
+    "area_km2": 28.62,
+    "population_density_per_sqkm": 1631.7,
+    "literacy_pct": 85.68,
+    "sex_ratio": 973,
+    "urban_pct": 29.59,
+    "rural_pct": 70.41,
+    "urban_rural_basis": "Sambalpur district, Census 2011 (urban 29.59%)",
+    "livelihoods": "{\"cultivators_pct\": 17.2, \"agricultural_labourers_pct\": 31.8, \"household_industry_pct\": 11.7, \"other_workers_pct\": 39.3, \"basis\": \"Sambalpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about half of work — agricultural labourers nearly a third, cultivators under a fifth; household industry about an eighth, other work nearly two-fifths.\"}",
+    "mla_name": "Jayanarayan Mishra",
+    "mla_party": "BJP",
+    "constituency": "Sambalpur",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (Nominatim town match)",
+    "notes": "Burla — Census town code 801811, Sambalpur district (2011 geography where noted), on the main stem. Population 46,698 (M 23,669 / F 23,029); effective literacy 85.68% (literates 35,867). Area 28.62 km2 (DCHB Part B). MLA: Sambalpur — Jayanarayan Mishra (BJP), 2024. Burla (NAC), Census town code 801811. On the Mahanadi main stem at the Hirakud Dam's west end (VSSUT town). Area 28.62 km2 (DCHB Sambalpur Part B). Do NOT use the Globemetrics 'Burla 85,814' figure — that is a block-level figure, not the town. MLA: Sambalpur AC includes Sambalpur, Hirakud and Burla (Wikipedia — Sambalpur Assembly constituency).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.8789,
+     21.5021
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Hirakud",
+    "state": "Odisha",
+    "population_2011": 30207,
+    "population_basis": "Census 2011 (NAC)",
+    "area_km2": 11.13,
+    "population_density_per_sqkm": 2714.0,
+    "literacy_pct": 84.0,
+    "sex_ratio": 924,
+    "urban_pct": 29.59,
+    "rural_pct": 70.41,
+    "urban_rural_basis": "Sambalpur district, Census 2011 (urban 29.59%)",
+    "livelihoods": "{\"cultivators_pct\": 17.2, \"agricultural_labourers_pct\": 31.8, \"household_industry_pct\": 11.7, \"other_workers_pct\": 39.3, \"basis\": \"Sambalpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about half of work — agricultural labourers nearly a third, cultivators under a fifth; household industry about an eighth, other work nearly two-fifths.\"}",
+    "mla_name": "Jayanarayan Mishra",
+    "mla_party": "BJP",
+    "constituency": "Sambalpur",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Hirakud — Census town code 801810, Sambalpur district (2011 geography where noted), on the main stem. Population 30,207 (M 15,698 / F 14,509); effective literacy 84.0% (literates 22,423). Area 11.13 km2 (DCHB Part B). MLA: Sambalpur — Jayanarayan Mishra (BJP), 2024. Hirakud (NAC), Census town code 801810. The Hirakud Dam town on the Mahanadi main stem — featured as the river's defining structure. Area 11.13 km2 (DCHB Sambalpur Part B). MLA: Sambalpur AC includes Sambalpur, Hirakud and Burla.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.87,
+     21.52
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sonepur",
+    "state": "Odisha",
+    "population_2011": 20770,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 15.13,
+    "population_density_per_sqkm": 1372.8,
+    "literacy_pct": 88.49,
+    "sex_ratio": 939,
+    "urban_pct": 8.18,
+    "rural_pct": 91.82,
+    "urban_rural_basis": "Subarnapur district, Census 2011 (urban 8.18%)",
+    "livelihoods": "{\"cultivators_pct\": 25.8, \"agricultural_labourers_pct\": 48.6, \"household_industry_pct\": 6.5, \"other_workers_pct\": 19.0, \"basis\": \"Subarnapur district, Census 2011 Primary Census Abstract, main+marginal workers (Globemetrics PCA-derived; DCHB District Highlights urban 8.18%)\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators a quarter; other work about a fifth.\"}",
+    "mla_name": "Niranjan Pujari",
+    "mla_party": "BJD",
+    "constituency": "Sonepur",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (Nominatim town match)",
+    "notes": "Sonepur — Census town code 801888, Subarnapur district (2011 geography where noted), on the main stem. Population 20,770 (M 10,709 / F 10,061); effective literacy 88.49% (literates 16,522). Area 15.13 km2 (DCHB Part B). MLA: Sonepur — Niranjan Pujari (BJD), 2024. Sonepur (Census spells Sonapur (M)), Census town code 801888, Subarnapur district. On the Mahanadi main stem at the Tel confluence ('Second Varanasi'). Area 15.13 km2 (DCHB Subarnapur Part B).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.9091,
+     20.8454
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Boudh",
+    "state": "Odisha",
+    "population_2011": 20424,
+    "population_basis": "Census 2011 (NAC)",
+    "area_km2": 20.72,
+    "population_density_per_sqkm": 985.7,
+    "literacy_pct": 86.8,
+    "sex_ratio": 947,
+    "urban_pct": 4.63,
+    "rural_pct": 95.37,
+    "urban_rural_basis": "Boudh district, Census 2011 (urban 4.63%)",
+    "livelihoods": "{\"cultivators_pct\": 29.0, \"agricultural_labourers_pct\": 47.7, \"household_industry_pct\": 5.3, \"other_workers_pct\": 18.0, \"basis\": \"Boudh district, Census 2011 Primary Census Abstract, main+marginal workers (Globemetrics PCA-derived; DCHB District Highlights urban 4.63%)\", \"plain_language\": \"Farming dominates — agricultural labourers nearly half, cultivators nearly three-tenths; other work under a fifth.\"}",
+    "mla_name": "Saroj Kumar Pradhan",
+    "mla_party": "BJP",
+    "constituency": "Boudh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (Nominatim town match)",
+    "notes": "Boudh — Census town code 801886, Boudh district (2011 geography where noted), on the main stem. Population 20,424 (M 10,492 / F 9,932); effective literacy 86.8% (literates 15,896). Area 20.72 km2 (DCHB Part B). MLA: Boudh — Saroj Kumar Pradhan (BJP), 2024. Boudh (Census/DCHB spells Baudhgarh (NAC)), Census town code 801886. On the Mahanadi main stem. Area 20.72 km2 (DCHB Baudh Part B). Do NOT use Wikipedia's '72% literacy, 52% male' text — that is the 2001 figure; 2011 effective literacy is 86.80%. Nominatim's first hit was the district point (~35 km off); the 'Boudh town' query gives the town.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.3213,
+     20.8416
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Athmallik",
+    "state": "Odisha",
+    "population_2011": 12298,
+    "population_basis": "Census 2011 (NAC)",
+    "area_km2": 29.01,
+    "population_density_per_sqkm": 423.9,
+    "literacy_pct": 78.57,
+    "sex_ratio": 955,
+    "urban_pct": 16.21,
+    "rural_pct": 83.79,
+    "urban_rural_basis": "Angul district, Census 2011 (urban 16.21%)",
+    "livelihoods": "{\"cultivators_pct\": 20.4, \"agricultural_labourers_pct\": 32.7, \"household_industry_pct\": 6.7, \"other_workers_pct\": 40.2, \"basis\": \"Angul district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about half of work — agricultural labourers a third, cultivators a fifth; other work two-fifths.\"}",
+    "mla_name": "Nalini Kanta Pradhan",
+    "mla_party": "BJD",
+    "constituency": "Athamallik",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Athmallik — Census town code 801852, Angul district (2011 geography where noted), on the main stem. Population 12,298 (M 6,290 / F 6,008); effective literacy 78.57% (literates 8,537). Area 29.01 km2 (DCHB Part B). MLA: Athamallik — Nalini Kanta Pradhan (BJD), 2024. Athmallik (Census/DCHB spells Athmallik (NAC); MyNeta spells the constituency ATHAMALLIK), Census town code 801852, Angul district. On the Mahanadi main stem. Area 29.01 km2 (DCHB Anugul Part B).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.53,
+     20.7197
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kantilo",
+    "state": "Odisha",
+    "population_2011": 9181,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 6.24,
+    "population_density_per_sqkm": 1471.3,
+    "literacy_pct": 85.18,
+    "sex_ratio": 939,
+    "urban_pct": 8.28,
+    "rural_pct": 91.72,
+    "urban_rural_basis": "Nayagarh district, Census 2011 (urban 8.28%)",
+    "livelihoods": "{\"cultivators_pct\": 24.2, \"agricultural_labourers_pct\": 35.0, \"household_industry_pct\": 5.1, \"other_workers_pct\": 35.8, \"basis\": \"Nayagarh district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about three-fifths of work — agricultural labourers over a third, cultivators a quarter; other work over a third.\"}",
+    "mla_name": "Dusmanta Kumar Swain",
+    "mla_party": "BJP",
+    "constituency": "Khandapada",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Kantilo — Census town code 406078, Nayagarh district (2011 geography where noted), on the main stem. Population 9,181 (M 4,734 / F 4,447); effective literacy 85.18% (literates 7,065). Area 6.24 km2 (DCHB Part B). MLA: Khandapada — Dusmanta Kumar Swain (BJP), 2024. Kantilo (CT — Census Town, not a village), Census town code 406078, Nayagarh district. On the Mahanadi main stem at the Nilamadhab temple. Area 6.24 km2 (DCHB Nayagarh Part B). Do NOT use Wikipedia infobox '6,000 (2011)' or its 2001 text (8,728, 72% literacy). MLA: Kantilo GP is in Khandapada block and its Assembly constituency is Khandapada (school records + Wikipedia Khandapada AC).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.18,
+     20.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Banki",
+    "state": "Odisha",
+    "population_2011": 17521,
+    "population_basis": "Census 2011 (NAC)",
+    "area_km2": 6.22,
+    "population_density_per_sqkm": 2816.9,
+    "literacy_pct": 91.02,
+    "sex_ratio": 904,
+    "urban_pct": 28.05,
+    "rural_pct": 71.95,
+    "urban_rural_basis": "Cuttack district, Census 2011 (urban 28.05%)",
+    "livelihoods": "{\"cultivators_pct\": 14.8, \"agricultural_labourers_pct\": 26.5, \"household_industry_pct\": 5.5, \"other_workers_pct\": 53.1, \"basis\": \"Cuttack district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is over half; farming is about two-fifths — agricultural labourers over a quarter, cultivators about a seventh.\"}",
+    "mla_name": "Devi Ranjan Tripathy",
+    "mla_party": "BJD",
+    "constituency": "Banki",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Approximate (no Nominatim/Wikipedia coordinate found)",
+    "notes": "Banki — Census town code 801841, Cuttack district (2011 geography where noted), on the main stem. Population 17,521 (M 9,204 / F 8,317); effective literacy 91.02% (literates 14,487). Area 6.22 km2 (DCHB Part B). MLA: Banki — Devi Ranjan Tripathy (BJD), 2024. Banki (NAC), Census town code 801841, Cuttack district. On the Mahanadi main stem, ~5.7 km by the hand-drawn polyline (PASS). Area 6.22 km2 (DCHB Cuttack Part B). Coordinate is approximate: Nominatim returns nothing for the town and Wikipedia has no coordinate; 20.38, 85.53 is the standard gazetteer position — verify on the map before use.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.53,
+     20.38
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Athagarh",
+    "state": "Odisha",
+    "population_2011": 17304,
+    "population_basis": "Census 2011 (NAC)",
+    "area_km2": 10.36,
+    "population_density_per_sqkm": 1670.3,
+    "literacy_pct": 89.71,
+    "sex_ratio": 938,
+    "urban_pct": 28.05,
+    "rural_pct": 71.95,
+    "urban_rural_basis": "Cuttack district, Census 2011 (urban 28.05%)",
+    "livelihoods": "{\"cultivators_pct\": 14.8, \"agricultural_labourers_pct\": 26.5, \"household_industry_pct\": 5.5, \"other_workers_pct\": 53.1, \"basis\": \"Cuttack district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is over half; farming is about two-fifths — agricultural labourers over a quarter, cultivators about a seventh.\"}",
+    "mla_name": "Ranendra Pratap Swain",
+    "mla_party": "BJD",
+    "constituency": "Athagarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (Nominatim residential match)",
+    "notes": "Athagarh — Census town code 801842, Cuttack district (2011 geography where noted), on the main stem. Population 17,304 (M 8,930 / F 8,374); effective literacy 89.71% (literates 14,024). Area 10.36 km2 (DCHB Part B). MLA: Athagarh — Ranendra Pratap Swain (BJD), 2024. Athagarh (Census spells Athagad (NAC)), Census town code 801842, Cuttack district. On the Mahanadi main stem. Area 10.36 km2 (DCHB Cuttack Part B). No Wikipedia coordinate — Nominatim residential-area match used.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.6271,
+     20.5161
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Choudwar",
+    "state": "Odisha",
+    "population_2011": 52999,
+    "population_basis": "Census 2011 (M + OG)",
+    "area_km2": 31.08,
+    "population_density_per_sqkm": 1705.2,
+    "literacy_pct": 88.67,
+    "sex_ratio": 914,
+    "urban_pct": 28.05,
+    "rural_pct": 71.95,
+    "urban_rural_basis": "Cuttack district, Census 2011 (urban 28.05%)",
+    "livelihoods": "{\"cultivators_pct\": 14.8, \"agricultural_labourers_pct\": 26.5, \"household_industry_pct\": 5.5, \"other_workers_pct\": 53.1, \"basis\": \"Cuttack district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is over half; farming is about two-fifths — agricultural labourers over a quarter, cultivators about a seventh.\"}",
+    "mla_name": "Souvic Biswal",
+    "mla_party": "BJD",
+    "constituency": "Choudwar-Cuttack",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Choudwar — Census town code 801843, Cuttack district (2011 geography where noted), on the Birupa distributary. Population 52,999 (M 27,696 / F 25,303); effective literacy 88.67% (literates 42,284). Area 31.08 km2 (DCHB Part B). MLA: Choudwar-Cuttack — Souvic Biswal (BJD), 2024. Choudwar (M + OG), Census town code 801843, Cuttack district. On the Birupa distributary, ~0.5 km. Town-proper excl. OG 42,784 (populationindia) vs Wikipedia infobox 52,394 (older town-proper figure, unresolved). Area 31.08 km2 (DCHB Cuttack Part B).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.9172,
+     20.5333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Cuttack",
+    "state": "Odisha",
+    "population_2011": 610189,
+    "population_basis": "Census 2011 (M Corp. + OG)",
+    "area_km2": 149.16,
+    "population_density_per_sqkm": 4090.8,
+    "literacy_pct": 91.0,
+    "sex_ratio": 930,
+    "urban_pct": 28.05,
+    "rural_pct": 71.95,
+    "urban_rural_basis": "Cuttack district, Census 2011 (urban 28.05%)",
+    "livelihoods": "{\"cultivators_pct\": 14.8, \"agricultural_labourers_pct\": 26.5, \"household_industry_pct\": 5.5, \"other_workers_pct\": 53.1, \"basis\": \"Cuttack district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work is over half; farming is about two-fifths — agricultural labourers over a quarter, cultivators about a seventh.\"}",
+    "mla_name": "Sofia Firdous",
+    "mla_party": "INC",
+    "constituency": "Barabati-Cuttack",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (Nominatim city match)",
+    "notes": "Cuttack — Census town code 801844, Cuttack district (2011 geography where noted), on the main stem. Population 610,189 (M 316,242 / F 293,947); effective literacy 91.0% (literates 502,514). Area 149.16 km2 (DCHB Part B). MLA: Barabati-Cuttack — Sofia Firdous (INC), 2024. Cuttack (M Corp. + OG), Census town code 801844. Town-proper excl. OG 606,007 (Census 'Cities 1 lakh+' table). On the Mahanadi main stem at the Kathajodi split. Area 149.16 km2 (DCHB Cuttack Part B). Wikipedia's API coordinate (20.5236, 85.788) is wrong for the city centre — Nominatim city match used. MLA: the city spans Barabati-Cuttack, Cuttack Sadar (SC) and Choudwar-Cuttack; Barabati-Cuttack (the old city core) is used.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.8792,
+     20.4686
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Jagatsinghpur",
+    "state": "Odisha",
+    "population_2011": 33631,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 17.72,
+    "population_density_per_sqkm": 1897.9,
+    "literacy_pct": 89.32,
+    "sex_ratio": 951,
+    "urban_pct": 10.2,
+    "rural_pct": 89.8,
+    "urban_rural_basis": "Jagatsinghpur district, Census 2011 (urban 10.2%)",
+    "livelihoods": "{\"cultivators_pct\": 27.6, \"agricultural_labourers_pct\": 27.3, \"household_industry_pct\": 4.1, \"other_workers_pct\": 41.0, \"basis\": \"Jagatsinghpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about half of work — cultivators and agricultural labourers each over a quarter; other work two-fifths.\"}",
+    "mla_name": "Amarendra Das",
+    "mla_party": "BJP",
+    "constituency": "Jagatsinghpur",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Jagatsinghpur — Census town code 801840, Jagatsinghpur district (2011 geography where noted), on the Kathajodi (via Devi distributary). Population 33,631 (M 17,239 / F 16,392); effective literacy 89.32% (literates 27,486). Area 17.72 km2 (DCHB Part B). MLA: Jagatsinghpur — Amarendra Das (BJP), 2024. Jagatsinghpur (Census spells Jagatsinghapur (M)), Census town code 801840. On the Devi, a Kathajodi distributary — ~5.3 km from the Kathajodi by the hand-drawn polyline (endpoint approximate), 14.3 km from the main stem. Area 17.72 km2 (DCHB Jagatsinghpur Part B). Do NOT use Wikipedia infobox 1,136,971 (district population) or the unverified 51,688 guess.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.17,
+     20.27
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Paradeep",
+    "state": "Odisha",
+    "population_2011": 68585,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 23.35,
+    "population_density_per_sqkm": 2937.3,
+    "literacy_pct": 85.93,
+    "sex_ratio": 839,
+    "urban_pct": 10.2,
+    "rural_pct": 89.8,
+    "urban_rural_basis": "Jagatsinghpur district, Census 2011 (urban 10.2%)",
+    "livelihoods": "{\"cultivators_pct\": 27.6, \"agricultural_labourers_pct\": 27.3, \"household_industry_pct\": 4.1, \"other_workers_pct\": 41.0, \"basis\": \"Jagatsinghpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is about half of work — cultivators and agricultural labourers each over a quarter; other work two-fifths.\"}",
+    "mla_name": "Sampad Chandra Swain",
+    "mla_party": "BJP",
+    "constituency": "Paradeep",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Paradeep — Census town code 801839, Jagatsinghpur district (2011 geography where noted), on the main stem (mouth). Population 68,585 (M 37,300 / F 31,285); effective literacy 85.93% (literates 52,575). Area 23.35 km2 (DCHB Part B). MLA: Paradeep — Sampad Chandra Swain (BJP), 2024. Paradeep (Census spells Paradip (M)), Census town code 801839, Jagatsinghpur district. The Mahanadi's port town at the river mouth, ~0.4 km from the main stem. Area 23.35 km2 (DCHB Jagatsinghpur Part B).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.61,
+     20.316
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bhubaneswar",
+    "state": "Odisha",
+    "population_2011": 885363,
+    "population_basis": "Census 2011 (M Corp. + OG)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 91.73,
+    "sex_ratio": 892,
+    "urban_pct": 48.16,
+    "rural_pct": 51.84,
+    "urban_rural_basis": "Khordha district, Census 2011 (urban 48.16%)",
+    "livelihoods": "{\"cultivators_pct\": 11.7, \"agricultural_labourers_pct\": 14.7, \"household_industry_pct\": 5.0, \"other_workers_pct\": 68.6, \"basis\": \"Khordha district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Other work dominates at over two-thirds; farming is about a quarter — agricultural labourers about a seventh, cultivators about an eighth.\"}",
+    "mla_name": "Ananta Narayan Jena",
+    "mla_party": "BJD",
+    "constituency": "Bhubaneswar Central (Madhya)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (Nominatim city match)",
+    "notes": "Bhubaneswar — Census town code 801859, Khordha district (2011 geography where noted), on the Gangua (folded tributary). Population 885,363 (M 468,043 / F 417,320); effective literacy 91.73% (literates 732,886). Area: DCHB Part B gives no area for this town — left blank. MLA: Bhubaneswar Central (Madhya) — Ananta Narayan Jena (BJD), 2024. Bhubaneswar (M Corp. + OG), Census town code 801859. Town-proper excl. OG 843,402. On the Gangua (folded-in tributary), 0.0 km; 21.4 km from the main stem. AREA BLANK: the DCHB Khordha Part B District PCA leaves the area cell empty for Bhubaneswar (M Corp. + OG), so area_km2 and density are blank — never back-calculated. Do NOT use Wikipedia infobox 837,737 (a different M Corp. excl. OG figure) or its 186 km2 area (current municipal area). MLA: the city spans Bhubaneswar Central (Madhya), Bhubaneswar North (Uttar) and Ekamra Bhubaneshwar; Central is used. Nominatim city match (20.2603, 85.8395) agrees with Wikipedia (20.27, 85.84); Wikipedia coordinate used.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.84,
+     20.27
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Pipili",
+    "state": "Odisha",
+    "population_2011": 17623,
+    "population_basis": "Census 2011 (NAC)",
+    "area_km2": 8.8,
+    "population_density_per_sqkm": 2002.6,
+    "literacy_pct": 86.23,
+    "sex_ratio": 950,
+    "urban_pct": 15.6,
+    "rural_pct": 84.4,
+    "urban_rural_basis": "Puri district, Census 2011 (urban 15.6%)",
+    "livelihoods": "{\"cultivators_pct\": 27.8, \"agricultural_labourers_pct\": 26.4, \"household_industry_pct\": 4.0, \"other_workers_pct\": 41.8, \"basis\": \"Puri district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is over half of work — cultivators and agricultural labourers each over a quarter; other work over two-fifths.\"}",
+    "mla_name": "Ashrit Pattanayak",
+    "mla_party": "BJP",
+    "constituency": "Pipili",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Wikipedia coordinate",
+    "notes": "Pipili — Census town code 801860, Puri district (2011 geography where noted), on the Daya (folded tributary). Population 17,623 (M 9,036 / F 8,587); effective literacy 86.23% (literates 13,615). Area 8.8 km2 (DCHB Part B). MLA: Pipili — Ashrit Pattanayak (BJP), 2024. Pipili (NAC), Census town code 801860, Puri district. On the Daya (folded-in tributary), 0.0 km. Area 8.80 km2 (DCHB Puri Part B). Wikipedia infobox '14,263 (2001)' is the 2001 figure — 2011 is 17,623.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.83,
+     20.12
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Nimapara",
+    "state": "Odisha",
+    "population_2011": 19289,
+    "population_basis": "Census 2011 (NAC)",
+    "area_km2": 14.62,
+    "population_density_per_sqkm": 1319.4,
+    "literacy_pct": 91.44,
+    "sex_ratio": 945,
+    "urban_pct": 15.6,
+    "rural_pct": 84.4,
+    "urban_rural_basis": "Puri district, Census 2011 (urban 15.6%)",
+    "livelihoods": "{\"cultivators_pct\": 27.8, \"agricultural_labourers_pct\": 26.4, \"household_industry_pct\": 4.0, \"other_workers_pct\": 41.8, \"basis\": \"Puri district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is over half of work — cultivators and agricultural labourers each over a quarter; other work over two-fifths.\"}",
+    "mla_name": "Pravati Parida",
+    "mla_party": "BJP",
+    "constituency": "Nimapara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta Odisha Assembly Election 2024 winners list (myneta.info)",
+    "data_vintage": "Census 2011; MLA as of Nov 2026 (Odisha Assembly Election 2024)",
+    "coord_source": "Geocode lookup (Nominatim bus-stand match, town area)",
+    "notes": "Nimapara — Census town code 801861, Puri district (2011 geography where noted), on the Daya (folded tributary, borderline 9.7 km). Population 19,289 (M 9,917 / F 9,372); effective literacy 91.44% (literates 16,043). Area 14.62 km2 (DCHB Part B). MLA: Nimapara — Pravati Parida (BJP), 2024. Nimapara (Census spells Nimapada (NAC)), Census town code 801861, Puri district. ~9.7 km from the Daya by the hand-drawn polyline — borderline PASS of the 10 km corridor test; record the measurement. Area 14.62 km2 (DCHB Puri Part B). No Wikipedia coordinate — Nominatim bus-stand point in the town used.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.9908,
+     20.0669
+    ]
+   }
+  }
+ ]
+}
