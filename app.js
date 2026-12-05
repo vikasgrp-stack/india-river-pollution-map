@@ -622,8 +622,8 @@ function industryIcon(p) {
 /* Cluster bubbles use the layer's icon shape (with the count inside), so
    the shape reads from page load instead of a plain circle. The shape is
    filled with the layer's cluster colour; details and the count are white.
-   Industries are not clustered (48 points, added directly), so they need
-   no cluster variant — the diamond marker already shows directly. */
+   Industries cluster too (336 points) — their bubble is the same amber
+   diamond as the single marker. */
 function clusterShapeSVG(kind, color, size) {
   if (kind === 'pipe') return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' +
     '<rect x="1" y="7" width="14" height="10" rx="3" fill="' + color + '" stroke="#fff" stroke-width="1.2"/>' +
@@ -639,6 +639,8 @@ function clusterShapeSVG(kind, color, size) {
     '<circle cx="12" cy="12" r="6.1" fill="#fff" fill-opacity="0.30"/>' +
     '<line x1="12" y1="12" x2="12" y2="3.4" stroke="#fff" stroke-width="1.7"/>' +
     '<circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
+  if (kind === 'diamond') return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' +
+    '<rect x="6.5" y="6.5" width="11" height="11" fill="' + color + '" stroke="#fff" stroke-width="1.2" transform="rotate(45 12 12)"/></svg>';
   // skyline + tree (towns) — the default shape
   return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' +
     '<rect x="1" y="13" width="4.5" height="8" fill="' + color + '" stroke="#fff" stroke-width="1.2"/>' +
@@ -663,6 +665,18 @@ function clusterIcon(color, kind) {
   };
 }
 
+/* Low-zoom declutter: at whole-India zoom (<=6) ~4,000 point markers
+   pile into an unreadable mess, so cluster hard — a 160 px radius folds
+   each layer into a few big count bubbles and no single marker shows.
+   The radius shrinks as the user zooms in (80 at zoom 7, 55 from zoom 8),
+   so bubbles split progressively until the layers dissolve into single
+   markers at zoom 10 (towns) / 12, as before. */
+function clusterRadius(zoom) {
+  if (zoom <= 6) return 160;
+  if (zoom === 7) return 80;
+  return 55;
+}
+
 /* ============================== zoom-relative marker size ============================== */
 /* Markers are fixed pixel sizes at creation, so after clicking a cluster
    bubble the zoomed-in icons look tiny and are hard to tap (Kasganj).
@@ -683,7 +697,7 @@ function markerScale() {
 function updateMarkerScale() {
   map.getContainer().style.setProperty('--mk-scale', markerScale());
 }
-map.on('zoomend', updateMarkerScale);
+map.on('zoomend', () => { updateMarkerScale(); applyLayerVisibility(); updateLayerNote(); });
 updateMarkerScale();
 
 /* ============================== data loading ============================== */
@@ -782,7 +796,7 @@ function buildLayers() {
   L_.river = L.layerGroup(riverLines).addTo(map);
   L_.corridor = L.layerGroup(corridors);
   // --- drains (clustered) ---
-  const dc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#c04545', 'pipe'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
+  const dc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#c04545', 'pipe'), disableClusteringAtZoom: 12, maxClusterRadius: clusterRadius });
   activeRivers().forEach((river) => {
     const R = RIVERS[river], data = state.data[river];
     data.drains.features.forEach((f) => {
@@ -795,7 +809,7 @@ function buildLayers() {
   });
   L_.drains = dc;
   // --- STPs (clustered) ---
-  const sc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#7c53d6', 'tank'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
+  const sc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#7c53d6', 'tank'), disableClusteringAtZoom: 12, maxClusterRadius: clusterRadius });
   activeRivers().forEach((river) => {
     const R = RIVERS[river], data = state.data[river];
     // plants at one town share a centroid — spread duplicates on a tiny
@@ -826,7 +840,7 @@ function buildLayers() {
   });
   L_.stps = sc;
   // --- water quality (clustered) ---
-  const wc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#2f7ea8', 'tube'), disableClusteringAtZoom: 12, maxClusterRadius: 55 });
+  const wc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#2f7ea8', 'tube'), disableClusteringAtZoom: 12, maxClusterRadius: clusterRadius });
   activeRivers().forEach((river) => {
     const data = state.data[river];
     data.wq.features.forEach((f) => {
@@ -865,35 +879,49 @@ function buildLayers() {
     }, onEachFeature: (f, l) => { l.on('click', () => showCourse(f.properties)); l.bindTooltip('<b>' + esc(f.properties.drain_name) + '</b><br>' + num(f.properties.bod_load_tpd) + ' t/day BOD · ' + num(f.properties.course_length_km) + ' km'); } }));
   });
   L_.courses = L.layerGroup(courseLayers);
-  // --- industries ---
-  const industryLayers = [];
+  // --- industries (clustered — 336 individual diamonds were a large
+  // part of the low-zoom pile-up) ---
+  const ic = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#b45309', 'diamond'), disableClusteringAtZoom: 12, maxClusterRadius: clusterRadius });
   activeRivers().forEach((river) => {
     const data = state.data[river];
-    industryLayers.push(L.geoJSON(data.industries, { pointToLayer: (f, ll) => {
-      const m = L.marker(ll, { icon: industryIcon(f.properties) });
+    data.industries.features.forEach((f) => {
+      if (!f.geometry) return;
+      const m = L.marker([f.geometry.coordinates[1], f.geometry.coordinates[0]], { icon: industryIcon(f.properties) });
       m.on('click', () => showIndustry(f.properties));
       m.bindTooltip('<b>' + esc(f.properties.name) + '</b><br>' + esc(f.properties.industry_type || ''));
-      return m;
-    } }));
+      ic.addLayer(m);
+    });
   });
-  L_.industries = L.layerGroup(industryLayers);
+  L_.industries = ic;
   state.layers = L_;
   applyLayers();
 }
-function applyLayers() {
-  const L_ = state.layers, a = state.activeLayers;
+/* Zoom-gated decluttering: at whole-India zoom (<=6) only river lines,
+   corridor outlines, drain courses and the hard-clustered drain/plant
+   bubbles show. Detail layers appear as the user zooms in — towns at 7,
+   water quality and industries at 9 — and vanish again when zooming back
+   out. A layer the user switched off stays off at every zoom; the gate
+   only hides layers that are enabled. */
+const MIN_ZOOM = { drains: 0, stps: 0, wq: 9, towns: 7, courses: 0, industries: 9, corridor: 0 };
+function applyLayerVisibility() {
+  const L_ = state.layers; if (!L_) return;
+  const a = state.activeLayers, z = map.getZoom();
   const show = (key, layer) => {
-    const want = a.indexOf(key) !== -1;
+    if (!layer) return;
+    const want = a.indexOf(key) !== -1 && z >= (MIN_ZOOM[key] || 0);
     if (want && !map.hasLayer(layer)) layer.addTo(map);
     if (!want && map.hasLayer(layer)) map.removeLayer(layer);
   };
-  if (L_.drains) show('drains', L_.drains);
-  if (L_.stps) show('stps', L_.stps);
-  if (L_.wq) show('wq', L_.wq);
-  if (L_.towns) show('towns', L_.towns);
-  if (L_.courses) show('courses', L_.courses);
-  if (L_.industries) show('industries', L_.industries);
-  if (L_.corridor) show('corridor', L_.corridor);
+  show('drains', L_.drains);
+  show('stps', L_.stps);
+  show('wq', L_.wq);
+  show('towns', L_.towns);
+  show('courses', L_.courses);
+  show('industries', L_.industries);
+  show('corridor', L_.corridor);
+}
+function applyLayers() {
+  applyLayerVisibility();
   renderFlyoutControls();
   updateLayerLegends();
   updateLayerNote();
@@ -989,13 +1017,19 @@ function updateLayerNote() {
     counts.drains += plottedCount(R.drains); counts.stps += plottedCount(R.stps); counts.wq += plottedCount(R.wq);
     counts.towns += plottedCount(R.people); counts.courses += R.courses.features.length; counts.industries += R.industries.features.length;
   });
+  let txt;
   if (state.activeLayers.length === LAYER_DEFS.length) {
-    $('#layerNote').textContent = counts.drains + ' drains · ' + counts.stps + ' plants · ' + counts.wq + ' stations · ' + counts.towns + ' towns on the map';
-    return;
+    txt = counts.drains + ' drains · ' + counts.stps + ' plants · ' + counts.wq + ' stations · ' + counts.towns + ' towns on the map';
+  } else if (!state.activeLayers.length) {
+    txt = 'No layers selected — tap a layer above to show it';
+  } else {
+    const labels = { drains: 'drains', stps: 'plants', wq: 'stations', towns: 'towns', courses: 'courses', industries: 'industries', corridor: '10 km corridor' };
+    txt = state.activeLayers.map((k) => (counts[k] == null ? labels[k] : counts[k] + ' ' + (labels[k] || k))).join(' · ') + ' shown';
   }
-  if (!state.activeLayers.length) { $('#layerNote').textContent = 'No layers selected — tap a layer above to show it'; return; }
-  const labels = { drains: 'drains', stps: 'plants', wq: 'stations', towns: 'towns', courses: 'courses', industries: 'industries', corridor: '10 km corridor' };
-  $('#layerNote').textContent = state.activeLayers.map((k) => (counts[k] == null ? labels[k] : counts[k] + ' ' + (labels[k] || k))).join(' · ') + ' shown';
+  // some enabled layers only appear when zoomed in — say so, so a
+  // sparse-looking low-zoom map doesn't read as broken
+  if (state.activeLayers.some((k) => map.getZoom() < (MIN_ZOOM[k] || 0))) txt += ' — zoom in to reveal the hidden layers';
+  $('#layerNote').textContent = txt;
 }
 /* Legend flyout (GNW Legend styling): sections split by 1px dividers, 16px
    charcoal headings in regular weight, 12px swatches, 14px labels. Each
