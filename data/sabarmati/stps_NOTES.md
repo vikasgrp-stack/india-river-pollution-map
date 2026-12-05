@@ -88,10 +88,42 @@ recorded here as a caveat. Do not read the 2021 "Compliance" flags as current.
 
 ## Coordinates
 
-All STP points are **town centroids** (`coord_accuracy: "town-centroid"`).
-No plant-site coordinates are published for any Sabarmati STP. Plants in the
-same town share a centroid; the site's marker-spread logic separates them on
-the map.
+Satellite-verification pass, 5 December 2026 (pilot — see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **12 of 24 plants are now
+plotted at their actual sites** (`coord_accuracy: "satellite-verified"`,
+1,215.00 of 1,324.61 MLD, 91.7% of capacity). All 12 are MEDIUM confidence:
+the campus is positively identified on satellite imagery, but co-located
+units within a campus are not separately attributable, so each campus's
+plants share one campus-centroid point.
+
+- **Pirana campus (22.9700, 72.5480)** — STP-GJ-001 (60 MLD), GJ-002 (Old
+  Pirana 106), GJ-003 (180), GJ-020 (155). Dense round-clarifier field with
+  rectangular basins; Google Maps "Pirana Sewage Treatment Plant" place pin
+  ~300 m away.
+- **Vasna campus (22.9828, 72.5320)** — STP-GJ-004 (126 MLD), GJ-005 (35),
+  GJ-006 (240), GJ-008 (48). Round clarifiers + rectangular basins +
+  digesters, south of the Narol–Sarkhej highway; matches the World Bank ESIA
+  (P175728) site description (river ~240 m south, 240 MLD plant 20 m east of
+  the 126 MLD plant, road/canal to the north). The 48 MLD SBR is documented
+  "near Hotel Vishala" but was not separately located.
+- **Vinzol campus (22.9362, 72.6451)** — STP-GJ-007 (70 MLD), GJ-010 (35),
+  GJ-019 (100). Round clarifiers + SBR rectangular basins + biogas domes
+  (matches the documented 100 MLD SBR biogas plant, inaugurated 2021).
+- **Jalvihar, Nava Vadaj (23.0604, 72.5756)** — STP-GJ-009 (60 MLD SBR).
+  Rectangular SBR basins at the Google Maps "Jalvihar" place pin; no round
+  clarifiers (consistent with SBR). Small footprint for 60 MLD and no
+  ancillary structures visible — MEDIUM, not HIGH.
+
+The remaining 12 plants stay at **town centroids** (`coord_accuracy:
+"town-centroid"`); each row's `notes` field records why it could not be
+verified: no footprint found in a town-wide satellite search (Sargasan,
+Himmatnagar, Dholka, Sanand, Shahpur, Lambha, Naroda AUDA), no published
+site location (Arvind Mill), not in operation / no location (Rasala), or
+≤1 MLD packaged units with no distinct footprint (Vastrapur Lake, VS
+Hospital, Nikol). No plant-site coordinates are published for any Sabarmati
+STP in the CPCB/MPR sources — every verified coordinate comes from the
+satellite pass itself, and is labelled with its source and confidence in
+`coord_source` / `coord_confidence`.
 
 ## Gaps
 

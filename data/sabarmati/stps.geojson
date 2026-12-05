@@ -16,16 +16,19 @@
     "moefcc_compliant": "True",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Esri World Imagery + Google Maps place data, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Pirana STP campus: dense round-clarifier field with rectangular basins; 4 co-located Pirana units not separately attributable from imagery"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.5800568,
-     23.0215374
+     72.548,
+     22.97
     ]
    }
   },
@@ -44,16 +47,19 @@
     "moefcc_compliant": "True",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Esri World Imagery + Google Maps place data, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Pirana STP campus: dense round-clarifier field with rectangular basins; 4 co-located Pirana units not separately attributable from imagery"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.5800568,
-     23.0215374
+     72.548,
+     22.97
     ]
    }
   },
@@ -72,16 +78,19 @@
     "moefcc_compliant": "False",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Esri World Imagery + Google Maps place data, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Pirana STP campus: dense round-clarifier field with rectangular basins; 4 co-located Pirana units not separately attributable from imagery"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.5800568,
-     23.0215374
+     72.548,
+     22.97
     ]
    }
   },
@@ -100,16 +109,19 @@
     "moefcc_compliant": "False",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Esri World Imagery + World Bank ESIA (P175728) site description, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Vasna STP campus south of Narol-Sarkhej highway; round clarifiers + rectangular basins + digesters; 4 co-located Vasna units not separately attributable"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.5800568,
-     23.0215374
+     72.532,
+     22.9828
     ]
    }
   },
@@ -128,16 +140,19 @@
     "moefcc_compliant": "True",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Esri World Imagery + World Bank ESIA (P175728) site description, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Vasna STP campus south of Narol-Sarkhej highway; round clarifiers + rectangular basins + digesters; 4 co-located Vasna units not separately attributable"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.5800568,
-     23.0215374
+     72.532,
+     22.9828
     ]
    }
   },
@@ -156,16 +171,19 @@
     "moefcc_compliant": "False",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Esri World Imagery + World Bank ESIA (P175728) site description, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Vasna STP campus south of Narol-Sarkhej highway; round clarifiers + rectangular basins + digesters; 4 co-located Vasna units not separately attributable"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.5800568,
-     23.0215374
+     72.532,
+     22.9828
     ]
    }
   },
@@ -184,16 +202,19 @@
     "moefcc_compliant": "True",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Esri World Imagery, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Vinzol STP campus south of Vinzol village; round clarifiers + SBR rectangular basins + biogas domes (matches documented 100 MLD SBR biogas plant); 3 co-located units not separately attributable"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.5800568,
-     23.0215374
+     72.6451,
+     22.9362
     ]
    }
   },
@@ -212,16 +233,19 @@
     "moefcc_compliant": "True",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Esri World Imagery + World Bank ESIA (P175728) site description, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Vasna STP campus south of Narol-Sarkhej highway; round clarifiers + rectangular basins + digesters; 4 co-located Vasna units not separately attributable; 48 MLD SBR documented \"near Hotel Vishala\" not separately located"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.5800568,
-     23.0215374
+     72.532,
+     22.9828
     ]
    }
   },
@@ -240,16 +264,19 @@
     "moefcc_compliant": "True",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Gujarat)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Esri World Imagery + Google Maps place data, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Rectangular SBR basins at Google Maps \"Jalvihar\" place pin, Nava Vadaj; no round clarifiers (consistent with SBR); small footprint for 60 MLD, no ancillary structures visible"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.5800568,
-     23.0215374
+     72.5756,
+     23.0604
     ]
    }
   },
@@ -268,16 +295,19 @@
     "moefcc_compliant": "True",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Gujarat)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Esri World Imagery, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Vinzol STP campus south of Vinzol village; round clarifiers + SBR rectangular basins + biogas domes (matches documented 100 MLD SBR biogas plant); 3 co-located units not separately attributable"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.5800568,
-     23.0215374
+     72.6451,
+     22.9362
     ]
    }
   },
@@ -299,7 +329,10 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no published site location; mill-campus ETP not separately identifiable on satellite."
    },
    "geometry": {
     "type": "Point",
@@ -327,7 +360,10 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: not in operation; no published site location."
    },
    "geometry": {
     "type": "Point",
@@ -355,7 +391,10 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: 0.5 MLD packaged unit; no distinct footprint identifiable on satellite."
    },
    "geometry": {
     "type": "Point",
@@ -383,7 +422,10 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: 1 MLD packaged MBR inside hospital campus; no distinct footprint identifiable on satellite."
    },
    "geometry": {
     "type": "Point",
@@ -411,7 +453,10 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: 0.5 MLD packaged unit; no distinct footprint identifiable on satellite."
    },
    "geometry": {
     "type": "Point",
@@ -439,7 +484,10 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Gujarat)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in satellite search around Shankar Bhavan, Shahpur (z17 frame)."
    },
    "geometry": {
     "type": "Point",
@@ -467,7 +515,10 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in satellite search around Lambha village (two z15 frames)."
    },
    "geometry": {
     "type": "Point",
@@ -495,7 +546,10 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Gujarat)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no published site location; not found in town-wide satellite search."
    },
    "geometry": {
     "type": "Point",
@@ -520,16 +574,19 @@
     "moefcc_compliant": "",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Esri World Imagery, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Vinzol STP campus south of Vinzol village; round clarifiers + SBR rectangular basins + biogas domes (matches documented 100 MLD SBR biogas plant); 3 co-located units not separately attributable"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.5800568,
-     23.0215374
+     72.6451,
+     22.9362
     ]
    }
   },
@@ -548,16 +605,19 @@
     "moefcc_compliant": "",
     "inspection_date": "2021-03",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
+    "coord_accuracy": "satellite-verified",
     "geocode_display_name": "Ahmedabad, Gujarat, 380001, India",
     "source": "Gujarat Monthly Progress Report, Apr 2021, Annexure-I(A) (status Mar 2021)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "Esri World Imagery + Google Maps place data, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Pirana STP campus: dense round-clarifier field with rectangular basins; 4 co-located Pirana units not separately attributable from imagery"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.5800568,
-     23.0215374
+     72.548,
+     22.97
     ]
    }
   },
@@ -579,7 +639,10 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Gandhinagar, Gandhinagar Taluka, Gandhinagar, Gujarat, India",
     "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Gujarat)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in satellite search around Sargasan, Gandhinagar (z16 centre + z15 wide frames)."
    },
    "geometry": {
     "type": "Point",
@@ -607,7 +670,10 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Himmatnagar Junction, Station Road, Himatnagar, Himatnagar Taluka, Sabarkantha, Gujarat, 383001, India",
     "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Gujarat)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in satellite search around Himmatnagar (z16 centre + z15 wide frames)."
    },
    "geometry": {
     "type": "Point",
@@ -635,7 +701,10 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Dholka, Dholka Taluka, Ahmedabad, Gujarat, 382225, India",
     "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Gujarat)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in satellite search around Dholka (z16 centre + z15 wide frames)."
    },
    "geometry": {
     "type": "Point",
@@ -663,7 +732,10 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Sanand, SH135, Sanand, Sanand Taluka, Ahmedabad, Gujarat, 382110, India",
     "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Gujarat)",
-    "as_of": "2021-03"
+    "as_of": "2021-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in satellite search around Sanand (z16 centre + z15 wide frames); utilised 0 MLD - plant may not be built/commissioned."
    },
    "geometry": {
     "type": "Point",
