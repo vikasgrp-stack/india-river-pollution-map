@@ -380,19 +380,105 @@ either file.)
 
 ## Coordinates
 
-All 21 points are **town centroids**
-(`coord_accuracy: "town-centroid"`), geocoded via Nominatim
-27 Nov 2026 (`work/geocode_stps_results.json`). No plant-site
-coordinates are published for any Gomti STP. Plants in the
-same town share a centroid; the site's marker-spread logic
-separates them on the map. Madho Tanda resolved directly
-("Madho Tanda, Puranpur, Pilibhit, Uttar Pradesh, 262122,
-India", 28.6225949, 80.1210934). Name variants seen in
-sources: GH Canal / GH Channel / Haider Canal (same 120 MLD
-plant); Nilmatha / Neelmatha; Basantkunj / Basant Kunj;
-Daulatganj / Daulatganj; Vrindavan Awas Vikas / Awas Vikas
-Parishad; Fazullaiganj / Fazullaganj; Loniapurwa (weekly
-table spells the SPS "loniapurwa").
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **8 of 21 plants
+are now plotted at their actual sites**
+(`coord_accuracy: "satellite-verified"`, 656.50 of 1,233.00 MLD,
+53.2% of capacity). All 8 are MEDIUM confidence: the campus is
+positively identified on satellite imagery, but co-located units
+within a campus are not separately attributable, so each campus's
+plants share one campus-centroid point.
+
+- **Bharwara campus (26.8374, 81.0435)** — STP-GOM-001 (345 MLD).
+  UASB reactor channels, 106 drying beds, large polishing ponds
+  with aerators and on-site solar field; matches the documented
+  120 ha UASB + polishing pond + solar (2019). Google Maps "Gomti
+  Nagar Sewage Treatment Plant" place pin lands on the
+  UASB/drying-bed side of the same complex.
+- **Daulatganj campus, Gaughat (26.8834, 80.9000)** — STP-GOM-002
+  (56 MLD FAB) and STP-GOM-003 (39 MLD SBR). Round FAB clarifier
+  cluster by the Gomti + rectangular SBR basins ~250 m north;
+  campus midpoint. Matches the JICA master plan (Daulatganj STP
+  "located in the Gaughat area") and the 39 MLD plant built "in
+  Daulatganj itself".
+- **GH Canal campus, Lohia Path (26.8489, 80.9612)** — STP-GOM-004
+  (120 MLD). 4 large dark rectangular basins, 3 round clarifiers,
+  2 circular gas-holder-type tanks in a walled compound at the
+  1090 intersection; matches the documented 6-acre site "along
+  Lohiapath Road... close to the 1090 intersection". The Google
+  Maps "GH Canal Sewage Pumping Station" pin ~350 m NE is the
+  SPS, not the STP.
+- **Vrindavan Yojna Sector 10 campus (26.7705, 80.9709)** —
+  STP-GOM-005 (37.5 MLD SBR). 4 dark rectangular SBR basins in a
+  2×2 grid + long building in a walled compound just east of the
+  Sector 10C Park pin; documents tie the plant to "Sector-10B
+  Vrindavan Yojna no-2" / "Sector 10, Telibagh Vrindavan
+  Yojna-04".
+- **CG City campus, behind Ekana Stadium (26.8070, 81.0195)** —
+  STP-GOM-008 (19 MLD SBR). 4 dark square SBR basins (2×2) with
+  ancillary buildings in a walled compound beside the CG City
+  drain; matches the NMCG record of a 19 MLD SBR plant (2020,
+  LDA). No place pin found — MEDIUM, not HIGH.
+- **Jaunpur, Pachhahatiya (25.7533, 82.7106)** — STP-GOM-009
+  (30 MLD). Large round clarifier + 2 smaller round tanks +
+  rectangular basins at the Google Maps "Government Sewage
+  Treatment Plant" pin; matches the JJM A2O plant at
+  Pachhahatiya. Only treatment footprint in the Jaunpur city
+  frame.
+- **Sultanpur, Hathia Nala / Lolepur (26.2608, 82.0883)** —
+  STP-GOM-010 (10 MLD). Four large rectangular oxidation ponds
+  (one with visible aerators) in a walled compound at the city's
+  eastern edge, ~400 m south of the Hathiya Nala pin; matches
+  NMCG docs tying the plant to "Hathia Nala, Lolepur Phase"
+  (5 MLD Hathia Nala oxidation pond upgraded to 10 MLD).
+
+The remaining 13 plants stay at **town centroids**
+(`coord_accuracy: "town-centroid"`); each row's `notes` field
+records why it could not be verified: no distinct footprint
+found (Vrindavan 6.5, Sultanpur 2, Sultanpur 5 / Palhipur),
+small packaged MBBR unit with no distinct footprint (Hathi
+Park 1.5), site locality not located / no construction
+footprint found (Barikala 3.5, Loniapurwa 50, Bijnor 100 — all
+under construction), or proposed with nothing built
+(Basantkunj 160, Wazirganj 65, Nilmatha 65, GH Canal 42,
+Bharwara 75, Madho Tanda 1).
+
+⚠️ **Sultanpur 10 vs 5 MLD — possible double-count of one
+site.** Only one oxidation-pond complex exists in Sultanpur
+(the Hathia Nala site above). NMCG docs describe the 5 MLD
+Hathia Nala plant upgraded to 10 MLD, while the JJM portal
+(Nov 2026) lists a 10 MLD ("Vinobapuri") and a 5 MLD
+("Palhipur") plant as separate operational rows with different
+effluent values, and the weekly table lists both "10 MLD
+Oxidation Pond upgradation completed" and "5 MLD STP work
+completed" in the same 17 MLD project. The footprint was
+attributed to the 10 MLD row on place evidence (Hathiya Nala
+/ Lolepur); the 5 MLD Palhipur site was searched (Palhipur
+village area, ~4 km west of Sultanpur HQ) and not found. The
+two rows are kept as published — a data decision for the user,
+not merged here.
+
+⚠️ **Pre-existing town-centroid errors (flagged, NOT fixed —
+protocol §6 forbids correcting town centroids).** The file's
+Jaunpur centroid (25.7967, 82.4889) is ~20 km west of real
+Jaunpur city (25.7536, 82.6869); the file's Sultanpur centroid
+(26.2605, 82.2381) is ~17 km east of real Sultanpur city
+(26.2600, 82.0731). Verified rows moved to real sites anyway;
+unverified Sultanpur/Jaunpur rows still sit on the wrong
+centroids.
+
+Before this pass, all 21 points were town centroids, geocoded
+via Nominatim 27 Nov 2026 (`work/geocode_stps_results.json`).
+No plant-site coordinates are published for any Gomti STP.
+Unverified plants in the same town still share a centroid; the
+site's marker-spread logic separates them on the map. Madho
+Tanda resolved directly ("Madho Tanda, Puranpur, Pilibhit,
+Uttar Pradesh, 262122, India", 28.6225949, 80.1210934). Name
+variants seen in sources: GH Canal / GH Channel / Haider Canal
+(same 120 MLD plant); Nilmatha / Neelmatha; Basantkunj /
+Basant Kunj; Daulatganj / Daulatganj; Vrindavan Awas Vikas /
+Awas Vikas Parishad; Fazullaiganj / Fazullaganj; Loniapurwa
+(weekly table spells the SPS "loniapurwa").
 
 ## Gaps — what is genuinely unpublished
 

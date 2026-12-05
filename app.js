@@ -1098,7 +1098,7 @@ function renderLegend() {
       const s = Math.round(22 + 26 * Math.sqrt(Math.min(v, maxLoad) / maxLoad));
       return '<span class="sc">' + pipe('#cf4444', s) + '<br>' + v + ' t/day</span>';
     }).join('') + '</div>' +
-    '<p class="lg-note">Drain load, tonnes per day. Zoom in: clusters split into single points. Plant locations: 35 of 151 Ganga plants and 29 of 150 Godavari plants are now plotted at their actual sites, verified on satellite imagery; the rest are town centroids.</p></div>';
+    '<p class="lg-note">Drain load, tonnes per day. Zoom in: clusters split into single points. Plant locations: 35 of 151 Ganga plants, 29 of 150 Godavari plants and 12 of 24 Sabarmati plants are now plotted at their actual sites, verified on satellite imagery; the rest are town centroids.</p></div>';
   syncSheetFades();
 }
 /* The Legend × toggles the layer — off, then back on again. It shares the
@@ -2134,7 +2134,7 @@ function renderDataTabSingle(river) {
       '<p><b>Budgets:</b> 0 of 24 plants disclose any budget figure — no sanctioned cost, funds released/utilised, contractor or award date is published for any Sabarmati plant. <b>No operator names</b> are published per plant either. <b>No party attribution</b> (who built each plant / who manages it now) has been compiled for Sabarmati plants; those lines appear only on Ganga plant cards.</p>';
     $('#methodText').innerHTML =
       '<p><b>Drains (11):</b> Gujarat Monthly Progress Reports, April 2020 (PRS action plan) and April 2021 — no CPCB drain inventory exists for the Sabarmati. One drain is measured (Danilimda storm drain, 30 MLD / 10.8 TPD, BOD 360 mg/l from a February 2023 drone survey); 8 are estimated as published flow × 250 mg/l raw-sewage BOD, the same method as the Ganga estimates; 2 are unmeasured (the Vasna Barrage outfalls, no published flow). Measured and estimated totals are always shown separately and never summed.</p>' +
-      '<p><b>Treatment plants (24):</b> CPCB National Inventory of STPs, March 2021 — primary where it disagrees with the MPR — plus Gujarat MPR April 2021 Annexure-I(A). Capacity 1,324.61 MLD (Ahmedabad 1,263); utilisation known for 22 plants (991.0 MLD). All points are town centroids — no public source gives plant-site coordinates. Budgets from state/NMCG publications, joined by plant ID — every row is undisclosed.</p>' +
+      '<p><b>Treatment plants (24):</b> CPCB National Inventory of STPs, March 2021 — primary where it disagrees with the MPR — plus Gujarat MPR April 2021 Annexure-I(A). Capacity 1,324.61 MLD (Ahmedabad 1,263); utilisation known for 22 plants (991.0 MLD). 12 of the 24 plants are now plotted at their actual sites, verified on satellite imagery (Pirana, Vasna, Vinzol, Jalvihar campuses); the rest remain town centroids. Budgets from state/NMCG publications, joined by plant ID — every row is undisclosed.</p>' +
       '<p><b>Water quality (10 stations):</b> three snapshots, not a continuous series — 2018 stretch maxima, 2020 lockdown-month samples, 2023 yearly averages (GPCB Annual Report 2022-23). The years are never compared as if they were the same kind of measurement. No faecal coliform series, no TN/P, no real-time stations.</p>' +
       '<p><b>Population:</b> a 10 km buffer around the Sabarmati centreline (OSM relation 7717294, 383.1 km), summed from GHSL GHS-POP R2023A (2020) — 9.42 million. The WorldPop 2020 cross-check is pending. Town populations are Census of India 2011; Chiloda has no verified 2011 figure.</p>';
     $('#sourceList').innerHTML =
@@ -2156,7 +2156,7 @@ function renderDataTabSingle(river) {
       '<li><b>Water quality is three non-comparable snapshots</b> (2018 / 2020 / 2023); no faecal coliform series, no TN/P, no real-time stations.</li>' +
       '<li><b>No drain courses;</b> tributary (Khari / Meshwo) drains missing; no Rajasthan STPs.</li>' +
       '<li><b>Sabarmati towns have no religion shares, no 20-year ruling history and no livelihood splits</b> compiled — the flyout says so plainly.</li>' +
-      '<li><b>All points are town centroids</b> — no public source gives plant-site or drain-site coordinates. River length is 383.1 km on the OSM centreline vs 371 km published (Government of Gujarat) — the OSM line runs longer, likely the estuary meander.</li>';
+      '<li><b>Most plant points are still town centroids</b> — 12 of 24 plants are now plotted at their actual sites, verified on satellite imagery; drain points are all town centroids, no public source gives drain-site coordinates. River length is 383.1 km on the OSM centreline vs 371 km published (Government of Gujarat) — the OSM line runs longer, likely the estuary meander.</li>';
   } else if (river === 'cauvery') {
     kpi.innerHTML =
       '<div class="kpi"><div class="n"><span data-count="14" data-dec="0">14</span></div><div class="l">drains listed</div><div class="s">0 measured · 12 estimated · 2 never measured</div></div>' +
