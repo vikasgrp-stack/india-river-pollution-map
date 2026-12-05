@@ -656,11 +656,21 @@ function clusterShapeSVG(kind, color, size) {
     '<rect x="19.4" y="15" width="1.2" height="6" fill="#92400e"/>' +
     '<circle cx="20" cy="12" r="3" fill="#16a34a" stroke="#fff" stroke-width="0.9"/></svg>';
 }
-function clusterIcon(color, kind) {
+/* Cluster bubbles from different layers share the same town centroids, so
+   at whole-India zoom their bubbles stack and hide each other's counts
+   (Delhi: the red drains bubble under the purple plants bubble). Fan them
+   out vertically — drains below, plants above, towns to the left — only at
+   zoom <= 7, where the stacking happens. Vertical fanning is used because
+   the layers' true centres already differ sideways, so a sideways offset
+   can cancel out and leave the pair stacked. At zoom 8+ the bubbles are
+   sparse enough to sit on their true point. The offset is on the inner
+   div only, so the tap target stays on the cluster's real position. */
+function clusterIcon(color, kind, dx, dy) {
   return function (cluster) {
     const n = cluster.getChildCount();
     const size = n < 10 ? 34 : n < 100 ? 42 : 52;
-    return L.divIcon({ html: '<div class="mk-cluster-shape" style="width:' + size + 'px;height:' + size + 'px">' + clusterShapeSVG(kind, color, size) + '<span>' + n + '</span></div>',
+    const off = (dx || dy) && map.getZoom() <= 7 ? 'transform:translate(' + dx + 'px,' + dy + 'px);' : '';
+    return L.divIcon({ html: '<div class="mk-cluster-shape" style="width:' + size + 'px;height:' + size + 'px;' + off + '">' + clusterShapeSVG(kind, color, size) + '<span>' + n + '</span></div>',
       className: 'mk-icon', iconSize: [size, size] });
   };
 }
@@ -791,12 +801,12 @@ function buildLayers() {
   activeRivers().forEach((river) => {
     const data = state.data[river];
     riverLines.push(L.geoJSON(data.riverGeo, { style: { color: '#1d4ed8', weight: 3.5, opacity: 0.9 } }));
-    corridors.push(L.geoJSON(data.corridor, { style: { color: '#1a1a1a', weight: 3, opacity: 0.9, fillColor: '#3b82f6', fillOpacity: 0.08 } }));
+    corridors.push(L.geoJSON(data.corridor, { style: { color: '#1d4ed8', weight: 3, opacity: 0.9, dashArray: '7 5', fillColor: '#3b82f6', fillOpacity: 0.08 } }));
   });
   L_.river = L.layerGroup(riverLines).addTo(map);
   L_.corridor = L.layerGroup(corridors);
   // --- drains (clustered) ---
-  const dc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#c04545', 'pipe'), disableClusteringAtZoom: 12, maxClusterRadius: clusterRadius });
+  const dc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#c04545', 'pipe', 0, 24), disableClusteringAtZoom: 12, maxClusterRadius: clusterRadius });
   activeRivers().forEach((river) => {
     const R = RIVERS[river], data = state.data[river];
     data.drains.features.forEach((f) => {
@@ -809,7 +819,7 @@ function buildLayers() {
   });
   L_.drains = dc;
   // --- STPs (clustered) ---
-  const sc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#7c53d6', 'tank'), disableClusteringAtZoom: 12, maxClusterRadius: clusterRadius });
+  const sc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#7c53d6', 'tank', 0, -24), disableClusteringAtZoom: 12, maxClusterRadius: clusterRadius });
   activeRivers().forEach((river) => {
     const R = RIVERS[river], data = state.data[river];
     // plants at one town share a centroid — spread duplicates on a tiny
@@ -853,7 +863,7 @@ function buildLayers() {
   });
   L_.wq = wc;
   // --- towns (clustered) ---
-  const tc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#2563eb', 'skyline'), disableClusteringAtZoom: 10, maxClusterRadius: 60 });
+  const tc = L.markerClusterGroup({ iconCreateFunction: clusterIcon('#2563eb', 'skyline', -24, 0), disableClusteringAtZoom: 10, maxClusterRadius: 60 });
   activeRivers().forEach((river) => {
     const data = state.data[river];
     data.people.features.forEach((f) => {
@@ -2049,7 +2059,7 @@ function renderDataTabSingle(river) {
       '<p>HAM concessions cover 18 plants / 918 MLD (34.8% of capacity), all with 15-year O&amp;M. The largest operator is KMDA (29 plants / 470 MLD). Kanpur&rsquo;s six plants sit with Kanpur River Management Pvt Ltd (Shapoorji Pallonji + SSG); Prayagraj&rsquo;s nine with Prayagraj Water Pvt Ltd.</p>';
     $('#methodText').innerHTML =
       '<p><b>Drains (588):</b> extracted from the CPCB report &ldquo;Status of drains, Pre-Monsoon 2023&rdquo; (437 main stem + 172 tributaries). Measured totals for the 588 drains in this file are 14,083.31 MLD flow and 584.85 TPD BOD (the full 609-row CPCB inventory was 14,097.51 MLD / 585.17 TPD — the 21-row &ldquo;UP — Yamuna&rdquo; section was moved out of this file, since those drains discharge to the Yamuna, not the Ganga). 62 drains were estimated in the report; their loads were estimated by apportioning each town&rsquo;s estimated sewage (population × 185 litres per person per day × 0.8) equally across that town&rsquo;s unmeasured drains — 1,697.02 MLD / 424.25 TPD across 62 drains — and every estimated value is labelled as estimated with the method. Note: the CPCB PDF itself could not be downloaded (its host returned errors), so extraction used a search-engine full-text copy of the PDF; re-check against the original when the host recovers.</p>' +
-      '<p><b>Treatment plants (145 + 6 new):</b> CPCB National Inventory of STPs (Mar 2021) plus NGRBA state reports 2022–23, joined to budgets, operators, O&amp;M and effluent measurements. 33 of the 151 plants are now plotted at their actual sites, verified on satellite imagery (Prayagraj, Varanasi, Kanpur, Patna, Haridwar); the rest remain town centroids. Four of the six plants commissioned or expanded in 2024–2026 (Assi-BHU, Shuklaganj, North Barrackpore, Chakdah) are listed with no coordinates and are never plotted; the other two (Kankarbagh, Digha) now have satellite-verified sites.</p>' +
+      '<p><b>Treatment plants (145 + 6 new):</b> CPCB National Inventory of STPs (Mar 2021) plus NGRBA state reports 2022–23, joined to budgets, operators, O&amp;M and effluent measurements. 35 of the 151 plants are now plotted at their actual sites, verified on satellite imagery (Prayagraj, Varanasi, Kanpur, Patna, Haridwar, Nabadwip); the rest remain town centroids. Four of the six plants commissioned or expanded in 2024–2026 (Assi-BHU, Shuklaganj, North Barrackpore, Chakdah) are listed with no coordinates and are never plotted; the other two (Kankarbagh, Digha) now have satellite-verified sites.</p>' +
       '<p><b>Water quality (115 stations):</b> Ganga Knowledge Portal (gyanganga.ai), BOD/DO/pH series 2014–2025; 112 stations current to 2025. Five stations have no coordinates and are never plotted.</p>' +
       '<p><b>Population:</b> a 10 km buffer around the river centreline, summed from GHSL GHS-POP R2023A (2020) with a WorldPop 2020 cross-check — presented as a range (74–81 million). The &gt;500 million figure sometimes quoted is the whole Ganga basin, not the corridor, and is never used as the corridor figure. Town populations are Census of India 2011.</p>';
     $('#sourceList').innerHTML =
@@ -2064,7 +2074,7 @@ function renderDataTabSingle(river) {
       '<li>OpenStreetMap (river centrelines) — non-government, labelled as such</li>';
     $('#gapsList').innerHTML =
       '<li><b>62 drains estimated</b> in the CPCB report — their loads are estimated, not measured, and labelled so.</li>' +
-      '<li><b>Most plant points are still town centroids</b> — 33 of 151 plants are now plotted at their actual sites, verified on satellite imagery; 5 plants (incl. 4 commissioned 2024–2026) have no coordinates at all and are never plotted, and 2 more (Phaphamau, Jhunsi) could not be confirmed on satellite and stay at the town centroid.</li>' +
+      '<li><b>Most plant points are still town centroids</b> — 35 of 151 plants are now plotted at their actual sites, verified on satellite imagery; 5 plants (incl. 4 commissioned 2024–2026) have no coordinates at all and are never plotted, and 2 more (Phaphamau, Jhunsi) could not be confirmed on satellite and stay at the town centroid.</li>' +
       '<li><b>5 water-quality stations</b> have no coordinates and are never plotted.</li>' +
       '<li><b>Funds released vs utilised: disclosed for 0 of 151 plants.</b> The money trail cannot be checked from public sources.</li>' +
       '<li><b>Annual O&amp;M disclosed for only 27 plants</b> (all in Uttar Pradesh); Bihar and Jharkhand publish no O&amp;M figure at all.</li>' +
@@ -3740,7 +3750,7 @@ function updateHeaderCounts() {
   const line = drains + ' drains · ' + stps + ' of ' + stpsTotal + ' plants' + newNote + ' · ' +
     wq + ' of ' + wqTotal + ' stations · ' + towns + ' towns · ' +
     courses + ' drain courses · ' + ind + ' industries';
-  $('#headerCounts').textContent = line + ' — records with a published location, placed on the map';
+  $('#headerCounts').textContent = line + ' — located records only';
 }
 async function setRiverFilter(filter) {
   state.riverFilter = filter;
