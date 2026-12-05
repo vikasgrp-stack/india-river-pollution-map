@@ -1,0 +1,214 @@
+{
+  "river": {
+    "name": "Krishna",
+    "osm_relation": 337204,
+    "centreline_length_km": 1362.9,
+    "published_length_km": 1400,
+    "length_note": "OSM centreline as built is 1,362.9 km; the published figure is ~1,400 km (Krishna RAG 2024; KSPCB says 'almost 1,300 km'). OSM is ~37 km shorter — unresolved, see river_NOTES.md. Delta: built mouth is the eastern distributary (81.1336E, 15.9701N); three western-distributary main_stream ways were excluded (they branch mid-way, 1.1–4.5 km apart, with a ~27 km gap to the main-chain end; no connectors invented).",
+    "from": "Mahabaleshwar, Satara district, Maharashtra (73.6380261, 17.9887184)",
+    "to": "Bay of Bengal near Hamsaladeevi, Krishna district, Andhra Pradesh (81.133604, 15.9700556)",
+    "corridor_buffer_km": 10,
+    "buffer_area_km2": 23926
+  },
+  "drains": {
+    "count": 36,
+    "by_data_status": {
+      "measured": 28,
+      "estimated": 0,
+      "unmeasured": 8
+    },
+    "measured": {
+      "count": 28,
+      "flow_mld": 100.1,
+      "bod_tpd": 3.18,
+      "note": "All 28 measured drains are in Maharashtra, from the MPCB 2019 action plan Tables 8 & 9 — the only per-drain flow+BOD table found for the whole basin. Biggest: Sheri Nalla, Sangli 27 MLD → 0.89 TPD (BOD avg 33 mg/l). The 3.18 TPD total is a 2016–2018 vintage snapshot, not a current basin load."
+    },
+    "estimated": {
+      "count": 0,
+      "flow_mld": 0,
+      "bod_tpd": 0,
+      "note": "No drain has a published flow without a BOD, so the 250 mg/l estimation method was never invoked for the Krishna."
+    },
+    "unmeasured": {
+      "count": 8,
+      "flow_mld": 0.0,
+      "bod_tpd": 0.0,
+      "note": "4 Maharashtra drains with BOD ranges only and no discharge; 3 Karnataka Asangi drains with no flow/BOD at all; Budameru Diversion Channel, Vijayawada (BOD 5.4–11 mg/l across scattered months, no flow, no single value). No flow and no BOD load is assigned to any unmeasured drain."
+    },
+    "note": "Measured and estimated totals are separate and are never summed into a single 'total pollution' figure. No per-drain data exists at all downstream of Sangli — Vijayawada (~157 MLD sewage), Kurnool, Amaravati and the other AP/TG towns are named as Krishna polluters in NGT OA 27/2016 with no named drain+flow in any public source found.",
+    "tapped_status": {
+      "Untapped": 36
+    },
+    "top_10_by_bod_tpd": [
+      {
+        "drain": "Sheri Nalla",
+        "town": "Sangli",
+        "state": "Maharashtra",
+        "bod_tpd": 0.89,
+        "flow_mld": 27.0,
+        "data_status": "measured"
+      },
+      {
+        "drain": "Miraj Nalla",
+        "town": "Miraj",
+        "state": "Maharashtra",
+        "bod_tpd": 0.86,
+        "flow_mld": 20.0,
+        "data_status": "measured"
+      },
+      {
+        "drain": "Haripur Nalla",
+        "town": "Sangli",
+        "state": "Maharashtra",
+        "bod_tpd": 0.6,
+        "flow_mld": 20.0,
+        "data_status": "measured"
+      },
+      {
+        "drain": "Sidharth Nagar Nalla",
+        "town": "Sangli",
+        "state": "Maharashtra",
+        "bod_tpd": 0.46,
+        "flow_mld": 5.0,
+        "data_status": "measured"
+      },
+      {
+        "drain": "Kasabe Digraj Nalla",
+        "town": "Kasabe Digraj",
+        "state": "Maharashtra",
+        "bod_tpd": 0.1,
+        "flow_mld": 0.5,
+        "data_status": "measured"
+      },
+      {
+        "drain": "Mardwadi Nalla",
+        "town": "Mardwadi",
+        "state": "Maharashtra",
+        "bod_tpd": 0.08,
+        "flow_mld": 1.5,
+        "data_status": "measured"
+      },
+      {
+        "drain": "Narshingpur Nalla",
+        "town": "Narshingpur",
+        "state": "Maharashtra",
+        "bod_tpd": 0.05,
+        "flow_mld": 0.3,
+        "data_status": "measured"
+      },
+      {
+        "drain": "Hal Nalla",
+        "town": "Walwa",
+        "state": "Maharashtra",
+        "bod_tpd": 0.05,
+        "flow_mld": 3.8,
+        "data_status": "measured"
+      },
+      {
+        "drain": "Bahe Nalla",
+        "town": "Bahe",
+        "state": "Maharashtra",
+        "bod_tpd": 0.02,
+        "flow_mld": 3.5,
+        "data_status": "measured"
+      },
+      {
+        "drain": "Farnewadi Nalla",
+        "town": "Farnewadi",
+        "state": "Maharashtra",
+        "bod_tpd": 0.02,
+        "flow_mld": 2.0,
+        "data_status": "measured"
+      }
+    ]
+  },
+  "stps": {
+    "count": 73,
+    "physical_plants": 79,
+    "grouped_rows": 3,
+    "by_state": {
+      "Andhra Pradesh": 34,
+      "Karnataka": 3,
+      "Maharashtra": 19,
+      "Telangana": 17
+    },
+    "capacity_mld_total": 631.77,
+    "operational_status": {
+      "operational": 28,
+      "under construction": 18,
+      "proposed": 23,
+      "not in operation": 4
+    },
+    "utilised_mld_known_plants": 28,
+    "utilised_mld_total": 196.38,
+    "utilised_mld_unknown_plants": 45,
+    "utilised_mld_assessed_capacity": 220.95,
+    "utilisation_pct_of_assessed": 88.9,
+    "ngt_compliant": 0,
+    "ngt_non_compliant": 0,
+    "ngt_compliance_null": 73,
+    "moefcc_compliant": 23,
+    "moefcc_non_compliant": 2,
+    "moefcc_compliance_null": 48,
+    "budgets": {
+      "undisclosed": 72,
+      "disclosed": 1,
+      "partially disclosed": 0,
+      "sanctioned_cost_crore_disclosed": 14.89,
+      "funds_utilised_crore_disclosed": 0
+    },
+    "budgets_note": "1 of 73 plants discloses a per-plant sanctioned cost (Vijayawada Jakkampudi APTIDCO I–IV, 3.3 MLD, ₹14.89 cr, AMRUT list, Project Completed). Scheme money exists but is un-split (Kurnool ₹131.84 cr AMRUT 2.0, Vijayawada ₹89.65 cr + ₹47.3 cr upgradations, AP small-ULB ₹1,372.68 cr, TG SBM ₹3,769.34 cr) — recorded in stp_budgets_NOTES.md, never attributed to a plant.",
+    "note": "NGT compliance is ungradeable for all 73 plants: no per-parameter lab evidence exists for any plant. The 23 MoEFCC 'meet' grades rest on a single self-reported state-return flag — flagged as a data artefact (same treatment as Chambal's 36 MP plants); the 2 fails are Karad 12.5 MLD and Sangli Miraj 9 MLD. Telangana has no operational Krishna STP at all (17 SBM 2.0 proposals, tenders drew no bidders 3×); Guntur has no operational STP at all (124.50 MLD, all under construction / not in operation, due Mar 2026). Vijayawada flip flagged: CPCB 2021 graded all seven plants 'Partially comply… except BOD'; AP MPR Jan 2025 grades them 'Complied' with utilised exactly equal to capacity at all seven (130/130 MLD) — implausible, needs APPCB lab data to re-grade."
+  },
+  "water_quality": {
+    "stations": 35,
+    "bod_trend": null,
+    "series_years": null,
+    "note": "Per-year columns are non-comparable snapshots from different sources, not a time series — 2023 is a KSPCB single-month snapshot (6 stations), 2024 is NWMP annual mean/median/min, 2025 is TGPCB means of 12 monthly readings (9 TG stations) and APPCB January single-month (8 AP stations); bod_trend is blank throughout. The CWC Aug 2026 Suryapet FC 160,000 figure (320× the limit) could NOT be retrieved from the bulletin itself — it is in wq_NOTES.md only as unverified, NOT in the CSV. The CPCB 2024 FC median at Vijayawada itself is 14 — different stations, both can be true.",
+    "worst_station": {
+      "station_code": "KRI-04",
+      "station": "Krishna at Krishna-Venna Sangam, Mahuli",
+      "bod_latest_mg_l": 4.3,
+      "do_latest_mg_l": 4.9
+    },
+    "worst_stretch": "By faecal coliform: the Karnataka reach Ankali Bridge → D/S Narayanpura Dam (KRI-10…KRI-15). PRS 2025 stretches: Karnataka Ankali→Devasagar Priority III; Maharashtra Ganpati Ghat→Kurundwad Priority IV; Telangana Gadwal→Wadapally Priority III; Andhra Pradesh Amravathi→Hamsaladeevi delisted in 2025.",
+    "do_nil_stations": 0,
+    "do_nil_station_codes": [],
+    "fc_latest_max_mpn_100ml": {
+      "station_codes": [
+        "KRI-10",
+        "KRI-11",
+        "KRI-13",
+        "KRI-14",
+        "KRI-15"
+      ],
+      "value": 920.0
+    },
+    "fc_latest_max_note": "Five Karnataka stations tied at FC median 920 MPN/100 ml (2024) — 920 is very likely an MPN reporting cap, flagged as '≥920' in wq_NOTES.md. Highest single snapshot: FC 1,840 at D/S Alamatti and D/S Narayanpura, Mar 2023 (KSPCB). Lowest DO minimum: 4.2 mg/l at D/S Narayanpura (2024).",
+    "priority_class": "CPCB main stem Priority V (BOD 3.2–3.6 mg/l) — the BOD framing understates this river; the build leads with faecal coliform. PRS 2025: Karnataka Ankali→Devasagar Priority III; Maharashtra Ganpati Ghat→Kurundwad Priority IV; Telangana Gadwal→Wadapally Priority III."
+  },
+  "people": {
+    "towns": 42,
+    "towns_with_population_2011": 38,
+    "towns_with_mla": 42,
+    "summed_town_population_2011": 4250273,
+    "note": "The summed town population is NOT the corridor population; see population below. 34 Tier 1 (≤10 km of the centreline) + 8 Tier 2 district HQs. Nandyal is excluded by the method (59.62 km, sits on the Kunderu, not the Krishna main stem) despite being task-named — widening the buffer for it would be a scope change, not a data correction. Kurnool is a Tier 2 inclusion (district HQ, 19.03 km, sits on the Tungabhadra south of the confluence). 4 towns have no 2011 population figure (Kirloskarwadi, Kupwad, Kudalasangama, Amaravati)."
+  },
+  "population": {
+    "corridor_10km_ghsl_2020": 9476354,
+    "corridor_10km_worldpop_2020": null,
+    "worldpop_status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file incomplete at 463 MB of 1,650,056,866 bytes — no figure faked",
+    "buffer_area_km2": 23926,
+    "cells_in_buffer_ghsl": 29173
+  },
+  "industries": {
+    "rows": 8,
+    "rows_with_effluent_figure": 1,
+    "effluent_mld_total_generation": 9.818,
+    "note": "1 row carries an effluent figure: the MPCB June 2019 Sangli-district aggregate, 9.818 MLD GENERATION basis (131 units; water use 15.758 MLD; no CETP; no discharge to river permitted). This is a one-district generation figure, NOT a basin total — no basin-wide industrial effluent total exists in any source found. Two 1994-vintage volumes (Harihar ~33 MLD, Rayalaseema 35–40 MLD — the latter closed March 1998) are in industries_NOTES.md only, never as current figures."
+  },
+  "drain_courses": {
+    "rows": 0,
+    "note": "No Krishna drain course can be drawn honestly from the sources available: no published drain-course geometry or verifiable OSM way exists for any Krishna drain."
+  }
+}

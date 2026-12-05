@@ -1,0 +1,467 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4740613,
+          17.360589
+        ]
+      },
+      "properties": {
+        "name": "Sirimalla Nagar drain",
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "source_type": "Mixed",
+        "river": "Musi",
+        "group": "main stem",
+        "tapped": "False",
+        "tapped_status": "Untapped",
+        "flow_raw": "Named as one of 7 GHMC drains joining the Musi identified for in-situ remediation; no flow or BOD published [plotted at Hyderabad, Telangana, India]",
+        "flow_mld": "",
+        "bod_load_tpd": "",
+        "bod_mg_l": "",
+        "cod_mg_l": "",
+        "data_status": "unmeasured",
+        "estimation_method": "",
+        "population_2011": "",
+        "population_source": "",
+        "bod_below_detection": "",
+        "coords_corrected": "False",
+        "source": "TSPCB compliance report dated 19.06.2020, filed in NGT OA 426/2018 (NGT order 29.06.2020)",
+        "as_of": "2020-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4740613,
+          17.360589
+        ]
+      },
+      "properties": {
+        "name": "Bapughat drain",
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "source_type": "Mixed",
+        "river": "Musi",
+        "group": "main stem",
+        "tapped": "False",
+        "tapped_status": "Untapped",
+        "flow_raw": "Named as one of 7 GHMC drains joining the Musi identified for in-situ remediation; no flow or BOD published [plotted at Hyderabad, Telangana, India]",
+        "flow_mld": "",
+        "bod_load_tpd": "",
+        "bod_mg_l": "",
+        "cod_mg_l": "",
+        "data_status": "unmeasured",
+        "estimation_method": "",
+        "population_2011": "",
+        "population_source": "",
+        "bod_below_detection": "",
+        "coords_corrected": "False",
+        "source": "TSPCB compliance report dated 19.06.2020, filed in NGT OA 426/2018 (NGT order 29.06.2020)",
+        "as_of": "2020-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4416561,
+          17.3449642
+        ]
+      },
+      "properties": {
+        "name": "Miralam drain",
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "source_type": "Mixed",
+        "river": "Musi",
+        "group": "main stem",
+        "tapped": "False",
+        "tapped_status": "Untapped",
+        "flow_raw": "Named as one of 7 GHMC drains joining the Musi identified for in-situ remediation; no flow or BOD published [plotted at Mir Alam Tank, Hyderabad, Telangana, India]",
+        "flow_mld": "",
+        "bod_load_tpd": "",
+        "bod_mg_l": "",
+        "cod_mg_l": "",
+        "data_status": "unmeasured",
+        "estimation_method": "",
+        "population_2011": "",
+        "population_source": "",
+        "bod_below_detection": "",
+        "coords_corrected": "False",
+        "source": "TSPCB compliance report dated 19.06.2020, filed in NGT OA 426/2018 (NGT order 29.06.2020)",
+        "as_of": "2020-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5582441,
+          17.4530431
+        ]
+      },
+      "properties": {
+        "name": "Musinagar-Dhobigalli drain",
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "source_type": "Mixed",
+        "river": "Musi",
+        "group": "main stem",
+        "tapped": "False",
+        "tapped_status": "Untapped",
+        "flow_raw": "Named as one of 7 GHMC drains joining the Musi identified for in-situ remediation (listed as 'Musinagar-Dhobigalli'); no flow or BOD published [plotted at Musi Nagar, Hyderabad, Telangana, India]",
+        "flow_mld": "",
+        "bod_load_tpd": "",
+        "bod_mg_l": "",
+        "cod_mg_l": "",
+        "data_status": "unmeasured",
+        "estimation_method": "",
+        "population_2011": "",
+        "population_source": "",
+        "bod_below_detection": "",
+        "coords_corrected": "False",
+        "source": "TSPCB compliance report dated 19.06.2020, filed in NGT OA 426/2018 (NGT order 29.06.2020)",
+        "as_of": "2020-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5083605,
+          17.3901064
+        ]
+      },
+      "properties": {
+        "name": "Shastrinagar-Golnaka drain",
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "source_type": "Mixed",
+        "river": "Musi",
+        "group": "main stem",
+        "tapped": "False",
+        "tapped_status": "Untapped",
+        "flow_raw": "Named as one of 7 GHMC drains joining the Musi identified for in-situ remediation (listed as 'Shastrinagar-Golnaka'); no flow or BOD published [plotted at Golnaka, Hyderabad, Telangana, India]",
+        "flow_mld": "",
+        "bod_load_tpd": "",
+        "bod_mg_l": "",
+        "cod_mg_l": "",
+        "data_status": "unmeasured",
+        "estimation_method": "",
+        "population_2011": "",
+        "population_source": "",
+        "bod_below_detection": "",
+        "coords_corrected": "False",
+        "source": "TSPCB compliance report dated 19.06.2020, filed in NGT OA 426/2018 (NGT order 29.06.2020)",
+        "as_of": "2020-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5387443,
+          17.3611655
+        ]
+      },
+      "properties": {
+        "name": "Saroornagar drain",
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "source_type": "Mixed",
+        "river": "Musi",
+        "group": "main stem",
+        "tapped": "False",
+        "tapped_status": "Untapped",
+        "flow_raw": "Named as one of 7 GHMC drains joining the Musi identified for in-situ remediation; no flow or BOD published [plotted at Saroornagar, Hyderabad, Telangana, India]",
+        "flow_mld": "",
+        "bod_load_tpd": "",
+        "bod_mg_l": "",
+        "cod_mg_l": "",
+        "data_status": "unmeasured",
+        "estimation_method": "",
+        "population_2011": "",
+        "population_source": "",
+        "bod_below_detection": "",
+        "coords_corrected": "False",
+        "source": "TSPCB compliance report dated 19.06.2020, filed in NGT OA 426/2018 (NGT order 29.06.2020)",
+        "as_of": "2020-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4035867,
+          17.4566764
+        ]
+      },
+      "properties": {
+        "name": "Gayatrinagar drain",
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "source_type": "Mixed",
+        "river": "Musi",
+        "group": "main stem",
+        "tapped": "False",
+        "tapped_status": "Untapped",
+        "flow_raw": "Named as one of 7 GHMC drains joining the Musi identified for in-situ remediation (listed as 'Gayatrinagar'); no flow or BOD published [plotted at Gayatri Nagar, Hyderabad, Telangana, India]",
+        "flow_mld": "",
+        "bod_load_tpd": "",
+        "bod_mg_l": "",
+        "cod_mg_l": "",
+        "data_status": "unmeasured",
+        "estimation_method": "",
+        "population_2011": "",
+        "population_source": "",
+        "bod_below_detection": "",
+        "coords_corrected": "False",
+        "source": "TSPCB compliance report dated 19.06.2020, filed in NGT OA 426/2018 (NGT order 29.06.2020)",
+        "as_of": "2020-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.3305213,
+          17.4042541
+        ]
+      },
+      "properties": {
+        "name": "Kokapet drain",
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "source_type": "Mixed",
+        "river": "Musi",
+        "group": "main stem",
+        "tapped": "False",
+        "tapped_status": "Untapped",
+        "flow_raw": "NEERI submitted a DPR for in-situ remediation of this drain (16.03.2020); no flow or BOD published. The NGT order text says the work order was issued 'at Kokapet Lake' while the Telangana MPR calls it the Kokapet drain \u2014 see NOTES [plotted at Kokapet, Hyderabad, Telangana, India]",
+        "flow_mld": "",
+        "bod_load_tpd": "",
+        "bod_mg_l": "",
+        "cod_mg_l": "",
+        "data_status": "unmeasured",
+        "estimation_method": "",
+        "population_2011": "",
+        "population_source": "",
+        "bod_below_detection": "",
+        "coords_corrected": "False",
+        "source": "TSPCB compliance report dated 19.06.2020, filed in NGT OA 426/2018 (NGT order 29.06.2020); Telangana MPR July 2020 (NMCG, OA 673/2018)",
+        "as_of": "2020-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4057336,
+          17.3873294
+        ]
+      },
+      "properties": {
+        "name": "Golconda nala",
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "source_type": "Mixed",
+        "river": "Musi",
+        "group": "main stem",
+        "tapped": "False",
+        "tapped_status": "Partially tapped",
+        "flow_raw": "2 MLD tapped for nature-based (NBS) treatment at Hyderabad Golf Course, Golconda; total nala flow not published, so no load assigned [plotted at Golconda, Hyderabad, Telangana, India]",
+        "flow_mld": "",
+        "bod_load_tpd": "",
+        "bod_mg_l": "",
+        "cod_mg_l": "",
+        "data_status": "unmeasured",
+        "estimation_method": "",
+        "population_2011": "",
+        "population_source": "",
+        "bod_below_detection": "",
+        "coords_corrected": "False",
+        "source": "CSE, '2 MLD NBS-based Wastewater Treatment System at Musi River, Hyderabad (India)' (2015)",
+        "as_of": "2015"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4054408,
+          17.4930841
+        ]
+      },
+      "properties": {
+        "name": "Kukatpally nala",
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "source_type": "Mixed",
+        "river": "Musi",
+        "group": "Hussain Sagar",
+        "tapped": "False",
+        "tapped_status": "Partially tapped",
+        "flow_raw": "SUBSIDIARY: reaches the Musi via Hussain Sagar and its surplus channel. Total nala flow ~155 MLD (HMWSSB, 2021); ~100 MLD diverted via I&D to Amberpet STP; ~50 MLD excess enters Hussain Sagar at peak hours (TSPCB, Sept 2020). Load is on the 50 MLD reaching flow only; the 50 MLD is a PEAK-HOUR excess rate, so 12.5 TPD is an upper bound, not a daily average [plotted at Kukatpally, Hyderabad, Telangana, India]",
+        "flow_mld": 50.0,
+        "bod_load_tpd": 12.5,
+        "bod_mg_l": "",
+        "cod_mg_l": "",
+        "data_status": "estimated",
+        "estimation_method": "peak-hour excess flow (~50 MLD) x 250 mg/l (Ganga v1.1) \u2014 peak-hour rate, upper bound",
+        "population_2011": "",
+        "population_source": "",
+        "bod_below_detection": "",
+        "coords_corrected": "False",
+        "source": "TSPCB report to NGT (Southern Zone), Dr Lubna Sarwath v State of Telangana, orders 18.08.2020 and 14.09.2020; HMWSSB via Property Adviser, 'Hyderabad Water Board Working on Installation of 17 STPs Along River Musi' (2021)",
+        "as_of": "2020-09"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4988955,
+          17.4510018
+        ]
+      },
+      "properties": {
+        "name": "Picket nala",
+        "town": "Secunderabad",
+        "state": "Telangana",
+        "source_type": "Domestic",
+        "river": "Musi",
+        "group": "Hussain Sagar",
+        "tapped": "False",
+        "tapped_status": "Partially tapped",
+        "flow_raw": "SUBSIDIARY: reaches the Musi via Hussain Sagar and its surplus channel. Total flow 6 MLD (HMDA/JICA table); diverted via I&D to the 30 MLD Picket STP; the share reaching the lake is not published, so no load assigned [plotted at Picket, Secunderabad, Telangana, India]",
+        "flow_mld": "",
+        "bod_load_tpd": "",
+        "bod_mg_l": "",
+        "cod_mg_l": "",
+        "data_status": "unmeasured",
+        "estimation_method": "",
+        "population_2011": "",
+        "population_source": "",
+        "bod_below_detection": "",
+        "coords_corrected": "False",
+        "source": "HMDA, Hussain Sagar Lake and Catchment Area Improvement Project (JICA ID-P174); inflow table reproduced in IJEAB, 'Review of Hussain Sagar Lake Pollution, Hyderabad, India', Vol-3 Issue-2, Mar-Apr 2018; TSPCB report to NGT (Southern Zone), Dr Lubna Sarwath v State of Telangana, orders 18.08.2020 and 14.09.2020",
+        "as_of": "2018"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4399014,
+          17.4177464
+        ]
+      },
+      "properties": {
+        "name": "Banjara nala",
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "source_type": "Domestic",
+        "river": "Musi",
+        "group": "Hussain Sagar",
+        "tapped": "False",
+        "tapped_status": "Partially tapped",
+        "flow_raw": "SUBSIDIARY: reaches the Musi via Hussain Sagar and its surplus channel. Total flow 6 MLD (HMDA/JICA table); diverted via I&D; the share reaching the lake is not published, so no load assigned [plotted at Banjara Hills, Hyderabad, Telangana, India]",
+        "flow_mld": "",
+        "bod_load_tpd": "",
+        "bod_mg_l": "",
+        "cod_mg_l": "",
+        "data_status": "unmeasured",
+        "estimation_method": "",
+        "population_2011": "",
+        "population_source": "",
+        "bod_below_detection": "",
+        "coords_corrected": "False",
+        "source": "HMDA, Hussain Sagar Lake and Catchment Area Improvement Project (JICA ID-P174); inflow table reproduced in IJEAB, 'Review of Hussain Sagar Lake Pollution, Hyderabad, India', Vol-3 Issue-2, Mar-Apr 2018; TSPCB report to NGT (Southern Zone), Dr Lubna Sarwath v State of Telangana, orders 18.08.2020 and 14.09.2020",
+        "as_of": "2018"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4740613,
+          17.360589
+        ]
+      },
+      "properties": {
+        "name": "Balkapur nala",
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "source_type": "Domestic",
+        "river": "Musi",
+        "group": "Hussain Sagar",
+        "tapped": "False",
+        "tapped_status": "Partially tapped",
+        "flow_raw": "SUBSIDIARY: reaches the Musi via Hussain Sagar and its surplus channel. Total flow 13 MLD (HMDA/JICA table); diverted via I&D to the 20 MLD Balkapur STP; the share reaching the lake is not published, so no load assigned [plotted at Hyderabad, Telangana, India]",
+        "flow_mld": "",
+        "bod_load_tpd": "",
+        "bod_mg_l": "",
+        "cod_mg_l": "",
+        "data_status": "unmeasured",
+        "estimation_method": "",
+        "population_2011": "",
+        "population_source": "",
+        "bod_below_detection": "",
+        "coords_corrected": "False",
+        "source": "HMDA, Hussain Sagar Lake and Catchment Area Improvement Project (JICA ID-P174); inflow table reproduced in IJEAB, 'Review of Hussain Sagar Lake Pollution, Hyderabad, India', Vol-3 Issue-2, Mar-Apr 2018; TSPCB report to NGT (Southern Zone), Dr Lubna Sarwath v State of Telangana, orders 18.08.2020 and 14.09.2020",
+        "as_of": "2018"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4279866,
+          17.4387499
+        ]
+      },
+      "properties": {
+        "name": "Yousufguda nala",
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "source_type": "Domestic",
+        "river": "Musi",
+        "group": "Hussain Sagar",
+        "tapped": "False",
+        "tapped_status": "Partially tapped",
+        "flow_raw": "SUBSIDIARY: reaches the Musi via Hussain Sagar and its surplus channel. Named as the fifth inlet feeder to the lake (TSPCB, Sept 2020); diverted via I&D; no flow published, so no load assigned [plotted at Yousufguda, Hyderabad, Telangana, India]",
+        "flow_mld": "",
+        "bod_load_tpd": "",
+        "bod_mg_l": "",
+        "cod_mg_l": "",
+        "data_status": "unmeasured",
+        "estimation_method": "",
+        "population_2011": "",
+        "population_source": "",
+        "bod_below_detection": "",
+        "coords_corrected": "False",
+        "source": "TSPCB report to NGT (Southern Zone), Dr Lubna Sarwath v State of Telangana, orders 18.08.2020 and 14.09.2020",
+        "as_of": "2020-09"
+      }
+    }
+  ]
+}

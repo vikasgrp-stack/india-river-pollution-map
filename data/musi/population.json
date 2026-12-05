@@ -1,0 +1,262 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 8500352,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 78.8988E/17.2786N) around the Musi centreline: OSM relation 11083180 (Ananthagiri Hills, Vikarabad district, Telangana to the Krishna at Vadapally/Wazirabad, Nalgonda district, 295.7 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 5646,
+  "centreline_length_km": 295.7,
+  "cells_in_buffer": 6904,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": null,
+   "status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": null
+  }
+ },
+ "towns": [
+  {
+   "town": "Hyderabad",
+   "state": "Telangana",
+   "population_2011": 6855180,
+   "basis": "Census 2011 (GHMC M Corp.+OG; Hyderabad-district part 3,718,651 + Rangareddy-district part 3,136,529)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Secunderabad",
+   "state": "Telangana",
+   "population_2011": 217910,
+   "basis": "Census 2011 (Secunderabad Cantonment Board)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Vikarabad",
+   "state": "Telangana",
+   "population_2011": 53143,
+   "basis": "Census 2011 (Vikarabad Municipality)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bhongir",
+   "state": "Telangana",
+   "population_2011": 53339,
+   "basis": "Census 2011 (Bhongir Municipality)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nalgonda",
+   "state": "Telangana",
+   "population_2011": 154326,
+   "basis": "Census 2011 (Nalgonda M Corp.+OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Suryapet",
+   "state": "Telangana",
+   "population_2011": 106805,
+   "basis": "Census 2011 (Suryapet M Corp.+OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Miryalaguda",
+   "state": "Telangana",
+   "population_2011": 104918,
+   "basis": "Census 2011 (Miryalaguda M Corp.+OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Shankarpalli",
+   "state": "Telangana",
+   "population_2011": 12047,
+   "basis": "Census 2011 (Shankarpalle village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Valigonda",
+   "state": "Telangana",
+   "population_2011": 7324,
+   "basis": "Census 2011 (Valigonda village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ramannapeta",
+   "state": "Telangana",
+   "population_2011": 10202,
+   "basis": "Census 2011 (Ramannapeta Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Damarcherla",
+   "state": "Telangana",
+   "population_2011": 12710,
+   "basis": "Census 2011 (Dameracherla village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mothkur",
+   "state": "Telangana",
+   "population_2011": 12616,
+   "basis": "Census 2011 (Mothkur village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pedda Amberpet",
+   "state": "Telangana",
+   "population_2011": 8541,
+   "basis": "Census 2011 (Pedda Amberpet (Kalan) OG of GHMC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jalpally",
+   "state": "Telangana",
+   "population_2011": 3863,
+   "basis": "Census 2011 (Jalpally village; onefivenine.com mirror)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Tellapur",
+   "state": "Telangana",
+   "population_2011": 24193,
+   "basis": "Census 2011 (Tellapur; Wikipedia, citing municipality site)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ghatkesar",
+   "state": "Telangana",
+   "population_2011": 19763,
+   "basis": "Census 2011 (Ghatkesar Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kothapet",
+   "state": "Telangana",
+   "population_2011": 12740,
+   "basis": "Census 2011 (Kothapet Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Boduppal",
+   "state": "Telangana",
+   "population_2011": 43692,
+   "basis": "Census 2011 (Boduppal Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Badangpet",
+   "state": "Telangana",
+   "population_2011": 15913,
+   "basis": "Census 2011 (Badangpet Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Meerpet",
+   "state": "Telangana",
+   "population_2011": 32013,
+   "basis": "Census 2011 (Meerpet Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Narsingi",
+   "state": "Telangana",
+   "population_2011": 9449,
+   "basis": "Census 2011 (Narsingi Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bandlaguda Jagir",
+   "state": "Telangana",
+   "population_2011": 12734,
+   "basis": "Census 2011 (Bandlaguda (Jagir) Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bibinagar",
+   "state": "Telangana",
+   "population_2011": 8320,
+   "basis": "Census 2011 (Bibinagar Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kismatpur",
+   "state": "Telangana",
+   "population_2011": 7288,
+   "basis": "Census 2011 (Kismatpur Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Peerzadiguda",
+   "state": "Telangana",
+   "population_2011": 32586,
+   "basis": "Census 2011 (Peerzadguda Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pochampally",
+   "state": "Telangana",
+   "population_2011": 12972,
+   "basis": "Census 2011 (Pochampalle Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Osmania University",
+   "state": "Telangana",
+   "population_2011": 6762,
+   "basis": "Census 2011 (Osmania University Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Omerkhan Daira",
+   "state": "Telangana",
+   "population_2011": 5349,
+   "basis": "Census 2011 (Omerkhan Daira Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Medipalle",
+   "state": "Telangana",
+   "population_2011": 10787,
+   "basis": "Census 2011 (Medipalle Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jillelaguda",
+   "state": "Telangana",
+   "population_2011": 27461,
+   "basis": "Census 2011 (Jillalguda Census Town)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled from people.csv (30 towns, Census 2011 sum 7,894,946). urban_agglomeration_2011 is null for every town: people.csv carries no urban-agglomeration column. Source is \"Census of India 2011\" for every town with a population — the underlying census named in each row's population_basis."
+}

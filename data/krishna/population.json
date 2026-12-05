@@ -1,0 +1,358 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 9476354,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 77.0951E/16.5992N) around the Krishna centreline: OSM relation 337204 (Mahabaleshwar, Maharashtra to the Bay of Bengal near Hamsaladeevi, Andhra Pradesh, 1362.9 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 23926,
+  "centreline_length_km": 1362.9,
+  "cells_in_buffer": 29173,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": null,
+   "status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": null
+  }
+ },
+ "towns": [
+  {
+   "town": "Mahabaleshwar",
+   "state": "Maharashtra",
+   "population_2011": 13393,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Wai",
+   "state": "Maharashtra",
+   "population_2011": 36025,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Satara",
+   "state": "Maharashtra",
+   "population_2011": 120195,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Koregaon",
+   "state": "Maharashtra",
+   "population_2011": 24690,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Karad",
+   "state": "Maharashtra",
+   "population_2011": 53879,
+   "basis": "Census 2011 (M Cl)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Malkapur",
+   "state": "Maharashtra",
+   "population_2011": 31671,
+   "basis": "Census 2011 (NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kirloskarwadi",
+   "state": "Maharashtra",
+   "population_2011": null,
+   "basis": null,
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Islampur",
+   "state": "Maharashtra",
+   "population_2011": 67391,
+   "basis": "Census 2011 (M Cl, Uran Islampur)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sangli",
+   "state": "Maharashtra",
+   "population_2011": 502793,
+   "basis": "Census 2011 (Sangli-Miraj-Kupwad M Corp)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Madhavnagar",
+   "state": "Maharashtra",
+   "population_2011": 11168,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kupwad",
+   "state": "Maharashtra",
+   "population_2011": null,
+   "basis": null,
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jamkhandi",
+   "state": "Karnataka",
+   "population_2011": 68938,
+   "basis": "Census 2011 (CMC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Almatti",
+   "state": "Karnataka",
+   "population_2011": 9209,
+   "basis": "Census 2011 (Almatti village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kudalasangama",
+   "state": "Karnataka",
+   "population_2011": null,
+   "basis": null,
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Gadwal",
+   "state": "Telangana",
+   "population_2011": 63177,
+   "basis": "Census 2011 (M + OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Alampur",
+   "state": "Telangana",
+   "population_2011": 12609,
+   "basis": "Census 2011 (Alampur village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kollapur",
+   "state": "Telangana",
+   "population_2011": 4732,
+   "basis": "Census 2011 (Kollapur village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Srisailam",
+   "state": "Andhra Pradesh",
+   "population_2011": 21452,
+   "basis": "Census 2011 (Srisailam Project (RFC) Township CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nagarjuna Sagar",
+   "state": "Telangana",
+   "population_2011": 15887,
+   "basis": "Census 2011 (Vijayapuri North CT) — the dam township",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Amaravati",
+   "state": "Andhra Pradesh",
+   "population_2011": null,
+   "basis": null,
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mangalagiri",
+   "state": "Andhra Pradesh",
+   "population_2011": 73613,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Tadepalli",
+   "state": "Andhra Pradesh",
+   "population_2011": 54406,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Vijayawada",
+   "state": "Andhra Pradesh",
+   "population_2011": 1034358,
+   "basis": "Census 2011 (M Corp)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jaggayyapeta",
+   "state": "Andhra Pradesh",
+   "population_2011": 53530,
+   "basis": "Census 2011 (M, Jaggaiahpet)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ibrahimpatnam",
+   "state": "Andhra Pradesh",
+   "population_2011": 29432,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kondapalli",
+   "state": "Andhra Pradesh",
+   "population_2011": 33373,
+   "basis": "Census 2011 (CT, Kondapalle)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Repalle",
+   "state": "Andhra Pradesh",
+   "population_2011": 50866,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bhattiprolu",
+   "state": "Andhra Pradesh",
+   "population_2011": 11092,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Avanigadda",
+   "state": "Andhra Pradesh",
+   "population_2011": 23737,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nagayalanka",
+   "state": "Andhra Pradesh",
+   "population_2011": 9321,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Challapalli",
+   "state": "Andhra Pradesh",
+   "population_2011": 17067,
+   "basis": "Census 2011 (village, Challapalle)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ghantasala",
+   "state": "Andhra Pradesh",
+   "population_2011": 9248,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mopidevi",
+   "state": "Andhra Pradesh",
+   "population_2011": 7438,
+   "basis": "Census 2011 (village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Hamsaladeevi",
+   "state": "Andhra Pradesh",
+   "population_2011": 4831,
+   "basis": "Census 2011 (Ullipalem village) — proxy for Hamsaladeevi",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bagalkot",
+   "state": "Karnataka",
+   "population_2011": 111933,
+   "basis": "Census 2011 (CMC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Yadgir",
+   "state": "Karnataka",
+   "population_2011": 74294,
+   "basis": "Census 2011 (CMC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Raichur",
+   "state": "Karnataka",
+   "population_2011": 234073,
+   "basis": "Census 2011 (CMC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Wanaparthy",
+   "state": "Telangana",
+   "population_2011": 60949,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kurnool",
+   "state": "Andhra Pradesh",
+   "population_2011": 430214,
+   "basis": "Census 2011 (M Corp)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Suryapet",
+   "state": "Telangana",
+   "population_2011": 105531,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Narasaraopet",
+   "state": "Andhra Pradesh",
+   "population_2011": 116250,
+   "basis": "Census 2011 (M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Guntur",
+   "state": "Andhra Pradesh",
+   "population_2011": 647508,
+   "basis": "Census 2011 (M Corp)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled from people.csv (Census 2011). urban_agglomeration_2011 is null for every town: people.csv carries no urban-agglomeration column."
+}

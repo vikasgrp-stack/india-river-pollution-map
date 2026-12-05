@@ -1,0 +1,797 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Janapav",
+    "state": "Madhya Pradesh",
+    "population_2011": "",
+    "population_basis": "",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Pilgrimage hill at the Chambal's source; forest and farming hamlet.\"}",
+    "mla_name": "Usha Thakur",
+    "mla_party": "BJP",
+    "constituency": "Mhow",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Madhya Pradesh 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode (Janapav Kuti)",
+    "notes": "River source settlement. No Census 2011 population found for the village of Kuti/Janapav (DCHB Indore Part B and the census2011.co.in Mhow subdistrict lists searched 27 Nov 2026) — population, literacy and sex ratio left blank per the build rules. MLA basis: village in Mhow tehsil, Mhow AC (AC extent not directly confirmed).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.65499,
+     22.47167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Mhow",
+    "state": "Madhya Pradesh",
+    "population_2011": 81702,
+    "population_basis": "Census 2011 (Mhow Cantt CB)",
+    "area_km2": 18.93,
+    "population_density_per_sqkm": 4316,
+    "literacy_pct": 85.78,
+    "sex_ratio": 862,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Cantonment town — Army establishments, services and trade; farming around it.\"}",
+    "mla_name": "Usha Thakur",
+    "mla_party": "BJP",
+    "constituency": "Mhow",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Madhya Pradesh 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Do NOT use the Wikipedia infobox 85,023 — that is the 2001 figure. Mhow Cantt (CB) 81,702 is the Census 2011 town figure (census2011.co.in). MyNeta spells the MLA \"Usha Babu Singh Thakur\" and the seat \"DR.AMBEDKAR NAGAR -MHOW\".",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.76,
+     22.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Mhowgaon",
+    "state": "Madhya Pradesh",
+    "population_2011": 30012,
+    "population_basis": "Census 2011 (Mhowgaon NP)",
+    "area_km2": 13.0,
+    "population_density_per_sqkm": 2309,
+    "literacy_pct": 87.4,
+    "sex_ratio": 900,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Cantonment spillover town — services, trade and commuting to Mhow/Indore; farming around it.\"}",
+    "mla_name": "Usha Thakur",
+    "mla_party": "BJP",
+    "constituency": "Mhow",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Madhya Pradesh 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Area 13 km2 (Wikipedia/Alchetron via Census; density 30,012/13 = 2,309 checks).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.74445,
+     22.57479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Santer",
+    "state": "Madhya Pradesh",
+    "population_2011": 6540,
+    "population_basis": "Census 2011 (Santer CT)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 88.2,
+    "sex_ratio": 946,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Farming census town on the Chambal bank; agriculture and local trade.\"}",
+    "mla_name": "Usha Thakur",
+    "mla_party": "BJP",
+    "constituency": "Mhow",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Madhya Pradesh 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Nominatim labels the point Depalpur tehsil; the CT is confirmed in Mhow tehsil (Census 2011 town list, panchayats.in) — a border settlement, the tehsil label is treated as a Nominatim error. Literacy 88.2% effective (censusindia.co.in); the Mhow tehsil list's 78.07% is the crude rate. censusindia2011.com's 'Santer (CT)' town page shows 5,409 — that is Gujarkheda’s figure mislabelled (its own ward table says 6,540).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.49548,
+     22.91513
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Gujarkheda",
+    "state": "Madhya Pradesh",
+    "population_2011": 5409,
+    "population_basis": "Census 2011 (Gujarkheda CT)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": 888,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Farming census town; agriculture and local trade.\"}",
+    "mla_name": "Usha Thakur",
+    "mla_party": "BJP",
+    "constituency": "Mhow",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Madhya Pradesh 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Gujarkheda Square landmark geocode (Meta AI place record); town centroid unverified",
+    "notes": "Coordinates are for Gujarkheda Square on the Mhow–Simrol–Khandwa road — the only geocode found for the settlement; the CT centroid itself is unverified, so the 9.37 km distance is approximate. Literacy left blank: the tehsil list’s 79.44% is the crude rate and no 0–6/literate counts were found. censusindia2011.com’s 'Santer (CT)' page figure (5,409) is this town's population mislabelled under Santer.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.778116,
+     22.555493
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Nagda",
+    "state": "Madhya Pradesh",
+    "population_2011": 100039,
+    "population_basis": "Census 2011 (Nagda M)",
+    "area_km2": 23.83,
+    "population_density_per_sqkm": 4198,
+    "literacy_pct": 80.71,
+    "sex_ratio": 947,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Industrial town — Grasim viscose staple fibre and chemical plants, thermal power; rail junction.\"}",
+    "mla_name": "Tej Bahadur Singh Chauhan",
+    "mla_party": "BJP",
+    "constituency": "Nagda-Khachrod",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Madhya Pradesh 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Do NOT use the Wikipedia infobox 307,053 — a 2026/tehsil-scale figure. MyNeta spells the seat \"NAGADA-KHACHROD\" and the MLA \"Dr. Tejbahadur Singh Chauhan\".",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.42,
+     23.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Rawatbhata",
+    "state": "Rajasthan",
+    "population_2011": 37699,
+    "population_basis": "Census 2011 (Rawatbhata M)",
+    "area_km2": 21.53,
+    "population_density_per_sqkm": 1751,
+    "literacy_pct": 85.82,
+    "sex_ratio": 927,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Nuclear power town — Rajasthan Atomic Power Station and heavy-water plant; services and farming.\"}",
+    "mla_name": "Dr. Suresh Dhakar",
+    "mla_party": "BJP",
+    "constituency": "Begun",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Rajasthan 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Do NOT use the Wikipedia 51,965 — that adds 14,266 from a later municipal expansion; the Census 2011 town (M) is 37,699. Rawatbhata falls in Begun AC (gramvikas/onefivenine village records).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.58,
+     24.93
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kota",
+    "state": "Rajasthan",
+    "population_2011": 1001694,
+    "population_basis": "Census 2011 (Kota M Corp)",
+    "area_km2": 527.0,
+    "population_density_per_sqkm": 1901,
+    "literacy_pct": 82.8,
+    "sex_ratio": 895,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Coaching/education hub and industrial city — stone, textiles, chemicals, thermal power; services.\"}",
+    "mla_name": "Shanti Dhariwal",
+    "mla_party": "INC",
+    "constituency": "Kota North",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Rajasthan 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "City-centre seat is Kota North; Kota South (Sandeep Sharma, BJP) and Ladpura (Kalpana Devi, BJP) are not used. Area 527 km2 is the municipal corporation area.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.83,
+     25.18
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Keshoraipatan",
+    "state": "Rajasthan",
+    "population_2011": 24627,
+    "population_basis": "Census 2011 (Keshoraipatan M)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 78.79,
+    "sex_ratio": 939,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Pilgrim and market town — temples on the Chambal; farming and local trade.\"}",
+    "mla_name": "C. L. Premi Bairwa",
+    "mla_party": "INC",
+    "constituency": "Keshoraipatan",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Rajasthan 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "MyNeta spells the MLA \"Chunni Lal Premi\" and the seat \"KESHORAIPATAN (SC)\". Area not found (citypopulation.de table value \"2590\" has ambiguous units — not used).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.93,
+     25.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kaprain",
+    "state": "Rajasthan",
+    "population_2011": 20748,
+    "population_basis": "Census 2011 (Kaprain M)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 73.45,
+    "sex_ratio": 929,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Market town for surrounding farms; agriculture and local trade.\"}",
+    "mla_name": "C. L. Premi Bairwa",
+    "mla_party": "INC",
+    "constituency": "Keshoraipatan",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Rajasthan 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates (listed as \"Kapren\")",
+    "notes": "Spelled 'Kapren' in Wikipedia; 'Kaprain' in Census lists. In Keshoraipatan tehsil, hence Keshoraipatan AC. Area not found.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.0745,
+     25.4038
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sultanpur",
+    "state": "Rajasthan",
+    "population_2011": 16684,
+    "population_basis": "Census 2011 (Sultanpur village, Digod tehsil, code 101925)",
+    "area_km2": 19.37,
+    "population_density_per_sqkm": 861,
+    "literacy_pct": 75.76,
+    "sex_ratio": 918,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Farming village — agriculture and agricultural labour.\"}",
+    "mla_name": "Chetan Patel Kolana",
+    "mla_party": "INC",
+    "constituency": "Pipalda",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Rajasthan 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Effective literacy 75.76% computed from literates 11,054 of 14,592 aged 7+ (censusindia2011.com village profile; its 66.26% is the crude rate). Area 1,937 ha (Wikitia; vill.co.in says 1,940 ha).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.1774,
+     25.2927
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Digod",
+    "state": "Rajasthan",
+    "population_2011": 5005,
+    "population_basis": "Census 2011 (Digod village, Digod tehsil, code 101963)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 80.7,
+    "sex_ratio": 929,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Tehsil market village — farming and local trade.\"}",
+    "mla_name": "Heeralal Nagar",
+    "mla_party": "BJP",
+    "constituency": "Sangod",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Rajasthan 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode (Digod Tehsil)",
+    "notes": "Digod is a VILLAGE (5,005), not a Nagar Panchayat — Digod tehsil has 0 towns (Census 2011). Effective literacy 80.70% (literates 3,508 of 4,347 aged 7+; 0–6 = 658, census2011.co.in). The Digod Assembly constituency was abolished in the 2008 delimitation; Digod village now falls in Sangod AC — the Sangod Vikas Rath route passed through Digod (thenewsstrike.com) and onefivenine lists Digod-tehsil villages under Sangod AC. censusindia2011.com’s village page for this URL returns a different Digod (pop 1,752) — slug collision, not used.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.07903,
+     25.22139
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Itawa",
+    "state": "Rajasthan",
+    "population_2011": 26741,
+    "population_basis": "Census 2011 (Itawa village, Pipalda tehsil, code 101762)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 74.33,
+    "sex_ratio": 924,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Large farming village — agriculture and grain trade; the largest village in Kota district.\"}",
+    "mla_name": "Chetan Patel Kolana",
+    "mla_party": "INC",
+    "constituency": "Pipalda",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Rajasthan 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Effective literacy 74.33% (literates 17,081 of 22,981 aged 7+; 0–6 = 3,760, census2011.co.in) — agrees with voiceofvillage.com’s 74.3%. censusindia2011.com’s village page for this URL returns a different Itawa (pop 275) — slug collision, not used. Area not found.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.37897,
+     25.53885
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Mandrail",
+    "state": "Rajasthan",
+    "population_2011": 8590,
+    "population_basis": "Census 2011 (Mandrail village, code 076863)",
+    "area_km2": 7.43,
+    "population_density_per_sqkm": 1156,
+    "literacy_pct": 70.3,
+    "sex_ratio": 873,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Farming village on the Chambal — agriculture and sand/stone work along the river.\"}",
+    "mla_name": "Hansraj Meena",
+    "mla_party": "BJP",
+    "constituency": "Saporta",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Rajasthan 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode (listed as \"Mandrayal\")",
+    "notes": "Spelled 'Mandrayal' in Nominatim; 'Mandrail' in Census lists. In Saporta AC (Wikipedia Sapotra article extent + village records). Effective literacy 70.30% (published effective per Wikipedia/census2011 village profile; crude 58.7%).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.3326,
+     26.3944
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dholpur",
+    "state": "Rajasthan",
+    "population_2011": 133075,
+    "population_basis": "Census 2011 (Dhaulpur M+OG)",
+    "area_km2": 32.03,
+    "population_density_per_sqkm": 4155,
+    "literacy_pct": 75.73,
+    "sex_ratio": 866,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"District market town — red sandstone quarrying and trade, farming; services.\"}",
+    "mla_name": "Shobharani Kushwah",
+    "mla_party": "INC",
+    "constituency": "Dholpur",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Rajasthan 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Use Dhaulpur (M+OG) 133,075 — not municipality-only 126,142 and not UA 133,229. Wikipedia infobox 246,489 is a 2021 estimate. Effective literacy 75.73% computed from citypopulation.de A7+ counts (86,625 literate of 114,385 aged 7+); Wikipedia’s 76.56% is municipality-only.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.89029,
+     26.69637
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Ambah",
+    "state": "Madhya Pradesh",
+    "population_2011": 47177,
+    "population_basis": "Census 2011 (Ambah M)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 78.97,
+    "sex_ratio": 880,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Market town — farming and trade; sandstone and local services.\"}",
+    "mla_name": "Devendra Sakhwar",
+    "mla_party": "INC",
+    "constituency": "Ambah",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Madhya Pradesh 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Do NOT use the Wikipedia 258,689 — that is the tehsil figure. Effective literacy 78.97% (citypopulation.de A7+ literates 32,163 of 40,729). MyNeta spells the MLA \"Devendra Ramnarayan Sakhwar\" and the seat \"AMBAH (SC)\". Area not found.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.23,
+     26.71
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Jhundpura",
+    "state": "Madhya Pradesh",
+    "population_2011": 9803,
+    "population_basis": "Census 2011 (Jhundpura NP)",
+    "area_km2": 12.59,
+    "population_density_per_sqkm": 779,
+    "literacy_pct": 69.23,
+    "sex_ratio": 837,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Small municipal town — farming and local trade.\"}",
+    "mla_name": "Sarla Vijendra Rawat",
+    "mla_party": "BJP",
+    "constituency": "Sabalgarh",
+    "mla_election_year": 2023,
+    "mla_source": "Wikipedia, Sabalgarh Assembly constituency (ECI results); absent from the MyNeta winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2 MLA: Wikipedia, Sabalgarh Assembly constituency (ECI results); absent from the MyNeta winners table served 27 Nov 2026. (One stale compilation, jagranjosh.com, still lists the 2018 winner Baijnath Kushwah — the 2023 result is Sarla Vijendra Rawat, BJP, 66,787 votes, corroborated by her Wikipedia bio page, testbook and IndiaVotes.) Area 12.59 km2 from the Jhundpura City Development Plan (tentative). Effective literacy 69.23% (citypopulation.de A7+ literates 5,709 of 8,247). In Sabalgarh tehsil, hence Sabalgarh AC.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.54,
+     26.34
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Pinahat",
+    "state": "Uttar Pradesh",
+    "population_2011": 18709,
+    "population_basis": "Census 2011 (Pinahat NP)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 68.3,
+    "sex_ratio": 894,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Riverside market town — farming, trade and sand mining along the Chambal.\"}",
+    "mla_name": "Rani Pakshalika Singh",
+    "mla_party": "BJP",
+    "constituency": "Bah",
+    "mla_election_year": 2022,
+    "mla_source": "Wikipedia, Bah Assembly constituency (ECI results); absent from the MyNeta winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Tier 2 MLA: Wikipedia, Bah Assembly constituency (ECI results); absent from the MyNeta winners table served 27 Nov 2026. Effective literacy 68.3% (literates 10,595 of 15,520 aged 7+). Area not found.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.37468,
+     26.88511
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bah",
+    "state": "Uttar Pradesh",
+    "population_2011": 16211,
+    "population_basis": "Census 2011 (Bah NPP)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 78.0,
+    "sex_ratio": 893,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Tehsil market town — farming and trade on the Yamuna–Chambal doab.\"}",
+    "mla_name": "Rani Pakshalika Singh",
+    "mla_party": "BJP",
+    "constituency": "Bah",
+    "mla_election_year": 2022,
+    "mla_source": "Wikipedia, Bah Assembly constituency (ECI results); absent from the MyNeta winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Tier 2 MLA: Wikipedia, Bah Assembly constituency (ECI results); absent from the MyNeta winners table served 27 Nov 2026. Effective literacy 78.00% (literates 10,950 of 14,038 aged 7+). Area not found.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4973,
+     26.87065
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Morena",
+    "state": "Madhya Pradesh",
+    "population_2011": 200482,
+    "population_basis": "Census 2011 (Morena M)",
+    "area_km2": 12.0,
+    "population_density_per_sqkm": 16707,
+    "literacy_pct": 79.22,
+    "sex_ratio": 850,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"District HQ — administration, trade, services; farming in the hinterland; sandstone.\"}",
+    "mla_name": "Dinesh Gurjar",
+    "mla_party": "INC",
+    "constituency": "Morena",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Madhya Pradesh 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2: centroid 16.55 km from the river. District HQ for the lower Chambal stretch. Area 12.00 km2 (citypopulation.de); Wikipedia infobox says 80 — conflict, recorded here. Population 200,482 (DCHB + citypopulation.de + census2011.co.in agree; Wikipedia infobox 200,483 differs by 1).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.0,
+     26.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sheopur",
+    "state": "Madhya Pradesh",
+    "population_2011": 71951,
+    "population_basis": "Census 2011 (Sheopur M+OG)",
+    "area_km2": 6.29,
+    "population_density_per_sqkm": 11439,
+    "literacy_pct": 73.05,
+    "sex_ratio": 913,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"District HQ — administration and trade; farming and forest produce.\"}",
+    "mla_name": "Babu Jandel",
+    "mla_party": "INC",
+    "constituency": "Sheopur",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Madhya Pradesh 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2: centroid 23.53 km from the river. District HQ. Use (M+OG) 71,951 (literacy 73.05%, SR 913); M-only is 68,820 (literacy 73.13%, SR 915).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.7,
+     25.67
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Mandsaur",
+    "state": "Madhya Pradesh",
+    "population_2011": 141667,
+    "population_basis": "Census 2011 (Mandsaur M)",
+    "area_km2": 50.0,
+    "population_density_per_sqkm": 2833,
+    "literacy_pct": 85.71,
+    "sex_ratio": 954,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"District HQ — opium and slate trade historically; farming, trade and services.\"}",
+    "mla_name": "Vipin Jain",
+    "mla_party": "INC",
+    "constituency": "Mandsaur",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Madhya Pradesh 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2: centroid 36.26 km from the river. District HQ for the upper Chambal. MyNeta lists the seat as \"MANDSOUR\". Population 141,667 (M); Wikipedia prose 141,468 is provisional with inconsistent M/F. Area 50.0 km2 (Wikipedia infobox only).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.069,
+     24.072
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Ratlam",
+    "state": "Madhya Pradesh",
+    "population_2011": 264914,
+    "population_basis": "Census 2011 (Ratlam M Corp)",
+    "area_km2": 39.19,
+    "population_density_per_sqkm": 6760,
+    "literacy_pct": 86.8,
+    "sex_ratio": 964,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"Railway junction city — railways, trade and services; farming hinterland.\"}",
+    "mla_name": "Chetanya Kasyap",
+    "mla_party": "BJP",
+    "constituency": "Ratlam City",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Madhya Pradesh 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2: centroid 36.44 km from the river. District HQ for the upper Chambal. Use M Corp 264,914, not UA 273,998.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.037,
+     23.334
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Etawah",
+    "state": "Uttar Pradesh",
+    "population_2011": 256838,
+    "population_basis": "Census 2011 (Etawah NPP)",
+    "area_km2": 28.94,
+    "population_density_per_sqkm": 8875,
+    "literacy_pct": 81.75,
+    "sex_ratio": 896,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Chambal towns; see people_NOTES.md.\", \"plain_language\": \"District HQ at the Chambal–Yamuna confluence — administration, trade, services and farming.\"}",
+    "mla_name": "Sarita",
+    "mla_party": "BJP",
+    "constituency": "Etawah",
+    "mla_election_year": 2022,
+    "mla_source": "MyNeta (ADR) Uttar Pradesh 2022 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2: centroid 10.97 km from the river. District HQ at the confluence; overlaps the Yamuna dataset (Etawah also appears there). Population 256,838 (NPP; citypopulation.de + censusindia2011 tehsil table agree); Wikipedia prose 256,790 is a provisional variant.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.03,
+     26.77
+    ]
+   }
+  }
+ ]
+}

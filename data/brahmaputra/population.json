@@ -1,0 +1,214 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 6852383,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 93.4241E/27.1471N) around the Brahmaputra India-stretch centreline: OSM relation 1067987 (near Tuting, Arunachal Pradesh to near Dhubri, Assam, 951.4 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 17491,
+  "centreline_length_km": 951.4,
+  "cells_in_buffer": 22438,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": null,
+   "status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": null
+  }
+ },
+ "towns": [
+  {
+   "town": "Tuting",
+   "state": "Arunachal Pradesh",
+   "population_2011": 2733,
+   "basis": "Census 2011 (Tuting H.Q. village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pasighat",
+   "state": "Arunachal Pradesh",
+   "population_2011": 24656,
+   "basis": "Census 2011 (NT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sadiya",
+   "state": "Assam",
+   "population_2011": 10305,
+   "basis": "Census 2011 (Chapakhowa Town CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Tinsukia",
+   "state": "Assam",
+   "population_2011": 116322,
+   "basis": "Census 2011 (MB+OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dibrugarh",
+   "state": "Assam",
+   "population_2011": 145488,
+   "basis": "Census 2011 (MB+OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jorhat",
+   "state": "Assam",
+   "population_2011": 126736,
+   "basis": "Census 2011 (MB+OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sivasagar",
+   "state": "Assam",
+   "population_2011": 50781,
+   "basis": "Census 2011 (MB)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "North Lakhimpur",
+   "state": "Assam",
+   "population_2011": 59814,
+   "basis": "Census 2011 (MB)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dhemaji",
+   "state": "Assam",
+   "population_2011": 12816,
+   "basis": "Census 2011 (TC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Biswanath Chariali",
+   "state": "Assam",
+   "population_2011": 19145,
+   "basis": "Census 2011 (TC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Tezpur",
+   "state": "Assam",
+   "population_2011": 75540,
+   "basis": "Census 2011 (MB+OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dhekiajuli",
+   "state": "Assam",
+   "population_2011": 21579,
+   "basis": "Census 2011 (MB)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Gohpur",
+   "state": "Assam",
+   "population_2011": 12223,
+   "basis": "Census 2011 (TC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nagaon",
+   "state": "Assam",
+   "population_2011": 121628,
+   "basis": "Census 2011 (MB+OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Silghat",
+   "state": "Assam",
+   "population_2011": 1228,
+   "basis": "Census 2011 (Silghat Town village)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Majuli",
+   "state": "Assam",
+   "population_2011": null,
+   "basis": null,
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Guwahati",
+   "state": "Assam",
+   "population_2011": 957352,
+   "basis": "Census 2011 (M Corp)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "North Guwahati",
+   "state": "Assam",
+   "population_2011": 10328,
+   "basis": "Census 2011 (TC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sualkuchi",
+   "state": "Assam",
+   "population_2011": 13898,
+   "basis": "Census 2011 (CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Goalpara",
+   "state": "Assam",
+   "population_2011": 53430,
+   "basis": "Census 2011 (MB)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bongaigaon",
+   "state": "Assam",
+   "population_2011": 67322,
+   "basis": "Census 2011 (MB)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Gauripur",
+   "state": "Assam",
+   "population_2011": 25124,
+   "basis": "Census 2011 (TC)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dhubri",
+   "state": "Assam",
+   "population_2011": 63388,
+   "basis": "Census 2011 (MB)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Morigaon",
+   "state": "Assam",
+   "population_2011": 29164,
+   "basis": "Census 2011 (MB)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled from people.csv (Census 2011). urban_agglomeration_2011 is null for every town: people.csv carries no urban-agglomeration column. Reconciled at assembly from the worker provisional 7-town list (Sadiya, Dibrugarh, Jorhat, Tezpur, Guwahati, Goalpara, Dhubri) to the full 24-town people.csv; corridor total unchanged."
+}

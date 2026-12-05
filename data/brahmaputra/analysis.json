@@ -1,0 +1,186 @@
+{
+  "river": {
+    "name": "Brahmaputra",
+    "osm_relation": 1067987,
+    "centreline_length_km": 951.4,
+    "published_length_km": 916,
+    "length_note": "OSM India-stretch centreline 951.4 km vs published 916 km for the India stretch (+35.4 km, +3.9%); full OSM relation line 3262.9 km vs published total ~2,900 km. See river_NOTES.md.",
+    "from": "near Tuting/Gelling, Arunachal Pradesh (entry into India) (94.8992018, 28.9996244)",
+    "to": "near Dhubri, Assam (exit to Bangladesh) (89.9762678, 25.9997486)",
+    "corridor_buffer_km": 10,
+    "buffer_area_km2": 17491
+  },
+  "drains": {
+    "count": 27,
+    "by_data_status": {
+      "measured": 0,
+      "estimated": 0,
+      "unmeasured": 27
+    },
+    "measured": {
+      "count": 0,
+      "flow_mld": 0,
+      "bod_tpd": 0,
+      "note": "No named Brahmaputra drain has both a published flow and a published BOD, so there is no measured flow or BOD-load total."
+    },
+    "estimated": {
+      "count": 0,
+      "flow_mld": 0,
+      "bod_tpd": 0,
+      "note": "No drain was estimated: the Ganga v1.1 estimation method requires a town population apportioned across unmeasured drains, but Guwahati's feeder drains flow into the Bharalu / Borsola / Silsako channels, so apportioning the city sewage across them would double-count. The city sewage total (~134.53 MLD, 2021 MPR) is recorded in drains_NOTES.md, never as a load."
+    },
+    "unmeasured": {
+      "count": 27,
+      "flow_mld": 0.0,
+      "bod_tpd": 0.0,
+      "note": "17 of 27 rows carry a published BOD (with COD); 10 are name-only. No flow is published for any drain, so no BOD load is assigned to any row."
+    },
+    "note": "There is no published per-drain inventory for the Brahmaputra. The drains layer is built from what the sources actually name: the Bharalu / Borsola / Silsako / Sorusola channel system and their feeders in Guwahati, plus 3 direct main-stem outfalls (Sukleswar Temple Drain, Fancy Bazar Drain, Dibrugarh Town Protection Drain). Jorhat, Tezpur, Dhubri, Goalpara, Nagaon, Sualkuchi and North Guwahati have NO named drain in any source found. Measured and estimated totals are separate and are never summed into a single total-pollution figure.",
+    "tapped_status": {
+      "Untapped": 27
+    },
+    "top_10_by_bod_mg_l": [
+      {
+        "drain": "Jonali Drain",
+        "town": "Guwahati",
+        "bod_mg_l": 52.8,
+        "data_status": "unmeasured"
+      },
+      {
+        "drain": "Ulubari Mazar Drain",
+        "town": "Guwahati",
+        "bod_mg_l": 52.2,
+        "data_status": "unmeasured"
+      },
+      {
+        "drain": "Bharalu River",
+        "town": "Guwahati",
+        "bod_mg_l": 52.0,
+        "data_status": "unmeasured"
+      },
+      {
+        "drain": "Sarabbhati Drain",
+        "town": "Guwahati",
+        "bod_mg_l": 50.4,
+        "data_status": "unmeasured"
+      },
+      {
+        "drain": "Rehabari Drain",
+        "town": "Guwahati",
+        "bod_mg_l": 48.8,
+        "data_status": "unmeasured"
+      },
+      {
+        "drain": "Chachal Drain",
+        "town": "Guwahati",
+        "bod_mg_l": 44.4,
+        "data_status": "unmeasured"
+      },
+      {
+        "drain": "Refinery Locoshed Area Drain",
+        "town": "Guwahati",
+        "bod_mg_l": 44.2,
+        "data_status": "unmeasured"
+      },
+      {
+        "drain": "Panjabari Drain",
+        "town": "Guwahati",
+        "bod_mg_l": 42.2,
+        "data_status": "unmeasured"
+      },
+      {
+        "drain": "K.C. Das Commerce College Drain",
+        "town": "Guwahati",
+        "bod_mg_l": 35.2,
+        "data_status": "unmeasured"
+      },
+      {
+        "drain": "Chandmari Drain",
+        "town": "Guwahati",
+        "bod_mg_l": 34.4,
+        "data_status": "unmeasured"
+      }
+    ]
+  },
+  "stps": {
+    "count": 43,
+    "physical_plants": 43,
+    "grouped_rows": 0,
+    "by_state": {
+      "Assam": 43
+    },
+    "capacity_mld_total": 246.8,
+    "operational_status": {
+      "operational": 2,
+      "under construction": 11,
+      "proposed": 30
+    },
+    "utilised_mld_known_plants": 0,
+    "utilised_mld_total": 0,
+    "utilised_mld_unknown_plants": 43,
+    "utilised_mld_assessed_capacity": 0,
+    "utilisation_pct_of_assessed": null,
+    "ngt_compliant": 0,
+    "ngt_non_compliant": 0,
+    "ngt_compliance_null": 43,
+    "moefcc_compliant": 0,
+    "moefcc_non_compliant": 0,
+    "moefcc_compliance_null": 43,
+    "budgets": {
+      "undisclosed": 43,
+      "disclosed": 0,
+      "partially disclosed": 0,
+      "sanctioned_cost_crore_disclosed": 0,
+      "funds_utilised_crore_disclosed": 0
+    },
+    "budgets_note": "0 of 43 plants discloses a per-plant sanctioned cost. One scheme-level figure exists \u2014 \u20b91,460.37 crore approved for the three Guwahati JICA STPs (187 MLD combined) \u2014 kept at scheme level in stp_budgets_NOTES.md, never attributed to a single plant.",
+    "note": "CPCB 2021 recorded zero STPs in Assam; 4.5 years later the state has 4 MLD operational (Nagaon 2 MLD, Aug 2024; Guwahati Borsola Beel 2 MLD, Jan 2025) against 435.53 MLD generated by its ULBs (99.1% gap on STP capacity alone). Utilisation is unknown \u2014 no figure is published for either operational plant (0/2); the MPR headline \"106.59 MLD utilised\" sums the two 2 MLD STPs + 7.59 MLD hospital in-situ treatment + 15 MLD Silsako + 80 MLD Bharalu bioremediation and is NOT used anywhere. Compliance is blank on all 43 rows for both norms \u2014 the Nov 2025 MPR publishes no compliance statement at all for Assam STPs and no lab evidence exists in any source read. No technology is published for any plant. 22 rows carry no capacity (named SBM 2.0 Phase-III projects published only as group totals \u2014 never split)."
+  },
+  "water_quality": {
+    "stations": 16,
+    "bod_trend": null,
+    "series_years": "2016\u20132019 annual means + 2024 NWMP mean (6 stations); 10 stations snapshots only",
+    "note": "6 stations have a genuine multi-year series (Bogibeel, Nimatighat, Dhenukhapahar, Chandrapur, Kacharighat, Sualkuchi: 2016\u20132019 annual BOD means computed from the Action Plan's published monthly tables plus the 2024 NWMP annual mean). 10 stations are snapshots only. bod_trend is blank throughout: the 2024 table shows an unexplained ~2 mg/l floor (no monthly BOD below 1.8 anywhere, vs frequent 0.4\u20131.5 values in 2016\u20132019) while exceedances moved the opposite way (11 monthly values \u22653 mg/l in Jan 2016\u2013Mar 2020, zero in 2024) \u2014 a single trend label would mislead. No source publishes a flood-vs-lean split for the main-stem stations, so none was averaged or claimed; seasonal evidence is Guwahati-urban only (IIT Guwahati 2025: elevated NOM during low-flow periods, severe monsoon-season degradation at discharge points; flow swings ~4.5\u00d7). THMs 235.92\u2013260.42 \u00b5g/l in drinking water (USEPA limit 80) are in wq_NOTES.md, not in the table.",
+    "worst_station": {
+      "station_code": "BRA-14",
+      "station": "Bharalu at Guwahati",
+      "bod_latest_mg_l": 31.9,
+      "do_latest_mg_l": 0.3
+    },
+    "worst_stretch": "Main stem: Bogibeel\u2013Sualkuchi, 373 km, Priority IV (Assam Action Plan \u00a71(i); delisted in PRS 2025, no main-stem station in any 2019\u20132024 PRS annexure). Guwahati urban waters: Bharalu, Guwahati to Chilarai Nagar, Priority I (max BOD 52.0 in PRS 2018, 76.0 in PRS 2022, 38.6 in PRS 2025, 36 in 2024). Borsola / Silsako were Priority I in 2018 (max BOD 34 each), delisted by 2025.",
+    "do_nil_stations": 0,
+    "do_nil_station_codes": [],
+    "fc_latest_max_mpn_100ml": {
+      "station_codes": [
+        "BRA-14"
+      ],
+      "value": 2800.0
+    },
+    "fc_latest_max_note": "Bharalu at Guwahati FC median 2,800 MPN/100 ml (2024, range 2,700\u20133,500). Worst on the main stem: Kacharighat water intake 940 (range 910\u20131,100). Every main-stem FC median (545\u2013940) exceeds the 500 bathing-desirable limit and sits below the 2,500 maximum-permissible limit. Lowest DO minimum on the main stem: 5.3 mg/l at Dibrugarh and Chandrapur \u2014 still above the 5 mg/l bathing minimum.",
+    "priority_class": "CPCB main stem Priority IV (373 km, Bogibeel\u2013Sualkuchi); Bharalu Priority I; Borsola / Silsako Priority I in 2018, delisted by 2025."
+  },
+  "people": {
+    "towns": 24,
+    "towns_with_population_2011": 23,
+    "towns_with_mla": 24,
+    "summed_town_population_2011": 2021000,
+    "note": "The summed town population is NOT the corridor population; see population below. 2 Arunachal Pradesh towns (Tuting, Pasighat) + 22 Assam towns, Tuting to Dhubri. Majuli has no Census town, so its row is a marker with blank population \u2014 no figure invented. Assam voted 9 Apr 2026, so sitting MLAs are the 2026 winners (21 Tier 1 MyNeta, 3 Tier 2 ECI-compiled); delimitation 2023 renames recorded in people_NOTES.md (Gauhati East abolished \u2192 Guwahati Central; Nowgong \u2192 Nagaon-Batadraba). 14 of 24 towns have no area figure."
+  },
+  "population": {
+    "corridor_10km_ghsl_2020": 6852383,
+    "corridor_10km_worldpop_2020": null,
+    "worldpop_status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+    "buffer_area_km2": 17491,
+    "cells_in_buffer_ghsl": 22438
+  },
+  "industries": {
+    "rows": 4,
+    "rows_with_effluent_figure": 3,
+    "effluent_mld_total": null,
+    "note": "No basin total exists and generation vs discharge bases are never blended. 3 rows carry a figure on different bases: Dhenukhana Pahar 0 (ZLD, waste generation Nil); Kacharighat 0.08254 MLD waste GENERATION (82.54 KLD, explicitly not a discharge \u2014 never to be added to any drain BOD load); Bongaigaon Refinery 0 (measured zero discharge, 100% reuse). Guwahati Refinery discharges to the Brahmaputra (IOCL Jan 2019 training report) but no published discharge volume exists \u2014 blank, not estimated. PCBA Action Plan: industrial impact on the main stem is negligible; no unit discharges directly to the river. Numaligarh Refinery excluded (Dhansiri, not Brahmaputra); BVFCL Namrup + Assam Petrochemicals excluded (Dilli/Disang tributary); BCPL Lepetkata excluded (no published discharge route found)."
+  },
+  "drain_courses": {
+    "rows": 0,
+    "note": "No Brahmaputra drain course can be drawn honestly from the sources available: no published drain-course geometry or verifiable OSM way exists for any Brahmaputra drain."
+  }
+}

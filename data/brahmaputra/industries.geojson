@@ -1,0 +1,101 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dhenukhana Pahar stretch small-scale industries (4 units)",
+    "industry_type": "aggregate — paper (2), fibre (1), solvent extraction (1)",
+    "town": "Tezpur",
+    "state": "Assam",
+    "drain_name": "No discharge to the river — all 4 units are ZLD (zero liquid discharge) with captive ETPs",
+    "effluent_mld": 0,
+    "effluent_source": "Waste GENERATION Nil (ZLD) per PCBA Action Plan Table I; total water consumption 8.5 KLD",
+    "coord_status": "aggregate — plotted at the Tezpur town point (Wikipedia 26.6283N, 92.7997E); Dhenukhana Pahar is the PCBA sampling location near Tezpur",
+    "source_name": "Pollution Control Board, Assam (PCBA), Action Plan for Brahmaputra River (Priority-IV)",
+    "source_url": "https://www.pcbassam.org/RRC%20Action%20Plan%20Final/R%20Action%20Plan/Action%20plan_Brahmaputra.pdf",
+    "as_of": "2020-03",
+    "notes": "The 4 units in Table I: M/s Sunshine Fibre Industry, Tezpur (Red, 2.0 KLD, consent applied, ETP functional); M/s Brahmaputra Paper Pvt. Ltd, Tezpur (Orange, 2.0 KLD, consent applied, functional); M/s Star Paper Mill, Tezpur (2.5 KLD, consent applied, functional); M/s Sonitpur Solvex Ltd, Parua Chariali, Tezpur (2.0 KLD, WITHOUT consent, functional). Total water consumption 8.5 KLD; waste generation Nil. The plan states none of the units discharges effluent directly into the river. as_of is the latest monitoring month in the plan (Mar 2020); the plan itself is undated on its cover."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.7997,
+     26.6283
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kacharighat stretch units (6 units)",
+    "industry_type": "aggregate — hospital (1), diagnostics (3), food/industrial (1), diagnostic lab (1)",
+    "town": "Guwahati",
+    "state": "Assam",
+    "drain_name": "No discharge to the river — captive ETPs; treated effluent reused, not discharged to the river (per PCBA plan)",
+    "effluent_mld": 0.08254,
+    "effluent_source": "Waste GENERATION 82.54 KLD per PCBA Action Plan Table II; NOT a measured discharge to the river — the plan states no unit discharges directly to the river",
+    "coord_status": "aggregate — plotted at the Guwahati city point (Nominatim 26.1806N, 91.7539E); the 6 units are in Panbazar / Fancy Bazar, Guwahati",
+    "source_name": "Pollution Control Board, Assam (PCBA), Action Plan for Brahmaputra River (Priority-IV)",
+    "source_url": "https://www.pcbassam.org/RRC%20Action%20Plan%20Final/R%20Action%20Plan/Action%20plan_Brahmaputra.pdf",
+    "as_of": "2020-03",
+    "notes": "The 6 units in Table II: Mahendra Mohan Choudhury Hospital, Panbazar (Red, 100 KLD supply water, 80 KLD waste generation, ETP functional); Jalan Bros. (India) Pvt. Ltd., MG Road, Fancy Bazar (Orange, 3.0 KLD ground water, 1.5 KLD waste, CLOSURE NOTICE issued, ETP functional); Rapicure Diagnostic Centre, Panbazar (0.3 KLD, 0.24 KLD waste, functional); Sarvoday Health Care, Panbazar (1.0 KLD, 0.8 KLD waste, functional); Brahmaputra Diagnostic, Panbazar (closure notice, no ETP); Diagnostic Lab, Guwahati-1 (closure notice, no ETP). Totals: 4.0 KLD ground + 100.3 KLD supply water, 82.54 KLD waste generation. The 0.08254 MLD is GENERATION, not discharge, and is never added to any drain BOD load. as_of is the latest monitoring month in the plan (Mar 2020)."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.7539,
+     26.1806
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Guwahati Refinery (Indian Oil Corporation Ltd)",
+    "industry_type": "petroleum refinery",
+    "town": "Guwahati",
+    "state": "Assam",
+    "drain_name": "Treated effluent pumped to the Brahmaputra river (per IOCL training report)",
+    "effluent_mld": "",
+    "effluent_source": "No published discharge volume found; ETP design flow 365 m3/hr (dry weather) / 550 m3/hr (wet weather) is design capacity, not a discharge figure — not used as one",
+    "coord_status": "plotted at Noonmati locality (Wikipedia 26.18N, 91.80E); the refinery stands at Noonmati, Guwahati",
+    "source_name": "IOCL Guwahati Refinery winter training report (Assam Engineering College, training period 2–17 Jan 2019), ETP section; location per iocl.com Guwahati Refinery page",
+    "source_url": "https://www.slideshare.net/slideshow/industrial-training-report-on-indian-oil-corporation-limited-iocl-noonmati/220964402",
+    "as_of": "2019-01",
+    "notes": "India's first public-sector refinery (commissioned 1962, 1.0 MMTPA at the time of the report). The training report states the ETP treats process wastewater from the refinery and township (API separators, DAF, activated sludge, sand/carbon polishing, chlorination) and that \"treated water is then chlorinated and pumped to Brahmaputra river\". Treated-effluent characteristics printed in the report: pH 6.5–8.5, oil <5 ppm, sulphide <0.25 ppm, phenol <0.35 ppm, TSS <10 ppm, BOD <7.5 ppm. The report is a student training report hosted on SlideShare — the discharge route is stated plainly in it, but no discharge volume is given, so effluent_mld is blank rather than derived from the design flow."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.8,
+     26.18
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bongaigaon Refinery (Indian Oil Corporation Ltd)",
+    "industry_type": "petroleum refinery",
+    "town": "Bongaigaon",
+    "state": "Assam",
+    "drain_name": "No effluent discharged outside the complex — 100% reused within the complex",
+    "effluent_mld": 0,
+    "effluent_source": "Effluent DISCHARGE 0.00 m3/hr per IOCL half-yearly compliance report (Oct 2023–Mar 2024), Appendix-A2: total treated 187.46 m3/hr (143.64 industrial + 43.82 township), all reused",
+    "coord_status": "Wikipedia coordinates for Bongaigaon Refinery (26.5158N, 90.5317E), Dhaligaon",
+    "source_name": "Indian Oil Corporation Ltd, Bongaigaon Refinery — Half yearly Report for MS Quality Improvement Project (1 Oct 2023–31 Mar 2024)",
+    "source_url": "https://iocl.com/Talktous/PDF/MS28062024.pdf",
+    "as_of": "2024-03",
+    "notes": "Refinery at Dhaligaon, Chirang district (2.7 MMTPA crude processing capacity), ~12 km north of Bongaigaon town. The compliance report states \"No Treated Effluent water is discharged outside. 100% reused within the complex\" and Appendix-A2 records Effluent Discharged 0.00 m3/hr (0.00 m3 per 1,000 tonnes of crude processed). The same zero-discharge figure appears in the Apr–Sep 2022 report (193.3 m3/hr treated, 0.00 discharged) and the 2017 report notes only a nominal quantity discharged through the eco-park. The refinery therefore contributes no effluent load to the Brahmaputra or any drain; the 0 is a measured discharge figure, not an estimate."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.5317,
+     26.5158
+    ]
+   }
+  }
+ ]
+}

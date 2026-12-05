@@ -1,0 +1,4163 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Alagdiha",
+    "state": "Jharkhand",
+    "population_2011": 4609,
+    "population_basis": "Census 2011 (Alagdiha CT)",
+    "area_km2": 0.74,
+    "population_density_per_sqkm": 6228,
+    "literacy_pct": 79.94,
+    "sex_ratio": 916,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Jharia coalfield; mining and trade.\"}",
+    "mla_name": "Ragini Singh",
+    "mla_party": "BJP",
+    "constituency": "Jharia",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikidata Q65047142 (census town, Jharkhand)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.454167,
+     23.731833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Alaudia",
+    "state": "Jharkhand",
+    "population_2011": 4943,
+    "population_basis": "Census 2011 (Alaudia CT)",
+    "area_km2": 7.96,
+    "population_density_per_sqkm": 621,
+    "literacy_pct": 74.75,
+    "sex_ratio": 903,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town near Chandwa; farming and local trade.\"}",
+    "mla_name": "Prakash Ram",
+    "mla_party": "BJP",
+    "constituency": "Latehar (SC)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim refined [Alaudia, Chandwa, Latehar, Jharkhand, India]",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.7329442,
+     23.6855704
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Amkula",
+    "state": "West Bengal",
+    "population_2011": 5445,
+    "population_basis": "Census 2011 (Amkula CT)",
+    "area_km2": 3.01,
+    "population_density_per_sqkm": 1809,
+    "literacy_pct": 69.63,
+    "sex_ratio": 860,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Raniganj block; mining and farming.\"}",
+    "mla_name": "Agnimitra Paul",
+    "mla_party": "BJP",
+    "constituency": "Asansol Dakshin",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.084444,
+     23.615833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Amlabad",
+    "state": "Jharkhand",
+    "population_2011": 4636,
+    "population_basis": "Census 2011 (Amlabad CT)",
+    "area_km2": 2.89,
+    "population_density_per_sqkm": 1604,
+    "literacy_pct": 75.74,
+    "sex_ratio": 872,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town on the Bokaro-Dhanbad border; mining and farming.\"}",
+    "mla_name": "Uma Kant Rajak",
+    "mla_party": "JMM",
+    "constituency": "Chandankiyari (SC)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.373889,
+     23.683889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Amlajora",
+    "state": "West Bengal",
+    "population_2011": 5856,
+    "population_basis": "Census 2011 (Amlajora CT)",
+    "area_km2": 7.32,
+    "population_density_per_sqkm": 800,
+    "literacy_pct": 69.77,
+    "sex_ratio": 995,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town on the Durgapur fringe; industry, farming and commuting.\"}",
+    "mla_name": "Chandra Sekhar Banerjee",
+    "mla_party": "BJP",
+    "constituency": "Durgapur Purba",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (SubCentre, Amlajora, NH19, Kanksa, Paschim Bardhaman, West Bengal, 713)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.384875,
+     23.4658814
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Andal",
+    "state": "West Bengal",
+    "population_2011": 19924,
+    "population_basis": "Census 2011 (Andal CT)",
+    "area_km2": 2.77,
+    "population_density_per_sqkm": 7193,
+    "literacy_pct": 82.34,
+    "sex_ratio": 930,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Ondal block; mining and farming.\"}",
+    "mla_name": "Partha Ghosh",
+    "mla_party": "BJP",
+    "constituency": "Raniganj",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Andal, Ondal, Paschim Bardhaman, West Bengal, 713321, India)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.1853236,
+     23.5743019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Andal(Gram)",
+    "state": "West Bengal",
+    "population_2011": 6177,
+    "population_basis": "Census 2011 (Andal(Gram) CT)",
+    "area_km2": 8.84,
+    "population_density_per_sqkm": 699,
+    "literacy_pct": 80.61,
+    "sex_ratio": 955,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Ondal block; mining and farming.\"}",
+    "mla_name": "Partha Ghosh",
+    "mla_party": "BJP",
+    "constituency": "Raniganj",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim refined [Andal, Paschim Bardhaman, West Bengal, India]",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.1853236,
+     23.5743019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Aralgoria",
+    "state": "Jharkhand",
+    "population_2011": 4647,
+    "population_basis": "Census 2011 (Aralgoria CT)",
+    "area_km2": 1.16,
+    "population_density_per_sqkm": 4006,
+    "literacy_pct": 81.62,
+    "sex_ratio": 861,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Jharia coalfield; mining and trade.\"}",
+    "mla_name": "Ragini Singh",
+    "mla_party": "BJP",
+    "constituency": "Jharia",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikidata Q65046853 (census town, Jharkhand)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.3626,
+     23.7532
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Arra",
+    "state": "West Bengal",
+    "population_2011": 7808,
+    "population_basis": "Census 2011 (Arra CT)",
+    "area_km2": 3.73,
+    "population_density_per_sqkm": 2093,
+    "literacy_pct": 85.25,
+    "sex_ratio": 975,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town on the Durgapur fringe; industry, farming and commuting.\"}",
+    "mla_name": "Chandra Sekhar Banerjee",
+    "mla_party": "BJP",
+    "constituency": "Durgapur Purba",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia infobox (Arra, Paschim Bardhaman article)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.373495,
+     23.526199
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Asansol",
+    "state": "West Bengal",
+    "population_2011": 563917,
+    "population_basis": "Census 2011 (Asansol M Corp.)",
+    "area_km2": 125.23,
+    "population_density_per_sqkm": 4503,
+    "literacy_pct": 83.3,
+    "sex_ratio": 929,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Industrial city — coal, steel, railways and trade; the Damodar's largest city on the west bank.\"}",
+    "mla_name": "Krishnendu Mukherjee",
+    "mla_party": "BJP",
+    "constituency": "Asansol Uttar",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Asansol, Asansol Kulti Township, Paschim Bardhaman, West Bengal, India)",
+    "notes": "Use M Corp 563,917, not the urban agglomeration. Wikipedia's 564,491 is wrong. City-centre ward assignment to Asansol Uttar is medium-confidence (see NOTES). AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.9745586,
+     23.686864
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bahir Sarbamangala (P)",
+    "state": "West Bengal",
+    "population_2011": 12819,
+    "population_basis": "Census 2011 (Bahir Sarbamangala (P) CT)",
+    "area_km2": 3.26,
+    "population_density_per_sqkm": 3932,
+    "literacy_pct": 78.82,
+    "sex_ratio": 964,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Farming and market census town on the Damodar plain.\"}",
+    "mla_name": "Nisith Kumar Malik",
+    "mla_party": "AITC",
+    "constituency": "Bardhaman Uttar (SC)",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.8725,
+     23.268333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Baktarnagar",
+    "state": "West Bengal",
+    "population_2011": 5112,
+    "population_basis": "Census 2011 (Baktarnagar CT)",
+    "area_km2": 4.22,
+    "population_density_per_sqkm": 1211,
+    "literacy_pct": 71.55,
+    "sex_ratio": 934,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Raniganj block; mining and farming.\"}",
+    "mla_name": "Agnimitra Paul",
+    "mla_party": "BJP",
+    "constituency": "Asansol Dakshin",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Primary Health Centre, Baktarnagar, NH19, Andal, Ondal, Paschim Bardha)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.1540341,
+     23.5948322
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Balkundra",
+    "state": "Jharkhand",
+    "population_2011": 3915,
+    "population_basis": "Census 2011 (Balkundra CT)",
+    "area_km2": 1.19,
+    "population_density_per_sqkm": 3290,
+    "literacy_pct": 73.83,
+    "sex_ratio": 833,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town near Ramgarh; farming and coal.\"}",
+    "mla_name": "Mamta Devi",
+    "mla_party": "INC",
+    "constituency": "Ramgarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.320833,
+     23.641944
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Ballavpur",
+    "state": "West Bengal",
+    "population_2011": 6468,
+    "population_basis": "Census 2011 (Ballavpur CT)",
+    "area_km2": 1.67,
+    "population_density_per_sqkm": 3873,
+    "literacy_pct": 80.95,
+    "sex_ratio": 903,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Raniganj block; mining and farming.\"}",
+    "mla_name": "Agnimitra Paul",
+    "mla_party": "BJP",
+    "constituency": "Asansol Dakshin",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.125556,
+     23.579167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bamunara",
+    "state": "West Bengal",
+    "population_2011": 6665,
+    "population_basis": "Census 2011 (Bamunara CT)",
+    "area_km2": 4.96,
+    "population_density_per_sqkm": 1344,
+    "literacy_pct": 77.21,
+    "sex_ratio": 961,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town on the Durgapur fringe; industry, farming and commuting.\"}",
+    "mla_name": "Chandra Sekhar Banerjee",
+    "mla_party": "BJP",
+    "constituency": "Durgapur Purba",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.363333,
+     23.501111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bandh Dih",
+    "state": "Jharkhand",
+    "population_2011": 13192,
+    "population_basis": "Census 2011 (Bandh Dih CT)",
+    "area_km2": 14.19,
+    "population_density_per_sqkm": 930,
+    "literacy_pct": 75.77,
+    "sex_ratio": 885,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town near Chandrapura; mining and farming.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.016111,
+     23.665278
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Banshra",
+    "state": "West Bengal",
+    "population_2011": 5703,
+    "population_basis": "Census 2011 (Banshra CT)",
+    "area_km2": 3.01,
+    "population_density_per_sqkm": 1895,
+    "literacy_pct": 75.34,
+    "sex_ratio": 900,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Raniganj block; mining and farming.\"}",
+    "mla_name": "Agnimitra Paul",
+    "mla_party": "BJP",
+    "constituency": "Asansol Dakshin",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.139444,
+     23.629167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bardhaman",
+    "state": "West Bengal",
+    "population_2011": 314265,
+    "population_basis": "Census 2011 (Bardhaman M)",
+    "area_km2": 26.3,
+    "population_density_per_sqkm": 11949,
+    "literacy_pct": 88.31,
+    "sex_ratio": 965,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"District HQ and market city on the Damodar plain; trade, services and farming.\"}",
+    "mla_name": "Moumita Biswas Mishra",
+    "mla_party": "BJP",
+    "constituency": "Bardhaman Dakshin",
+    "mla_election_year": 2026,
+    "mla_source": "Wikipedia (Bardhaman Dakshin Assembly constituency) citing ECI 2026 results; MyNeta served West Bengal 2026 table omits Bardhaman Dakshin",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Bardhaman, Burdwan - I, Purba Bardhaman, West Bengal, India)",
+    "notes": "Town point 23.2495714, 87.8681751 (4.83 km); the generic district point 23.25, 87.75 (1.30 km) was discarded. Bardhaman Dakshin AC covers Bardhaman municipality only (Gazette No. 18, seat 260). MLA is Tier 2 (MyNeta served table omits the seat).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.8681751,
+     23.2495714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bardubhi",
+    "state": "Jharkhand",
+    "population_2011": 4185,
+    "population_basis": "Census 2011 (Bardubhi CT)",
+    "area_km2": 2.19,
+    "population_density_per_sqkm": 1911,
+    "literacy_pct": 86.94,
+    "sex_ratio": 796,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Jharia coalfield; mining and trade.\"}",
+    "mla_name": "Ragini Singh",
+    "mla_party": "BJP",
+    "constituency": "Jharia",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikidata Q65046995 (census town, Jharkhand)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.3458,
+     23.7272
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Barkakana",
+    "state": "Jharkhand",
+    "population_2011": 18475,
+    "population_basis": "Census 2011 (Barkakana CT)",
+    "area_km2": 1.12,
+    "population_density_per_sqkm": 16496,
+    "literacy_pct": 82.86,
+    "sex_ratio": 916,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Railway and coal town; mining, railways and trade.\"}",
+    "mla_name": "Roshan Lal Choudhary",
+    "mla_party": "BJP",
+    "constituency": "Barkagaon",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Barkakana, Patratu, Ramgarh, Jharkhand, 829102, India)",
+    "notes": "Wikipedia infobox says Ramgarh AC — WRONG. Barkakana GP is named in the Delimitation Order 2008 Barkagaon extent (seat 22), so Barkakana is Barkagaon.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.4517696,
+     23.6187565
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Barora",
+    "state": "Jharkhand",
+    "population_2011": 3890,
+    "population_basis": "Census 2011 (Barora CT)",
+    "area_km2": 1.58,
+    "population_density_per_sqkm": 2462,
+    "literacy_pct": 72.0,
+    "sex_ratio": 913,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Baghmara-Katras coal belt.\"}",
+    "mla_name": "Shatrughan Mahto",
+    "mla_party": "BJP",
+    "constituency": "Baghmara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Barora, Baghmara, Baghmara-Cum-Katras, Dhanbad, Jharkhand, 828310, Ind)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.2277412,
+     23.7923936
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Baska",
+    "state": "West Bengal",
+    "population_2011": 6609,
+    "population_basis": "Census 2011 (Baska CT)",
+    "area_km2": 1.95,
+    "population_density_per_sqkm": 3389,
+    "literacy_pct": 86.25,
+    "sex_ratio": 909,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Ondal block; mining and farming.\"}",
+    "mla_name": "Partha Ghosh",
+    "mla_party": "BJP",
+    "constituency": "Raniganj",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Baska PHC, Singaran Bridge, Andal, Ondal, Paschim Bardhaman, West Beng)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.1695501,
+     23.570171
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Belebathan",
+    "state": "West Bengal",
+    "population_2011": 4459,
+    "population_basis": "Census 2011 (Belebathan CT)",
+    "area_km2": 2.95,
+    "population_density_per_sqkm": 1512,
+    "literacy_pct": 72.24,
+    "sex_ratio": 937,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Raniganj block; mining and farming.\"}",
+    "mla_name": "Agnimitra Paul",
+    "mla_party": "BJP",
+    "constituency": "Asansol Dakshin",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.064167,
+     23.634722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bermo",
+    "state": "Jharkhand",
+    "population_2011": 17401,
+    "population_basis": "Census 2011 (Bermo CT)",
+    "area_km2": 11.18,
+    "population_density_per_sqkm": 1556,
+    "literacy_pct": 73.55,
+    "sex_ratio": 915,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining town in the Bermo coalfield; mining and trade.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "!Wikipedia infobox (Bermo article 23d47mN 85d57mE); map mark agrees (23.786111, 85.95); Nominatim point 2km NW rejected",
+    "notes": "Do NOT use Wikipedia's 73.99% literacy — effective literacy is 73.55% (11,152 literates / 15,163 aged 7+). MLA is Tier 2 (MyNeta served table omits the seat).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.95,
+     23.783333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bhim Kanari",
+    "state": "Jharkhand",
+    "population_2011": 5170,
+    "population_basis": "Census 2011 (Bhim Kanari CT)",
+    "area_km2": 1.59,
+    "population_density_per_sqkm": 3252,
+    "literacy_pct": 84.57,
+    "sex_ratio": 899,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Baghmara-Katras coal belt.\"}",
+    "mla_name": "Shatrughan Mahto",
+    "mla_party": "BJP",
+    "constituency": "Baghmara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.190278,
+     23.8125
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bhojudih",
+    "state": "Jharkhand",
+    "population_2011": 7005,
+    "population_basis": "Census 2011 (Bhojudih CT)",
+    "area_km2": 3.28,
+    "population_density_per_sqkm": 2136,
+    "literacy_pct": 74.87,
+    "sex_ratio": 894,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in Chandankiyari block; mining and farming.\"}",
+    "mla_name": "Uma Kant Rajak",
+    "mla_party": "JMM",
+    "constituency": "Chandankiyari (SC)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Bhojudih, Chandankiyari, Bokaro, Jharkhand, 828303, India)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.4410685,
+     23.6397059
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bokaro",
+    "state": "Jharkhand",
+    "population_2011": 39305,
+    "population_basis": "Census 2011 (Bokaro CT)",
+    "area_km2": 20.98,
+    "population_density_per_sqkm": 1873,
+    "literacy_pct": 83.06,
+    "sex_ratio": 905,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Old Bokaro town in the Bermo coal belt; mining and trade.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Bokaro, Jharkhand, India)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.9910689,
+     23.6991279
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bokaro Steel City",
+    "state": "Jharkhand",
+    "population_2011": 414820,
+    "population_basis": "Census 2011 (Bokaro Steel City CT)",
+    "area_km2": 162.91,
+    "population_density_per_sqkm": 2546,
+    "literacy_pct": 83.47,
+    "sex_ratio": 889,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Steel city built around the Bokaro Steel Plant; industry and services.\"}",
+    "mla_name": "Shwettaa Singh",
+    "mla_party": "INC",
+    "constituency": "Bokaro",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "!Wikipedia infobox (Bokaro Steel City article) - city centre; Nominatim point is in the western township (8.62km)",
+    "notes": "Use CT 414,820, not Wikipedia's 413,934. DCHB literates 303,783 (the 297,770 figure in circulation is non-workers, not literates).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.15,
+     23.67
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bongabar",
+    "state": "Jharkhand",
+    "population_2011": 5236,
+    "population_basis": "Census 2011 (Bongabar CT)",
+    "area_km2": 14.12,
+    "population_density_per_sqkm": 371,
+    "literacy_pct": 70.1,
+    "sex_ratio": 948,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town near Ramgarh; farming and coal.\"}",
+    "mla_name": "Mamta Devi",
+    "mla_party": "INC",
+    "constituency": "Ramgarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.524167,
+     23.701389
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Budbud",
+    "state": "West Bengal",
+    "population_2011": 4558,
+    "population_basis": "Census 2011 (Budbud CT)",
+    "area_km2": 3.96,
+    "population_density_per_sqkm": 1151,
+    "literacy_pct": 80.71,
+    "sex_ratio": 953,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town in the Kanksa-Galsi belt; farming, coal and local trade.\"}",
+    "mla_name": "Raju Patra",
+    "mla_party": "BJP",
+    "constituency": "Galsi (SC)",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Budbud, Ausgram - II, Purba Bardhaman, West Bengal, 713402, India)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.5475061,
+     23.4014159
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bursera",
+    "state": "Jharkhand",
+    "population_2011": 4070,
+    "population_basis": "Census 2011 (Bursera CT)",
+    "area_km2": 4.95,
+    "population_density_per_sqkm": 822,
+    "literacy_pct": 66.72,
+    "sex_ratio": 931,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town near Chandrapura; mining and farming.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.145556,
+     23.764444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Chandrapura",
+    "state": "Jharkhand",
+    "population_2011": 27425,
+    "population_basis": "Census 2011 (Chandrapura CT)",
+    "area_km2": 7.6,
+    "population_density_per_sqkm": 3609,
+    "literacy_pct": 81.98,
+    "sex_ratio": 901,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Town around the Chandrapura Thermal Power Station; power, coal and trade.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Chandrapura Junction, path inside MC Type apartment complex, Chandrapu)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1197099,
+     23.7553585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Chandwa",
+    "state": "Jharkhand",
+    "population_2011": 12046,
+    "population_basis": "Census 2011 (Chandwa CT)",
+    "area_km2": 4.48,
+    "population_density_per_sqkm": 2689,
+    "literacy_pct": 77.56,
+    "sex_ratio": 946,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Market town on the Damodar's upper reach; farming, forest produce and trade.\"}",
+    "mla_name": "Prakash Ram",
+    "mla_party": "BJP",
+    "constituency": "Latehar (SC)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Chandwa, Latehar, Jharkhand, 829203, India)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.7859732,
+     23.6589217
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Chapui",
+    "state": "West Bengal",
+    "population_2011": 5358,
+    "population_basis": "Census 2011 (Chapui CT)",
+    "area_km2": 1.18,
+    "population_density_per_sqkm": 4541,
+    "literacy_pct": 76.53,
+    "sex_ratio": 865,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Jamuria block; mining and farming.\"}",
+    "mla_name": "Dr. Bijan Mukherjee",
+    "mla_party": "BJP",
+    "constituency": "Jamuria",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (SubCentre, Chapui, NH19, Raniganj, Paschim Bardhaman, West Bengal, 713)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.046169,
+     23.6594843
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Chas",
+    "state": "Jharkhand",
+    "population_2011": 141640,
+    "population_basis": "Census 2011 (Chas NP)",
+    "area_km2": 20.49,
+    "population_density_per_sqkm": 6913,
+    "literacy_pct": 83.67,
+    "sex_ratio": 895,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Nagar parishad and district administrative centre; trade, services and farming.\"}",
+    "mla_name": "Shwettaa Singh",
+    "mla_party": "INC",
+    "constituency": "Bokaro",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "!Wikipedia map mark (6 articles agree) - town centre; Nominatim point is southern Chas (13.65km); large NP straddling the buffer, see NOTES",
+    "notes": "Distance sensitivity: Wikipedia map mark (6 articles agree) 8.43 km; Nominatim point is southern Chas, 13.65 km. Large NP straddling the buffer — mark used as the town centre.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.173611,
+     23.645556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Chelad",
+    "state": "West Bengal",
+    "population_2011": 7471,
+    "population_basis": "Census 2011 (Chelad CT)",
+    "area_km2": 3.93,
+    "population_density_per_sqkm": 1901,
+    "literacy_pct": 76.74,
+    "sex_ratio": 922,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Raniganj block; mining and farming.\"}",
+    "mla_name": "Agnimitra Paul",
+    "mla_party": "BJP",
+    "constituency": "Asansol Dakshin",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.034167,
+     23.641111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Chirkunda",
+    "state": "Jharkhand",
+    "population_2011": 45508,
+    "population_basis": "Census 2011 (Chirkunda NP)",
+    "area_km2": 6.26,
+    "population_density_per_sqkm": 7270,
+    "literacy_pct": 77.65,
+    "sex_ratio": 914,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt town on the Bengal-Jharkhand border; mining, railways and trade.\"}",
+    "mla_name": "Arup Chatterjee",
+    "mla_party": "CPI(ML)(L)",
+    "constituency": "Nirsa",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Chirkunda, Nirsa-Cum-Chirkunda, Dhanbad, Jharkhand, 828202, India)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.7869794,
+     23.7451314
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Chitarpur",
+    "state": "Jharkhand",
+    "population_2011": 22837,
+    "population_basis": "Census 2011 (Chitarpur CT)",
+    "area_km2": 6.94,
+    "population_density_per_sqkm": 3291,
+    "literacy_pct": 81.27,
+    "sex_ratio": 904,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Market town on the Damodar; trade, farming and coal.\"}",
+    "mla_name": "Mamta Devi",
+    "mla_party": "INC",
+    "constituency": "Ramgarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Chitarpur, Ramgarh, Jharkhand, India)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.6617346,
+     23.5995625
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dakshin Khanda",
+    "state": "West Bengal",
+    "population_2011": 8449,
+    "population_basis": "Census 2011 (Dakshin Khanda CT)",
+    "area_km2": 7.81,
+    "population_density_per_sqkm": 1082,
+    "literacy_pct": 78.24,
+    "sex_ratio": 945,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Ondal block; mining and farming.\"}",
+    "mla_name": "Partha Ghosh",
+    "mla_party": "BJP",
+    "constituency": "Raniganj",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia infobox coord",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.217111,
+     23.619889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Debipur",
+    "state": "West Bengal",
+    "population_2011": 9967,
+    "population_basis": "Census 2011 (Debipur CT)",
+    "area_km2": 0.87,
+    "population_density_per_sqkm": 11456,
+    "literacy_pct": 83.33,
+    "sex_ratio": 968,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Market census town in the Memari block; farming and rice trade.\"}",
+    "mla_name": "Manab Guha",
+    "mla_party": "BJP",
+    "constituency": "Memari",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.453889,
+     23.456111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "population_2011": 1162472,
+    "population_basis": "Census 2011 (Dhanbad M Corp.)",
+    "area_km2": 33.05,
+    "population_density_per_sqkm": 35173,
+    "literacy_pct": 79.47,
+    "sex_ratio": 891,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal capital of India — coal mining, railways, trade and administration.\"}",
+    "mla_name": "Raj Sinha",
+    "mla_party": "BJP",
+    "constituency": "Dhanbad",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Dhanbad, Dhanbad-Cum-Kenduadih-Cum-Jagata, Dhanbad, Jharkhand, 826001,)",
+    "notes": "Tier 2: centroid 11.06 km from the river. District HQ for the lower Damodar; Dhanbad M Corp extends south to Jharia (5.38 km), so the city is kept as Tier 2. Use M Corp 1,162,472, not the urban agglomeration. Jharia, Katras, Sindri and Loyabad were merged into Dhanbad M Corp in 2006 and have no separate 2011 town rows — see NOTES.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.4309638,
+     23.7952809
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dignala",
+    "state": "West Bengal",
+    "population_2011": 13633,
+    "population_basis": "Census 2011 (Dignala CT)",
+    "area_km2": 3.64,
+    "population_density_per_sqkm": 3745,
+    "literacy_pct": 87.67,
+    "sex_ratio": 901,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Ondal block; mining and farming.\"}",
+    "mla_name": "Partha Ghosh",
+    "mla_party": "BJP",
+    "constituency": "Raniganj",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia infobox coord",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.194943,
+     23.586015
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dugda",
+    "state": "Jharkhand",
+    "population_2011": 22740,
+    "population_basis": "Census 2011 (Dugda CT)",
+    "area_km2": 12.29,
+    "population_density_per_sqkm": 1850,
+    "literacy_pct": 78.87,
+    "sex_ratio": 909,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining town (Dugda coal washery); mining and railways.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Dugda, Chandrapura, Bokaro, Jharkhand, 828404, India)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1570463,
+     23.74941
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dumarkunda",
+    "state": "Jharkhand",
+    "population_2011": 11434,
+    "population_basis": "Census 2011 (Dumarkunda CT)",
+    "area_km2": 6.0,
+    "population_density_per_sqkm": 1906,
+    "literacy_pct": 64.92,
+    "sex_ratio": 915,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town near Chirkunda; mining and local trade.\"}",
+    "mla_name": "Arup Chatterjee",
+    "mla_party": "CPI(ML)(L)",
+    "constituency": "Nirsa",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Dumarkunda, Chirkunda, Nirsa-Cum-Chirkunda, Dhanbad, Jharkhand, 828202)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.794374,
+     23.7157983
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dumra",
+    "state": "Jharkhand",
+    "population_2011": 6772,
+    "population_basis": "Census 2011 (Dumra CT)",
+    "area_km2": 2.62,
+    "population_density_per_sqkm": 2585,
+    "literacy_pct": 77.86,
+    "sex_ratio": 901,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Baghmara-Katras coal belt.\"}",
+    "mla_name": "Shatrughan Mahto",
+    "mla_party": "BJP",
+    "constituency": "Baghmara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.213333,
+     23.786111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Durgapur",
+    "state": "West Bengal",
+    "population_2011": 566517,
+    "population_basis": "Census 2011 (Durgapur M Corp.)",
+    "area_km2": 154.2,
+    "population_density_per_sqkm": 3674,
+    "literacy_pct": 86.02,
+    "sex_ratio": 925,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Steel city — Durgapur Steel Plant and heavy industry; the Damodar's largest city on the east bank.\"}",
+    "mla_name": "Lakshman Chandra Ghorui",
+    "mla_party": "BJP",
+    "constituency": "Durgapur Paschim",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Durgapur, Faridpur Durgapur, Paschim Bardhaman, West Bengal, 713200, I)",
+    "notes": "Use M Corp 566,517, not the urban agglomeration. Wikipedia's 581,409 is wrong. Durgapur City Centre is Ward 22, which falls in Durgapur Paschim (Gazette No. 18, seat 277: wards 11-22, 29-43).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.3380425,
+     23.5350475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Egara",
+    "state": "West Bengal",
+    "population_2011": 7623,
+    "population_basis": "Census 2011 (Egara CT)",
+    "area_km2": 3.66,
+    "population_density_per_sqkm": 2083,
+    "literacy_pct": 77.27,
+    "sex_ratio": 946,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Raniganj block; mining and farming.\"}",
+    "mla_name": "Agnimitra Paul",
+    "mla_party": "BJP",
+    "constituency": "Asansol Dakshin",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.100278,
+     23.609167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Egarkunr",
+    "state": "Jharkhand",
+    "population_2011": 11829,
+    "population_basis": "Census 2011 (Egarkunr CT)",
+    "area_km2": 2.46,
+    "population_density_per_sqkm": 4809,
+    "literacy_pct": 71.64,
+    "sex_ratio": 939,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town near Chirkunda; mining and local trade.\"}",
+    "mla_name": "Arup Chatterjee",
+    "mla_party": "CPI(ML)(L)",
+    "constituency": "Nirsa",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.77,
+     23.755556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Gangpur",
+    "state": "West Bengal",
+    "population_2011": 6347,
+    "population_basis": "Census 2011 (Gangpur CT)",
+    "area_km2": 2.81,
+    "population_density_per_sqkm": 2259,
+    "literacy_pct": 82.89,
+    "sex_ratio": 945,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Farming and market census town on the Damodar plain.\"}",
+    "mla_name": "Nisith Kumar Malik",
+    "mla_party": "AITC",
+    "constituency": "Bardhaman Uttar (SC)",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Gangpur, NH19, Gangpur, Burdwan - II, Purba Bardhaman, West Bengal, 71)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.926521,
+     23.2236194
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Goda (P)",
+    "state": "West Bengal",
+    "population_2011": 6483,
+    "population_basis": "Census 2011 (Goda (P) CT)",
+    "area_km2": 4.55,
+    "population_density_per_sqkm": 1425,
+    "literacy_pct": 84.38,
+    "sex_ratio": 968,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Farming and market census town on the Damodar plain.\"}",
+    "mla_name": "Nisith Kumar Malik",
+    "mla_party": "AITC",
+    "constituency": "Bardhaman Uttar (SC)",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Goda, Bardhaman, Burdwan - I, Purba Bardhaman, West Bengal, 713104, In)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.8392876,
+     23.2564225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Gomia",
+    "state": "Jharkhand",
+    "population_2011": 48141,
+    "population_basis": "Census 2011 (Gomia CT)",
+    "area_km2": 26.11,
+    "population_density_per_sqkm": 1844,
+    "literacy_pct": 78.12,
+    "sex_ratio": 917,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Industrial and coal-mining town; mining and industry.\"}",
+    "mla_name": "Yogendra Prasad",
+    "mla_party": "JMM",
+    "constituency": "Gomia",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (IEL Gomia, Gumia, Bokaro, Jharkhand, 829112, India)",
+    "notes": "DCHB spelling \"Gumia\". Do NOT use Wikipedia's \"38,968 (92.34%)\" literates — a digit-transposition error; DCHB literates 32,968, effective literacy 78.12%.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.8240995,
+     23.813892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Gopalpur",
+    "state": "West Bengal",
+    "population_2011": 15967,
+    "population_basis": "Census 2011 (Gopalpur CT)",
+    "area_km2": 14.12,
+    "population_density_per_sqkm": 1131,
+    "literacy_pct": 80.14,
+    "sex_ratio": 965,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town on the Durgapur fringe; industry, farming and commuting.\"}",
+    "mla_name": "Chandra Sekhar Banerjee",
+    "mla_party": "BJP",
+    "constituency": "Durgapur Purba",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim refined [Gopalpur, Kanksa, Paschim Bardhaman, West Bengal, India]",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.396202,
+     23.4982266
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Harina",
+    "state": "Jharkhand",
+    "population_2011": 4637,
+    "population_basis": "Census 2011 (Harina CT)",
+    "area_km2": 2.05,
+    "population_density_per_sqkm": 2262,
+    "literacy_pct": 87.45,
+    "sex_ratio": 847,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Baghmara-Katras coal belt.\"}",
+    "mla_name": "Shatrughan Mahto",
+    "mla_party": "BJP",
+    "constituency": "Baghmara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Harina, Baghmara, Baghmara-Cum-Katras, Dhanbad, Jharkhand, 828310, Ind)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.2074852,
+     23.8094545
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Harishpur",
+    "state": "West Bengal",
+    "population_2011": 8980,
+    "population_basis": "Census 2011 (Harishpur CT)",
+    "area_km2": 2.44,
+    "population_density_per_sqkm": 3680,
+    "literacy_pct": 71.57,
+    "sex_ratio": 893,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Ondal block; mining and farming.\"}",
+    "mla_name": "Partha Ghosh",
+    "mla_party": "BJP",
+    "constituency": "Raniganj",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.179167,
+     23.604444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Hasir",
+    "state": "Jharkhand",
+    "population_2011": 11195,
+    "population_basis": "Census 2011 (Hasir CT)",
+    "area_km2": 8.42,
+    "population_density_per_sqkm": 1330,
+    "literacy_pct": 73.07,
+    "sex_ratio": 940,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Gomia block; mining and farming.\"}",
+    "mla_name": "Yogendra Prasad",
+    "mla_party": "JMM",
+    "constituency": "Gomia",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.805,
+     23.781389
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Hesla",
+    "state": "Jharkhand",
+    "population_2011": 4451,
+    "population_basis": "Census 2011 (Hesla CT)",
+    "area_km2": 0.79,
+    "population_density_per_sqkm": 5634,
+    "literacy_pct": 86.19,
+    "sex_ratio": 906,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town; mining and farming.\"}",
+    "mla_name": "Mamta Devi",
+    "mla_party": "INC",
+    "constituency": "Ramgarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Heslā, Ramgarh, Jharkhand, 829101, India)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.4823473,
+     23.6507527
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Ichhapur",
+    "state": "West Bengal",
+    "population_2011": 4795,
+    "population_basis": "Census 2011 (Ichhapur CT)",
+    "area_km2": 2.53,
+    "population_density_per_sqkm": 1895,
+    "literacy_pct": 78.29,
+    "sex_ratio": 931,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Jamuria block; mining and farming.\"}",
+    "mla_name": "Dr. Bijan Mukherjee",
+    "mla_party": "BJP",
+    "constituency": "Jamuria",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.274444,
+     23.611111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Jainagar",
+    "state": "Jharkhand",
+    "population_2011": 5347,
+    "population_basis": "Census 2011 (Jainagar CT)",
+    "area_km2": 2.73,
+    "population_density_per_sqkm": 1959,
+    "literacy_pct": 73.81,
+    "sex_ratio": 906,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town; mining and farming.\"}",
+    "mla_name": "Mamta Devi",
+    "mla_party": "INC",
+    "constituency": "Ramgarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.316667,
+     23.661111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Jaridih Bazar",
+    "state": "Jharkhand",
+    "population_2011": 31882,
+    "population_basis": "Census 2011 (Jaridih Bazar CT)",
+    "area_km2": 11.3,
+    "population_density_per_sqkm": 2821,
+    "literacy_pct": 79.0,
+    "sex_ratio": 916,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Market town in the Bermo coal belt; coal, trade and farming.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.916667,
+     23.758333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Jemari (J.K. Nagar Township)",
+    "state": "West Bengal",
+    "population_2011": 13179,
+    "population_basis": "Census 2011 (Jemari (J.K. Nagar Township) CT)",
+    "area_km2": 4.24,
+    "population_density_per_sqkm": 3108,
+    "literacy_pct": 73.48,
+    "sex_ratio": 876,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Raniganj block; mining and farming.\"}",
+    "mla_name": "Agnimitra Paul",
+    "mla_party": "BJP",
+    "constituency": "Asansol Dakshin",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.069722,
+     23.651389
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Jena",
+    "state": "Jharkhand",
+    "population_2011": 8143,
+    "population_basis": "Census 2011 (Jena CT)",
+    "area_km2": 2.69,
+    "population_density_per_sqkm": 3027,
+    "literacy_pct": 78.81,
+    "sex_ratio": 888,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town near Chandrapura; mining and farming.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.02,
+     23.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kajora",
+    "state": "West Bengal",
+    "population_2011": 27275,
+    "population_basis": "Census 2011 (Kajora CT)",
+    "area_km2": 10.33,
+    "population_density_per_sqkm": 2640,
+    "literacy_pct": 68.9,
+    "sex_ratio": 888,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Ondal block; mining and farming.\"}",
+    "mla_name": "Partha Ghosh",
+    "mla_party": "BJP",
+    "constituency": "Raniganj",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Central Kajora, Andal, Ondal, Paschim Bardhaman, West Bengal, India)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.1881968,
+     23.6002961
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kanksa",
+    "state": "West Bengal",
+    "population_2011": 23789,
+    "population_basis": "Census 2011 (Kanksa CT)",
+    "area_km2": 8.66,
+    "population_density_per_sqkm": 2747,
+    "literacy_pct": 84.82,
+    "sex_ratio": 918,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town in the Kanksa-Galsi belt; farming, coal and local trade.\"}",
+    "mla_name": "Raju Patra",
+    "mla_party": "BJP",
+    "constituency": "Galsi (SC)",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.4625,
+     23.461111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kathhara",
+    "state": "Jharkhand",
+    "population_2011": 22080,
+    "population_basis": "Census 2011 (Kathhara CT)",
+    "area_km2": 20.17,
+    "population_density_per_sqkm": 1095,
+    "literacy_pct": 72.93,
+    "sex_ratio": 914,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town at the Tenughat Dam; power, coal and farming.\"}",
+    "mla_name": "Yogendra Prasad",
+    "mla_party": "JMM",
+    "constituency": "Gomia",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Kathhara, Kathara, Gumia, Bokaro)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.8846925,
+     23.7638528
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Khalari",
+    "state": "Jharkhand",
+    "population_2011": 20010,
+    "population_basis": "Census 2011 (Khalari CT — Wikipedia demographics; Ranchi DCHB not parsed)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 75.58,
+    "sex_ratio": 933,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town (Central Coalfields); mining and trade.\"}",
+    "mla_name": "Suresh Kumar Baitha",
+    "mla_party": "INC",
+    "constituency": "Kanke (SC)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Ranchi DCHB not parsed; figures from the Wikipedia \"Khalari\" article demographics (Census 2011: Khelari CT). Area not found, so density is blank. Do NOT use censusindia2011.com's 65.19% — that is the crude rate; 75.58% is the effective rate. Kanke AC: Khalari polling stations are in the Kanke voter list.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.9918,
+     23.6501
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Khandra",
+    "state": "West Bengal",
+    "population_2011": 15383,
+    "population_basis": "Census 2011 (Khandra CT)",
+    "area_km2": 7.49,
+    "population_density_per_sqkm": 2054,
+    "literacy_pct": 72.23,
+    "sex_ratio": 900,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Ondal block; mining and farming.\"}",
+    "mla_name": "Partha Ghosh",
+    "mla_party": "BJP",
+    "constituency": "Raniganj",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Khandra, Ukhra, Ondal, Paschim Bardhaman, West Bengal, India)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.222661,
+     23.6412693
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kharkhari",
+    "state": "Jharkhand",
+    "population_2011": 5656,
+    "population_basis": "Census 2011 (Kharkhari CT)",
+    "area_km2": 1.71,
+    "population_density_per_sqkm": 3308,
+    "literacy_pct": 76.05,
+    "sex_ratio": 879,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Baghmara-Katras coal belt.\"}",
+    "mla_name": "Shatrughan Mahto",
+    "mla_party": "BJP",
+    "constituency": "Baghmara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.240278,
+     23.785556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kuju",
+    "state": "Jharkhand",
+    "population_2011": 21356,
+    "population_basis": "Census 2011 (Kuju CT)",
+    "area_km2": 13.48,
+    "population_density_per_sqkm": 1584,
+    "literacy_pct": 78.79,
+    "sex_ratio": 899,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining town in the Mandu block; mining and trade.\"}",
+    "mla_name": "Nirmal Mahto",
+    "mla_party": "AJSU Party",
+    "constituency": "Mandu",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Kuju, Mandu, Ramgarh, Jharkhand, 825316, India)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5115085,
+     23.7189151
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kulti",
+    "state": "West Bengal",
+    "population_2011": 313809,
+    "population_basis": "Census 2011 (Kulti M)",
+    "area_km2": 96.0,
+    "population_density_per_sqkm": 3269,
+    "literacy_pct": 75.41,
+    "sex_ratio": 923,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Industrial town (steel works) in the Asansol-Kulti belt; industry and coal.\"}",
+    "mla_name": "Ajay Kumar Poddar",
+    "mla_party": "BJP",
+    "constituency": "Kulti",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Kulti, Asansol, Asansol Kulti Township, Paschim Bardhaman, West Bengal)",
+    "notes": "Use M 313,809. The old Kulti municipality covers Barakar, Neamatpur, Sitarampur and Dishergarh as neighbourhoods (AMC wards) — they are not Census 2011 towns and have no separate rows. Kulti AC (Wikipedia infobox).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.8396711,
+     23.7302149
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kunustara",
+    "state": "West Bengal",
+    "population_2011": 5127,
+    "population_basis": "Census 2011 (Kunustara CT)",
+    "area_km2": 3.18,
+    "population_density_per_sqkm": 1612,
+    "literacy_pct": 76.01,
+    "sex_ratio": 885,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Jamuria block; mining and farming.\"}",
+    "mla_name": "Dr. Bijan Mukherjee",
+    "mla_party": "BJP",
+    "constituency": "Jamuria",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia infobox coord",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.117422,
+     23.657711
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kurpania",
+    "state": "Jharkhand",
+    "population_2011": 7789,
+    "population_basis": "Census 2011 (Kurpania CT)",
+    "area_km2": 1.65,
+    "population_density_per_sqkm": 4721,
+    "literacy_pct": 84.04,
+    "sex_ratio": 951,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town; mining and local trade.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.922778,
+     23.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Lalpania",
+    "state": "Jharkhand",
+    "population_2011": 3659,
+    "population_basis": "Census 2011 (Lalpania CT)",
+    "area_km2": 5.17,
+    "population_density_per_sqkm": 708,
+    "literacy_pct": 66.97,
+    "sex_ratio": 960,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Gomia block; mining and farming.\"}",
+    "mla_name": "Yogendra Prasad",
+    "mla_party": "JMM",
+    "constituency": "Gomia",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Lalpania, Gumia, Bokaro, Jharkhand, 829149, India)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.7517641,
+     23.7402273
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Lapanga",
+    "state": "Jharkhand",
+    "population_2011": 8017,
+    "population_basis": "Census 2011 (Lapanga CT)",
+    "area_km2": 1.4,
+    "population_density_per_sqkm": 5726,
+    "literacy_pct": 80.35,
+    "sex_ratio": 912,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town; mining and farming.\"}",
+    "mla_name": "Roshan Lal Choudhary",
+    "mla_party": "BJP",
+    "constituency": "Barkagaon",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Lāpangā, Bhurkunda, Patratu, Ramgarh, Jharkhand, 829105, India)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3769913,
+     23.6332648
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Latehar",
+    "state": "Jharkhand",
+    "population_2011": 26981,
+    "population_basis": "Census 2011 (Latehar NP)",
+    "area_km2": 13.42,
+    "population_density_per_sqkm": 2011,
+    "literacy_pct": 77.85,
+    "sex_ratio": 907,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"District HQ; administration, trade, farming and forest produce.\"}",
+    "mla_name": "Prakash Ram",
+    "mla_party": "BJP",
+    "constituency": "Latehar (SC)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Latehar, Jharkhand, India)",
+    "notes": "Tier 2: centroid 21.04 km from the river. District HQ for the upper Damodar (source district).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.4969551,
+     23.6880057
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Madhuban",
+    "state": "Jharkhand",
+    "population_2011": 4316,
+    "population_basis": "Census 2011 (Madhuban CT)",
+    "area_km2": 2.87,
+    "population_density_per_sqkm": 1504,
+    "literacy_pct": 77.54,
+    "sex_ratio": 895,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Baghmara-Katras coal belt.\"}",
+    "mla_name": "Shatrughan Mahto",
+    "mla_party": "BJP",
+    "constituency": "Baghmara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.242222,
+     23.772222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Mahira",
+    "state": "West Bengal",
+    "population_2011": 4188,
+    "population_basis": "Census 2011 (Mahira CT)",
+    "area_km2": 1.34,
+    "population_density_per_sqkm": 3125,
+    "literacy_pct": 68.81,
+    "sex_ratio": 871,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Ondal block; mining and farming.\"}",
+    "mla_name": "Partha Ghosh",
+    "mla_party": "BJP",
+    "constituency": "Raniganj",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia infobox coord",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.212109,
+     23.628956
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Mahuda",
+    "state": "Jharkhand",
+    "population_2011": 5196,
+    "population_basis": "Census 2011 (Mahuda CT)",
+    "area_km2": 2.56,
+    "population_density_per_sqkm": 2030,
+    "literacy_pct": 79.68,
+    "sex_ratio": 847,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Baghmara-Katras coal belt.\"}",
+    "mla_name": "Shatrughan Mahto",
+    "mla_party": "BJP",
+    "constituency": "Baghmara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Mahuda Junction, NH18, Singra, Baghmara-Cum-Katras, Dhanbad, Jharkhand)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.2694067,
+     23.7478928
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Maithon",
+    "state": "Jharkhand",
+    "population_2011": 18830,
+    "population_basis": "Census 2011 (Maithon CT)",
+    "area_km2": 2.95,
+    "population_density_per_sqkm": 6383,
+    "literacy_pct": 85.91,
+    "sex_ratio": 894,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Town at the Maithon Dam on the Barakar; power generation, fishing and trade.\"}",
+    "mla_name": "Arup Chatterjee",
+    "mla_party": "CPI(ML)(L)",
+    "constituency": "Nirsa",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "!Wikipedia map mark (Panchet/Chirkunda articles); infobox (23.78, 86.81) gives 10.34km - town straddles the 10km buffer, mark used; see NOTES",
+    "notes": "Distance sensitivity: Wikipedia map mark 9.22 km; infobox point 10.34 km. Town straddles the buffer — mark used. AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.808333,
+     23.77
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Majiara",
+    "state": "West Bengal",
+    "population_2011": 5444,
+    "population_basis": "Census 2011 (Majiara CT)",
+    "area_km2": 7.19,
+    "population_density_per_sqkm": 757,
+    "literacy_pct": 70.74,
+    "sex_ratio": 935,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Barabani block; mining and farming.\"}",
+    "mla_name": "Arijit Roy",
+    "mla_party": "BJP",
+    "constituency": "Barabani",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.0175,
+     23.718611
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Malkera",
+    "state": "Jharkhand",
+    "population_2011": 8232,
+    "population_basis": "Census 2011 (Malkera CT)",
+    "area_km2": 2.56,
+    "population_density_per_sqkm": 3216,
+    "literacy_pct": 81.33,
+    "sex_ratio": 895,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Baghmara-Katras coal belt.\"}",
+    "mla_name": "Shatrughan Mahto",
+    "mla_party": "BJP",
+    "constituency": "Baghmara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Malkera, Baghmara-Cum-Katras, Dhanbad, Jharkhand, 828304, India)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.2876671,
+     23.7821246
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Marar",
+    "state": "Jharkhand",
+    "population_2011": 5298,
+    "population_basis": "Census 2011 (Marar CT)",
+    "area_km2": 4.44,
+    "population_density_per_sqkm": 1193,
+    "literacy_pct": 82.5,
+    "sex_ratio": 908,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town; mining and farming.\"}",
+    "mla_name": "Mamta Devi",
+    "mla_party": "INC",
+    "constituency": "Ramgarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.506944,
+     23.678333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Marma",
+    "state": "Jharkhand",
+    "population_2011": 4640,
+    "population_basis": "Census 2011 (Marma CT)",
+    "area_km2": 2.12,
+    "population_density_per_sqkm": 2189,
+    "literacy_pct": 67.72,
+    "sex_ratio": 925,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town near Chirkunda; mining and local trade.\"}",
+    "mla_name": "Arup Chatterjee",
+    "mla_party": "CPI(ML)(L)",
+    "constituency": "Nirsa",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.73,
+     23.762778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Matigara",
+    "state": "Jharkhand",
+    "population_2011": 5685,
+    "population_basis": "Census 2011 (Matigara CT)",
+    "area_km2": 1.3,
+    "population_density_per_sqkm": 4373,
+    "literacy_pct": 80.96,
+    "sex_ratio": 842,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Baghmara-Katras coal belt.\"}",
+    "mla_name": "Shatrughan Mahto",
+    "mla_party": "BJP",
+    "constituency": "Baghmara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.186111,
+     23.777778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Memari",
+    "state": "West Bengal",
+    "population_2011": 41451,
+    "population_basis": "Census 2011 (Memari M)",
+    "area_km2": 8.84,
+    "population_density_per_sqkm": 4689,
+    "literacy_pct": 84.84,
+    "sex_ratio": 978,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Market town on the Damodar plain; farming, rice trade and services.\"}",
+    "mla_name": "Manab Guha",
+    "mla_party": "BJP",
+    "constituency": "Memari",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Memari, Memari - I, Purba Bardhaman, West Bengal, 713146, India)",
+    "notes": "Distance sensitivity: Nominatim point 9.68 km; Wikipedia infobox point 12.83 km. Town straddles the buffer — Nominatim point used.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.0966249,
+     23.1777293
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Mera",
+    "state": "Jharkhand",
+    "population_2011": 7051,
+    "population_basis": "Census 2011 (Mera CT)",
+    "area_km2": 3.66,
+    "population_density_per_sqkm": 1927,
+    "literacy_pct": 72.48,
+    "sex_ratio": 855,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town near Chirkunda; mining and local trade.\"}",
+    "mla_name": "Arup Chatterjee",
+    "mla_party": "CPI(ML)(L)",
+    "constituency": "Nirsa",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Mera, Chirkunda, Nirsa-Cum-Chirkunda, Dhanbad, Jharkhand, 828207, Indi)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.7966485,
+     23.7560066
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Mirzapur",
+    "state": "West Bengal",
+    "population_2011": 7733,
+    "population_basis": "Census 2011 (Mirzapur CT)",
+    "area_km2": 11.62,
+    "population_density_per_sqkm": 665,
+    "literacy_pct": 74.6,
+    "sex_ratio": 975,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Farming and market census town on the Damodar plain.\"}",
+    "mla_name": "Nisith Kumar Malik",
+    "mla_party": "AITC",
+    "constituency": "Bardhaman Uttar (SC)",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.881667,
+     23.284444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Murgathaul",
+    "state": "West Bengal",
+    "population_2011": 7371,
+    "population_basis": "Census 2011 (Murgathaul CT)",
+    "area_km2": 2.12,
+    "population_density_per_sqkm": 3477,
+    "literacy_pct": 73.85,
+    "sex_ratio": 880,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Raniganj block; mining and farming.\"}",
+    "mla_name": "Agnimitra Paul",
+    "mla_party": "BJP",
+    "constituency": "Asansol Dakshin",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.075556,
+     23.624722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Nandkharki",
+    "state": "Jharkhand",
+    "population_2011": 4427,
+    "population_basis": "Census 2011 (Nandkharki CT)",
+    "area_km2": 2.12,
+    "population_density_per_sqkm": 2088,
+    "literacy_pct": 70.01,
+    "sex_ratio": 937,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Baghmara-Katras coal belt.\"}",
+    "mla_name": "Shatrughan Mahto",
+    "mla_party": "BJP",
+    "constituency": "Baghmara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.192222,
+     23.784722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Nari (P)",
+    "state": "West Bengal",
+    "population_2011": 13072,
+    "population_basis": "Census 2011 (Nari (P) CT)",
+    "area_km2": 4.83,
+    "population_density_per_sqkm": 2706,
+    "literacy_pct": 86.76,
+    "sex_ratio": 970,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Farming and market census town on the Damodar plain.\"}",
+    "mla_name": "Nisith Kumar Malik",
+    "mla_party": "AITC",
+    "constituency": "Bardhaman Uttar (SC)",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim refined [Nari, Bardhaman, Purba Bardhaman, West Bengal, India]",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.8910233,
+     23.2467126
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Narra",
+    "state": "Jharkhand",
+    "population_2011": 5390,
+    "population_basis": "Census 2011 (Narra CT)",
+    "area_km2": 6.83,
+    "population_density_per_sqkm": 789,
+    "literacy_pct": 70.24,
+    "sex_ratio": 944,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town near Chandrapura; mining and farming.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (PHC, Narra, Bhandaridah Phusro connecting road, Chandrapura, Bokaro, J)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1001556,
+     23.7814122
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Orla",
+    "state": "Jharkhand",
+    "population_2011": 5809,
+    "population_basis": "Census 2011 (Orla CT)",
+    "area_km2": 9.98,
+    "population_density_per_sqkm": 582,
+    "literacy_pct": 75.59,
+    "sex_ratio": 927,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town near Ramgarh; farming and coal.\"}",
+    "mla_name": "Mamta Devi",
+    "mla_party": "INC",
+    "constituency": "Ramgarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.473889,
+     23.722222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Palashban",
+    "state": "West Bengal",
+    "population_2011": 4811,
+    "population_basis": "Census 2011 (Palashban CT)",
+    "area_km2": 2.83,
+    "population_density_per_sqkm": 1700,
+    "literacy_pct": 82.62,
+    "sex_ratio": 901,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Ondal block; mining and farming.\"}",
+    "mla_name": "Partha Ghosh",
+    "mla_party": "BJP",
+    "constituency": "Raniganj",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.163056,
+     23.597222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Panchet",
+    "state": "Jharkhand",
+    "population_2011": 7296,
+    "population_basis": "Census 2011 (Panchet CT)",
+    "area_km2": 2.41,
+    "population_density_per_sqkm": 3027,
+    "literacy_pct": 77.43,
+    "sex_ratio": 909,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Town below the Panchet Dam on the Damodar; fishing, farming and dam-related work.\"}",
+    "mla_name": "Arup Chatterjee",
+    "mla_party": "CPI(ML)(L)",
+    "constituency": "Nirsa",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Panchet, Nirsa-Cum-Chirkunda, Dhanbad, Jharkhand, 828206, India)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.7598057,
+     23.6892937
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Panchmahali",
+    "state": "Jharkhand",
+    "population_2011": 4832,
+    "population_basis": "Census 2011 (Panchmahali CT)",
+    "area_km2": 0.86,
+    "population_density_per_sqkm": 5619,
+    "literacy_pct": 71.88,
+    "sex_ratio": 882,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town near Chirkunda; mining and local trade.\"}",
+    "mla_name": "Arup Chatterjee",
+    "mla_party": "CPI(ML)(L)",
+    "constituency": "Nirsa",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.774722,
+     23.734722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Parasia",
+    "state": "West Bengal",
+    "population_2011": 8894,
+    "population_basis": "Census 2011 (Parasia CT)",
+    "area_km2": 4.49,
+    "population_density_per_sqkm": 1981,
+    "literacy_pct": 66.83,
+    "sex_ratio": 855,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Jamuria block; mining and farming.\"}",
+    "mla_name": "Dr. Bijan Mukherjee",
+    "mla_party": "BJP",
+    "constituency": "Jamuria",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia infobox coord",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.16,
+     23.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Patratu",
+    "state": "Jharkhand",
+    "population_2011": 32899,
+    "population_basis": "Census 2011 (Patratu CT)",
+    "area_km2": 1.39,
+    "population_density_per_sqkm": 23668,
+    "literacy_pct": 84.37,
+    "sex_ratio": 901,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Town at the Patratu Dam and thermal power station; power, coal and farming.\"}",
+    "mla_name": "Roshan Lal Choudhary",
+    "mla_party": "BJP",
+    "constituency": "Barkagaon",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Patratu, MDR103, Hettoli, Saunda, Patratu, Ramgarh, Jharkhand, 829118,)",
+    "notes": "Wikipedia infobox says Ramgarh AC — WRONG. Patratu GP is named in the Delimitation Order 2008 Barkagaon extent (seat 22), so Patratu is Barkagaon.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3056514,
+     23.6668568
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Phulwartanr",
+    "state": "Jharkhand",
+    "population_2011": 5884,
+    "population_basis": "Census 2011 (Phulwartanr CT)",
+    "area_km2": 3.25,
+    "population_density_per_sqkm": 1810,
+    "literacy_pct": 78.33,
+    "sex_ratio": 900,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Baghmara-Katras coal belt.\"}",
+    "mla_name": "Shatrughan Mahto",
+    "mla_party": "BJP",
+    "constituency": "Baghmara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Phulwartanr, MDR053, Nawaāgarh, Baghmara, Baghmara-Cum-Katras, Dhanbad)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.2268633,
+     23.7753498
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Phusro",
+    "state": "Jharkhand",
+    "population_2011": 89178,
+    "population_basis": "Census 2011 (Phusro NP)",
+    "area_km2": 45.22,
+    "population_density_per_sqkm": 1972,
+    "literacy_pct": 78.12,
+    "sex_ratio": 913,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining town and Bermo block HQ; mining, trade and services.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Phusro, Bermo, Bokaro, Jharkhand, 828102, India)",
+    "notes": "DCHB row verified by hand (Bokaro DCHB Part B, Urban PCA pp. 30-31, code 801777): the parser missed Phusro because its type label (\"Phusro (Nagar Parishad)\") wraps across lines, and the v4 coordinate table omitted it. Bermo AC (Wikipedia infobox).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.9755003,
+     23.7601823
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Pondarkanali",
+    "state": "Jharkhand",
+    "population_2011": 6611,
+    "population_basis": "Census 2011 (Pondarkanali CT)",
+    "area_km2": 19.83,
+    "population_density_per_sqkm": 333,
+    "literacy_pct": 75.97,
+    "sex_ratio": 892,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Baghmara-Katras coal belt.\"}",
+    "mla_name": "Shatrughan Mahto",
+    "mla_party": "BJP",
+    "constituency": "Baghmara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikidata Q2227364 (Pondar Kanali, Dhanbad district)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.34,
+     23.77
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Prayagpur",
+    "state": "West Bengal",
+    "population_2011": 4479,
+    "population_basis": "Census 2011 (Prayagpur CT)",
+    "area_km2": 2.59,
+    "population_density_per_sqkm": 1729,
+    "literacy_pct": 81.86,
+    "sex_ratio": 987,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town in the Kanksa-Galsi belt; farming, coal and local trade.\"}",
+    "mla_name": "Raju Patra",
+    "mla_party": "BJP",
+    "constituency": "Galsi (SC)",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia infobox coord",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.447889,
+     23.449306
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Raghunathchak",
+    "state": "West Bengal",
+    "population_2011": 6006,
+    "population_basis": "Census 2011 (Raghunathchak CT)",
+    "area_km2": 0.87,
+    "population_density_per_sqkm": 6903,
+    "literacy_pct": 72.16,
+    "sex_ratio": 907,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Raniganj block; mining and farming.\"}",
+    "mla_name": "Agnimitra Paul",
+    "mla_party": "BJP",
+    "constituency": "Asansol Dakshin",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia infobox coord",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.12382,
+     23.594361
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Raipur",
+    "state": "West Bengal",
+    "population_2011": 5470,
+    "population_basis": "Census 2011 (Raipur CT)",
+    "area_km2": 3.6,
+    "population_density_per_sqkm": 1519,
+    "literacy_pct": 77.1,
+    "sex_ratio": 971,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Farming and market census town on the Damodar plain.\"}",
+    "mla_name": "Nisith Kumar Malik",
+    "mla_party": "AITC",
+    "constituency": "Bardhaman Uttar (SC)",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.5425,
+     23.423611
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Rajrappa",
+    "state": "Jharkhand",
+    "population_2011": "",
+    "population_basis": "",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Temple town at the Damodar-Bhairavi confluence; pilgrimage, tourism and local trade.\"}",
+    "mla_name": "Mamta Devi",
+    "mla_party": "INC",
+    "constituency": "Ramgarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Rajrappa, Chitarpur, Ramgarh, Jharkhand, India)",
+    "notes": "No Census 2011 population found for the Rajrappa village (temple/falls settlement at the Damodar-Bhairavi confluence) — population, literacy and sex ratio left blank per the build rules. AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.7105362,
+     23.6320271
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Ramgarh Cantonment",
+    "state": "Jharkhand",
+    "population_2011": 88781,
+    "population_basis": "Census 2011 (Ramgarh Cantonment CB)",
+    "area_km2": 37.69,
+    "population_density_per_sqkm": 2356,
+    "literacy_pct": 84.01,
+    "sex_ratio": 845,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Cantonment town and district HQ; Army, administration, trade and services.\"}",
+    "mla_name": "Mamta Devi",
+    "mla_party": "INC",
+    "constituency": "Ramgarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Ramgarh, SH2, Cantonment, Ramgarh, Jharkhand, 829103, India)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5185557,
+     23.6174376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Raniganj",
+    "state": "West Bengal",
+    "population_2011": 129441,
+    "population_basis": "Census 2011 (Raniganj M)",
+    "area_km2": 24.99,
+    "population_density_per_sqkm": 5180,
+    "literacy_pct": 77.65,
+    "sex_ratio": 915,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining town in the Raniganj coalfield; mining, trade and services.\"}",
+    "mla_name": "Partha Ghosh",
+    "mla_party": "BJP",
+    "constituency": "Raniganj",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Raniganj, Paschim Bardhaman, West Bengal, India)",
+    "notes": "Use M 129,441. Do NOT use Wikipedia's 87.85% literacy — that is wrong; effective literacy 77.65% from DCHB literates 88,299.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.0927419,
+     23.6217553
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Ratibati",
+    "state": "West Bengal",
+    "population_2011": 4508,
+    "population_basis": "Census 2011 (Ratibati CT)",
+    "area_km2": 1.38,
+    "population_density_per_sqkm": 3267,
+    "literacy_pct": 71.28,
+    "sex_ratio": 920,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Jamuria block; mining and farming.\"}",
+    "mla_name": "Dr. Bijan Mukherjee",
+    "mla_party": "BJP",
+    "constituency": "Jamuria",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia infobox coord",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.040049,
+     23.654125
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sahebganj",
+    "state": "West Bengal",
+    "population_2011": 4715,
+    "population_basis": "Census 2011 (Sahebganj CT)",
+    "area_km2": 1.66,
+    "population_density_per_sqkm": 2840,
+    "literacy_pct": 80.72,
+    "sex_ratio": 940,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Raniganj block; mining and farming.\"}",
+    "mla_name": "Agnimitra Paul",
+    "mla_party": "BJP",
+    "constituency": "Asansol Dakshin",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "!Wikipedia map mark (12 articles; Raniganj-area Sahebganj CT) - the Sahebganj article infobox is the Sahebganj district town (25.25N, 87.65E), wrong place",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.105833,
+     23.589167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sahnidih",
+    "state": "Jharkhand",
+    "population_2011": 6777,
+    "population_basis": "Census 2011 (Sahnidih CT)",
+    "area_km2": 1.31,
+    "population_density_per_sqkm": 5173,
+    "literacy_pct": 78.26,
+    "sex_ratio": 899,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Baghmara-Katras coal belt.\"}",
+    "mla_name": "Shatrughan Mahto",
+    "mla_party": "BJP",
+    "constituency": "Baghmara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.252778,
+     23.779167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sanri Alias Tilaiya",
+    "state": "Jharkhand",
+    "population_2011": 6186,
+    "population_basis": "Census 2011 (Sanri Alias Tilaiya CT)",
+    "area_km2": 8.44,
+    "population_density_per_sqkm": 733,
+    "literacy_pct": 73.84,
+    "sex_ratio": 924,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town near Chitarpur; farming and local trade.\"}",
+    "mla_name": "Mamta Devi",
+    "mla_party": "INC",
+    "constituency": "Ramgarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim refined [Sanri, Ramgarh, Jharkhand, India]",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.6720023,
+     23.5842584
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sansikhara",
+    "state": "Jharkhand",
+    "population_2011": 4570,
+    "population_basis": "Census 2011 (Sansikhara CT)",
+    "area_km2": 0.65,
+    "population_density_per_sqkm": 7031,
+    "literacy_pct": 87.2,
+    "sex_ratio": 863,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Baghmara-Katras coal belt.\"}",
+    "mla_name": "Shatrughan Mahto",
+    "mla_party": "BJP",
+    "constituency": "Baghmara",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikidata Q65046949 (census town, Jharkhand)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.3226,
+     23.7432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Saram",
+    "state": "Jharkhand",
+    "population_2011": 15212,
+    "population_basis": "Census 2011 (Saram CT)",
+    "area_km2": 10.87,
+    "population_density_per_sqkm": 1399,
+    "literacy_pct": 73.72,
+    "sex_ratio": 911,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Gomia block; mining and farming.\"}",
+    "mla_name": "Yogendra Prasad",
+    "mla_party": "JMM",
+    "constituency": "Gomia",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Primary Health Centre, Saram, kothitand rd, Gumia, Bokaro, Jharkhand, )",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.8210647,
+     23.7628287
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Saunda",
+    "state": "Jharkhand",
+    "population_2011": 81915,
+    "population_basis": "Census 2011 (Saunda CT)",
+    "area_km2": 2.83,
+    "population_density_per_sqkm": 28945,
+    "literacy_pct": 80.5,
+    "sex_ratio": 886,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining town in the Patratu block; mining and trade.\"}",
+    "mla_name": "Mamta Devi",
+    "mla_party": "INC",
+    "constituency": "Ramgarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Saunda, Patratu, Ramgarh, Jharkhand, 829118, India)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.326932,
+     23.6645525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sehara",
+    "state": "West Bengal",
+    "population_2011": 7858,
+    "population_basis": "Census 2011 (Sehara CT)",
+    "area_km2": 5.69,
+    "population_density_per_sqkm": 1381,
+    "literacy_pct": 79.92,
+    "sex_ratio": 966,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Farming census town in the Raina block; agriculture and local trade.\"}",
+    "mla_name": "Subhash Patra",
+    "mla_party": "BJP",
+    "constituency": "Raina (SC)",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikidata Q60817648 (Sehara village, Burdwan II block) - NEAREST published Sehara point; CT Sehara is in Raina-I block (Sehara GP); see NOTES",
+    "notes": "Coordinate is the nearest published Sehara point (Wikidata Q60817648, a Sehara village in Burdwan II block), NOT the Raina-I CT Sehara itself — the true CT point may differ by a few km. Raina (SC) AC: Sehara GP is listed in Gazette No. 18, seat 261.",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.95241,
+     23.23338
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Seota",
+    "state": "Jharkhand",
+    "population_2011": 6554,
+    "population_basis": "Census 2011 (Seota CT)",
+    "area_km2": 2.16,
+    "population_density_per_sqkm": 3034,
+    "literacy_pct": 84.58,
+    "sex_ratio": 895,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town in the Chitarpur block; farming and coal.\"}",
+    "mla_name": "Mamta Devi",
+    "mla_party": "INC",
+    "constituency": "Ramgarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.521944,
+     23.681111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sewai",
+    "state": "Jharkhand",
+    "population_2011": 7874,
+    "population_basis": "Census 2011 (Sewai CT)",
+    "area_km2": 3.99,
+    "population_density_per_sqkm": 1973,
+    "literacy_pct": 92.2,
+    "sex_ratio": 886,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town near Ramgarh; farming and coal.\"}",
+    "mla_name": "Mamta Devi",
+    "mla_party": "INC",
+    "constituency": "Ramgarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.68,
+     23.61
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sialgudri",
+    "state": "Jharkhand",
+    "population_2011": 5450,
+    "population_basis": "Census 2011 (Sialgudri CT)",
+    "area_km2": 1.02,
+    "population_density_per_sqkm": 5343,
+    "literacy_pct": 79.91,
+    "sex_ratio": 906,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining census town in the Jharia coalfield; mining and trade.\"}",
+    "mla_name": "Ragini Singh",
+    "mla_party": "BJP",
+    "constituency": "Jharia",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikidata Q65046823 (census town, Jharkhand)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.3486,
+     23.7632
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Siduli",
+    "state": "West Bengal",
+    "population_2011": 8961,
+    "population_basis": "Census 2011 (Siduli CT)",
+    "area_km2": 1.85,
+    "population_density_per_sqkm": 4844,
+    "literacy_pct": 70.91,
+    "sex_ratio": 909,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Ondal block; mining and farming.\"}",
+    "mla_name": "Partha Ghosh",
+    "mla_party": "BJP",
+    "constituency": "Raniganj",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Siduli, Ukhra Road, Andal Aerotropolis, Ukhra, Ondal, Paschim Bardhama)",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.2115752,
+     23.6484833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sijhua",
+    "state": "Jharkhand",
+    "population_2011": 4376,
+    "population_basis": "Census 2011 (Sijhua CT)",
+    "area_km2": 2.18,
+    "population_density_per_sqkm": 2007,
+    "literacy_pct": 73.3,
+    "sex_ratio": 924,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town near Chandrapura; mining and farming.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Sijhua, Chandrapura, Bokaro, Jharkhand, 828404, India)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1663723,
+     23.7721494
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sirka",
+    "state": "Jharkhand",
+    "population_2011": 19871,
+    "population_basis": "Census 2011 (Sirka CT)",
+    "area_km2": 10.57,
+    "population_density_per_sqkm": 1880,
+    "literacy_pct": 74.36,
+    "sex_ratio": 915,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-mining town in the Ramgarh coalfield; mining and trade.\"}",
+    "mla_name": "Mamta Devi",
+    "mla_party": "INC",
+    "constituency": "Ramgarh",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim (Sirka, Ramgarh, Jharkhand, 829102, India)",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.4333138,
+     23.6456053
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Siuliban",
+    "state": "Jharkhand",
+    "population_2011": 24125,
+    "population_basis": "Census 2011 (Siuliban CT)",
+    "area_km2": 1.26,
+    "population_density_per_sqkm": 19147,
+    "literacy_pct": 77.12,
+    "sex_ratio": 895,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town near Chirkunda; mining and local trade.\"}",
+    "mla_name": "Arup Chatterjee",
+    "mla_party": "CPI(ML)(L)",
+    "constituency": "Nirsa",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.783333,
+     23.755556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sukdal",
+    "state": "West Bengal",
+    "population_2011": 13093,
+    "population_basis": "Census 2011 (Sukdal CT)",
+    "area_km2": 4.57,
+    "population_density_per_sqkm": 2865,
+    "literacy_pct": 87.49,
+    "sex_ratio": 945,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town in the Kanksa-Galsi belt; farming, coal and local trade.\"}",
+    "mla_name": "Raju Patra",
+    "mla_party": "BJP",
+    "constituency": "Galsi (SC)",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia infobox coord",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.557149,
+     23.397922
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Tanr Balidih",
+    "state": "Jharkhand",
+    "population_2011": 7982,
+    "population_basis": "Census 2011 (Tanr Balidih CT)",
+    "area_km2": 4.75,
+    "population_density_per_sqkm": 1680,
+    "literacy_pct": 77.89,
+    "sex_ratio": 902,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town near Chandrapura; mining and farming.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.056389,
+     23.677222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Telo",
+    "state": "Jharkhand",
+    "population_2011": 14274,
+    "population_basis": "Census 2011 (Telo CT)",
+    "area_km2": 12.79,
+    "population_density_per_sqkm": 1116,
+    "literacy_pct": 73.22,
+    "sex_ratio": 927,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town near Chandrapura; mining and farming.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.125278,
+     23.82
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Tenu",
+    "state": "Jharkhand",
+    "population_2011": 4533,
+    "population_basis": "Census 2011 (Tenu CT)",
+    "area_km2": 5.46,
+    "population_density_per_sqkm": 830,
+    "literacy_pct": 88.59,
+    "sex_ratio": 797,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Census town at the Tenughat Dam; power, coal and farming.\"}",
+    "mla_name": "Yogendra Prasad",
+    "mla_party": "JMM",
+    "constituency": "Gomia",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Jharkhand 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.847222,
+     23.733333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Termi",
+    "state": "Jharkhand",
+    "population_2011": 5111,
+    "population_basis": "Census 2011 (Termi CT)",
+    "area_km2": 5.22,
+    "population_density_per_sqkm": 979,
+    "literacy_pct": 81.78,
+    "sex_ratio": 907,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town near Chandrapura; mining and farming.\"}",
+    "mla_name": "Kumar Jaimangal Singh",
+    "mla_party": "INC",
+    "constituency": "Bermo",
+    "mla_election_year": 2024,
+    "mla_source": "Wikipedia (Bermo Assembly constituency) citing ECI 2024 results; MyNeta served Jharkhand 2024 table omits Bermo",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia map mark",
+    "notes": "AC mapping medium-confidence (police-station / CD-block basis; Gram Panchayat not directly verified — see people_NOTES.md).",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.055556,
+     23.771111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Topsi",
+    "state": "West Bengal",
+    "population_2011": 4329,
+    "population_basis": "Census 2011 (Topsi CT)",
+    "area_km2": 2.17,
+    "population_density_per_sqkm": 1995,
+    "literacy_pct": 72.44,
+    "sex_ratio": 925,
+    "urban_pct": "",
+    "rural_pct": "",
+    "urban_rural_basis": "",
+    "livelihoods": "{\"basis\": \"Qualitative only — no worker-category split compiled for Damodar towns; see people_NOTES.md.\", \"plain_language\": \"Coal-belt census town in the Jamuria block; mining and farming.\"}",
+    "mla_name": "Dr. Bijan Mukherjee",
+    "mla_party": "BJP",
+    "constituency": "Jamuria",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) West Bengal 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia infobox coord",
+    "notes": "",
+    "featured": ""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.130422,
+     23.665711
+    ]
+   }
+  }
+ ]
+}

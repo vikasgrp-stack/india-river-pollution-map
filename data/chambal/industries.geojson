@@ -1,0 +1,101 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "DCM Shriram Integrated Complex, Kota (10 units)",
+    "industry_type": "integrated chemical / fertiliser complex (calcium carbide, caustic soda, PVC resin, urea, captive power, cement, uPVC profiles)",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "drain_name": "Kansua Nallah (via 2.5 km closed conduit, combined with Shriram Rayons effluent; then Chandraloi and Alania rivers to the Chambal ~25 km d/s Kota Barrage)",
+    "effluent_mld": 8.07,
+    "effluent_source": "Permitted (consented) treated-wastewater discharge per RSPCB consents, as stated in the NGT OA 189/2023(CZ) judgment (16.10.2025); not a measured discharge",
+    "coord_status": "aggregate \u2014 plotted at the Kota city centroid; the Shriram Nagar / Udyogpuri locality has no geocoder hit and plant-gate coordinates are not published",
+    "source_name": "NGT judgment dated 16.10.2025, OA 189/2023(CZ), Babu Lal Jajoo Vs. State of Rajasthan & Ors. (RSPCB reply reproduced in the judgment)",
+    "source_url": "",
+    "as_of": "2025-10-16",
+    "notes": "Permitted water intake 29,248.8 KLD (Right Main Canal, Chambal). The 10 units inside the complex have individual permitted discharges summing exactly to 8,070 KLD (calcium carbide 2,772; caustic soda 216; PVC resin 1,240; captive power 2,862; urea 980; hydrogen, stable bleaching powder, cement, Fenesta uPVC and Shriram Polytech nil). RSPCB samples the treated wastewater at the discharge point quarterly; the judgment records the complex as meeting the prescribed consent standards. Effluent figure is a CONSENTED discharge, not a measured discharge and not effluent generation; it is never added to any drain's BOD load."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574,
+     25.1737
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shriram Rayons, Kota (rayon tyre cord, PVC, carbon disulphide)",
+    "industry_type": "rayon tyre cord, PVC resin (dipped fabric), carbon disulphide, captive power",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "drain_name": "Kansua Nallah (via 2.5 km closed conduit, combined with DCM Shriram Integrated Complex effluent; then Chandraloi and Alania rivers to the Chambal ~25 km d/s Kota Barrage near Manasgaon, in the National Chambal Sanctuary)",
+    "effluent_mld": 4.125,
+    "effluent_source": "Permitted (consented) treated-wastewater discharge per RSPCB consents, as stated in the NGT OA 189/2023(CZ) judgment (16.10.2025); not a measured discharge",
+    "coord_status": "aggregate \u2014 plotted at the Kota city centroid; the Shriram Nagar / Udyogpuri locality has no geocoder hit and plant-gate coordinates are not published",
+    "source_name": "NGT judgment dated 16.10.2025, OA 189/2023(CZ), Babu Lal Jajoo Vs. State of Rajasthan & Ors. (RSPCB reply reproduced in the judgment)",
+    "source_url": "",
+    "as_of": "2025-10-16",
+    "notes": "Permitted water intake 19,572.6 KLD (Right Main Canal, Chambal). ARITHMETIC FLAG: the five units listed in the judgment carry permitted discharges summing to 5,365 KLD (captive power 290; rayon tyre cord 3,775; PVC resin 1,240; carbon disulphide 60; hydrogen bottling nil), against the judgment's own stated complex total of 4,125 KLD \u2014 a 1,240 KLD gap, exactly the PVC figure, which also appears in the Integrated Complex table. The stated complex total (4,125 KLD) is used here; see industries_NOTES.md. Compliance: RSPCB inspection 03.11.2022 found an untreated-wastewater sump/pond, an inadequate ETP, and 35 CEMS/CEQMS exceedances 14 Jun\u201313 Sep 2022 (15 in effluent: BOD 2, COD 3, TSS 9, pH 1); show-cause notice 18.11.2022; the unit operated without valid RSPCB consent for over a year (NGT order 05.02.2024, OA 15/2024(CZ)). The 2025 judgment records it as meeting consent standards \"most of the time\". Effluent figure is a CONSENTED discharge, not a measured discharge and not effluent generation; it is never added to any drain's BOD load."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574,
+     25.1737
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kota Super Thermal Power Station, Sakatpura, Kota",
+    "industry_type": "thermal power station (7 units in 5 stages, 1,240 MW)",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "drain_name": "Mix Drain I & II; condenser cooling water from Stages I\u2013III discharged directly into the Chambal",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Sakatpura locality centroid (Nominatim: UPHC Sakatpura, Barrage Road, Kota); plant-gate coordinates not published",
+    "source_name": "NGT judgment dated 16.10.2025, OA 189/2023(CZ), Babu Lal Jajoo Vs. State of Rajasthan & Ors. (RSPCB reply reproduced in the judgment)",
+    "source_url": "",
+    "as_of": "2025-10-16",
+    "notes": "Permitted water intake 2,989,715 KLD from the Chambal. Permitted discharge, Stages I\u2013III: 2,856,000 KLD (1,056,000 + 1,200,000 + 600,000) of condenser cooling water under once-through cooling (OTC), discharged directly into the river \u2014 this is thermal/cooling water, NOT trade effluent, so no effluent figure is entered and it is NOT in the basin effluent total. Stages IV\u2013V: nil permitted discharge (cooling towers). No cooling towers on Stages I\u2013III; the condition that outlet water be no more than 5\u00b0C above intake temperature is not maintained. An ETP of 7,200 KLD was being installed for trade effluents (boiler blowdown, cooling-tower bleed, DM reject, domestic effluent) from Stages III\u2013V; no dedicated trade-effluent treatment existed at the time of the judgment. NGT imposed \u20b93.60 crore environmental compensation on the station (half of the \u20b97.20 crore total) plus \u20b95 lakh/month/drain from 01.04.2020, and directed it to stop polluted discharge, install cooling towers and complete treatment facilities by March 2026."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.824257,
+     25.179724
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Grasim Industries Ltd, Chemical Division, Birlagram, Nagda",
+    "industry_type": "chemicals (stable bleaching powder, poly aluminium chloride, chlorinated paraffin, chloromethane, chloro sulphonic acid, calcium chloride, caustic soda)",
+    "town": "Nagda",
+    "state": "Madhya Pradesh",
+    "drain_name": "Industrial drain to the Chambal (per the OA 02/2023 allegation; the 2023 joint committee found zero liquid discharge, so no discharge route is confirmed)",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Birlagram locality centroid (Nominatim: Birlagram Nagda Airfield; Grasim Chemical Division is at Birlagram, Nagda); plant-gate coordinates not published",
+    "source_name": "NGT order dated 09.02.2023, OA 02/2023(CZ), Sheikh Shakir Vs Grasim Industries Ltd. Chemical Division & Ors.; joint committee inspection report dated 21.09.2023 (inspection 23\u201324 Aug 2023)",
+    "source_url": "",
+    "as_of": "2023-09-21",
+    "notes": "Zero liquid discharge since 2018 (multiple effect evaporator + agitated thin film dryer); the joint committee (NGT order 27.07.2023) found no wastewater discharged during its 23\u201324 Aug 2023 visit, manual and CEMS values within consent limits, and PTZ cameras + real-time data transmission to MPPCB. The applicant had alleged chemical water discharged through a purpose-built industrial drain into the Chambal ~300 m away, reaching Gandhi Sagar Dam downstream; MPPCB had earlier acknowledged discharge of polluted effluents by the unit through a drain (NGT order 07.04.2021, Shankarlal Prajapat Vs State of MP). The committee recommended odour control (per the JM Enviro study) and annual groundwater/soil monitoring. No effluent volume is published for this unit, so no effluent figure is given; the unit is the reason the Nagda reach is the river's worst stretch (see wq_NOTES.md)."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.4202969,
+     23.4470618
+    ]
+   }
+  }
+ ]
+}

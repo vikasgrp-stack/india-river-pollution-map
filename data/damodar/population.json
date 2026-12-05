@@ -1,0 +1,1030 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 13450094,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 86.6110E/23.4213N) around the Damodar centreline: OSM relation 12559153 (Chulhapani, Latehar district, Chota Nagpur Plateau, Jharkhand to the Hooghly River, Howrah district, West Bengal, 560.5 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 10102,
+  "centreline_length_km": 560.5,
+  "cells_in_buffer": 12833,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": null,
+   "status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": null
+  }
+ },
+ "towns": [
+  {
+   "town": "Alagdiha",
+   "state": "Jharkhand",
+   "population_2011": 4609,
+   "basis": "Census 2011 (Alagdiha CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Alaudia",
+   "state": "Jharkhand",
+   "population_2011": 4943,
+   "basis": "Census 2011 (Alaudia CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Amkula",
+   "state": "West Bengal",
+   "population_2011": 5445,
+   "basis": "Census 2011 (Amkula CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Amlabad",
+   "state": "Jharkhand",
+   "population_2011": 4636,
+   "basis": "Census 2011 (Amlabad CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Amlajora",
+   "state": "West Bengal",
+   "population_2011": 5856,
+   "basis": "Census 2011 (Amlajora CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Andal",
+   "state": "West Bengal",
+   "population_2011": 19924,
+   "basis": "Census 2011 (Andal CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Andal(Gram)",
+   "state": "West Bengal",
+   "population_2011": 6177,
+   "basis": "Census 2011 (Andal(Gram) CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Aralgoria",
+   "state": "Jharkhand",
+   "population_2011": 4647,
+   "basis": "Census 2011 (Aralgoria CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Arra",
+   "state": "West Bengal",
+   "population_2011": 7808,
+   "basis": "Census 2011 (Arra CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Asansol",
+   "state": "West Bengal",
+   "population_2011": 563917,
+   "basis": "Census 2011 (Asansol M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bahir Sarbamangala (P)",
+   "state": "West Bengal",
+   "population_2011": 12819,
+   "basis": "Census 2011 (Bahir Sarbamangala (P) CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Baktarnagar",
+   "state": "West Bengal",
+   "population_2011": 5112,
+   "basis": "Census 2011 (Baktarnagar CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Balkundra",
+   "state": "Jharkhand",
+   "population_2011": 3915,
+   "basis": "Census 2011 (Balkundra CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ballavpur",
+   "state": "West Bengal",
+   "population_2011": 6468,
+   "basis": "Census 2011 (Ballavpur CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bamunara",
+   "state": "West Bengal",
+   "population_2011": 6665,
+   "basis": "Census 2011 (Bamunara CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bandh Dih",
+   "state": "Jharkhand",
+   "population_2011": 13192,
+   "basis": "Census 2011 (Bandh Dih CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Banshra",
+   "state": "West Bengal",
+   "population_2011": 5703,
+   "basis": "Census 2011 (Banshra CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bardhaman",
+   "state": "West Bengal",
+   "population_2011": 314265,
+   "basis": "Census 2011 (Bardhaman M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bardubhi",
+   "state": "Jharkhand",
+   "population_2011": 4185,
+   "basis": "Census 2011 (Bardubhi CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Barkakana",
+   "state": "Jharkhand",
+   "population_2011": 18475,
+   "basis": "Census 2011 (Barkakana CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Barora",
+   "state": "Jharkhand",
+   "population_2011": 3890,
+   "basis": "Census 2011 (Barora CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Baska",
+   "state": "West Bengal",
+   "population_2011": 6609,
+   "basis": "Census 2011 (Baska CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Belebathan",
+   "state": "West Bengal",
+   "population_2011": 4459,
+   "basis": "Census 2011 (Belebathan CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bermo",
+   "state": "Jharkhand",
+   "population_2011": 17401,
+   "basis": "Census 2011 (Bermo CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bhim Kanari",
+   "state": "Jharkhand",
+   "population_2011": 5170,
+   "basis": "Census 2011 (Bhim Kanari CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bhojudih",
+   "state": "Jharkhand",
+   "population_2011": 7005,
+   "basis": "Census 2011 (Bhojudih CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bokaro",
+   "state": "Jharkhand",
+   "population_2011": 39305,
+   "basis": "Census 2011 (Bokaro CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bokaro Steel City",
+   "state": "Jharkhand",
+   "population_2011": 414820,
+   "basis": "Census 2011 (Bokaro Steel City CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bongabar",
+   "state": "Jharkhand",
+   "population_2011": 5236,
+   "basis": "Census 2011 (Bongabar CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Budbud",
+   "state": "West Bengal",
+   "population_2011": 4558,
+   "basis": "Census 2011 (Budbud CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bursera",
+   "state": "Jharkhand",
+   "population_2011": 4070,
+   "basis": "Census 2011 (Bursera CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chandrapura",
+   "state": "Jharkhand",
+   "population_2011": 27425,
+   "basis": "Census 2011 (Chandrapura CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chandwa",
+   "state": "Jharkhand",
+   "population_2011": 12046,
+   "basis": "Census 2011 (Chandwa CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chapui",
+   "state": "West Bengal",
+   "population_2011": 5358,
+   "basis": "Census 2011 (Chapui CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chas",
+   "state": "Jharkhand",
+   "population_2011": 141640,
+   "basis": "Census 2011 (Chas NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chelad",
+   "state": "West Bengal",
+   "population_2011": 7471,
+   "basis": "Census 2011 (Chelad CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chirkunda",
+   "state": "Jharkhand",
+   "population_2011": 45508,
+   "basis": "Census 2011 (Chirkunda NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Chitarpur",
+   "state": "Jharkhand",
+   "population_2011": 22837,
+   "basis": "Census 2011 (Chitarpur CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dakshin Khanda",
+   "state": "West Bengal",
+   "population_2011": 8449,
+   "basis": "Census 2011 (Dakshin Khanda CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Debipur",
+   "state": "West Bengal",
+   "population_2011": 9967,
+   "basis": "Census 2011 (Debipur CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dhanbad",
+   "state": "Jharkhand",
+   "population_2011": 1162472,
+   "basis": "Census 2011 (Dhanbad M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dignala",
+   "state": "West Bengal",
+   "population_2011": 13633,
+   "basis": "Census 2011 (Dignala CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dugda",
+   "state": "Jharkhand",
+   "population_2011": 22740,
+   "basis": "Census 2011 (Dugda CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dumarkunda",
+   "state": "Jharkhand",
+   "population_2011": 11434,
+   "basis": "Census 2011 (Dumarkunda CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dumra",
+   "state": "Jharkhand",
+   "population_2011": 6772,
+   "basis": "Census 2011 (Dumra CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Durgapur",
+   "state": "West Bengal",
+   "population_2011": 566517,
+   "basis": "Census 2011 (Durgapur M Corp.)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Egara",
+   "state": "West Bengal",
+   "population_2011": 7623,
+   "basis": "Census 2011 (Egara CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Egarkunr",
+   "state": "Jharkhand",
+   "population_2011": 11829,
+   "basis": "Census 2011 (Egarkunr CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Gangpur",
+   "state": "West Bengal",
+   "population_2011": 6347,
+   "basis": "Census 2011 (Gangpur CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Goda (P)",
+   "state": "West Bengal",
+   "population_2011": 6483,
+   "basis": "Census 2011 (Goda (P) CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Gomia",
+   "state": "Jharkhand",
+   "population_2011": 48141,
+   "basis": "Census 2011 (Gomia CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Gopalpur",
+   "state": "West Bengal",
+   "population_2011": 15967,
+   "basis": "Census 2011 (Gopalpur CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Harina",
+   "state": "Jharkhand",
+   "population_2011": 4637,
+   "basis": "Census 2011 (Harina CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Harishpur",
+   "state": "West Bengal",
+   "population_2011": 8980,
+   "basis": "Census 2011 (Harishpur CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Hasir",
+   "state": "Jharkhand",
+   "population_2011": 11195,
+   "basis": "Census 2011 (Hasir CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Hesla",
+   "state": "Jharkhand",
+   "population_2011": 4451,
+   "basis": "Census 2011 (Hesla CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ichhapur",
+   "state": "West Bengal",
+   "population_2011": 4795,
+   "basis": "Census 2011 (Ichhapur CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jainagar",
+   "state": "Jharkhand",
+   "population_2011": 5347,
+   "basis": "Census 2011 (Jainagar CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jaridih Bazar",
+   "state": "Jharkhand",
+   "population_2011": 31882,
+   "basis": "Census 2011 (Jaridih Bazar CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jemari (J.K. Nagar Township)",
+   "state": "West Bengal",
+   "population_2011": 13179,
+   "basis": "Census 2011 (Jemari (J.K. Nagar Township) CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jena",
+   "state": "Jharkhand",
+   "population_2011": 8143,
+   "basis": "Census 2011 (Jena CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kajora",
+   "state": "West Bengal",
+   "population_2011": 27275,
+   "basis": "Census 2011 (Kajora CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kanksa",
+   "state": "West Bengal",
+   "population_2011": 23789,
+   "basis": "Census 2011 (Kanksa CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kathhara",
+   "state": "Jharkhand",
+   "population_2011": 22080,
+   "basis": "Census 2011 (Kathhara CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Khalari",
+   "state": "Jharkhand",
+   "population_2011": 20010,
+   "basis": "Census 2011 (Khalari CT \u2014 Wikipedia demographics; Ranchi DCHB not parsed)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Khandra",
+   "state": "West Bengal",
+   "population_2011": 15383,
+   "basis": "Census 2011 (Khandra CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kharkhari",
+   "state": "Jharkhand",
+   "population_2011": 5656,
+   "basis": "Census 2011 (Kharkhari CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kuju",
+   "state": "Jharkhand",
+   "population_2011": 21356,
+   "basis": "Census 2011 (Kuju CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kulti",
+   "state": "West Bengal",
+   "population_2011": 313809,
+   "basis": "Census 2011 (Kulti M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kunustara",
+   "state": "West Bengal",
+   "population_2011": 5127,
+   "basis": "Census 2011 (Kunustara CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kurpania",
+   "state": "Jharkhand",
+   "population_2011": 7789,
+   "basis": "Census 2011 (Kurpania CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Lalpania",
+   "state": "Jharkhand",
+   "population_2011": 3659,
+   "basis": "Census 2011 (Lalpania CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Lapanga",
+   "state": "Jharkhand",
+   "population_2011": 8017,
+   "basis": "Census 2011 (Lapanga CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Latehar",
+   "state": "Jharkhand",
+   "population_2011": 26981,
+   "basis": "Census 2011 (Latehar NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Madhuban",
+   "state": "Jharkhand",
+   "population_2011": 4316,
+   "basis": "Census 2011 (Madhuban CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mahira",
+   "state": "West Bengal",
+   "population_2011": 4188,
+   "basis": "Census 2011 (Mahira CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mahuda",
+   "state": "Jharkhand",
+   "population_2011": 5196,
+   "basis": "Census 2011 (Mahuda CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Maithon",
+   "state": "Jharkhand",
+   "population_2011": 18830,
+   "basis": "Census 2011 (Maithon CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Majiara",
+   "state": "West Bengal",
+   "population_2011": 5444,
+   "basis": "Census 2011 (Majiara CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Malkera",
+   "state": "Jharkhand",
+   "population_2011": 8232,
+   "basis": "Census 2011 (Malkera CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Marar",
+   "state": "Jharkhand",
+   "population_2011": 5298,
+   "basis": "Census 2011 (Marar CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Marma",
+   "state": "Jharkhand",
+   "population_2011": 4640,
+   "basis": "Census 2011 (Marma CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Matigara",
+   "state": "Jharkhand",
+   "population_2011": 5685,
+   "basis": "Census 2011 (Matigara CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Memari",
+   "state": "West Bengal",
+   "population_2011": 41451,
+   "basis": "Census 2011 (Memari M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mera",
+   "state": "Jharkhand",
+   "population_2011": 7051,
+   "basis": "Census 2011 (Mera CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mirzapur",
+   "state": "West Bengal",
+   "population_2011": 7733,
+   "basis": "Census 2011 (Mirzapur CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Murgathaul",
+   "state": "West Bengal",
+   "population_2011": 7371,
+   "basis": "Census 2011 (Murgathaul CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nandkharki",
+   "state": "Jharkhand",
+   "population_2011": 4427,
+   "basis": "Census 2011 (Nandkharki CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nari (P)",
+   "state": "West Bengal",
+   "population_2011": 13072,
+   "basis": "Census 2011 (Nari (P) CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Narra",
+   "state": "Jharkhand",
+   "population_2011": 5390,
+   "basis": "Census 2011 (Narra CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Orla",
+   "state": "Jharkhand",
+   "population_2011": 5809,
+   "basis": "Census 2011 (Orla CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Palashban",
+   "state": "West Bengal",
+   "population_2011": 4811,
+   "basis": "Census 2011 (Palashban CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Panchet",
+   "state": "Jharkhand",
+   "population_2011": 7296,
+   "basis": "Census 2011 (Panchet CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Panchmahali",
+   "state": "Jharkhand",
+   "population_2011": 4832,
+   "basis": "Census 2011 (Panchmahali CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Parasia",
+   "state": "West Bengal",
+   "population_2011": 8894,
+   "basis": "Census 2011 (Parasia CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Patratu",
+   "state": "Jharkhand",
+   "population_2011": 32899,
+   "basis": "Census 2011 (Patratu CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Phulwartanr",
+   "state": "Jharkhand",
+   "population_2011": 5884,
+   "basis": "Census 2011 (Phulwartanr CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Phusro",
+   "state": "Jharkhand",
+   "population_2011": 89178,
+   "basis": "Census 2011 (Phusro NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pondarkanali",
+   "state": "Jharkhand",
+   "population_2011": 6611,
+   "basis": "Census 2011 (Pondarkanali CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Prayagpur",
+   "state": "West Bengal",
+   "population_2011": 4479,
+   "basis": "Census 2011 (Prayagpur CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Raghunathchak",
+   "state": "West Bengal",
+   "population_2011": 6006,
+   "basis": "Census 2011 (Raghunathchak CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Raipur",
+   "state": "West Bengal",
+   "population_2011": 5470,
+   "basis": "Census 2011 (Raipur CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Rajrappa",
+   "state": "Jharkhand",
+   "population_2011": null,
+   "basis": null,
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ramgarh Cantonment",
+   "state": "Jharkhand",
+   "population_2011": 88781,
+   "basis": "Census 2011 (Ramgarh Cantonment CB)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Raniganj",
+   "state": "West Bengal",
+   "population_2011": 129441,
+   "basis": "Census 2011 (Raniganj M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ratibati",
+   "state": "West Bengal",
+   "population_2011": 4508,
+   "basis": "Census 2011 (Ratibati CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sahebganj",
+   "state": "West Bengal",
+   "population_2011": 4715,
+   "basis": "Census 2011 (Sahebganj CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sahnidih",
+   "state": "Jharkhand",
+   "population_2011": 6777,
+   "basis": "Census 2011 (Sahnidih CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sanri Alias Tilaiya",
+   "state": "Jharkhand",
+   "population_2011": 6186,
+   "basis": "Census 2011 (Sanri Alias Tilaiya CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sansikhara",
+   "state": "Jharkhand",
+   "population_2011": 4570,
+   "basis": "Census 2011 (Sansikhara CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Saram",
+   "state": "Jharkhand",
+   "population_2011": 15212,
+   "basis": "Census 2011 (Saram CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Saunda",
+   "state": "Jharkhand",
+   "population_2011": 81915,
+   "basis": "Census 2011 (Saunda CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sehara",
+   "state": "West Bengal",
+   "population_2011": 7858,
+   "basis": "Census 2011 (Sehara CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Seota",
+   "state": "Jharkhand",
+   "population_2011": 6554,
+   "basis": "Census 2011 (Seota CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sewai",
+   "state": "Jharkhand",
+   "population_2011": 7874,
+   "basis": "Census 2011 (Sewai CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sialgudri",
+   "state": "Jharkhand",
+   "population_2011": 5450,
+   "basis": "Census 2011 (Sialgudri CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Siduli",
+   "state": "West Bengal",
+   "population_2011": 8961,
+   "basis": "Census 2011 (Siduli CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sijhua",
+   "state": "Jharkhand",
+   "population_2011": 4376,
+   "basis": "Census 2011 (Sijhua CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sirka",
+   "state": "Jharkhand",
+   "population_2011": 19871,
+   "basis": "Census 2011 (Sirka CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Siuliban",
+   "state": "Jharkhand",
+   "population_2011": 24125,
+   "basis": "Census 2011 (Siuliban CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sukdal",
+   "state": "West Bengal",
+   "population_2011": 13093,
+   "basis": "Census 2011 (Sukdal CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Tanr Balidih",
+   "state": "Jharkhand",
+   "population_2011": 7982,
+   "basis": "Census 2011 (Tanr Balidih CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Telo",
+   "state": "Jharkhand",
+   "population_2011": 14274,
+   "basis": "Census 2011 (Telo CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Tenu",
+   "state": "Jharkhand",
+   "population_2011": 4533,
+   "basis": "Census 2011 (Tenu CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Termi",
+   "state": "Jharkhand",
+   "population_2011": 5111,
+   "basis": "Census 2011 (Termi CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Topsi",
+   "state": "West Bengal",
+   "population_2011": 4329,
+   "basis": "Census 2011 (Topsi CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled from people.csv (126 towns, Census 2011 sum 5,092,472; Rajrappa has no verified 2011 figure and is blank). urban_agglomeration_2011 is null for every town: people.csv carries no urban-agglomeration column. Dhanbad is included as a Tier-2 district HQ at 11.06 km from the centreline (people.csv coordinate); Latehar is Tier-2 at 21.04 km. Source is \"Census of India 2011\" for every town."
+}

@@ -1,0 +1,1295 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.68655,
+     26.3433
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-001",
+    "plant_name": "Nagaon 2 MLD",
+    "town": "Nagaon",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "2",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.3433",
+    "longitude": "92.68655",
+    "geocode_display_name": "Nagaon, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) existing-STP table #1 (2 MLD STP operational from August 2024, implemented by Assam Urban Water Supply & Sewerage Board; SOPD scheme); Action Taken Report, Govt of Assam Dept of Housing & Urban Affairs, 09/10/2024 (NGT) (2 MLD STP made operational in Nagaon, implemented by AUWSSB); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 sec 4.4 (Assam had no STP at all in Mar 2021)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.74126,
+     26.17503
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-002",
+    "plant_name": "Guwahati Borsola Beel 2 MLD",
+    "town": "Guwahati",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "2",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.17503",
+    "longitude": "91.74126",
+    "geocode_display_name": "E India Lane, Athgaon, Guwahati 781001, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) existing-STP table #2 (2 MLD STP operational from January 2025, implemented by Guwahati Metropolitan Development Authority); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 sec 4.4 (Assam had no STP at all in Mar 2021)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.56083,
+     26.46936
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-003",
+    "plant_name": "Bongaigaon 2 MLD",
+    "town": "Bongaigaon",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "2",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.46936",
+    "longitude": "90.56083",
+    "geocode_display_name": "Bongaigaon, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) under-construction table #1 (2 MLD, SBM(U) Assam); to be operational by Dec 2026; SBM 2.0",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.34933,
+     27.49454
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-004",
+    "plant_name": "Tinsukia 4 MLD",
+    "town": "Tinsukia",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "4",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "27.49454",
+    "longitude": "95.34933",
+    "geocode_display_name": "Tinsukia, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) under-construction table #2 (4 MLD, SBM(U) Assam); to be operational by Sep 2026; SBM 2.0",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.2105,
+     26.76198
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-005",
+    "plant_name": "Jorhat 4 MLD",
+    "town": "Jorhat",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "4",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.76198",
+    "longitude": "94.2105",
+    "geocode_display_name": "Jorhat Bazar, Jorhat, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) under-construction table #3 (4 MLD, SBM(U) Assam); to be operational by May 2026; SBM 2.0",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     89.99057,
+     26.01979
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-006",
+    "plant_name": "Dhubri 4 MLD",
+    "town": "Dhubri",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "4",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.01979",
+    "longitude": "89.99057",
+    "geocode_display_name": "Dhubri, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) under-construction table #4 (4 MLD, SBM(U) Assam); to be operational by Apr 2026; SBM 2.0",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.3156,
+     26.65504
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-007",
+    "plant_name": "Mariani 1 MLD",
+    "town": "Mariani",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "1",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.65504",
+    "longitude": "94.3156",
+    "geocode_display_name": "Mariani, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) under-construction table #5 (1 MLD, SBM(U) Assam); to be operational by Oct 2026; SBM 2.0",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.67015,
+     27.28622
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-008",
+    "plant_name": "Margherita 1.3 MLD",
+    "town": "Margherita",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "1.3",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "27.28622",
+    "longitude": "95.67015",
+    "geocode_display_name": "Margherita, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) under-construction table #6 (1.3 MLD, SBM(U) Assam); to be operational by Nov 2026; SBM 2.0",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.43824,
+     26.4446
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-009",
+    "plant_name": "Nalbari 2.5 MLD",
+    "town": "Nalbari",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "2.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.4446",
+    "longitude": "91.43824",
+    "geocode_display_name": "Nalbari, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) under-construction table #7 (2.5 MLD, SBM(U) Assam); to be operational by Sep 2026; SBM 2.0",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.64008,
+     26.98985
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-010",
+    "plant_name": "Sivasagar 3.5 MLD",
+    "town": "Sivasagar",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "3.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.98985",
+    "longitude": "94.64008",
+    "geocode_display_name": "Sivasagar, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) under-construction table #8 (3.5 MLD, SBM(U) Assam); to be operational by Nov 2026; SBM 2.0",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.05158,
+     26.52982
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-011",
+    "plant_name": "Golaghat 1.5 MLD",
+    "town": "Golaghat",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "1.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.52982",
+    "longitude": "94.05158",
+    "geocode_display_name": "Golaghat Main Road, Golaghat 785610, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) under-construction table #9 (1.5 MLD, SBM(U) Assam); to be operational by Sep 2026; SBM 2.0",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.86853,
+     26.11287
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-012",
+    "plant_name": "Doboka 1 MLD",
+    "town": "Doboka",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "1",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.11287",
+    "longitude": "92.86853",
+    "geocode_display_name": "India Post-Doboka, Diphu Road, Doboka 782445, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) under-construction table #10 (1 MLD, SBM(U) Assam; Phase III EPC); to be operational by Dec 2026; SBM 2.0",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     93.61598,
+     26.88355
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-013",
+    "plant_name": "Gohpur 1 MLD",
+    "town": "Gohpur",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "1",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.88355",
+    "longitude": "93.61598",
+    "geocode_display_name": "India Post-Gohpur, Gohpur 784168, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) under-construction table #11 (1 MLD, SBM(U) Assam; Phase III EPC); to be operational by Dec 2026; SBM 2.0",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.74126,
+     26.17503
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-014",
+    "plant_name": "Guwahati Silsako Beel 65 MLD",
+    "town": "Guwahati",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "65",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.17503",
+    "longitude": "91.74126",
+    "geocode_display_name": "E India Lane, Athgaon, Guwahati 781001, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (Silsako, Guwahati, 65 MLD, JICA funded; Phase I Borsola to be completed by 2031); Guwahati Metropolitan Drinking Water & Sewerage Board, JICA Assisted Guwahati Sewerage Project page (gmdwsb.assam.gov.in) (treatment-plant capacity 187 MLD for the scheme as a whole, ASP technology)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.74126,
+     26.17503
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-015",
+    "plant_name": "Guwahati Borsola Beel 62 MLD",
+    "town": "Guwahati",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "62",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.17503",
+    "longitude": "91.74126",
+    "geocode_display_name": "E India Lane, Athgaon, Guwahati 781001, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (Borsola, Guwahati, 62 MLD, JICA funded; final survey data of subzones 1-S2 and 1-S3 submitted to PIA, BOQ for 1-S2 under finalisation; Phase I, completion by 2031); Guwahati Metropolitan Drinking Water & Sewerage Board, JICA Assisted Guwahati Sewerage Project page (gmdwsb.assam.gov.in) (treatment-plant capacity 187 MLD for the scheme as a whole)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.74126,
+     26.17503
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-016",
+    "plant_name": "Guwahati Paschim Boragaon 60 MLD",
+    "town": "Guwahati",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "60",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.17503",
+    "longitude": "91.74126",
+    "geocode_display_name": "E India Lane, Athgaon, Guwahati 781001, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (Pachim Boragaon, Guwahati, 60 MLD, JICA funded); Guwahati Metropolitan Drinking Water & Sewerage Board, JICA Assisted Guwahati Sewerage Project page (gmdwsb.assam.gov.in) (treatment-plant capacity 187 MLD for the scheme as a whole)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.93006,
+     27.49246
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-017",
+    "plant_name": "Dibrugarh 6 MLD",
+    "town": "Dibrugarh",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "6",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "27.49246",
+    "longitude": "94.93006",
+    "geocode_display_name": "Assam Medical College Road, Jalan Nagar, Dibrugarh 786005, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (Dibrugarh 6 MLD STP cum FSTP, work order issued under AMRUT 2.0, to be operational by July 2027)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.79397,
+     26.62087
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-018",
+    "plant_name": "Tezpur 7 MLD",
+    "town": "Tezpur",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "7",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.62087",
+    "longitude": "92.79397",
+    "geocode_display_name": "Tezpur, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) Phase-I summary (work order issued for Tezpur MB, 7 MLD, SBM 2.0); also listed in the proposed table's 22.50 MLD Phase-III group of 8 ULBs (Barpeta, Bilasipara, Chapar, Dergaon, Morigaon, Goalpara, Tezpur, Haflong) \u2014 group total not attributed, see NOTES; Assam MPR in NGT OA 673/2018, Sep 2023 (NMCG) listed Tezpur at 6 MLD (superseded)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.02773,
+     26.43656
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-019",
+    "plant_name": "Mangaldai 2.5 MLD",
+    "town": "Mangaldai",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "2.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.43656",
+    "longitude": "92.02773",
+    "geocode_display_name": "Mangaldoi, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) Phase-I summary (tendering under process for Mangaldai MB, 2.5 MLD, SBM 2.0); also listed in the proposed table's 13.75 MLD Phase-III group of 5 ULBs (N. Lakhimpur, Digboi, Rangia, Silapathar, Mangaldai) \u2014 group total not attributed, see NOTES; Assam MPR in NGT OA 673/2018, Sep 2023 (NMCG) listed Mangaldoi at 1.5 MLD (superseded)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.56083,
+     26.46936
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-020",
+    "plant_name": "Bongaigaon additional 6.5 MLD",
+    "town": "Bongaigaon",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "6.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.46936",
+    "longitude": "90.56083",
+    "geocode_display_name": "Bongaigaon, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (another 6.5 MLD STP for Bongaigaon proposed, to be completed tentatively by Dec 2027, SBM 2.0; in addition to the 2 MLD plant under construction)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.34933,
+     27.49454
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-021",
+    "plant_name": "Tinsukia additional 8 MLD",
+    "town": "Tinsukia",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "8",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "27.49454",
+    "longitude": "95.34933",
+    "geocode_display_name": "Tinsukia, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (8 MLD STP for Tinsukia proposed, to be completed tentatively by Dec 2027, SBM 2.0; in addition to the 4 MLD plant under construction)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.32681,
+     27.28593
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-022",
+    "plant_name": "Naharkatia STP (SBM 2.0 Phase III)",
+    "town": "Naharkatia",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "27.28593",
+    "longitude": "95.32681",
+    "geocode_display_name": "Naharkatiya, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 7 ULBs (Naharkatia, Dhemaji, Lakhipur (Goalpara), Kharupetia, Dhing, Udalguri, Pathsala) with a COMBINED capacity of 10.8 MLD; work orders issued, to be operational from Dec 2026; no per-town capacity is published, so this row carries no capacity \u2014 the 10.8 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.5616,
+     27.47506
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-023",
+    "plant_name": "Dhemaji STP (SBM 2.0 Phase III)",
+    "town": "Dhemaji",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "27.47506",
+    "longitude": "94.5616",
+    "geocode_display_name": "Dhemaji, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 7 ULBs (Naharkatia, Dhemaji, Lakhipur (Goalpara), Kharupetia, Dhing, Udalguri, Pathsala) with a COMBINED capacity of 10.8 MLD; work orders issued, to be operational from Dec 2026; no per-town capacity is published, so this row carries no capacity \u2014 the 10.8 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.30688,
+     26.03244
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-024",
+    "plant_name": "Lakhipur STP (SBM 2.0 Phase III)",
+    "town": "Lakhipur",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.03244",
+    "longitude": "90.30688",
+    "geocode_display_name": "Lakhipur, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 7 ULBs (Naharkatia, Dhemaji, Lakhipur (Goalpara), Kharupetia, Dhing, Udalguri, Pathsala) with a COMBINED capacity of 10.8 MLD; work orders issued, to be operational from Dec 2026; no per-town capacity is published, so this row carries no capacity \u2014 the 10.8 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.13015,
+     26.51351
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-025",
+    "plant_name": "Kharupetia STP (SBM 2.0 Phase III)",
+    "town": "Kharupetia",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.51351",
+    "longitude": "92.13015",
+    "geocode_display_name": "Kharupetia College, Kharupetia, Dalgaon 784115, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 7 ULBs (Naharkatia, Dhemaji, Lakhipur (Goalpara), Kharupetia, Dhing, Udalguri, Pathsala) with a COMBINED capacity of 10.8 MLD; work orders issued, to be operational from Dec 2026; no per-town capacity is published, so this row carries no capacity \u2014 the 10.8 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.48221,
+     26.45806
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-026",
+    "plant_name": "Dhing STP (SBM 2.0 Phase III)",
+    "town": "Dhing",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.45806",
+    "longitude": "92.48221",
+    "geocode_display_name": "Dhing, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 7 ULBs (Naharkatia, Dhemaji, Lakhipur (Goalpara), Kharupetia, Dhing, Udalguri, Pathsala) with a COMBINED capacity of 10.8 MLD; work orders issued, to be operational from Dec 2026; no per-town capacity is published, so this row carries no capacity \u2014 the 10.8 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.09442,
+     26.74475
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-027",
+    "plant_name": "Udalguri STP (SBM 2.0 Phase III)",
+    "town": "Udalguri",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.74475",
+    "longitude": "92.09442",
+    "geocode_display_name": "Udalguri, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 7 ULBs (Naharkatia, Dhemaji, Lakhipur (Goalpara), Kharupetia, Dhing, Udalguri, Pathsala) with a COMBINED capacity of 10.8 MLD; work orders issued, to be operational from Dec 2026; no per-town capacity is published, so this row carries no capacity \u2014 the 10.8 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.17716,
+     26.50543
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-028",
+    "plant_name": "Pathsala STP (SBM 2.0 Phase III)",
+    "town": "Pathsala",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.50543",
+    "longitude": "91.17716",
+    "geocode_display_name": "Pathsala, Howli Road, Pathsala, Bajali 781325, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 7 ULBs (Naharkatia, Dhemaji, Lakhipur (Goalpara), Kharupetia, Dhing, Udalguri, Pathsala) with a COMBINED capacity of 10.8 MLD; work orders issued, to be operational from Dec 2026; no per-town capacity is published, so this row carries no capacity \u2014 the 10.8 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.00251,
+     26.31282
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-029",
+    "plant_name": "Barpeta STP (SBM 2.0 Phase III)",
+    "town": "Barpeta",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.31282",
+    "longitude": "91.00251",
+    "geocode_display_name": "Barpeta, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 8 ULBs (Barpeta, Bilasipara, Chapar, Dergaon, Morigaon, Goalpara, Tezpur, Haflong) with a COMBINED capacity of 22.5 MLD; work orders issued, to be operational from Mar 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 22.5 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.23322,
+     26.23053
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-030",
+    "plant_name": "Bilasipara STP (SBM 2.0 Phase III)",
+    "town": "Bilasipara",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.23053",
+    "longitude": "90.23322",
+    "geocode_display_name": "Indian Oil, Bilasipara 783348, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 8 ULBs (Barpeta, Bilasipara, Chapar, Dergaon, Morigaon, Goalpara, Tezpur, Haflong) with a COMBINED capacity of 22.5 MLD; work orders issued, to be operational from Mar 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 22.5 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.44564,
+     26.27424
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-031",
+    "plant_name": "Chapar STP (SBM 2.0 Phase III)",
+    "town": "Chapar",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.27424",
+    "longitude": "90.44564",
+    "geocode_display_name": "India Post-Chapar, NH-17, Chapar 783371, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 8 ULBs (Barpeta, Bilasipara, Chapar, Dergaon, Morigaon, Goalpara, Tezpur, Haflong) with a COMBINED capacity of 22.5 MLD; work orders issued, to be operational from Mar 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 22.5 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     93.96823,
+     26.69965
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-032",
+    "plant_name": "Dergaon STP (SBM 2.0 Phase III)",
+    "town": "Dergaon",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.69965",
+    "longitude": "93.96823",
+    "geocode_display_name": "Assam Road, Dergaon 785614, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 8 ULBs (Barpeta, Bilasipara, Chapar, Dergaon, Morigaon, Goalpara, Tezpur, Haflong) with a COMBINED capacity of 22.5 MLD; work orders issued, to be operational from Mar 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 22.5 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.34268,
+     26.25252
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-033",
+    "plant_name": "Morigaon STP (SBM 2.0 Phase III)",
+    "town": "Morigaon",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.25252",
+    "longitude": "92.34268",
+    "geocode_display_name": "Morigaon, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 8 ULBs (Barpeta, Bilasipara, Chapar, Dergaon, Morigaon, Goalpara, Tezpur, Haflong) with a COMBINED capacity of 22.5 MLD; work orders issued, to be operational from Mar 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 22.5 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.61187,
+     26.1548
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-034",
+    "plant_name": "Goalpara STP (SBM 2.0 Phase III)",
+    "town": "Goalpara",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.1548",
+    "longitude": "90.61187",
+    "geocode_display_name": "Goalpara Road, Goalpara, Balijana 783125, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 8 ULBs (Barpeta, Bilasipara, Chapar, Dergaon, Morigaon, Goalpara, Tezpur, Haflong) with a COMBINED capacity of 22.5 MLD; work orders issued, to be operational from Mar 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 22.5 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.0947,
+     27.2287
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-035",
+    "plant_name": "North Lakhimpur STP (SBM 2.0 Phase III)",
+    "town": "North Lakhimpur",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "27.2287",
+    "longitude": "94.0947",
+    "geocode_display_name": "North Lakhimpur, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 5 ULBs (N. Lakhimpur, Digboi, Rangia, Silapathar, Mangaldai) with a COMBINED capacity of 13.75 MLD; work orders issued, to be operational from Jun 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 13.75 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.6158,
+     27.39544
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-036",
+    "plant_name": "Digboi STP (SBM 2.0 Phase III)",
+    "town": "Digboi",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "27.39544",
+    "longitude": "95.6158",
+    "geocode_display_name": "Digboi Road, Digboi, Margherita 786171, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 5 ULBs (N. Lakhimpur, Digboi, Rangia, Silapathar, Mangaldai) with a COMBINED capacity of 13.75 MLD; work orders issued, to be operational from Jun 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 13.75 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.6177,
+     26.43907
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-037",
+    "plant_name": "Rangia STP (SBM 2.0 Phase III)",
+    "town": "Rangia",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.43907",
+    "longitude": "91.6177",
+    "geocode_display_name": "Rangia, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 5 ULBs (N. Lakhimpur, Digboi, Rangia, Silapathar, Mangaldai) with a COMBINED capacity of 13.75 MLD; work orders issued, to be operational from Jun 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 13.75 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.72541,
+     27.59155
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-038",
+    "plant_name": "Silapathar STP (SBM 2.0 Phase III)",
+    "town": "Silapathar",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "27.59155",
+    "longitude": "94.72541",
+    "geocode_display_name": "Silapathar College, Silapathar, Sissibargaon 787059, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 5 ULBs (N. Lakhimpur, Digboi, Rangia, Silapathar, Mangaldai) with a COMBINED capacity of 13.75 MLD; work orders issued, to be operational from Jun 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 13.75 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.41777,
+     26.46919
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-039",
+    "plant_name": "Basugaon STP (SBM 2.0 Phase III)",
+    "town": "Basugaon",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.46919",
+    "longitude": "90.41777",
+    "geocode_display_name": "Basugaon College, Basugaon, Kokrajhar 783369, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 5 ULBs (Basugaon, Bijni, Kampur, Tangla, Titabar) with a COMBINED capacity of 5 MLD; work orders issued, to be operational from Jun 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 5 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.72995,
+     26.51591
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-040",
+    "plant_name": "Bijni STP (SBM 2.0 Phase III)",
+    "town": "Bijni",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.51591",
+    "longitude": "90.72995",
+    "geocode_display_name": "Bijni, Assam, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 5 ULBs (Basugaon, Bijni, Kampur, Tangla, Titabar) with a COMBINED capacity of 5 MLD; work orders issued, to be operational from Jun 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 5 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.65638,
+     26.16159
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-041",
+    "plant_name": "Kampur STP (SBM 2.0 Phase III)",
+    "town": "Kampur",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.16159",
+    "longitude": "92.65638",
+    "geocode_display_name": "India Post-Kampur, SH-18, Kampur Town, Kampur 782125, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 5 ULBs (Basugaon, Bijni, Kampur, Tangla, Titabar) with a COMBINED capacity of 5 MLD; work orders issued, to be operational from Jun 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 5 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.90484,
+     26.65696
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-042",
+    "plant_name": "Tangla STP (SBM 2.0 Phase III)",
+    "town": "Tangla",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.65696",
+    "longitude": "91.90484",
+    "geocode_display_name": "Tangla Railway Station, Tangla, Harisinga 784521, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 5 ULBs (Basugaon, Bijni, Kampur, Tangla, Titabar) with a COMBINED capacity of 5 MLD; work orders issued, to be operational from Jun 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 5 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.18314,
+     26.5898
+    ]
+   },
+   "properties": {
+    "id": "STP-BRA-043",
+    "plant_name": "Titabar STP (SBM 2.0 Phase III)",
+    "town": "Titabar",
+    "state": "Assam",
+    "technology": "",
+    "capacity_mld": "",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "26.5898",
+    "longitude": "94.18314",
+    "geocode_display_name": "Indane, Dhodar Ali Road, Titabor Town, Titabor 785630, India",
+    "source": "Assam MPR in NGT OA 673/2018, Aug-Nov 2025 (NMCG; DoHUA letter ECF.271130/2025/629 dated 24-12-2025) proposed-STP table (SBM 2.0 Phase III group of 5 ULBs (Basugaon, Bijni, Kampur, Tangla, Titabar) with a COMBINED capacity of 5 MLD; work orders issued, to be operational from Jun 2027; no per-town capacity is published, so this row carries no capacity \u2014 the 5 MLD group total is NOT split across rows, see NOTES)",
+    "as_of": "2025-11"
+   }
+  }
+ ]
+}

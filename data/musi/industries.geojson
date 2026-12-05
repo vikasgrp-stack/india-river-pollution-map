@@ -1,0 +1,125 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4747,
+          17.3617
+        ]
+      },
+      "properties": {
+        "name": "Musi catchment industries (aggregate, 520 units)",
+        "industry_type": "bulk drug / pharmaceutical and mixed industrial (aggregate)",
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "drain_name": "Musi (catchment-wide)",
+        "effluent_mld": "9.65",
+        "effluent_source": "Effluent GENERATION as reported by TSPCB (15.09.2020); not a measured discharge; never add to any drain load.",
+        "coord_status": "aggregate — plotted at the Hyderabad centroid",
+        "source_name": "TSPCB report dated 15.09.2020, reproduced in NGT order 22.02.2021 (OA 426/2018, Mohammed Nayeem Pasha vs State of Telangana)",
+        "source_url": "",
+        "as_of": "2020-09-15",
+        "notes": "520 industries in the Musi watershed; effluent generation 9.65 MLD (captive ETP 194 units / 5.65 MLD; common ETP 326 units / 4.0 MLD; 84 units zero liquid discharge; 191 units connected to OCEMS). Treated CETP wastewater is discharged into the Musi through Amberpet STP."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4469,
+          17.5197
+        ]
+      },
+      "properties": {
+        "name": "Jeedimetla Effluent Treatment Ltd (JETL)",
+        "industry_type": "common effluent treatment plant (CETP)",
+        "town": "Jeedimetla, Hyderabad",
+        "state": "Telangana",
+        "drain_name": "Musi (via Amberpet STP)",
+        "effluent_mld": "",
+        "effluent_source": "",
+        "coord_status": "approximate — plotted at Jeedimetla IDA (Nominatim); plant-gate coordinates not published",
+        "source_name": "TSPCB report dated 15.09.2020, reproduced in NGT order 22.02.2021 (OA 426/2018, Mohammed Nayeem Pasha vs State of Telangana)",
+        "source_url": "",
+        "as_of": "2020-09-15",
+        "notes": "LTDS 1500 KLD + HTDS 200 KLD (MEE) = 1.7 MLD capacity; 300 members; in operation meeting standards. Geographically in Nakkavagu/Manjira drainage; TSPCB counts it in the Musi-watershed CETP set because treated effluent is tankered ~18 km to Amberpet STP and discharged to the Musi (NGT order in Kasala Venkata Reddy, 20 April 2022)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4518,
+          17.4806
+        ]
+      },
+      "properties": {
+        "name": "IDPL CETP (Balanagar)",
+        "industry_type": "common effluent treatment plant (CETP)",
+        "town": "Balanagar, Hyderabad",
+        "state": "Telangana",
+        "drain_name": "Musi (via Amberpet STP)",
+        "effluent_mld": "",
+        "effluent_source": "",
+        "coord_status": "approximate — plotted at IDPL, Balanagar (Nominatim); plant-gate coordinates not published",
+        "source_name": "TSPCB report dated 15.09.2020, reproduced in NGT order 22.02.2021 (OA 426/2018, Mohammed Nayeem Pasha vs State of Telangana)",
+        "source_url": "",
+        "as_of": "2020-09-15",
+        "notes": "700 KLD capacity; 83 members (food processing, formulation and oil extraction units in Hyderabad and Mahaboobnagar districts, plus IDPL hostel/township sewage)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5786,
+          17.4456
+        ]
+      },
+      "properties": {
+        "name": "MANA Treatment Plant Ltd (M/s Indwa Technologies), Mallapur",
+        "industry_type": "common effluent treatment plant (CETP)",
+        "town": "Mallapur, Uppal",
+        "state": "Telangana",
+        "drain_name": "Musi (via Amberpet STP)",
+        "effluent_mld": "",
+        "effluent_source": "",
+        "coord_status": "approximate — plotted at Mallapur (Nominatim); plant-gate coordinates not published",
+        "source_name": "TSPCB report dated 15.09.2020, reproduced in NGT order 22.02.2021 (OA 426/2018, Mohammed Nayeem Pasha vs State of Telangana)",
+        "source_url": "",
+        "as_of": "2020-09-15",
+        "notes": "2000 KLD capacity; 137 members (48 IDA Mallapur + 37 IDA Nacharam + 48 other areas); low-TDS industrial + domestic effluents."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2674,
+          17.5286
+        ]
+      },
+      "properties": {
+        "name": "Patancheru Enviro Tech Ltd (PETL)",
+        "industry_type": "common effluent treatment plant (CETP)",
+        "town": "Patancheru",
+        "state": "Telangana",
+        "drain_name": "Musi (via Amberpet STP)",
+        "effluent_mld": "",
+        "effluent_source": "",
+        "coord_status": "approximate — plotted at Patancheru (Nominatim); plant-gate coordinates not published",
+        "source_name": "TSPCB report dated 15.09.2020, reproduced in NGT order 22.02.2021 (OA 426/2018, Mohammed Nayeem Pasha vs State of Telangana)",
+        "source_url": "",
+        "as_of": "2020-09-15",
+        "notes": "LTDS 3000 KLD capacity; 135 members; chemical + membrane bio-reactor. Geographically in Nakkavagu/Manjira drainage; TSPCB counts it in the Musi-watershed CETP set because treated effluent is tankered ~18 km to Amberpet STP and discharged to the Musi (NGT order in Kasala Venkata Reddy, 20 April 2022)."
+      }
+    }
+  ]
+}

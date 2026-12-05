@@ -1,0 +1,995 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4747,
+          17.3617
+        ]
+      },
+      "properties": {
+        "town": "Hyderabad",
+        "state": "Telangana",
+        "population_2011": 6855180,
+        "population_basis": "Census 2011 (GHMC M Corp.+OG; Hyderabad-district part 3,718,651 + Rangareddy-district part 3,136,529)",
+        "area_km2": "941.29",
+        "population_density_per_sqkm": "7282.8",
+        "literacy_pct": "82.96",
+        "sex_ratio": 955,
+        "urban_pct": 100.0,
+        "rural_pct": 0.0,
+        "urban_rural_basis": "Hyderabad district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 2.0, \"agricultural_labourers_pct\": 1.6, \"household_industry_pct\": 3.3, \"other_workers_pct\": 93.1, \"basis\": \"Hyderabad district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Government, services, trade and industry (Hyderabad city, entirely urban).\"}",
+        "mla_name": "Mir Zulfeqar Ali",
+        "mla_party": "AIMIM",
+        "constituency": "Charminar",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia (Charminar)",
+        "notes": "GHMC (M Corp.+OG) is the Census town; the 6,993,262 figure on citypopulation.de is NOT reproduced by the DCHB (see people_NOTES.md). Centroid at Charminar.",
+        "featured": "True"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4983,
+          17.4399
+        ]
+      },
+      "properties": {
+        "town": "Secunderabad",
+        "state": "Telangana",
+        "population_2011": 217910,
+        "population_basis": "Census 2011 (Secunderabad Cantonment Board)",
+        "area_km2": "22.81",
+        "population_density_per_sqkm": "9553.3",
+        "literacy_pct": "85.07",
+        "sex_ratio": 919,
+        "urban_pct": 100.0,
+        "rural_pct": 0.0,
+        "urban_rural_basis": "Hyderabad district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 2.0, \"agricultural_labourers_pct\": 1.6, \"household_industry_pct\": 3.3, \"other_workers_pct\": 93.1, \"basis\": \"Hyderabad district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Government, services, trade and industry (Hyderabad city, entirely urban).\"}",
+        "mla_name": "Padma Rao T",
+        "mla_party": "BRS",
+        "constituency": "Secunderabad",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "Cantonment Board town; distinct from the Secunderabad Cantonment Assembly seat (by-election 2024, Sri Ganesh, INC).",
+        "featured": "True"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.9,
+          17.33
+        ]
+      },
+      "properties": {
+        "town": "Vikarabad",
+        "state": "Telangana",
+        "population_2011": 53143,
+        "population_basis": "Census 2011 (Vikarabad Municipality)",
+        "area_km2": "46.7",
+        "population_density_per_sqkm": "1138.0",
+        "literacy_pct": "78.68",
+        "sex_ratio": 1008,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "Gaddam Prasad Kumar",
+        "mla_party": "INC",
+        "constituency": "Vikarabad",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "District HQ (Vikarabad district, formed 2016). DCHB spells the town 'Vicarabad (M)'. Literacy: census2011.co.in (Census 2011).",
+        "featured": "True"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.89,
+          17.51
+        ]
+      },
+      "properties": {
+        "town": "Bhongir",
+        "state": "Telangana",
+        "population_2011": 53339,
+        "population_basis": "Census 2011 (Bhongir Municipality)",
+        "area_km2": "9.63",
+        "population_density_per_sqkm": "5538.8",
+        "literacy_pct": "81.24",
+        "sex_ratio": 970,
+        "urban_pct": 19.0,
+        "rural_pct": 81.0,
+        "urban_rural_basis": "Nalgonda district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 18.7, \"agricultural_labourers_pct\": 49.5, \"household_industry_pct\": 2.6, \"other_workers_pct\": 29.2, \"basis\": \"Nalgonda district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mainly agricultural labour and cultivation; services and trade in the towns.\"}",
+        "mla_name": "Kumbam Anil Kumar Reddy",
+        "mla_party": "INC",
+        "constituency": "Bhongir",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "District HQ (Yadadri Bhuvanagiri district, formed 2016). 11.67 km from the centreline — included as a Tier-2 district HQ, outside the 10 km buffer.",
+        "featured": "True"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.2684,
+          17.0575
+        ]
+      },
+      "properties": {
+        "town": "Nalgonda",
+        "state": "Telangana",
+        "population_2011": 154326,
+        "population_basis": "Census 2011 (Nalgonda M Corp.+OG)",
+        "area_km2": "123.54",
+        "population_density_per_sqkm": "1249.2",
+        "literacy_pct": "85.09",
+        "sex_ratio": 996,
+        "urban_pct": 19.0,
+        "rural_pct": 81.0,
+        "urban_rural_basis": "Nalgonda district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 18.7, \"agricultural_labourers_pct\": 49.5, \"household_industry_pct\": 2.6, \"other_workers_pct\": 29.2, \"basis\": \"Nalgonda district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mainly agricultural labour and cultivation; services and trade in the towns.\"}",
+        "mla_name": "Komati Reddy Venkat Reddy",
+        "mla_party": "INC",
+        "constituency": "Nalgonda",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "District HQ. 30.70 km from the centreline — included as a Tier-2 district HQ, outside the 10 km buffer. Literacy: census2011.co.in (Census 2011).",
+        "featured": "True"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.6236,
+          17.1415
+        ]
+      },
+      "properties": {
+        "town": "Suryapet",
+        "state": "Telangana",
+        "population_2011": 106805,
+        "population_basis": "Census 2011 (Suryapet M Corp.+OG)",
+        "area_km2": "24.0",
+        "population_density_per_sqkm": "4450.2",
+        "literacy_pct": "83.03",
+        "sex_ratio": 1024,
+        "urban_pct": 19.0,
+        "rural_pct": 81.0,
+        "urban_rural_basis": "Nalgonda district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 18.7, \"agricultural_labourers_pct\": 49.5, \"household_industry_pct\": 2.6, \"other_workers_pct\": 29.2, \"basis\": \"Nalgonda district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mainly agricultural labour and cultivation; services and trade in the towns.\"}",
+        "mla_name": "Guntakandla Jagadish Reddy",
+        "mla_party": "BRS",
+        "constituency": "Suryapet",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "District HQ (Suryapet district, formed 2016). Literacy: census2011.co.in (Census 2011).",
+        "featured": "True"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.5833,
+          16.8667
+        ]
+      },
+      "properties": {
+        "town": "Miryalaguda",
+        "state": "Telangana",
+        "population_2011": 104918,
+        "population_basis": "Census 2011 (Miryalaguda M Corp.+OG)",
+        "area_km2": "21.0",
+        "population_density_per_sqkm": "4996.1",
+        "literacy_pct": "81.48",
+        "sex_ratio": 996,
+        "urban_pct": 19.0,
+        "rural_pct": 81.0,
+        "urban_rural_basis": "Nalgonda district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 18.7, \"agricultural_labourers_pct\": 49.5, \"household_industry_pct\": 2.6, \"other_workers_pct\": 29.2, \"basis\": \"Nalgonda district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mainly agricultural labour and cultivation; services and trade in the towns.\"}",
+        "mla_name": "Bathula Laxma Reddy",
+        "mla_party": "INC",
+        "constituency": "Miryalaguda",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "Municipality + OG. Literacy: census2011.co.in (Census 2011).",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.1317,
+          17.4514
+        ]
+      },
+      "properties": {
+        "town": "Shankarpalli",
+        "state": "Telangana",
+        "population_2011": 12047,
+        "population_basis": "Census 2011 (Shankarpalle village)",
+        "area_km2": "7.88",
+        "population_density_per_sqkm": "1528.8",
+        "literacy_pct": "72.79",
+        "sex_ratio": 976,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "Kale Yadaiah",
+        "mla_party": "BRS",
+        "constituency": "Chevella",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "DCHB spells the village 'Shankarpalle'. Literacy from DCHB illiterates (4,469); census2011.co.in's 10,001 literates (83.01%) is not reproduced by the DCHB — see notes. MLA note: Yadaiah's 2024 Congress move is disputed; Speaker dismissed the disqualification petitions Jan 2026, official list still BRS.",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.05,
+          17.3667
+        ]
+      },
+      "properties": {
+        "town": "Valigonda",
+        "state": "Telangana",
+        "population_2011": 7324,
+        "population_basis": "Census 2011 (Valigonda village)",
+        "area_km2": "9.59",
+        "population_density_per_sqkm": "763.7",
+        "literacy_pct": "78.74",
+        "sex_ratio": 912,
+        "urban_pct": 19.0,
+        "rural_pct": 81.0,
+        "urban_rural_basis": "Nalgonda district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 18.7, \"agricultural_labourers_pct\": 49.5, \"household_industry_pct\": 2.6, \"other_workers_pct\": 29.2, \"basis\": \"Nalgonda district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mainly agricultural labour and cultivation; services and trade in the towns.\"}",
+        "mla_name": "Kumbam Anil Kumar Reddy",
+        "mla_party": "INC",
+        "constituency": "Bhongir",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "Village in Valigonda mandal. Literacy from DCHB illiterates (2,162).",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0859,
+          17.2833
+        ]
+      },
+      "properties": {
+        "town": "Ramannapeta",
+        "state": "Telangana",
+        "population_2011": 10202,
+        "population_basis": "Census 2011 (Ramannapeta Census Town)",
+        "area_km2": "9.02",
+        "population_density_per_sqkm": "1131.0",
+        "literacy_pct": "77.45",
+        "sex_ratio": 967,
+        "urban_pct": 19.0,
+        "rural_pct": 81.0,
+        "urban_rural_basis": "Nalgonda district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 18.7, \"agricultural_labourers_pct\": 49.5, \"household_industry_pct\": 2.6, \"other_workers_pct\": 29.2, \"basis\": \"Nalgonda district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mainly agricultural labour and cultivation; services and trade in the towns.\"}",
+        "mla_name": "Vemula Veeresham",
+        "mla_party": "INC",
+        "constituency": "Nakrekal",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "Census Town; in Nakrekal AC (Ramannapeta mandal merged into Nakrekal after the 2009 delimitation).",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.6369,
+          16.7269
+        ]
+      },
+      "properties": {
+        "town": "Damarcherla",
+        "state": "Telangana",
+        "population_2011": 12710,
+        "population_basis": "Census 2011 (Dameracherla village)",
+        "area_km2": "46.49",
+        "population_density_per_sqkm": "273.4",
+        "literacy_pct": "62.77",
+        "sex_ratio": 980,
+        "urban_pct": 19.0,
+        "rural_pct": 81.0,
+        "urban_rural_basis": "Nalgonda district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 18.7, \"agricultural_labourers_pct\": 49.5, \"household_industry_pct\": 2.6, \"other_workers_pct\": 29.2, \"basis\": \"Nalgonda district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mainly agricultural labour and cultivation; services and trade in the towns.\"}",
+        "mla_name": "Bathula Laxma Reddy",
+        "mla_party": "INC",
+        "constituency": "Miryalaguda",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "DCHB spells the village 'Dameracherla'. Literacy from DCHB illiterates (5,680), confirmed by the SC/ST/Literates table (7,030).",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.2592,
+          17.4569
+        ]
+      },
+      "properties": {
+        "town": "Mothkur",
+        "state": "Telangana",
+        "population_2011": 12616,
+        "population_basis": "Census 2011 (Mothkur village)",
+        "area_km2": "34.18",
+        "population_density_per_sqkm": "369.1",
+        "literacy_pct": "70.54",
+        "sex_ratio": 972,
+        "urban_pct": 19.0,
+        "rural_pct": 81.0,
+        "urban_rural_basis": "Nalgonda district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 18.7, \"agricultural_labourers_pct\": 49.5, \"household_industry_pct\": 2.6, \"other_workers_pct\": 29.2, \"basis\": \"Nalgonda district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mainly agricultural labour and cultivation; services and trade in the towns.\"}",
+        "mla_name": "Mandula Samel",
+        "mla_party": "INC",
+        "constituency": "Thungathurthi",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "Village in Mothkur mandal. Literacy from DCHB illiterates (4,522); Wikipedia's 64.2% is the Nalgonda district figure, not the village figure.",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6385,
+          17.3173
+        ]
+      },
+      "properties": {
+        "town": "Pedda Amberpet",
+        "state": "Telangana",
+        "population_2011": 8541,
+        "population_basis": "Census 2011 (Pedda Amberpet (Kalan) OG of GHMC)",
+        "area_km2": "",
+        "population_density_per_sqkm": "",
+        "literacy_pct": "73.43",
+        "sex_ratio": 990,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "Malreddy Ranga Reddy",
+        "mla_party": "INC",
+        "constituency": "Ibrahimpatnam",
+        "mla_election_year": 2023,
+        "mla_source": "Telangana Legislature current-MLAs list (telangana.gov.in, Nov 2026); MyNeta 2023 served table has no winner for this seat",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Nominatim",
+        "notes": "In Census 2011 an outgrowth (OG) of GHMC, not a separate town; figure is the OG-ward population (DCHB name 'Pedda Amberpet (Kalan) (OG)'). The 27,813 figure on Wikipedia is the later municipality population, not the 2011 figure. OG-ward area is not published, so area/density are blank.",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4506,
+          17.2812
+        ]
+      },
+      "properties": {
+        "town": "Jalpally",
+        "state": "Telangana",
+        "population_2011": 3863,
+        "population_basis": "Census 2011 (Jalpally village; onefivenine.com mirror)",
+        "area_km2": "10.71",
+        "population_density_per_sqkm": "360.7",
+        "literacy_pct": "",
+        "sex_ratio": 932,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "Patlolla Sabitha Indra Reddy",
+        "mla_party": "BRS",
+        "constituency": "Maheshwaram",
+        "mla_election_year": 2023,
+        "mla_source": "Telangana Legislature current-MLAs list (telangana.gov.in, Nov 2026); MyNeta 2023 served table has no winner for this seat",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "In Census 2011 an outgrowth (OG) of GHMC, not a separate town; figure is the revenue-village population (onefivenine.com mirror of Census 2011) — the DCHB village-PCA row could not be located. Child 0-6 and literacy not found.",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2847,
+          17.4682
+        ]
+      },
+      "properties": {
+        "town": "Tellapur",
+        "state": "Telangana",
+        "population_2011": 24193,
+        "population_basis": "Census 2011 (Tellapur; Wikipedia, citing municipality site)",
+        "area_km2": "",
+        "population_density_per_sqkm": "",
+        "literacy_pct": "",
+        "sex_ratio": "",
+        "urban_pct": 24.0,
+        "rural_pct": 76.0,
+        "urban_rural_basis": "Medak district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 24.5, \"agricultural_labourers_pct\": 39.6, \"household_industry_pct\": 4.7, \"other_workers_pct\": 31.2, \"basis\": \"Medak district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mainly cultivation and agricultural labour; services and trade in the towns.\"}",
+        "mla_name": "Gudem Mahipal Reddy",
+        "mla_party": "BRS",
+        "constituency": "Patancheru",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "Population is the Wikipedia 'Census 2011' figure citing the municipality site; M/F, child 0-6, area and literacy not found (Medak DCHB not consulted). In Ramachandrapuram mandal.",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6853,
+          17.4494
+        ]
+      },
+      "properties": {
+        "town": "Ghatkesar",
+        "state": "Telangana",
+        "population_2011": 19763,
+        "population_basis": "Census 2011 (Ghatkesar Census Town)",
+        "area_km2": "13.83",
+        "population_density_per_sqkm": "1429.0",
+        "literacy_pct": "81.28",
+        "sex_ratio": 944,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "Chamakura Malla Reddy",
+        "mla_party": "BRS",
+        "constituency": "Medchal",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "Census Town; in Medchal AC. Literacy: census2011.co.in (Census 2011).",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5378,
+          17.3642
+        ]
+      },
+      "properties": {
+        "town": "Kothapet",
+        "state": "Telangana",
+        "population_2011": 12740,
+        "population_basis": "Census 2011 (Kothapet Census Town)",
+        "area_km2": "2.32",
+        "population_density_per_sqkm": "5491.4",
+        "literacy_pct": "76.68",
+        "sex_ratio": 995,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "Devireddy Sudhir Reddy",
+        "mla_party": "BRS",
+        "constituency": "Lal Bahadur Nagar",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Nominatim",
+        "notes": "Census Town; in Lal Bahadur Nagar AC (Saroornagar mandal part — LB Nagar constituency event at Mohan Nagar, Kothapet, Jun 2026; see notes).",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5783,
+          17.4139
+        ]
+      },
+      "properties": {
+        "town": "Boduppal",
+        "state": "Telangana",
+        "population_2011": 43692,
+        "population_basis": "Census 2011 (Boduppal Census Town)",
+        "area_km2": "6.0",
+        "population_density_per_sqkm": "7282.0",
+        "literacy_pct": "83.15",
+        "sex_ratio": 963,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "Chamakura Malla Reddy",
+        "mla_party": "BRS",
+        "constituency": "Medchal",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "Census Town; in Medchal AC (Medipally mandal).",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.515,
+          17.3047
+        ]
+      },
+      "properties": {
+        "town": "Badangpet",
+        "state": "Telangana",
+        "population_2011": 15913,
+        "population_basis": "Census 2011 (Badangpet Census Town)",
+        "area_km2": "5.31",
+        "population_density_per_sqkm": "2996.8",
+        "literacy_pct": "80.1",
+        "sex_ratio": 976,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "Patlolla Sabitha Indra Reddy",
+        "mla_party": "BRS",
+        "constituency": "Maheshwaram",
+        "mla_election_year": 2023,
+        "mla_source": "Telangana Legislature current-MLAs list (telangana.gov.in, Nov 2026); MyNeta 2023 served table has no winner for this seat",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "Census Town; in Maheshwaram AC (TPCC Maheshwaram AC division list, Jul 2026).",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5213,
+          17.3274
+        ]
+      },
+      "properties": {
+        "town": "Meerpet",
+        "state": "Telangana",
+        "population_2011": 32013,
+        "population_basis": "Census 2011 (Meerpet Census Town)",
+        "area_km2": "4.0",
+        "population_density_per_sqkm": "8003.2",
+        "literacy_pct": "83.92",
+        "sex_ratio": 966,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "Patlolla Sabitha Indra Reddy",
+        "mla_party": "BRS",
+        "constituency": "Maheshwaram",
+        "mla_election_year": 2023,
+        "mla_source": "Telangana Legislature current-MLAs list (telangana.gov.in, Nov 2026); MyNeta 2023 served table has no winner for this seat",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Nominatim",
+        "notes": "Census Town; in Maheshwaram AC (TPCC Maheshwaram AC division list, Jul 2026).",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.3549,
+          17.3871
+        ]
+      },
+      "properties": {
+        "town": "Narsingi",
+        "state": "Telangana",
+        "population_2011": 9449,
+        "population_basis": "Census 2011 (Narsingi Census Town)",
+        "area_km2": "6.9",
+        "population_density_per_sqkm": "1369.4",
+        "literacy_pct": "78.3",
+        "sex_ratio": 1076,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "T. Prakash Goud",
+        "mla_party": "BRS",
+        "constituency": "Rajendranagar",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Nominatim",
+        "notes": "Census Town; in Rajendranagar AC (Rajendranagar mandal).",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.3853,
+          17.3543
+        ]
+      },
+      "properties": {
+        "town": "Bandlaguda Jagir",
+        "state": "Telangana",
+        "population_2011": 12734,
+        "population_basis": "Census 2011 (Bandlaguda (Jagir) Census Town)",
+        "area_km2": "5.77",
+        "population_density_per_sqkm": "2206.9",
+        "literacy_pct": "80.72",
+        "sex_ratio": 952,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "T. Prakash Goud",
+        "mla_party": "BRS",
+        "constituency": "Rajendranagar",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "Census Town; in Rajendranagar AC (Gandipet mandal).",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7946,
+          17.4708
+        ]
+      },
+      "properties": {
+        "town": "Bibinagar",
+        "state": "Telangana",
+        "population_2011": 8320,
+        "population_basis": "Census 2011 (Bibinagar Census Town)",
+        "area_km2": "11.12",
+        "population_density_per_sqkm": "748.2",
+        "literacy_pct": "78.29",
+        "sex_ratio": 959,
+        "urban_pct": 19.0,
+        "rural_pct": 81.0,
+        "urban_rural_basis": "Nalgonda district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 18.7, \"agricultural_labourers_pct\": 49.5, \"household_industry_pct\": 2.6, \"other_workers_pct\": 29.2, \"basis\": \"Nalgonda district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mainly agricultural labour and cultivation; services and trade in the towns.\"}",
+        "mla_name": "Kumbam Anil Kumar Reddy",
+        "mla_party": "INC",
+        "constituency": "Bhongir",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "Census Town; in Bhongir AC.",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4,
+          17.3333
+        ]
+      },
+      "properties": {
+        "town": "Kismatpur",
+        "state": "Telangana",
+        "population_2011": 7288,
+        "population_basis": "Census 2011 (Kismatpur Census Town)",
+        "area_km2": "4.17",
+        "population_density_per_sqkm": "1747.7",
+        "literacy_pct": "80.84",
+        "sex_ratio": 973,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "T. Prakash Goud",
+        "mla_party": "BRS",
+        "constituency": "Rajendranagar",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "Census Town; in Rajendranagar AC (Rajendranagar tehsil).",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5783,
+          17.3974
+        ]
+      },
+      "properties": {
+        "town": "Peerzadiguda",
+        "state": "Telangana",
+        "population_2011": 32586,
+        "population_basis": "Census 2011 (Peerzadguda Census Town)",
+        "area_km2": "7.89",
+        "population_density_per_sqkm": "4130.0",
+        "literacy_pct": "86.43",
+        "sex_ratio": 972,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "Chamakura Malla Reddy",
+        "mla_party": "BRS",
+        "constituency": "Medchal",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Nominatim",
+        "notes": "Census Town; in Medchal AC (Medipally mandal). DCHB spells it 'Peerzadguda'.",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8229,
+          17.3631
+        ]
+      },
+      "properties": {
+        "town": "Pochampally",
+        "state": "Telangana",
+        "population_2011": 12972,
+        "population_basis": "Census 2011 (Pochampalle Census Town)",
+        "area_km2": "28.42",
+        "population_density_per_sqkm": "456.4",
+        "literacy_pct": "72.98",
+        "sex_ratio": 973,
+        "urban_pct": 19.0,
+        "rural_pct": 81.0,
+        "urban_rural_basis": "Nalgonda district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 18.7, \"agricultural_labourers_pct\": 49.5, \"household_industry_pct\": 2.6, \"other_workers_pct\": 29.2, \"basis\": \"Nalgonda district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mainly agricultural labour and cultivation; services and trade in the towns.\"}",
+        "mla_name": "Kumbam Anil Kumar Reddy",
+        "mla_party": "INC",
+        "constituency": "Bhongir",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Nominatim",
+        "notes": "Census Town; in Bhongir AC. DCHB spells it 'Pochampalle'.",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5274,
+          17.4113
+        ]
+      },
+      "properties": {
+        "town": "Osmania University",
+        "state": "Telangana",
+        "population_2011": 6762,
+        "population_basis": "Census 2011 (Osmania University Census Town)",
+        "area_km2": "3.9",
+        "population_density_per_sqkm": "1733.8",
+        "literacy_pct": "86.84",
+        "sex_ratio": 814,
+        "urban_pct": 100.0,
+        "rural_pct": 0.0,
+        "urban_rural_basis": "Hyderabad district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 2.0, \"agricultural_labourers_pct\": 1.6, \"household_industry_pct\": 3.3, \"other_workers_pct\": 93.1, \"basis\": \"Hyderabad district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Government, services, trade and industry (Hyderabad city, entirely urban).\"}",
+        "mla_name": "Muta Gopal",
+        "mla_party": "BRS",
+        "constituency": "Musheerabad",
+        "mla_election_year": 2023,
+        "mla_source": "Telangana Legislature current-MLAs list (telangana.gov.in, Nov 2026); MyNeta 2023 served table has no winner for this seat",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Nominatim",
+        "notes": "Census Town; in Musheerabad AC (Musheerabad mandal).",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4744,
+          17.3753
+        ]
+      },
+      "properties": {
+        "town": "Omerkhan Daira",
+        "state": "Telangana",
+        "population_2011": 5349,
+        "population_basis": "Census 2011 (Omerkhan Daira Census Town)",
+        "area_km2": "1.0",
+        "population_density_per_sqkm": "5349.0",
+        "literacy_pct": "84.98",
+        "sex_ratio": 870,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "Malreddy Ranga Reddy",
+        "mla_party": "INC",
+        "constituency": "Ibrahimpatnam",
+        "mla_election_year": 2023,
+        "mla_source": "Telangana Legislature current-MLAs list (telangana.gov.in, Nov 2026); MyNeta 2023 served table has no winner for this seat",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia",
+        "notes": "Census Town; in Ibrahimpatnam AC (Hayathnagar mandal).",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.592,
+          17.4207
+        ]
+      },
+      "properties": {
+        "town": "Medipalle",
+        "state": "Telangana",
+        "population_2011": 10787,
+        "population_basis": "Census 2011 (Medipalle Census Town)",
+        "area_km2": "4.95",
+        "population_density_per_sqkm": "2179.2",
+        "literacy_pct": "82.96",
+        "sex_ratio": 979,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "Chamakura Malla Reddy",
+        "mla_party": "BRS",
+        "constituency": "Medchal",
+        "mla_election_year": 2023,
+        "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Nominatim (mandal HQ point)",
+        "notes": "Census Town; in Medchal AC (Medipally mandal). Coordinates are the Medipally mandal-HQ point; a separate town centroid was not found.",
+        "featured": "False"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.52,
+          17.32
+        ]
+      },
+      "properties": {
+        "town": "Jillelaguda",
+        "state": "Telangana",
+        "population_2011": 27461,
+        "population_basis": "Census 2011 (Jillalguda Census Town)",
+        "area_km2": "2.5",
+        "population_density_per_sqkm": "10984.4",
+        "literacy_pct": "80.33",
+        "sex_ratio": 959,
+        "urban_pct": 70.2,
+        "rural_pct": 29.8,
+        "urban_rural_basis": "Rangareddy district, Census 2011 (town-level split unpublished)",
+        "livelihoods": "{\"cultivators_pct\": 12.3, \"agricultural_labourers_pct\": 15.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 68.5, \"basis\": \"Rangareddy district, Census 2011 (main+marginal workers; town-level split unpublished)\", \"plain_language\": \"Mixed agriculture and industry on the Hyderabad fringe; services and trade dominate near the city.\"}",
+        "mla_name": "Patlolla Sabitha Indra Reddy",
+        "mla_party": "BRS",
+        "constituency": "Maheshwaram",
+        "mla_election_year": 2023,
+        "mla_source": "Telangana Legislature current-MLAs list (telangana.gov.in, Nov 2026); MyNeta 2023 served table has no winner for this seat",
+        "data_vintage": "Census 2011; MLA as of Nov 2026",
+        "coord_source": "Wikipedia (combined Meerpet-Jillelguda article)",
+        "notes": "Census Town; in Maheshwaram AC (TPCC Maheshwaram AC division list, Jul 2026). DCHB spells it 'Jillalguda (CT)'. Coordinates from the combined Meerpet-Jillelguda article; a separate Jillelaguda centroid was not found.",
+        "featured": "False"
+      }
+    }
+  ]
+}

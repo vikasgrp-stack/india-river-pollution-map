@@ -1,0 +1,206 @@
+{
+ "river": {
+  "name": "Chambal",
+  "osm_relation": 8385364,
+  "centreline_length_km": 1014.3,
+  "published_length_km": 960,
+  "length_note": "OSM centreline as built is 1,014.3 km; the published figure is 960 km (Wikipedia; CWC morphological study of the Yamuna). OSM is ~54 km LONGER \u2014 the opposite direction from Hindon. Published figures themselves span 960-1,050 km (965 and 1,024 also cited); OSM's 1,014.3 km sits inside that range, likely meander-following vs a rounded published figure. Unresolved \u2014 see river_NOTES.md.",
+  "from": "Janapav hills near Mhow, Madhya Pradesh (75.6899, 22.4923)",
+  "to": "Yamuna river near Sahon village, Etawah district, Uttar Pradesh (79.2502, 26.4925)",
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 17648
+ },
+ "drains": {
+  "count": 40,
+  "by_data_status": {
+   "measured": 0,
+   "estimated": 11,
+   "unmeasured": 29
+  },
+  "measured": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "Zero measured drains: no government source publishes a per-drain flow for any main-stem drain \u2014 not Kota, Nagda, Dholpur, Morena, or anywhere else. RSPCB sampled 8 Kota drains for BOD/COD with no flows; the NGT's Aug 2025 inspection named and GPS-tagged Kota's nallas but measured no flows. This is the dataset's central gap, not a finding that the river is clean."
+  },
+  "estimated": {
+   "count": 11,
+   "flow_mld": 37.08,
+   "bod_tpd": 9.26,
+   "note": "All 11 estimated drains are Kshipra/Ujjain, from 1996 observed flows x 250 mg/l (Ganga v1.1 method). The 9.26 TPD figure is a lower-bound snapshot of a 1996 system, flagged prominently in drains_NOTES.md; it must not be presented as the current load."
+  },
+  "unmeasured": {
+   "count": 29,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "21 Kota main-stem drains (8 with RSPCB BOD/COD, highest Kishorepura Gurjar Mohallah BOD 37.4 mg/l), 2 KSTPS mix drains, Kansua Nallah, Grasim drain at Nagda, Ganda Nallah, 3 Khan nallas. No flow and no BOD load is assigned to any unmeasured drain."
+  },
+  "note": "Measured and estimated totals are separate and are never summed into a single 'total pollution' figure. The measured total is 0 because no per-drain flow exists for the main stem.",
+  "tapped_status": {
+   "Untapped": 39,
+   "Partially tapped": 1
+  },
+  "top_10_by_bod_tpd": [
+   {
+    "drain": "Somwaria Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "bod_tpd": 2.08,
+    "flow_mld": 8.34,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Hanuman Naka Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "bod_tpd": 1.93,
+    "flow_mld": 7.73,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Piplinaka Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "bod_tpd": 0.97,
+    "flow_mld": 3.88,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Shastrinagar Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "bod_tpd": 0.89,
+    "flow_mld": 3.55,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Hammalwadi Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "bod_tpd": 0.79,
+    "flow_mld": 3.17,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Alakhadham Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "bod_tpd": 0.76,
+    "flow_mld": 3.03,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Nanakheda Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "bod_tpd": 0.69,
+    "flow_mld": 2.75,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Indira Nagar Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "bod_tpd": 0.48,
+    "flow_mld": 1.93,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Siddhawat Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "bod_tpd": 0.45,
+    "flow_mld": 1.8,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Rajivratna Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "bod_tpd": 0.2,
+    "flow_mld": 0.82,
+    "data_status": "estimated"
+   }
+  ]
+ },
+ "stps": {
+  "count": 62,
+  "physical_plants": 67,
+  "grouped_rows": 5,
+  "by_state": {
+   "Rajasthan": 21,
+   "Madhya Pradesh": 41
+  },
+  "capacity_mld_total": 1441.18,
+  "operational_status": {
+   "operational": 36,
+   "under construction": 22,
+   "proposed": 4
+  },
+  "utilised_mld_known_plants": 36,
+  "utilised_mld_total": 641.81,
+  "utilised_mld_unknown_plants": 26,
+  "utilised_mld_assessed_capacity": 946.2,
+  "utilisation_pct_of_assessed": 67.8,
+  "ngt_compliant": 6,
+  "ngt_non_compliant": 4,
+  "ngt_compliance_null": 52,
+  "moefcc_compliant": 36,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 26,
+  "budgets": {
+   "undisclosed": 62,
+   "disclosed": 0,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 0,
+   "funds_utilised_crore_disclosed": 0.0,
+   "note": "0 of 62 plants disclose a per-plant sanctioned cost, contractor, award date or funds figure in any source used. Scheme-level figures (Kota RUIDP Rs 584 cr, Kota Namami Gange Rs 258.48 cr, Indore Namami Gange Rs 416 cr, Ujjain AMRUT sewerage Rs 305.80 cr) are recorded in stp_budgets_NOTES.md only, never assigned to individual plants."
+  },
+  "note": "6 plants are shown meeting NGT norms, all on lab evidence (Kota RSPCB sampling + Jhalawar/Jhalrapatan per-parameter values). All 36 MP plants are 'reported compliant' via the MPR's single self-reported flag, so NGT is left blank for them \u2014 flagged as a data artefact in stps_NOTES.md, not a finding. 5 rows are grouped aggregates covering 10 physical plants (Indore 120 MLD x2, Ujjain 24.38 x2, Dewas 1.5 x2, Morena 21 x2, Sanwer 12 x2); headline capacity counts each aggregate once. Indore dominates capacity (747.50 MLD, 52%). Kota: 8 STPs, 158 MLD, treating 102.60 of 236.17 MLD generated (NGT OA 189/2023) \u2014 ~134 MLD untreated; NGT fine Rs 7.20 cr (Rs 3.6 cr Nagar Nigam Kota + Rs 3.6 cr Kota Super Thermal Power Station), 16 Oct 2025. STP ids STP-CHA-001...062 are river-namespaced, no collision with any other river file."
+ },
+ "water_quality": {
+  "stations": 9,
+  "bod_trend": null,
+  "series_years": null,
+  "note": "Per-year columns are non-comparable snapshots from different sources, not a time series \u2014 do not chart them as a trend. CPCB PRS 2022 Annexure I station maxima + Tables 17/26; MDPI Water 2022, 14, 4040 Table 1 (7 Rajasthan stations, single-day April 2020 & 2021 samples); CPCB 2010 report (Etawah 2009 max). bod_change_pct is computed only for the 7 MDPI stations (method-comparable April snapshots); bod_trend is blank for every station. No pH series and no faecal streptococci anywhere; FC exists for one station only (Etawah, 2009).",
+  "worst_station": {
+   "station_code": "CHA-01",
+   "station": "Chambal at Nagda D/S (d/s Grasim effluent nalla, Juna Nagda)",
+   "bod_latest_mg_l": 72.0,
+   "do_latest_mg_l": null
+  },
+  "worst_stretch": "Nagda to Gandhisagar, Priority I (CPCB 2022 Table 17, max BOD 72.0; 2018: 'Nagda to Rampura', 12-80, Priority I)",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "fc_latest_max_mpn_100ml": {
+   "station_code": "CHA-09",
+   "value": 270000.0
+  },
+  "fc_latest_max_note": "The only FC value in the file is Etawah 270,000 MPN/100 ml (2009 max) \u2014 17 years old. UP has no Chambal station in CPCB 2022.",
+  "priority_class": "CPCB Priority I, Nagda-Gandhisagar stretch; Priority V along Keshoraipatan and along Pali (Sawai Madhopur), max BOD 5.7"
+ },
+ "people": {
+  "towns": 24,
+  "towns_with_population_2011": 23,
+  "towns_with_mla": 24,
+  "summed_town_population_2011": 2526317,
+  "note": "The summed town population is NOT the corridor population; see population below. Etawah is included as a Tier-2 district HQ at 10.97 km from the centreline (people.csv coordinate); it also appears in the Yamuna dataset \u2014 wiring must namespace ids by river. Shamgarh (15.57 km) is excluded by the method despite being task-named. Janapav has no verified 2011 population and is blank."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 6146302,
+  "corridor_10km_worldpop_2020": null,
+  "worldpop_status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+  "buffer_area_km2": 17648,
+  "cells_in_buffer_ghsl": 22771
+ },
+ "industries": {
+  "rows": 4,
+  "rows_with_effluent_figure": 2,
+  "effluent_mld_total_consented_discharge": 12.195,
+  "note": "2 rows carry a consented-discharge figure (DCM Shriram Integrated Complex, Kota 8.07 MLD; Shriram Rayons, Kota 4.125 MLD \u2014 the Rayons table has a flagged arithmetic gap: its 5 listed units sum to 5,365 KLD vs the judgment's stated 4,125 total). Kota Super Thermal Power Station's 2,856 MLD permitted discharge is once-through cooling water, not trade effluent \u2014 excluded from the total. Grasim Chemical Division, Nagda is ZLD since 2018 \u2014 no discharge. Consented discharge is not generation and not a measured discharge, and is never added to any drain load. No basin-wide industry aggregate was found."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Chambal drain course can be drawn honestly from the sources available: no published drain geometry; two Overpass lookups for Kansua Nallah / Chandraloi / Alania failed HTTP 502 (server at capacity) \u2014 query saved for re-run in work/overpass_kansua_query.txt."
+ }
+}

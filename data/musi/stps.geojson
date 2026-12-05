@@ -1,0 +1,3245 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-001",
+    "plant_name": "Amberpet 339 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "UASB",
+    "capacity_mld": "339",
+    "operational_status": "operational",
+    "utilised_mld": "300.6",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-002",
+    "plant_name": "Nagole 172 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "UASB",
+    "capacity_mld": "172",
+    "operational_status": "operational",
+    "utilised_mld": "166.5",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-003",
+    "plant_name": "Nallacheruvu 30 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "UASB",
+    "capacity_mld": "30",
+    "operational_status": "operational",
+    "utilised_mld": "29.6",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-004",
+    "plant_name": "Attapur 1 51 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "SBR",
+    "capacity_mld": "51",
+    "operational_status": "operational",
+    "utilised_mld": "49.97",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-005",
+    "plant_name": "Attapur 2 23 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "SBR",
+    "capacity_mld": "23",
+    "operational_status": "operational",
+    "utilised_mld": "22.14",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-006",
+    "plant_name": "Pedda Cheruvu Nacharam 10 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "EA",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "9.79",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-007",
+    "plant_name": "Miralam Tank 1 10 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "ASP + EA",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "6.17",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-008",
+    "plant_name": "Miralam Tank 2 5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "ASP + EA",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "4.99",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-009",
+    "plant_name": "Durgam Cheruvu 5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "ASP",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "4.99",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-010",
+    "plant_name": "Patel Cheruvu Nacharam 2.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "EA",
+    "capacity_mld": "2.5",
+    "operational_status": "operational",
+    "utilised_mld": "2.44",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-011",
+    "plant_name": "Saroor Nagar 2.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "ASP",
+    "capacity_mld": "2.5",
+    "operational_status": "operational",
+    "utilised_mld": "1.89",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-012",
+    "plant_name": "Langer House 1.2 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "ASP + EA",
+    "capacity_mld": "1.2",
+    "operational_status": "operational",
+    "utilised_mld": "1.21",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-013",
+    "plant_name": "Noor Mohammad Kunta 4 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "ASP + EA",
+    "capacity_mld": "4",
+    "operational_status": "operational",
+    "utilised_mld": "2.59",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-014",
+    "plant_name": "Safilguda Malkajgiri 0.6 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "ASP",
+    "capacity_mld": "0.6",
+    "operational_status": "operational",
+    "utilised_mld": "0.6",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-015",
+    "plant_name": "Khajakunta Metro KKP 12 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "MBBR",
+    "capacity_mld": "12",
+    "operational_status": "operational",
+    "utilised_mld": "10.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-016",
+    "plant_name": "Khajaguda Gachibowli 7 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "MBBR",
+    "capacity_mld": "7",
+    "operational_status": "operational",
+    "utilised_mld": "7.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-017",
+    "plant_name": "Nanakramguda Gachibowli 4.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "MBBR",
+    "capacity_mld": "4.5",
+    "operational_status": "operational",
+    "utilised_mld": "2.11",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-018",
+    "plant_name": "JVR Park Nagarjuna Circle 0.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "EA",
+    "capacity_mld": "0.5",
+    "operational_status": "operational",
+    "utilised_mld": "0.5",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-019",
+    "plant_name": "Lingam Kunta BHEL 30 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "30",
+    "operational_status": "operational",
+    "utilised_mld": "17.89",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-020",
+    "plant_name": "Gopanapally SLP 4.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "MBBR",
+    "capacity_mld": "4.5",
+    "operational_status": "operational",
+    "utilised_mld": "3.16",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-021",
+    "plant_name": "Peddacheruvu Uppal 17.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "17.5",
+    "operational_status": "operational",
+    "utilised_mld": "17.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-022",
+    "plant_name": "Nallacheruvu-I Uppal 86.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "SBR",
+    "capacity_mld": "86.5",
+    "operational_status": "operational",
+    "utilised_mld": "60.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology); Telangana Tribune, Mar 2024 (SBR; inaugurated Mar 2024)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-023",
+    "plant_name": "Safilguda 5.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "5.5",
+    "operational_status": "operational",
+    "utilised_mld": "5.5",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-024",
+    "plant_name": "Nagole 320 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "SBR",
+    "capacity_mld": "320",
+    "operational_status": "operational",
+    "utilised_mld": "123.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology); The Water Digest (SBR)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-025",
+    "plant_name": "Kokapet 15 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "15",
+    "operational_status": "operational",
+    "utilised_mld": "15.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-026",
+    "plant_name": "Miralam Site-I 41.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "41.5",
+    "operational_status": "operational",
+    "utilised_mld": "18.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-027",
+    "plant_name": "Durgam Cheruvu 7 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "7",
+    "operational_status": "operational",
+    "utilised_mld": "7.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-028",
+    "plant_name": "Miyapur Patelcheruvu 7 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "7",
+    "operational_status": "operational",
+    "utilised_mld": "7.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-029",
+    "plant_name": "Khajakunta 20 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "20",
+    "operational_status": "operational",
+    "utilised_mld": "15.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-030",
+    "plant_name": "Fathenagar-I 133 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "133",
+    "operational_status": "operational",
+    "utilised_mld": "102.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-031",
+    "plant_name": "Vennelagadda 10 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "8.8",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-032",
+    "plant_name": "Mullakathwa Cheruvu 25 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "25",
+    "operational_status": "operational",
+    "utilised_mld": "18.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-033",
+    "plant_name": "Shivalaynagar 14 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "14",
+    "operational_status": "operational",
+    "utilised_mld": "8.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-034",
+    "plant_name": "Nallagandla 7 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "7",
+    "operational_status": "operational",
+    "utilised_mld": "1.5",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-035",
+    "plant_name": "Palapitta 7 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "7",
+    "operational_status": "operational",
+    "utilised_mld": "6.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; MPR compliance: Complied)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-036",
+    "plant_name": "Amberpet 212.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "212.5",
+    "operational_status": "operational",
+    "utilised_mld": "160.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; Trial run; MPR compliance: Complied (Amberpet 212.5))",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-037",
+    "plant_name": "Attapur-1 64 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "64",
+    "operational_status": "operational",
+    "utilised_mld": "40.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; Trial run; MPR compliance: Under compliance to PCB OCEMS)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-038",
+    "plant_name": "Ramacheruvu 30 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "30",
+    "operational_status": "operational",
+    "utilised_mld": "15.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; Trial run; MPR compliance: Under compliance to PCB OCEMS)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-039",
+    "plant_name": "Rainbow Vista 43.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "43.5",
+    "operational_status": "operational",
+    "utilised_mld": "18.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; Trial run; MPR compliance: Under compliance to PCB OCEMS)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-040",
+    "plant_name": "Necklace Road 20 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "20",
+    "operational_status": "operational",
+    "utilised_mld": "20",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; Working; MPR compliance not stated '-')",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-041",
+    "plant_name": "Pattigadda 30 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "30",
+    "operational_status": "operational",
+    "utilised_mld": "30",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; Working; MPR compliance not stated '-')",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-042",
+    "plant_name": "Rangadhamini Lake KKP 5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "5",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; Working; MPR compliance not stated '-')",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-043",
+    "plant_name": "Krishnakanth Park 0.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "EA",
+    "capacity_mld": "0.5",
+    "operational_status": "not in operation",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; no status/utilisation stated); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (Non-Operational, Under Maintenance); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-044",
+    "plant_name": "Amber Cheruvu Pragatinagar 2.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "ASP",
+    "capacity_mld": "2.5",
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I; no status/utilisation stated); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (Pragathi Nagar 2.5 MLD, Operational, ASP); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (technology)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.745297,
+     17.2702855
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-045",
+    "plant_name": "Vikarabad Chakali Gadda Allampally 13 MLD",
+    "town": "Vikarabad",
+    "state": "Telangana",
+    "technology": "MBBR",
+    "capacity_mld": "13",
+    "operational_status": "operational",
+    "utilised_mld": "7.5",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.2702855",
+    "longitude": "77.745297",
+    "geocode_display_name": "Vikarabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I #46; MPR compliance: Meeting); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (Vikarabad Sakaliguda 13 MLD, MBBR)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.5617353,
+     16.8710119
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-046",
+    "plant_name": "Miryalaguda Thallagadda 11.5 MLD",
+    "town": "Miryalaguda",
+    "state": "Telangana",
+    "technology": "ASP",
+    "capacity_mld": "11.5",
+    "operational_status": "not in operation",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.8710119",
+    "longitude": "79.5617353",
+    "geocode_display_name": "Miryalaguda, Miryalaguda mandal, Nalgonda, Telangana, 508207, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I #49; Not Working; motors/pumpsets replaced, trial run under progress, sewerage connections proposed under AMRUT 2.0); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (Thallagadda 11.5 MLD, ASP, yet to commission)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.62006,
+     17.15349
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-047",
+    "plant_name": "Suryapet Pullareddy Cheruvu 10 MLD",
+    "town": "Suryapet",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "3.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.15349",
+    "longitude": "79.62006",
+    "geocode_display_name": "Suryapet, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I #56; MPR compliance: Meeting; network not fully laid, balance under AMRUT 2.0)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.9147252,
+     16.6931795
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-048",
+    "plant_name": "Devarakonda Nainoni Kunta 1.5 MLD",
+    "town": "Devarakonda",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "1.5",
+    "operational_status": "operational",
+    "utilised_mld": "1",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.6931795",
+    "longitude": "78.9147252",
+    "geocode_display_name": "Devarakonda, Devarakonda mandal, Nalgonda, Telangana, 508248, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I #59; MPR compliance: Meeting)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.2669235,
+     17.0504406
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-049",
+    "plant_name": "Nalgonda Sheshammagudem WSP 17.16 MLD",
+    "town": "Nalgonda",
+    "state": "Telangana",
+    "technology": "WSP",
+    "capacity_mld": "17.16",
+    "operational_status": "operational",
+    "utilised_mld": "9",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.0504406",
+    "longitude": "79.2669235",
+    "geocode_display_name": "Nalgonda, Nalgonda mandal, Nalgonda, Telangana, 508001, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I #61; MPR compliance: Meeting; network/sewerage connections not fully completed, balance under AMRUT 2.0); Nalgonda Municipality FSTP presentation (STP (WSP) 17.16 MLD, core area completed)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-050",
+    "plant_name": "Attapur-2 40 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "40",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-II (GHMC; 95% work completed; target completion April-2026)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.5617353,
+     16.8710119
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-051",
+    "plant_name": "Miryalaguda Ramnagar Bandam 5.45 MLD",
+    "town": "Miryalaguda",
+    "state": "Telangana",
+    "technology": "ASP",
+    "capacity_mld": "5.45",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.8710119",
+    "longitude": "79.5617353",
+    "geocode_display_name": "Miryalaguda, Miryalaguda mandal, Nalgonda, Telangana, 508207, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-II (UIDSSMT & TUFIDC Rs 85.52 cr; physically completed, commissioning after pump/motor replacement; target 31-05-2026); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (Ramnagar Bandam 5.45 MLD, ASP, Under Construction)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.62006,
+     17.15349
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-052",
+    "plant_name": "Suryapet Nalla Cheruvu 10 MLD",
+    "town": "Suryapet",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.15349",
+    "longitude": "79.62006",
+    "geocode_display_name": "Suryapet, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-II (TUFIDC Rs 118.00 cr; 100% physical progress; STP completed, commissioning after power connection; target 31-05-2026)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.2669235,
+     17.0504406
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-053",
+    "plant_name": "Nalgonda Arjalabavi MBBR 2.55 MLD",
+    "town": "Nalgonda",
+    "state": "Telangana",
+    "technology": "MBBR",
+    "capacity_mld": "2.55",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.0504406",
+    "longitude": "79.2669235",
+    "geocode_display_name": "Nalgonda, Nalgonda mandal, Nalgonda, Telangana, 508001, India",
+    "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (Nalgonda 2.55 MLD, ASP in inventory table, Under Construction); Nalgonda Municipality FSTP presentation (STP (MBBR) 2.55 MLD = Not Grounded) \u2014 status per the newer municipal source is proposed, not under construction; see NOTES",
+    "as_of": "2021-04"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-054",
+    "plant_name": "Ameenpur 28 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "28.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-055",
+    "plant_name": "Nerella (Tellapur) 31 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "31.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-056",
+    "plant_name": "ICRISAT 24.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "24.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-057",
+    "plant_name": "Ushkebhavi 100 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "100.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-058",
+    "plant_name": "Bachuguda (Pocharam) 12.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "12.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-059",
+    "plant_name": "Thimakka Cheruvu 98.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "98.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-060",
+    "plant_name": "Gandigudem 22.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "22.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-061",
+    "plant_name": "Gowdavalli 1.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "1.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-062",
+    "plant_name": "Pothaipally Lake 7.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "7.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-063",
+    "plant_name": "Navakunta Lake 14.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "14.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-064",
+    "plant_name": "Peerzadiguda 61 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "61.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-065",
+    "plant_name": "Korremula 34.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "34.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-066",
+    "plant_name": "Nagaram Lake 47.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "47.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-067",
+    "plant_name": "Chiryala Lake 6.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "6.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-068",
+    "plant_name": "Kundanpally 9 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "9.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-069",
+    "plant_name": "Yamnampet 26 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "26.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-070",
+    "plant_name": "Kuntloor 31.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "31.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-071",
+    "plant_name": "Gowrelly 7 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "7.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-072",
+    "plant_name": "Edula Cheruvu 23.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "23.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-073",
+    "plant_name": "Palle Cheruvu 13.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "13.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-074",
+    "plant_name": "Umda Sagar 23.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "23.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-075",
+    "plant_name": "Bandla Guda 5.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "5.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-076",
+    "plant_name": "Gurramcheruvu 19.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "19.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-077",
+    "plant_name": "Meerpet Talab 18 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "18.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-078",
+    "plant_name": "Sandhana Cheruvu 20 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "20.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-079",
+    "plant_name": "Raviryal 12 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "12.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-080",
+    "plant_name": "Bongulur 5.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "5.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-081",
+    "plant_name": "Masab Cheruvu 36.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "36.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-082",
+    "plant_name": "Kothwalguda 1 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "1.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-083",
+    "plant_name": "Lake Kamuni 2.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "2.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-084",
+    "plant_name": "Nallacheruvu-II 36.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "36.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-085",
+    "plant_name": "Kapra 5.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "5.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-086",
+    "plant_name": "Hyd Public School 36.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "36.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-087",
+    "plant_name": "Fatehnagar-II 20 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "20.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-088",
+    "plant_name": "Chitrapuri Colony 20 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "20.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-089",
+    "plant_name": "Narsing, ORR 34.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "34.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-090",
+    "plant_name": "Hydershahkote 36.5 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "36.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-091",
+    "plant_name": "Sangam, Bapughat 31 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "31.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4610647,
+     17.388786
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-092",
+    "plant_name": "Patel cheruvu 7 MLD",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "7.0",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.388786",
+    "longitude": "78.4610647",
+    "geocode_display_name": "Hyderabad, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (AMRUT 2.0 HAM, GHMC-ORR; sanctioned Rs 3,849.10 cr, APEX Committee; central assistance Rs 645.20 cr cleared 01-03-2024; G.O.Rt.No.344, 03-08-2024; works awarded May 2025, in progress; 24-month completion)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.0584117,
+     16.9794401
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-093",
+    "plant_name": "Chandur 1.7 MLD",
+    "town": "Chandur",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "1.7",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.9794401",
+    "longitude": "79.0584117",
+    "geocode_display_name": "Chandur, Chandur mandal, Nalgonda, Telangana, 508255, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.1358078,
+     17.2220875
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-094",
+    "plant_name": "Chityal 1.9 MLD",
+    "town": "Chityal",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "1.9",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.2220875",
+    "longitude": "79.1358078",
+    "geocode_display_name": "Chityala, NH65, Chityal, Chityal mandal, Nalgonda, Telangana, 508114, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.9147252,
+     16.6931795
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-095",
+    "plant_name": "Devarakonda 2 MLD",
+    "town": "Devarakonda",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "2.0",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.6931795",
+    "longitude": "78.9147252",
+    "geocode_display_name": "Devarakonda, Devarakonda mandal, Nalgonda, Telangana, 508248, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.3212948,
+     16.781444
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-096",
+    "plant_name": "Haliya 2 MLD",
+    "town": "Haliya",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "2.0",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.781444",
+    "longitude": "79.3212948",
+    "geocode_display_name": "Haliya, Anumula_Haliya mandal, Nalgonda, Telangana, 508377, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.4274007,
+     17.1647574
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-097",
+    "plant_name": "Nakrekal 3.5 MLD",
+    "town": "Nakrekal",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "3.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.1647574",
+    "longitude": "79.4274007",
+    "geocode_display_name": "Nakrekal, Nakrekal mandal, Nalgonda, Telangana, 508211, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.2669235,
+     17.0504406
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-098",
+    "plant_name": "Nandikonda 2 MLD",
+    "town": "Nandikonda",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "2.0",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.0504406",
+    "longitude": "79.2669235",
+    "geocode_display_name": "Nandikonda, Nalgonda, Telangana, India (no Nominatim entry; Nalgonda town centroid used as fallback)",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.8745838,
+     16.9003733
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-099",
+    "plant_name": "Huzurnagar 4.5 MLD",
+    "town": "Huzurnagar",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "4.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.9003733",
+    "longitude": "79.8745838",
+    "geocode_display_name": "Huzurnagar, Huzur nagar mandal, Suryapet, Telangana, 508204, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.9749826,
+     16.9947802
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-100",
+    "plant_name": "Kodada 8.5 MLD",
+    "town": "Kodada",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "8.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.9947802",
+    "longitude": "79.9749826",
+    "geocode_display_name": "Kodada, Kodad mandal, Suryapet, Telangana, 508206, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.6934155,
+     16.8870753
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-101",
+    "plant_name": "Neredcherla 1.8 MLD",
+    "town": "Neredcherla",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "1.8",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.8870753",
+    "longitude": "79.6934155",
+    "geocode_display_name": "Neredcherla, Nereducherla mandal, Suryapet, Telangana, 508218, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.4502758,
+     17.4681198
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-102",
+    "plant_name": "Tirumalagiri 2.1 MLD",
+    "town": "Tirumalagiri",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "2.1",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.4681198",
+    "longitude": "79.4502758",
+    "geocode_display_name": "Tirumalagiri, Tirumalagiri mandal, Suryapet, Telangana, 508223, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.0738512,
+     17.6467579
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-103",
+    "plant_name": "Alair 2.3 MLD",
+    "town": "Alair",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "2.3",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.6467579",
+    "longitude": "79.0738512",
+    "geocode_display_name": "Alair mandal, Yadadri Bhuvanagiri, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.8863383,
+     17.5172789
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-104",
+    "plant_name": "Bhongir (2 STPs) 6.8 MLD",
+    "town": "Bhongir",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "6.8",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.5172789",
+    "longitude": "78.8863383",
+    "geocode_display_name": "Bhongir, Bhongiri mandal, Yadadri Bhuvanagiri, Telangana, 508116, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.8964038,
+     17.2526027
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-105",
+    "plant_name": "Choutuppal 4.2 MLD",
+    "town": "Choutuppal",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "4.2",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.2526027",
+    "longitude": "78.8964038",
+    "geocode_display_name": "Choutuppal, Choutuppal mandal, Yadadri Bhuvanagiri, Telangana, 508252, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.2642694,
+     17.4278329
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-106",
+    "plant_name": "Mothkur 2.3 MLD",
+    "town": "Mothkur",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "2.3",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.4278329",
+    "longitude": "79.2642694",
+    "geocode_display_name": "Mothkur mandal, Yadadri Bhuvanagiri, Telangana, 508277, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.8208604,
+     17.3485543
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-107",
+    "plant_name": "Pochampally (2 STPs) 2.2 MLD",
+    "town": "Pochampally",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "2.2",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.3485543",
+    "longitude": "78.8208604",
+    "geocode_display_name": "Bhoodan Pochampally, B. Pochampally mandal, Yadadri Bhuvanagiri, Telangana, 508284, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.9467282,
+     17.5840567
+    ]
+   },
+   "properties": {
+    "id": "STP-MUS-108",
+    "plant_name": "Yadagirigutta 2.5 MLD",
+    "town": "Yadagirigutta",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "2.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.5840567",
+    "longitude": "78.9467282",
+    "geocode_display_name": "Yadagirigutta, Yadagirigutta mandal, Yadadri Bhuvanagiri, Telangana, 508115, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
+    "as_of": "2026-02"
+   }
+  }
+ ]
+}

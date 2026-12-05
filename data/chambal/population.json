@@ -1,0 +1,214 @@
+{
+ "corridor": {
+  "buffer_km": 10,
+  "total": 6146302,
+  "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 76.6166E/25.1731N) around the Chambal centreline: OSM relation 8385364 (Janapav hills near Mhow, Madhya Pradesh to the Yamuna near Sahon village, Etawah district, Uttar Pradesh, 1014.3 km). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+  "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), JRC open-data server / AWS mirror s3://jrc-ghsl",
+  "vintage": "2020",
+  "status": "computed",
+  "buffer_area_km2": 17648,
+  "centreline_length_km": 1014.3,
+  "cells_in_buffer": 22771,
+  "cross_check_worldpop_2020_100m_unadj": {
+   "total": null,
+   "status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+   "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+   "cells_in_buffer": null
+  }
+ },
+ "towns": [
+  {
+   "town": "Janapav",
+   "state": "Madhya Pradesh",
+   "population_2011": null,
+   "basis": null,
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mhow",
+   "state": "Madhya Pradesh",
+   "population_2011": 81702,
+   "basis": "Census 2011 (Mhow Cantt CB)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mhowgaon",
+   "state": "Madhya Pradesh",
+   "population_2011": 30012,
+   "basis": "Census 2011 (Mhowgaon NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Santer",
+   "state": "Madhya Pradesh",
+   "population_2011": 6540,
+   "basis": "Census 2011 (Santer CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Gujarkheda",
+   "state": "Madhya Pradesh",
+   "population_2011": 5409,
+   "basis": "Census 2011 (Gujarkheda CT)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Nagda",
+   "state": "Madhya Pradesh",
+   "population_2011": 100039,
+   "basis": "Census 2011 (Nagda M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Rawatbhata",
+   "state": "Rajasthan",
+   "population_2011": 37699,
+   "basis": "Census 2011 (Rawatbhata M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kota",
+   "state": "Rajasthan",
+   "population_2011": 1001694,
+   "basis": "Census 2011 (Kota M Corp)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Keshoraipatan",
+   "state": "Rajasthan",
+   "population_2011": 24627,
+   "basis": "Census 2011 (Keshoraipatan M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Kaprain",
+   "state": "Rajasthan",
+   "population_2011": 20748,
+   "basis": "Census 2011 (Kaprain M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sultanpur",
+   "state": "Rajasthan",
+   "population_2011": 16684,
+   "basis": "Census 2011 (Sultanpur village, Digod tehsil, code 101925)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Digod",
+   "state": "Rajasthan",
+   "population_2011": 5005,
+   "basis": "Census 2011 (Digod village, Digod tehsil, code 101963)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Itawa",
+   "state": "Rajasthan",
+   "population_2011": 26741,
+   "basis": "Census 2011 (Itawa village, Pipalda tehsil, code 101762)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mandrail",
+   "state": "Rajasthan",
+   "population_2011": 8590,
+   "basis": "Census 2011 (Mandrail village, code 076863)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Dholpur",
+   "state": "Rajasthan",
+   "population_2011": 133075,
+   "basis": "Census 2011 (Dhaulpur M+OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ambah",
+   "state": "Madhya Pradesh",
+   "population_2011": 47177,
+   "basis": "Census 2011 (Ambah M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Jhundpura",
+   "state": "Madhya Pradesh",
+   "population_2011": 9803,
+   "basis": "Census 2011 (Jhundpura NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Pinahat",
+   "state": "Uttar Pradesh",
+   "population_2011": 18709,
+   "basis": "Census 2011 (Pinahat NP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Bah",
+   "state": "Uttar Pradesh",
+   "population_2011": 16211,
+   "basis": "Census 2011 (Bah NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Morena",
+   "state": "Madhya Pradesh",
+   "population_2011": 200482,
+   "basis": "Census 2011 (Morena M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Sheopur",
+   "state": "Madhya Pradesh",
+   "population_2011": 71951,
+   "basis": "Census 2011 (Sheopur M+OG)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Mandsaur",
+   "state": "Madhya Pradesh",
+   "population_2011": 141667,
+   "basis": "Census 2011 (Mandsaur M)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Ratlam",
+   "state": "Madhya Pradesh",
+   "population_2011": 264914,
+   "basis": "Census 2011 (Ratlam M Corp)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  },
+  {
+   "town": "Etawah",
+   "state": "Uttar Pradesh",
+   "population_2011": 256838,
+   "basis": "Census 2011 (Etawah NPP)",
+   "source": "Census of India 2011",
+   "urban_agglomeration_2011": null
+  }
+ ],
+ "towns_note": "Towns filled from people.csv (24 towns, Census 2011 sum 2,526,317; Janapav has no verified 2011 figure and is blank). urban_agglomeration_2011 is null for every town: people.csv carries no urban-agglomeration column. Etawah is included as a Tier-2 district HQ at 10.97 km from the centreline (people.csv coordinate); the river-line worker measured 9.79 km from a different Nominatim hit \u2014 the towns-worker coordinate is the one in people.csv and the discrepancy is recorded in people_NOTES.md. Source is \"Census of India 2011\" for every town."
+}

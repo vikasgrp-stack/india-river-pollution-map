@@ -1,0 +1,2195 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.6575799,
+     17.9242764
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-001",
+    "plant_name": "Mahabaleshwar 4 MLD",
+    "town": "Mahabaleshwar",
+    "state": "Maharashtra",
+    "technology": "MMBR",
+    "capacity_mld": "4",
+    "operational_status": "operational",
+    "utilised_mld": "2.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.9242764",
+    "longitude": "73.6575799",
+    "geocode_display_name": "Mahabaleshwar, Satara, Maharashtra, 412806, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) Annexure-II #125 (4 MLD, Operational, Comply); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Maharashtra row 141: 4 MLD MMBR, commissioned 2011, utilised 2, Complying)",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.6575799,
+     17.9242764
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-002",
+    "plant_name": "Mahabaleshwar 1 MLD",
+    "town": "Mahabaleshwar",
+    "state": "Maharashtra",
+    "technology": "SBR",
+    "capacity_mld": "1",
+    "operational_status": "operational",
+    "utilised_mld": "0.5",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.9242764",
+    "longitude": "73.6575799",
+    "geocode_display_name": "Mahabaleshwar, Satara, Maharashtra, 412806, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) Annexure-II #126 (1 MLD, Operational, 0.5, Comply); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Maharashtra row 142: 1 MLD SBR, commissioned 2013, utilised 0.5, Complying)",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.7992681,
+     17.9239543
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-003",
+    "plant_name": "Panchgani 0.65 MLD",
+    "town": "Panchgani",
+    "state": "Maharashtra",
+    "technology": "MBR",
+    "capacity_mld": "0.65",
+    "operational_status": "operational",
+    "utilised_mld": "0.5",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.9239543",
+    "longitude": "73.7992681",
+    "geocode_display_name": "Panchgani, Mahabaleshwar, Satara, Maharashtra, 412805, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) Annexure-II #127 (0.65 MLD, Operational, 0.5, Comply); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Maharashtra row 143: 0.65 MLD MBR, commissioned 2011, utilised 0.65, Complying) \u2014 utilisation conflict, freshest (Aug 2025) used",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.7992681,
+     17.9239543
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-004",
+    "plant_name": "Panchgani 0.35 MLD",
+    "town": "Panchgani",
+    "state": "Maharashtra",
+    "technology": "MBR",
+    "capacity_mld": "0.35",
+    "operational_status": "operational",
+    "utilised_mld": "0.28",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.9239543",
+    "longitude": "73.7992681",
+    "geocode_display_name": "Panchgani, Mahabaleshwar, Satara, Maharashtra, 412805, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) Annexure-II #128 (0.35 MLD, Operational, 0.28, Comply); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Maharashtra row 144: 0.35 MLD MBR, commissioned 2011, utilised 0.35, Complying) \u2014 utilisation conflict, freshest (Aug 2025) used",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.7992681,
+     17.9239543
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-005",
+    "plant_name": "Panchgani 1.5 MLD",
+    "town": "Panchgani",
+    "state": "Maharashtra",
+    "technology": "MBR",
+    "capacity_mld": "1.5",
+    "operational_status": "operational",
+    "utilised_mld": "1.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.9239543",
+    "longitude": "73.7992681",
+    "geocode_display_name": "Panchgani, Mahabaleshwar, Satara, Maharashtra, 412805, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) Annexure-II #129 (1.5 MLD, Operational, 1.0, Comply); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Maharashtra row 145: 1.5 MLD MBR, commissioned 2015, utilised 1.5, Complying) \u2014 utilisation conflict, freshest (Aug 2025) used",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.7992681,
+     17.9239543
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-006",
+    "plant_name": "Panchgani 0.6 MLD",
+    "town": "Panchgani",
+    "state": "Maharashtra",
+    "technology": "",
+    "capacity_mld": "0.6",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.9239543",
+    "longitude": "73.7992681",
+    "geocode_display_name": "Panchgani, Mahabaleshwar, Satara, Maharashtra, 412805, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) under-construction table #35 (0.6 MLD, ground levelling work started, work order issued to Bharat Kiran Construction, completion 2026)",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.9192535,
+     17.9423742
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-007",
+    "plant_name": "Wai 6 MLD",
+    "town": "Wai",
+    "state": "Maharashtra",
+    "technology": "",
+    "capacity_mld": "6",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.9423742",
+    "longitude": "73.9192535",
+    "geocode_display_name": "Wai, Satara, Maharashtra, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) under-construction table #37 (6 MLD, ground levelling work started, work order issued to Miral Infra, completion 2026); CONFLICTS with the same MPR's proposed table #33 (Wai 6 MLD, Proposed, Mar 2027) \u2014 coded under construction on the work-started evidence, see NOTES",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.0041726,
+     17.688321
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-008",
+    "plant_name": "Satara 17.5 MLD",
+    "town": "Satara",
+    "state": "Maharashtra",
+    "technology": "",
+    "capacity_mld": "17.5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.688321",
+    "longitude": "74.0041726",
+    "geocode_display_name": "Satara, Maharashtra, 415002, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) proposed table #32 (Satara 17.5 MLD STP, Proposed, Mar 2026); no existing Satara-town STP in any source read (CPCB 2021 lists no Satara-town plant)",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1990559,
+     17.5909766
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-009",
+    "plant_name": "Rahimatpur 3 MLD",
+    "town": "Rahimatpur",
+    "state": "Maharashtra",
+    "technology": "",
+    "capacity_mld": "3",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.5909766",
+    "longitude": "74.1990559",
+    "geocode_display_name": "Rahimatpur, Koregaon, Satara, Maharashtra, 415511, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) under-construction table #36 (3 MLD, ground levelling work started, work order issued to Miral Infra, completion 2026)",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1822147,
+     17.2852127
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-010",
+    "plant_name": "Karad 12.5 MLD",
+    "town": "Karad",
+    "state": "Maharashtra",
+    "technology": "MMBR",
+    "capacity_mld": "12.5",
+    "operational_status": "operational",
+    "utilised_mld": "9.5",
+    "ngt_compliant": "",
+    "moefcc_compliant": "False",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.2852127",
+    "longitude": "74.1822147",
+    "geocode_display_name": "Karad, Satara, Maharashtra, 415100, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) Annexure-II #130 (12.5 MLD, Operational, 9.5, Non Comply); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Maharashtra row 146: 12.5 MLD MMBR, commissioned 2017, utilised 9.5, Comply) \u2014 compliance FLIPPED between vintages, freshest (Aug 2025) used, see NOTES",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1734616,
+     17.2593488
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-011",
+    "plant_name": "Malkapur 5 MLD",
+    "town": "Malkapur",
+    "state": "Maharashtra",
+    "technology": "MBR",
+    "capacity_mld": "5",
+    "operational_status": "operational",
+    "utilised_mld": "4.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.2593488",
+    "longitude": "74.1734616",
+    "geocode_display_name": "Malkapur, Karad, Satara, Maharashtra, 415539, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) Annexure-II #131 (5 MLD, Operational, 4, Comply); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Maharashtra row 147: 5 MLD MBR, commissioned 2017, utilised 5, Comply) \u2014 utilisation conflict, freshest used",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1734616,
+     17.2593488
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-012",
+    "plant_name": "Malkapur 3 MLD",
+    "town": "Malkapur",
+    "state": "Maharashtra",
+    "technology": "MBR",
+    "capacity_mld": "3",
+    "operational_status": "operational",
+    "utilised_mld": "2.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.2593488",
+    "longitude": "74.1734616",
+    "geocode_display_name": "Malkapur, Karad, Satara, Maharashtra, 415539, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) Annexure-II #132 (3 MLD, Operational, 2, Comply); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Maharashtra row 148: 3 MLD MBR, commissioned 2018, utilised 3, Comply) \u2014 utilisation conflict, freshest used",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2661719,
+     17.0502198
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-013",
+    "plant_name": "Islampur 17.5 MLD",
+    "town": "Islampur",
+    "state": "Maharashtra",
+    "technology": "",
+    "capacity_mld": "17.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "17.0502198",
+    "longitude": "74.2661719",
+    "geocode_display_name": "Uran Ishwarpur, Walwa, Sangli, Maharashtra, 415409, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) under-construction table #35 (Islampur 17.5 MLD, DPR completed, under technical sanction approval, March 2026); river-wise Krishna table (Shindi to Kurundwad): Islampur sewage generation 9.00 MLD, treatment 0.00",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.4071,
+     16.9452
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-014",
+    "plant_name": "Ashta 6.7 MLD",
+    "town": "Ashta",
+    "state": "Maharashtra",
+    "technology": "",
+    "capacity_mld": "6.7",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.9452",
+    "longitude": "74.4071",
+    "geocode_display_name": "Ashta, Walwa, Sangli, Maharashtra, 416300, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) proposed table #34 (Ashta 6.7 MLD STP, status '\u2014'); river-wise Krishna table: Ashta sewage generation 2.50 MLD, treatment 0.00, land acquisition under progress",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.5948885,
+     16.8502534
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-015",
+    "plant_name": "Sangli Dhulgaon 27 MLD",
+    "town": "Sangli",
+    "state": "Maharashtra",
+    "technology": "Oxidation pond",
+    "capacity_mld": "27",
+    "operational_status": "not in operation",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.8502534",
+    "longitude": "74.5948885",
+    "geocode_display_name": "Sangli, Miraj, Sangli, Maharashtra, 416416, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) Annexure-II #138 (27 MLD Dhulgaon STP, Non-Operational); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Maharashtra row 155: 27 MLD oxidation pond, Operational 2015, utilised 27, Non-Comply) \u2014 status changed after 2021; the MPR's utilised column repeats 27.0 against a Non-Operational status, so utilisation is left blank as stale/contradictory, see NOTES",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.7108947,
+     16.8585161
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-016",
+    "plant_name": "Sangli Miraj 9 MLD",
+    "town": "Miraj",
+    "state": "Maharashtra",
+    "technology": "Oxidation pond",
+    "capacity_mld": "9",
+    "operational_status": "operational",
+    "utilised_mld": "9.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "False",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.8585161",
+    "longitude": "74.7108947",
+    "geocode_display_name": "Miraj, Sangli, Maharashtra, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) Annexure-II #139 (9 MLD, Operational, 9, Non-Comply); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Maharashtra row 156: 9.2 MLD oxidation pond, commissioned 1970, utilised 9.2, Non-Comply)",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.5948885,
+     16.8502534
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-017",
+    "plant_name": "Sangli Hanumannagar 23.5 MLD",
+    "town": "Sangli",
+    "state": "Maharashtra",
+    "technology": "SBR",
+    "capacity_mld": "23.5",
+    "operational_status": "operational",
+    "utilised_mld": "16.0",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.8502534",
+    "longitude": "74.5948885",
+    "geocode_display_name": "Sangli, Miraj, Sangli, Maharashtra, 416416, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) Annexure-II #140 (23.5 MLD, Operational, 16.0, Comply); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Maharashtra row 157: 23.5 MLD SBR, commissioned 2018, utilised 13, Partially Comply) \u2014 compliance FLIPPED between vintages, freshest (Aug 2025) used, see NOTES",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.7108947,
+     16.8585161
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-018",
+    "plant_name": "Sangli Miraj SMKC Bedag road 22.5 MLD",
+    "town": "Miraj",
+    "state": "Maharashtra",
+    "technology": "SBR",
+    "capacity_mld": "22.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.8585161",
+    "longitude": "74.7108947",
+    "geocode_display_name": "Miraj, Sangli, Maharashtra, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) under-construction table #2 (SMKC Bedag road Miraj 22.5 MLD, civil & electrical work completed, presently under trial, Aug/Sep 2025); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Maharashtra row 158: 22.5 MLD SBR, Proposed)",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.5915436,
+     16.6810968
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-019",
+    "plant_name": "Kurundwad 4 MLD",
+    "town": "Kurundwad",
+    "state": "Maharashtra",
+    "technology": "",
+    "capacity_mld": "4",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.6810968",
+    "longitude": "74.5915436",
+    "geocode_display_name": "Kurundwad, Shirol, Kolhapur, Maharashtra, 416106, India",
+    "source": "Maharashtra MPR in NGT OA 673/2018, Aug 2025 (NMCG) proposed table #85 (Kurundwad 4 MLD, DPR preparation under progress, Dec 2027); river-wise Panchganga table lists a 4 MLD Kurundwad STP for Dec 2027",
+    "as_of": "2025-08"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.6680329,
+     16.2023654
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-020",
+    "plant_name": "Hutti 2.5 MLD",
+    "town": "Hutti",
+    "state": "Karnataka",
+    "technology": "Extended Aeration",
+    "capacity_mld": "2.5",
+    "operational_status": "operational",
+    "utilised_mld": "1.4",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.2023654",
+    "longitude": "76.6680329",
+    "geocode_display_name": "Hutti, Lingasuguru taluku, Raichur, Karnataka, 584115, India",
+    "source": "Karnataka MPR in NGT OA 673/2018, Jul 2025 (NMCG) Krishna section (Hutti Notified Area, 2x1.25 MLD, utilised 1.4 MLD, 1 operational STP, Partially Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Karnataka row 21: Hutti 2.5 MLD extended aeration, Operating, utilised 0) \u2014 industrial/township Common Sewage Treatment Plant of Hutti Gold Mines Co., not a municipal STP, see NOTES",
+    "as_of": "2025-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.5242,
+     16.1563
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-021",
+    "plant_name": "Lingasugur 6.82 MLD",
+    "town": "Lingasugur",
+    "state": "Karnataka",
+    "technology": "",
+    "capacity_mld": "6.82",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.1563",
+    "longitude": "76.5242",
+    "geocode_display_name": "Lingasugur, Lingasuguru taluku, Raichur, Karnataka, 584122, India",
+    "source": "Karnataka MPR in NGT OA 673/2018, Jul 2025 (NMCG) Krishna section, proposed-STP table #1 (Town Municipal Council Lingasugur-Tq, 6.82 MLD, DPR submitted to Govt. by MD KUWS&DB vide letter 897/2019-20 dated 04/10/2019, awaiting approval)",
+    "as_of": "2025-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.9320221,
+     16.4175742
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-022",
+    "plant_name": "Deodurga 5 MLD",
+    "town": "Deodurga",
+    "state": "Karnataka",
+    "technology": "",
+    "capacity_mld": "5",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.4175742",
+    "longitude": "76.9320221",
+    "geocode_display_name": "Devadurga taluk, Raichur, Karnataka, India (taluk centroid; no town-level Nominatim entry)",
+    "source": "Karnataka MPR in NGT OA 673/2018, Jul 2025 (NMCG) Krishna section, proposed-STP table #2 (Town Municipal Council Deodurga, 5 MLD, DPR submitted to Govt. by MD KUWS&DB vide letter 49/2020-21 dated 08/04/2020, awaiting approval)",
+    "as_of": "2025-07"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.1350753,
+     15.8799583
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-023",
+    "plant_name": "Alampur 1.7 MLD",
+    "town": "Alampur",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "1.7",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "15.8799583",
+    "longitude": "78.1350753",
+    "geocode_display_name": "Alampur, Alampur mandal, Jogulamba Gadwal, Telangana, 509152, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 12)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7946371,
+     16.2347032
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-024",
+    "plant_name": "Gadwal 8 MLD",
+    "town": "Gadwal",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "8.0",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.2347032",
+    "longitude": "77.7946371",
+    "geocode_display_name": "Gadwal, Gadwal mandal, Jogulamba Gadwal, Telangana, 509125, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 13)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6665729,
+     16.0154973
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-025",
+    "plant_name": "Ieeja 3.3 MLD",
+    "town": "Ieeja",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "3.3",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.0154973",
+    "longitude": "77.6665729",
+    "geocode_display_name": "Aija, Aiza mandal, Jogulamba Gadwal, Telangana, 509127, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 14)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7631597,
+     16.256427
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-026",
+    "plant_name": "Atmakur 2.9 MLD",
+    "town": "Atmakur",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "2.9",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.256427",
+    "longitude": "77.7631597",
+    "geocode_display_name": "Atmakur, Gadwal mandal, Jogulamba Gadwal, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 25)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7737457,
+     16.3739572
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-027",
+    "plant_name": "Amarchinta 2 MLD",
+    "town": "Amarchinta",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "2.0",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.3739572",
+    "longitude": "77.7737457",
+    "geocode_display_name": "Amarchinta, Amarchintha mandal, Wanaparthy, Telangana, 509131, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 24)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.0518353,
+     16.7000455
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-028",
+    "plant_name": "Bhoothpur (2 STPs) 1.7 MLD",
+    "town": "Bhoothpur",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "1.7",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.7000455",
+    "longitude": "78.0518353",
+    "geocode_display_name": "Bhoothpur, Bhoothpur mandal, Mahabubnagar, Telangana, 509382, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 16)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.3194833,
+     16.1061268
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-029",
+    "plant_name": "Kollapur 3 MLD",
+    "town": "Kollapur",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "3.0",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.1061268",
+    "longitude": "78.3194833",
+    "geocode_display_name": "Kollapur, Kollapur mandal, Nagarkurnool, Telangana, 509102, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 20)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.8413963,
+     15.9362616
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-030",
+    "plant_name": "Waddepalle 2 MLD",
+    "town": "Waddepalle",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "2.0",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "15.9362616",
+    "longitude": "77.8413963",
+    "geocode_display_name": "Waddepalle, Waddepally mandal, Jogulamba Gadwal, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 15)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.1377227,
+     16.7699159
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-031",
+    "plant_name": "Jadcherla 7.3 MLD",
+    "town": "Jadcherla",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "7.3",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.7699159",
+    "longitude": "78.1377227",
+    "geocode_display_name": "Jadcherla, Jadcherla mandal, Mahabubnagar, Telangana, 509302, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 17)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.6379866,
+     16.3999846
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-032",
+    "plant_name": "Achampet 4 MLD",
+    "town": "Achampet",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "4.0",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.3999846",
+    "longitude": "78.6379866",
+    "geocode_display_name": "Achampet, Achampet mandal, Nagarkurnool, Telangana, 509375, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 18)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4880729,
+     16.6721316
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-033",
+    "plant_name": "Kalwakurthy 4 MLD",
+    "town": "Kalwakurthy",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "4.0",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.6721316",
+    "longitude": "78.4880729",
+    "geocode_display_name": "Kalwakurthy, Kalwakurthy mandal, Nagarkurnool, Telangana, 509324, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 19)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7164865,
+     16.9884481
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-034",
+    "plant_name": "Kosgi 3.3 MLD",
+    "town": "Kosgi",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "3.3",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.9884481",
+    "longitude": "77.7164865",
+    "geocode_display_name": "Kosgi, Kosgi mandal, Narayanpet, Telangana, 509339, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 21)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.5133174,
+     16.5010823
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-035",
+    "plant_name": "Makthal 3.6 MLD",
+    "town": "Makthal",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "3.6",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.5010823",
+    "longitude": "77.5133174",
+    "geocode_display_name": "Makthal mandal, Narayanpet, Telangana, 509208, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 22)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.6164845,
+     16.7005518
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-036",
+    "plant_name": "Narayanpet 5 MLD",
+    "town": "Narayanpet",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "5.0",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.7005518",
+    "longitude": "77.6164845",
+    "geocode_display_name": "Narayanpet, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 23)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.9398656,
+     16.3806119
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-037",
+    "plant_name": "Kothakota 3.2 MLD",
+    "town": "Kothakota",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "3.2",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.3806119",
+    "longitude": "77.9398656",
+    "geocode_display_name": "Kothakota, Kothakota mandal, Wanaparthy, Telangana, 509381, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 26)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.9941964,
+     16.2052789
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-038",
+    "plant_name": "Pebbair 3 MLD",
+    "town": "Pebbair",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "3.0",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.2052789",
+    "longitude": "77.9941964",
+    "geocode_display_name": "Pebbair, Pebbair mandal, Wanaparthy, Telangana, 509104, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 27)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.9864473,
+     16.2852944
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-039",
+    "plant_name": "Wanaparthy 8 MLD",
+    "town": "Wanaparthy",
+    "state": "Telangana",
+    "technology": "",
+    "capacity_mld": "8.0",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.2852944",
+    "longitude": "77.9864473",
+    "geocode_display_name": "Wanaparthy, Telangana, India",
+    "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025; name<->capacity paired by pdftotext -bbox TOTAL column, work/parse_sbm.py) (Annex-III serial 28)",
+    "as_of": "2026-02"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.8725703,
+     16.0750457
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-040",
+    "plant_name": "Srisailam 6 MLD",
+    "town": "Srisailam",
+    "state": "Andhra Pradesh",
+    "technology": "Soil bio-technology",
+    "capacity_mld": "6",
+    "operational_status": "operational",
+    "utilised_mld": "4.7",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.0750457",
+    "longitude": "78.8725703",
+    "geocode_display_name": "Srisailam, Srisailam Mandal, Nandyal District, Andhra Pradesh, 518101, India",
+    "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh row 35: Sri Bramaramba Mallikarjuna Devastanam, Srisailam, Feb-17, 6 MLD, utilised 4.7, Complied; treated water disposed on land; River Krishna approx. 1.2 km from STP site) \u2014 NOT in the AP MPR Jan 2025 existing-STP list, see NOTES",
+    "as_of": "2021-03"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.0425373,
+     15.8309251
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-041",
+    "plant_name": "Kurnool Jammichettu 0.8 MLD",
+    "town": "Kurnool",
+    "state": "Andhra Pradesh",
+    "technology": "Soil bio-technology",
+    "capacity_mld": "0.8",
+    "operational_status": "operational",
+    "utilised_mld": "0.8",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "15.8309251",
+    "longitude": "78.0425373",
+    "geocode_display_name": "Kurnool, Kurnool Mandal, Kurnool District, Andhra Pradesh, 518001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #41 (Jammichettu, 03/2019, 0.80, 0.80, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh row 33: Jammichettu, Mar-20, 0.8, 0.8, Complied) \u2014 commissioning-date conflict Mar-19 vs Mar-20, see NOTES; NGT OA 13/2021 (Kurnool), Kurnool Municipal Corporation compliance filing (0.80 MLD STP on Tungabhadra river bank, operational)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.0425373,
+     15.8309251
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-042",
+    "plant_name": "Kurnool Sankal Bagh 0.8 MLD",
+    "town": "Kurnool",
+    "state": "Andhra Pradesh",
+    "technology": "Soil bio-technology",
+    "capacity_mld": "0.8",
+    "operational_status": "operational",
+    "utilised_mld": "0.8",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "15.8309251",
+    "longitude": "78.0425373",
+    "geocode_display_name": "Kurnool, Kurnool Mandal, Kurnool District, Andhra Pradesh, 518001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #42 (Sankal Bagh, 03/2019, 0.80, 0.80, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh row 32: Sankal Bagh, Mar-19, 0.8, 0.8, Complied); NGT OA 13/2021 (Kurnool), Kurnool Municipal Corporation compliance filing (0.80 MLD STP on Tungabhadra river bank, operational)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.0425373,
+     15.8309251
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-043",
+    "plant_name": "Kurnool Tungabhadra Pump House 0.8 MLD",
+    "town": "Kurnool",
+    "state": "Andhra Pradesh",
+    "technology": "Soil bio-technology",
+    "capacity_mld": "0.8",
+    "operational_status": "operational",
+    "utilised_mld": "0.8",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "15.8309251",
+    "longitude": "78.0425373",
+    "geocode_display_name": "Kurnool, Kurnool Mandal, Kurnool District, Andhra Pradesh, 518001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #43 (Tungabhadra Pump House, 03/2018, 0.80, 0.80, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh row 31: Tungabhadra Pump House, Mar-18, 0.8, 0.8, Complied); NGT OA 13/2021 (Kurnool), Kurnool Municipal Corporation compliance filing (0.80 MLD STP on Tungabhadra river bank, operational)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.0425373,
+     15.8309251
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-044",
+    "plant_name": "Kurnool 2 MLD",
+    "town": "Kurnool",
+    "state": "Andhra Pradesh",
+    "technology": "SBR",
+    "capacity_mld": "2",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "15.8309251",
+    "longitude": "78.0425373",
+    "geocode_display_name": "Kurnool, Kurnool Mandal, Kurnool District, Andhra Pradesh, 518001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) under-construction table #22 (AMRUT, 2 MLD, 99% physical progress, March 2025); NGT OA 13/2021 (Kurnool), Kurnool Municipal Corporation compliance filing (2 MLD SBR under construction on Hundri River, completion March 2024 \u2014 slipped past the NGT date, see NOTES)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.0425373,
+     15.8309251
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-045",
+    "plant_name": "Kurnool 10 MLD",
+    "town": "Kurnool",
+    "state": "Andhra Pradesh",
+    "technology": "SBR",
+    "capacity_mld": "10",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "15.8309251",
+    "longitude": "78.0425373",
+    "geocode_display_name": "Kurnool, Kurnool Mandal, Kurnool District, Andhra Pradesh, 518001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) under-construction table #22 (AMRUT, 10 MLD, 39% physical progress, July 2025); NGT OA 13/2021 (Kurnool), Kurnool Municipal Corporation compliance filing (10 MLD SBR under construction on Hundri River, completion August 2024 \u2014 slipped past the NGT date, see NOTES)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.0425373,
+     15.8309251
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-046",
+    "plant_name": "Kurnool (3 STPs) 35.6 MLD",
+    "town": "Kurnool",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "35.6",
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "15.8309251",
+    "longitude": "78.0425373",
+    "geocode_display_name": "Kurnool, Kurnool Mandal, Kurnool District, Andhra Pradesh, 518001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) under-construction table #22 (AMRUT 2.0, 3 STPs, 35.60 MLD, designs under scrutiny, March 2026) \u2014 grouped row: only an aggregate capacity is published, see NOTES; the Rs 131.84 cr AMRUT 2.0 Kurnool scheme (diversion + conveyance + STPs + 5-yr O&M) is scheme-level and is NOT attributed to this row, see stp_budgets_NOTES.md",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.4806592,
+     15.4736293
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-047",
+    "plant_name": "Nandyal 10 MLD",
+    "town": "Nandyal",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "15.4736293",
+    "longitude": "78.4806592",
+    "geocode_display_name": "Nandyal, Nandyal Mandal, Nandyal District, Andhra Pradesh, 518501, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) under-construction table #23 (AMRUT, 10 MLD, 71% physical progress, July 2025; civil and erection of electro-mechanical works in progress)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.4366404,
+     16.4764279
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-048",
+    "plant_name": "Macherla 0.5 MLD",
+    "town": "Macherla",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "0.5",
+    "operational_status": "not in operation",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.4764279",
+    "longitude": "79.4366404",
+    "geocode_display_name": "Macherla, Macherla Mandal, Palnadu District, Andhra Pradesh, 522426, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) APTIDCO housing-colony STPs #85 (Macherla, Gorrilamandhi-II, 0.50 MLD, completed & trial run held up for want of housing work not yet taken up)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.8856947,
+     16.4822329
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-049",
+    "plant_name": "Piduguralla STP 01 5.9 MLD",
+    "town": "Piduguralla",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "5.9",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.4822329",
+    "longitude": "79.8856947",
+    "geocode_display_name": "Piduguralla, Piduguralla Mandal, Palnadu District, Andhra Pradesh, 522413, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) small-ULB cluster programme, Cluster 3 (Piduguralla STP 01, 5.90 MLD, 42% work completed)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.8856947,
+     16.4822329
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-050",
+    "plant_name": "Piduguralla STP 02 5.2 MLD",
+    "town": "Piduguralla",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "5.2",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.4822329",
+    "longitude": "79.8856947",
+    "geocode_display_name": "Piduguralla, Piduguralla Mandal, Palnadu District, Andhra Pradesh, 522413, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) small-ULB cluster programme, Cluster 3 (Piduguralla STP 02, 5.20 MLD, 42% work completed)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.7421271,
+     16.0522252
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-051",
+    "plant_name": "Vinukonda STP 01 5.7 MLD",
+    "town": "Vinukonda",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "5.7",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.0522252",
+    "longitude": "79.7421271",
+    "geocode_display_name": "Vinukonda, Vinukonda Mandal, Palnadu District, Andhra Pradesh, 522647, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) small-ULB cluster programme, Cluster 3 (Vinukonda STP 01, 5.70 MLD, 59% work completed)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.7421271,
+     16.0522252
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-052",
+    "plant_name": "Vinukonda STP 02 5.5 MLD",
+    "town": "Vinukonda",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "5.5",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.0522252",
+    "longitude": "79.7421271",
+    "geocode_display_name": "Vinukonda, Vinukonda Mandal, Palnadu District, Andhra Pradesh, 522647, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) small-ULB cluster programme, Cluster 3 (Vinukonda STP 02, 5.50 MLD, 41% work completed)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.0472879,
+     16.2389242
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-053",
+    "plant_name": "Narasaraopet 15.55 MLD",
+    "town": "Narasaraopet",
+    "state": "Andhra Pradesh",
+    "technology": "ASP",
+    "capacity_mld": "15.55",
+    "operational_status": "operational",
+    "utilised_mld": "9.5",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.2389242",
+    "longitude": "80.0472879",
+    "geocode_display_name": "Narasaraopeta, Narasaraopet Mandal, Palnadu District, Andhra Pradesh, 522601, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #37 (Narasaraopet, CPT Road, 02/2018, 15.55 MLD, utilised 9.50, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh row 29: Narasaraopet 15.55 MLD ASP, commissioned 2019, utilised 8.5, Partially complied) \u2014 compliance FLIPPED between vintages, freshest (Jan 2025) used, see NOTES",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.4541588,
+     16.2915189
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-054",
+    "plant_name": "Guntur Vengalayapalem I & II 1.5 MLD",
+    "town": "Guntur",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "1.5",
+    "operational_status": "not in operation",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.2915189",
+    "longitude": "80.4541588",
+    "geocode_display_name": "Guntur, Guntur Mandal, Guntur District, Andhra Pradesh, 522001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) APTIDCO housing-colony STPs #82 (Guntur, Vengalayapalem I & II, 1.50 MLD, completed & trial run held up for want of sewage)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.4541588,
+     16.2915189
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-055",
+    "plant_name": "Guntur 10 MLD",
+    "town": "Guntur",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "10",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.2915189",
+    "longitude": "80.4541588",
+    "geocode_display_name": "Guntur, Guntur Mandal, Guntur District, Andhra Pradesh, 522001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) under-construction table #25 (OTSFA, 10 MLD, 70% physical progress, March 2026); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh UC row 50: Guntur Rural, Gorantla, 10 MLD, under construction)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.4541588,
+     16.2915189
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-056",
+    "plant_name": "Guntur 20 MLD",
+    "town": "Guntur",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "20",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.2915189",
+    "longitude": "80.4541588",
+    "geocode_display_name": "Guntur, Guntur Mandal, Guntur District, Andhra Pradesh, 522001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) under-construction table #25 (OTSFA, 20 MLD, 60% physical progress, March 2026); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh UC row 51: Guntur, Reddypalem, 20 MLD, under construction)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.4541588,
+     16.2915189
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-057",
+    "plant_name": "Guntur 42 MLD",
+    "town": "Guntur",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "42",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.2915189",
+    "longitude": "80.4541588",
+    "geocode_display_name": "Guntur, Guntur Mandal, Guntur District, Andhra Pradesh, 522001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) under-construction table #25 (OTSFA, 42 MLD, 60% physical progress, March 2026); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh UC row 53: Guntur, 42 MLD, under construction)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.4541588,
+     16.2915189
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-058",
+    "plant_name": "Guntur 28 MLD",
+    "town": "Guntur",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "28",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.2915189",
+    "longitude": "80.4541588",
+    "geocode_display_name": "Guntur, Guntur Mandal, Guntur District, Andhra Pradesh, 522001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) under-construction table #25 (OTSFA, 28 MLD, 51% physical progress, March 2026); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh UC row 52: Guntur, Etukuru Road, 28 MLD, under construction)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.4541588,
+     16.2915189
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-059",
+    "plant_name": "Guntur 23 MLD",
+    "town": "Guntur",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "23",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.2915189",
+    "longitude": "80.4541588",
+    "geocode_display_name": "Guntur, Guntur Mandal, Guntur District, Andhra Pradesh, 522001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) under-construction table #25 (OTSFA, 23 MLD, 0% physical progress, March 2026) \u2014 not in CPCB 2021 (post-2021 addition)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.5688069,
+     16.4318209
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-060",
+    "plant_name": "Mangalagiri RGK Colony-I 0.8 MLD",
+    "town": "Mangalagiri",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "0.8",
+    "operational_status": "operational",
+    "utilised_mld": "0.8",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.4318209",
+    "longitude": "80.5688069",
+    "geocode_display_name": "Mangalagiri, Amaravati, Mangalagiri Mandal, Guntur District, Andhra Pradesh, 522503, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) APTIDCO housing-colony STPs #81 (Mangalagiri, RGK Colony-I, 0.80 MLD, completed & O&M in progress)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.6000172,
+     16.445758
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-061",
+    "plant_name": "Tadepalli Mahanadu-1 0.2 MLD",
+    "town": "Tadepalli",
+    "state": "Andhra Pradesh",
+    "technology": "SBR",
+    "capacity_mld": "0.2",
+    "operational_status": "operational",
+    "utilised_mld": "0.2",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.445758",
+    "longitude": "80.6000172",
+    "geocode_display_name": "Mangalagiri - Tadepalli, Gundimeda, Andhra Pradesh Capital Region Development Authority, Tadepalle Mandal, Guntur District, Andhra Pradesh, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #44 (Tadepalli, Mahanadu-1, 12/2018, 0.20, 0.20, Operational, Partially complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh row 27: Tadepalli 0.2 MLD SBR, 2019, utilised 0.2, Partially complied)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.6000172,
+     16.445758
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-062",
+    "plant_name": "Tadepalli Mahanadu-2 0.2 MLD",
+    "town": "Tadepalli",
+    "state": "Andhra Pradesh",
+    "technology": "SBR",
+    "capacity_mld": "0.2",
+    "operational_status": "operational",
+    "utilised_mld": "0.2",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.445758",
+    "longitude": "80.6000172",
+    "geocode_display_name": "Mangalagiri - Tadepalli, Gundimeda, Andhra Pradesh Capital Region Development Authority, Tadepalle Mandal, Guntur District, Andhra Pradesh, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #45 (Tadepalli, Mahanadu-2, 12/2018, 0.20, 0.20, Operational, Partially complied)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.5468796,
+     16.6237078
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-063",
+    "plant_name": "Kondapalli Security Colony 0.8 MLD",
+    "town": "Kondapalli",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "0.8",
+    "operational_status": "operational",
+    "utilised_mld": "0.8",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.6237078",
+    "longitude": "80.5468796",
+    "geocode_display_name": "Kondapalli, MDR0141, Kondapalli Rurban, Kondapalli, Ibrahimpatnam Mandal, NTR District, Andhra Pradesh, 521228, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #46 (Kondapalli, Security Colony, 12/2021, 0.80, 0.80, Operational, Complied)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.5468796,
+     16.6237078
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-064",
+    "plant_name": "Kondapalli Security Colony 2 MLD",
+    "town": "Kondapalli",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "2.0",
+    "operational_status": "operational",
+    "utilised_mld": "1.6",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.6237078",
+    "longitude": "80.5468796",
+    "geocode_display_name": "Kondapalli, MDR0141, Kondapalli Rurban, Kondapalli, Ibrahimpatnam Mandal, NTR District, Andhra Pradesh, 521228, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #47 (Kondapalli, Security Colony, 01/2023, 2.00, 1.60, Operational, Complied)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.6238204,
+     16.5191525
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-065",
+    "plant_name": "Vijayawada Ajith Singh Nagar-1 40 MLD",
+    "town": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "technology": "UASB",
+    "capacity_mld": "40",
+    "operational_status": "operational",
+    "utilised_mld": "40",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.5191525",
+    "longitude": "80.6238204",
+    "geocode_display_name": "Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #22 (Ajith Singh Nagar-1, 05/2011, 40.00, 40.00, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh row 20: Ajith Singh Nagar 40 MLD UASB, May-11, utilised 39.52, Partially comply except BOD; treated water to Budameru canal) \u2014 compliance FLIPPED between vintages, freshest (Jan 2025) used, see NOTES",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.6238204,
+     16.5191525
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-066",
+    "plant_name": "Vijayawada Ajith Singh Nagar-2 20 MLD",
+    "town": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "technology": "UASB",
+    "capacity_mld": "20",
+    "operational_status": "operational",
+    "utilised_mld": "20",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.5191525",
+    "longitude": "80.6238204",
+    "geocode_display_name": "Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #23 (Ajith Singh Nagar-2, 05/2012, 20.00, 20.00, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh row 21: Ajith Singh Nagar 20 MLD UASB, May-12, utilised 20, Partially comply except BOD; Budameru canal)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.6238204,
+     16.5191525
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-067",
+    "plant_name": "Vijayawada Ramalingeswar Nagar-1 20 MLD",
+    "town": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "technology": "UASB",
+    "capacity_mld": "20",
+    "operational_status": "operational",
+    "utilised_mld": "20",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.5191525",
+    "longitude": "80.6238204",
+    "geocode_display_name": "Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #24 (Ramalingeswar Nagar-1, 06/2012, 20.00, 20.00, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh row 22: Ramalingeswar Nagar 20 MLD UASB, Jun-12, utilised 19.74, Partially comply except BOD; treated water to Krishna River)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.6238204,
+     16.5191525
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-068",
+    "plant_name": "Vijayawada Ramalingeswar Nagar-2 10 MLD",
+    "town": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "technology": "Extended Aeration",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "10",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.5191525",
+    "longitude": "80.6238204",
+    "geocode_display_name": "Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #25 (Ramalingeswar Nagar-2, 10/2006, 10.00, 10.00, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh row 23: Ramalingeswar Nagar 10 MLD extended aeration, Oct 2006, utilised 9.8, Partially comply except BOD; Krishna River); The New Indian Express, 'Vijayawada: Eight sewage treatment plants to be renovated to reduce pollution' (2021) (10 MLD extended-aeration plant at Ramalingeswara Nagar, constructed 2005 \u2014 date conflict 2005 vs 2006, see NOTES)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.6238204,
+     16.5191525
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-069",
+    "plant_name": "Vijayawada Autonagar-1 10 MLD",
+    "town": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "technology": "Extended Aeration",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "10",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.5191525",
+    "longitude": "80.6238204",
+    "geocode_display_name": "Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #26 (Autonagar-1, 03/2005, 10.00, 10.00, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh row 24: Autonagar Nagar (Old) 10 MLD extended aeration, Mar-05, utilised 9.7, Partially comply except BOD; Guntatippa drain)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.6238204,
+     16.5191525
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-070",
+    "plant_name": "Vijayawada Autonagar-2 10 MLD",
+    "town": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "technology": "MBBR",
+    "capacity_mld": "10",
+    "operational_status": "operational",
+    "utilised_mld": "10",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.5191525",
+    "longitude": "80.6238204",
+    "geocode_display_name": "Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #27 (Autonagar-2, 12/2018, 10.00, 10.00, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh row 26: Autonagar Nagar (New) 10 MLD moving bed bio film reactor, Dec-18, utilised 9.8, Partially comply except BOD; Guntatippa drain)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.6238204,
+     16.5191525
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-071",
+    "plant_name": "Vijayawada Jakkampudi 20 MLD",
+    "town": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "technology": "UASB",
+    "capacity_mld": "20",
+    "operational_status": "operational",
+    "utilised_mld": "20",
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.5191525",
+    "longitude": "80.6238204",
+    "geocode_display_name": "Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) existing-STP annexure #28 (Jakkampudi, 07/2017, 20.00, 20.00, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh row 25: Jakkampudi 20 MLD UASB, Jul-17, utilised 13.5, Partially comply except BOD; Budameru canal)",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.6238204,
+     16.5191525
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-072",
+    "plant_name": "Vijayawada Jakkampudi APTIDCO I-IV (4 STPs) 3.3 MLD",
+    "town": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "3.3",
+    "operational_status": "not in operation",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.5191525",
+    "longitude": "80.6238204",
+    "geocode_display_name": "Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) APTIDCO housing-colony STPs #73-76 (Jakkampudi I (A) 0.90, II (B) 0.60, III (C) 0.90, IV (D) 0.90 MLD; civil work completed, trial run held up for want of sewage & power supply) \u2014 grouped row: four named units with published per-unit capacities, summed here, see NOTES",
+    "as_of": "2025-01"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.6238204,
+     16.5191525
+    ]
+   },
+   "properties": {
+    "id": "STP-KRI-073",
+    "plant_name": "Vijayawada 20 MLD",
+    "town": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "technology": "",
+    "capacity_mld": "20",
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "latitude": "16.5191525",
+    "longitude": "80.6238204",
+    "geocode_display_name": "Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+    "source": "Andhra Pradesh MPR in NGT OA 673/2018, Jan 2025 (NMCG) under-construction table #10 (JNNURM, 20 MLD, 95% physical progress, April 2025; work cancelled and to be entrusted to new agency); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Andhra Pradesh UC row 49: Jakkampudi, Vijayawada, 20 MLD, under construction); AMRUT approved projects list (amrut.mohua.gov.in), verified 2026-11-27 (upgradation project lists Jakkampudi (20+20 MLD), confirming a second 20 MLD plant)",
+    "as_of": "2025-01"
+   }
+  }
+ ]
+}

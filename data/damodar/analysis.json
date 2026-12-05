@@ -1,0 +1,213 @@
+{
+ "river": {
+  "name": "Damodar",
+  "osm_relation": 12559153,
+  "centreline_length_km": 560.5,
+  "published_length_km": 592,
+  "length_note": "OSM centreline as built is 560.5 km; the published figure is 592 km (Wikipedia; Britannica). OSM is ~31.5 km SHORTER — unresolved, likely tied to the lower-course bifurcation at Beguahana: the OSM relation follows the Amta channel to the Hooghly, while most lower-course flow goes via the Mundeswari channel to the Rupnarayan, which is NOT in this centreline. See river_NOTES.md.",
+  "from": "Chulhapani (Chandwa/Tori), Latehar district, Chota Nagpur Plateau, Jharkhand (84.6999, 23.6523)",
+  "to": "Hooghly River, Howrah district, West Bengal (88.0943, 22.3554)",
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 10102
+ },
+ "drains": {
+  "count": 81,
+  "by_data_status": {
+   "measured": 3,
+   "estimated": 55,
+   "unmeasured": 23
+  },
+  "measured": {
+   "count": 3,
+   "flow_mld": 17.91,
+   "bod_tpd": 0.76,
+   "note": "Only 3 measured drains, all in Phusro (Joriya 8.39 MLD BOD 54, Bodhi 6.78 BOD 35.25, Ghityatand 2.74 BOD 26.12). No CPCB drain-monitoring report for the Damodar was found. The Joriya BOD-54 reading has a documented alternative interpretation (measured total would fall to 0.31 TPD) — see drains_NOTES.md."
+  },
+  "estimated": {
+   "count": 55,
+   "flow_mld": 175.24,
+   "bod_tpd": 43.82,
+   "note": "Published flow x 250 mg/l (Ganga v1.1 method). Biggest: Joriya Nalla, Dhanbad, 42.102 MLD -> 10.53 TPD."
+  },
+  "unmeasured": {
+   "count": 23,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "Named drains with no computable load. Includes the 11 Damodar + 7 Barakar outfalls counted but unnamed in the WB ADDA MPR June 2020 — the basin's biggest untreated loads after Dhanbad have no rows at all."
+  },
+  "note": "Measured and estimated totals are separate and are never summed into a single 'total pollution' figure.",
+  "tapped_status": {
+   "Untapped": 81
+  },
+  "top_10_by_bod_tpd": [
+   {
+    "drain": "Joriya Nalla",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "bod_tpd": 10.53,
+    "flow_mld": 42.102,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Matkuria System",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "bod_tpd": 8.16,
+    "flow_mld": 32.627,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Bachra Colliery drain",
+    "town": "Bachra",
+    "state": "Jharkhand",
+    "bod_tpd": 3.99,
+    "flow_mld": 15.9468,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Katri River",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "bod_tpd": 3.87,
+    "flow_mld": 15.46,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Singarijoriya",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "bod_tpd": 3.0,
+    "flow_mld": 12.0,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Joriya Nala",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "bod_tpd": 2.63,
+    "flow_mld": 10.521,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Matkuria System",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "bod_tpd": 1.37,
+    "flow_mld": 5.48,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Govaudhara Govardhan Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "bod_tpd": 1.02,
+    "flow_mld": 4.09,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Near Bandhgora Ward 24",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "bod_tpd": 0.59,
+    "flow_mld": 2.38,
+    "data_status": "estimated"
+   },
+   {
+    "drain": "Ram Nagar Colony Ward 14",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "bod_tpd": 0.57,
+    "flow_mld": 2.3,
+    "data_status": "estimated"
+   }
+  ]
+ },
+ "stps": {
+  "count": 14,
+  "physical_plants": 30,
+  "grouped_rows": 2,
+  "by_state": {
+   "Jharkhand": 12,
+   "West Bengal": 2
+  },
+  "capacity_mld_total": 284.44,
+  "operational_status": {
+   "operational": 6,
+   "under construction": 7,
+   "proposed": 1
+  },
+  "utilised_mld_known_plants": 5,
+  "utilised_mld_total": 32.91,
+  "utilised_mld_unknown_plants": 9,
+  "utilised_mld_assessed_capacity": 47.44,
+  "utilisation_pct_of_assessed": 69.4,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 14,
+  "moefcc_compliant": 5,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 9,
+  "budgets": {
+   "undisclosed": 14,
+   "disclosed": 0,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 0.0,
+   "funds_utilised_crore_disclosed": 0.0,
+   "note": "0 of 14 plants disclose a per-plant sanctioned cost, contractor, award date or funds figure in any source used. Scheme-level figures (Dhanbad NMCG Rs 808.33 cr for 5 STPs + I&D; Dhanbad AMRUT 2.0 Rs 554.16 cr — overlap with the NMCG scheme unresolved; Phusro ~Rs 64 cr DPR for a superseded 15 MLD scheme; Asansol AMRUT 2.0 PPP Rs 260.49 cr with no published capacity) are recorded in stp_budgets_NOTES.md only, never assigned to individual plants."
+  },
+  "note": "0 plants are shown meeting NGT norms — no per-plant effluent lab values exist for any Damodar STP, so NGT compliance is ungradeable. The 5 MoEFCC 'meet' rest on a single self-reported MPR flag, flagged as a data artefact in stps_NOTES.md, not a finding. 2 rows are grouped aggregates covering 18 physical plants (Bokaro 4 x 1.3 MLD, Dhanbad 14 x 0.64 MLD); headline capacity counts each aggregate once. Dhanbad: 5 STPs of 192 MLD under construction (NMCG 46th EC, Rs 808.33 cr). Physical plants corrected at assembly from the worker's '31' to 30 (12 single-plant rows + 4 + 14) — see COVERAGE_AND_GAPS.md."
+ },
+ "water_quality": {
+  "stations": 19,
+  "bod_trend": null,
+  "series_years": null,
+  "note": "Per-year columns are blank by design: 2010 values are CPCB annual maxima and the 2022 figures are 2019 & 2021 window maxima — not method-comparable, so no trend is computed. No post-2021 NWMP maxima published; no faecal streptococci anywhere; FC exists for 7 stations only, all 2010 maxima.",
+  "worst_station": {
+   "station_code": "DAM-15",
+   "station": "Damodar near Mujher Mana village after confluence of Tamla Nallah",
+   "bod_max_mg_l": 5.8,
+   "bod_max_year": 2010,
+   "bod_latest_mg_l": 5.2,
+   "do_latest_mg_l": 5.8
+  },
+  "worst_stretch": "Dishergarh to Burdwan, Priority V (CPCB 2022 Table 32, max BOD 5.2); Jharkhand stretch (Telmucho/Jarangdih/Ramgarh) also Priority V, max BOD 3.5",
+  "do_nil_stations": 0,
+  "do_nil_station_codes": [],
+  "fc_latest_max_mpn_100ml": {
+   "station_code": "DAM-17",
+   "value": 1000000.0
+  },
+  "fc_latest_max_note": "The only FC values in the file are 2010 maxima at 7 stations; the largest is Haldia D/S 1,000,000 MPN/100 ml (400x the 2,500 bathing limit).",
+  "priority_class": "CPCB Priority V, Dishergarh to Burdwan stretch (max BOD 5.2); Priority V, Jharkhand stretch (max BOD 3.5)"
+ },
+ "people": {
+  "towns": 126,
+  "towns_with_population_2011": 125,
+  "towns_with_mla": 126,
+  "summed_town_population_2011": 5092472,
+  "note": "The summed town population is NOT the corridor population; see population below. Dhanbad is included as a Tier-2 district HQ at 11.06 km from the centreline (its Jharia/Sindri wards are 3.9-5.4 km out); Latehar is Tier-2 at 21.04 km. Purulia (50.72 km) is NOT a Damodar town and is excluded. West Bengal MLAs are the 2026 winners (election 23/29 Apr 2026, results 4 May 2026; BJP 207 seats) — confirmed at assembly, not 2021. 63 AC mappings are medium-confidence (PS/block basis, GP not directly verified)."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 13450094,
+  "corridor_10km_worldpop_2020": null,
+  "worldpop_status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+  "buffer_area_km2": 10102,
+  "cells_in_buffer_ghsl": 12833
+ },
+ "industries": {
+  "rows": 27,
+  "rows_with_effluent_figure": 12,
+  "effluent_generation_reported_mld": 79.44,
+  "effluent_generation_reported_note": "SAIL Bokaro Steel Plant only (79.44 MLD, SAIL letter 17.06.2024 in NGT OA 200/2014). Generation, not discharge: SAIL's own EC compliance report names outfall spot flows of only 25-50 m3/hr (~1.6-2.3 MLD if continuous) — a ~40x conflict; the discharged volume is not established by any published source.",
+  "effluent_generation_expected_mld": 3.0,
+  "effluent_generation_expected_note": "Tenughat TPS only (3.00 MLD, operator's letter June 2024; ETP 4 MLD under installation, ZLD-by-reuse claimed).",
+  "mine_water_reported_discharge_mld": 10.946,
+  "mine_water_reported_note": "10 JSPCB action-plan rows (Damodar main stem 3.624 + Nalkari 7.322 MLD); the plan does not state measured vs estimated. These are the same discharges the drains file rows as industrial drains — the 10.946 MLD must not be added to any drains total.",
+  "effluent_mld_total_consented_discharge": 0.0,
+  "note": "No single effluent total is claimed: the three figures above rest on different bases (reported generation, expected generation, reported mine-water discharge) and are never blended or summed. Consented discharge: 0 rows. Measured discharge: 0 rows. No steel plant's actual discharge volume to the Damodar is published; no basin aggregate exists (the Jharkhand MPR's 299.558 MLD / 379 industries is state-wide, not basin-specific)."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Damodar drain course can be drawn honestly from the sources available: five Overpass lookups found no named OSM way for any drain (the only matches were the Garga and Katri rivers — tributary rivers, not drains, so drawing them as drain courses would mislabel rivers)."
+ }
+}

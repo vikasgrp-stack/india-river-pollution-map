@@ -1,0 +1,653 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "SAIL Bokaro Steel Plant, Bokaro Steel City (4.41 MTPA)",
+    "industry_type": "integrated iron & steel plant (HR coil/sheet, CR coil/sheet, galvanised product)",
+    "town": "Bokaro Steel City",
+    "state": "Jharkhand",
+    "drain_name": "Outfall-1 and Outfall-2 to the Damodar",
+    "effluent_mld": 79.44,
+    "effluent_source": "Effluent generation reported by SAIL/Bokaro Steel Plant (letter dated 17.06.2024, filed in the DC Bokaro compliance report in NGT OA 200/2014); not a measured discharge and NOT the volume discharged to the river",
+    "coord_status": "Bokaro Steel City centroid (sibling geocode_all.json); plant-gate coordinates not published",
+    "source_name": "SAIL/Bokaro Steel Plant letter dated 17.06.2024, reproduced in the DC Bokaro compliance report annexures, NGT OA 200/2014 (M.C. Mehta Vs Union of India)",
+    "source_url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/Annexures%20in%20Compliance%20Report%20of%20DC,%20Bokaro%20in%20OA%20No%20200%20of%202014%20(MC%20Mehta%20Union%20of%20India%20&%20Ors.).pdf",
+    "as_of": "2024-06-17",
+    "notes": "\"Approximately 79,440 m3 of effluent is generated per day which is treated in OF-1, OF-2, CRM-3 & BOD Plant Effluent Treatment Plants\". SAIL says no untreated effluent is discharged, effluent is treated locally then recycled through a central re-circulation system (sludge compartment + cooling ponds, close circuit), two effluent treatment plants at Outfall-1 and Outfall-2 (capacity printed as 1,500 m3/hr each \u2014 the filed copy's OCR is garbled at this point, so the unit is read, not certain), and \"only treated effluents/storm water are being discharged from the plant\" \u2014 but the volume actually discharged to the Damodar is NOT stated anywhere. CONFLICT FLAG: SAIL's own EC compliance report (Oct 2020-Mar 2021) names the Damodar as the receiving river and records monthly spot flow rates at the two outfalls of only 25-50 m3/hr each (OF-1: 25, 40, 40, 45, 45, 45; OF-2: 40, 35, 50, 50, 50, 50 m3/hr) \u2014 roughly 1.6-2.3 MLD combined if continuous \u2014 against 79.44 MLD generated. The gap is consistent with most generated effluent being recirculated, but no source states the discharged volume, so 79.44 MLD is generation only and is never added to any drain's BOD load. Outfall quality Oct 2020-Mar 2021 within norms (BOD 2.3-4.5 mg/l, COD 16-52, phenol up to 0.33 mg/l). Water consumption 3.86 m3/tonne of crude steel. Specific water consumption target 3.00 m3/TCS by 2025. The 31.972 MLD Bokaro Steel Township sewage (six lagoon STPs, treated sewage to the Garga) is sewage, not industrial effluent, and belongs to the STPs dataset, not this file."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.0839161,
+     23.6579595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "SAIL Durgapur Steel Plant, Durgapur",
+    "industry_type": "integrated iron & steel plant (2.7 MTPA gross hot metal, revised configuration)",
+    "town": "Durgapur",
+    "state": "West Bengal",
+    "drain_name": "Singaran Nala and Tamla Nala to the Damodar (2007 EC route; 2022 EC requires zero liquid discharge)",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Durgapur city centroid (sibling geocode_all.json); plant-gate coordinates not published",
+    "source_name": "WBPCB Consent to Operate WBPCB/7021442/2025, Durgapur Steel Plant, 12.08.2025; SAIL DSP EC compliance report Oct 2023-Mar 2024 (EC22A008WB155554, 29.07.2022)",
+    "source_url": "",
+    "as_of": "2025-08-12",
+    "notes": "No effluent figure is entered for DSP. The 2007 EC capped the ADDITIONAL treated effluent discharge to Singaran Nala and Tamla Nala at 8,304 m3/day (8.304 MLD) \u2014 reproduced in SAIL's Apr-Sep 2018 EC compliance report \u2014 but the 2022 EC (revised configuration, 3.5 to 2.7 MTPA gross hot metal) redesigns the plant as zero liquid discharge (\"No waste water will be discharged outside the plant boundary\", condition xxiv, reported \"Being Complied\"), and the 8,304 cap does not appear in the Oct 2023-Mar 2024 compliance report, so the cap is HISTORICAL ONLY and is not used as a current discharge figure. The WBPCB CTO of 12.08.2025 (valid to 31.07.2028) allows 240 KLD mixed wastewater \"to be reused after treatment\" \u2014 but that CTO covers only its stated activities (liquid hot metal 0.145 MT/year; new 100 TPH gas-fired boiler) and 3,120 KLD industrial + 100 KLD cooling water consumption, far below the plant's EC net water requirement of 1,33,800 KLD from Durgapur Barrage, so 240 KLD is a partial-scope figure, not the plant's discharge. ADDA MPR June 2020 records a DSP ETP/STP capacity of 6 MLD (a capacity, not a flow). Tamla Nala receives industrial wastewater from this area (COD 316.8 mg/l at the discharge point, 2013 paper; see drains.csv)."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.3380425,
+     23.5350475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "SAIL IISCO Steel Plant, Burnpur",
+    "industry_type": "integrated iron & steel plant (0.55 to 2.50 MTPA expansion; coke oven battery 10, 87.5 MW captive power)",
+    "town": "Burnpur",
+    "state": "West Bengal",
+    "drain_name": "Dihika and Damra outfalls; at least 3 outfalls to the Damodar (CPCB PRS 2022 station \"Damodar at D/S of IISCO after 3rd outfall at Dhenna Village\")",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Burnpur town centroid (sibling geocode_all.json); plant-gate coordinates not published",
+    "source_name": "SAIL IISCO Steel Plant EC compliance report Oct 2025-Mar 2026 (EC J-11011/348/2005-IA II(I)); WBPCB direction memo 903-WPBA/Red(Bwn)/Cont(299)/02, 20.03.2015",
+    "source_url": "",
+    "as_of": "2026-03-31",
+    "notes": "No effluent figure is published for IISCO. The EC requires zero discharge (\"No wastewater shall be discharged outside the factory premises and 'Zero' discharge shall be adopted\"; all wastewater treated, recycled and reused), and total water requirement from the Damodar is capped at 23 MGD. In practice outfalls exist and have discharged: WBPCB's direction of 20.03.2015 records Dihika and Damra outfall phenol at 1.508/1.315 mg/l (07.01.2015) and 1.312/1.443 mg/l (05.02.2015) against the 1.0 mg/l limit, after show-cause notices; the direction cites the NGT order of 17.11.2014 giving industries one month to bring effluents within standards. The drains file rows the outfall cluster as one unmeasured drain (no flow or BOD published). A 2025 SAIL announcement of a further expansion to 7.1 MTPA total capacity (EC June 2025, completion ~2029) post-dates this file's sources and is noted here only."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.9420671,
+     23.667122
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "ESL Steel Limited (Vedanta), Siyaljori",
+    "industry_type": "integrated iron & steel plant (bar, wire, flat products, DI pipe & fittings)",
+    "town": "Siyaljori",
+    "state": "Jharkhand",
+    "drain_name": "",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Siyaljori has no Nominatim hit (tried \"Siyaljori, Bokaro\", \"Siyaljori, Chandankiyari, Bokaro\" and \"Electrosteel Steels, Siyaljori\"); plotted at the Bokaro Steel City centroid, the nearest geocoded town in the same district; plant-gate coordinates not published",
+    "source_name": "NGT OA 200/2014 affidavit of Jharkhand, 27.11.2025 \u2014 list of major industrial units (Bokaro); NGT order 03.03.2023, OA 83/2023, Lal Chand Mahato Vs State of Jharkhand",
+    "source_url": "",
+    "as_of": "2025-11-27",
+    "notes": "No effluent figure is published for ESL Steel. NGT affidavit list: bar products 1,918 TPD, wire products 1,096 TPD, flat products 4,110 TPD, DI pipe & fittings 1,096 TPD; \"ETP with recirculation system\"; CTO not obtained, \"Matter under Sub-judice\". NGT OA 83/2023 (letter petition 01.06.2022) records a complaint of NOx/air pollution from the unit; the Tribunal referred it to a joint committee of the State PCB and DM Bokaro. No discharge route to the Damodar is published."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.0839161,
+     23.6579595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sundaram Steels Pvt Ltd, Balidih",
+    "industry_type": "sponge iron (180 TPD)",
+    "town": "Balidih",
+    "state": "Jharkhand",
+    "drain_name": "",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Balidih has no Nominatim hit (tried \"Balidih, Bokaro Steel City\" and \"Balidih, Bokaro\"); plotted at the Bokaro Steel City centroid \u2014 Balidih is the Bokaro Industrial Area adjoining Bokaro Steel City; plant-gate coordinates not published",
+    "source_name": "NGT OA 200/2014 affidavit of Jharkhand, 27.11.2025 \u2014 list of major industrial units (Bokaro)",
+    "source_url": "",
+    "as_of": "2025-11-27",
+    "notes": "No effluent figure is published for Sundaram Steels. NGT affidavit list: sponge iron 180 TPD; water pollution control \"Settling tank with recirculation system\". No discharge route to the Damodar is published. The same affidavit lists two more Balidih ferro-alloy units (Shree Bholey Alloys, 11,500 TPA ferro-silica/manganese; Castron Technologies, 28,800 TPA silico/ferro-manganese, furnace cooling water in closed circuit) \u2014 recorded in industries_NOTES.md only, not rowed, as neither publishes an effluent figure or a discharge route."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.0839161,
+     23.6579595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "SAIL Alloy Steels Plant, Durgapur",
+    "industry_type": "alloy & special steels (electric arc furnace, scrap-based)",
+    "town": "Durgapur",
+    "state": "West Bengal",
+    "drain_name": "",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Durgapur city centroid (sibling geocode_all.json); plant-gate coordinates not published",
+    "source_name": "SAIL, Alloy Steels Plant page (accessed 27.11.2026)",
+    "source_url": "https://sail.co.in/en/node/2143",
+    "as_of": "2026-11-27",
+    "notes": "No effluent figure or discharge route is published for the Alloy Steels Plant. SAIL's page describes it as a strategic unit producing alloy and special steels for defence, railways, automotive, power and engineering, with electric arc furnaces, ladle refining and vacuum degassing; its environmental section is generic (emission control, waste management, energy efficiency, green belt) with no water or effluent numbers. The ADDA MPR June 2020 lists an \"ABL (0.5 MLD)\" STP/ETP in Durgapur \u2014 the identity of \"ABL\" could not be established from any source found, so it is NOT attributed to this plant; see industries_NOTES.md."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.3380425,
+     23.5350475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Damodar Valley Corporation, Bokaro Thermal Power Station, Bokaro Thermal",
+    "industry_type": "thermal power station (NGT affidavit lists 1x500 MW & 1x210 MW)",
+    "town": "Bokaro Thermal",
+    "state": "Jharkhand",
+    "drain_name": "",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Bokaro Thermal locality has no separate sibling geocode; plotted at the Chandrapura centroid (nearest geocoded Damodar-side town in the same pocket); plant-gate coordinates not published",
+    "source_name": "NGT OA 200/2014 affidavit of Jharkhand, 27.11.2025 \u2014 list of major industrial units (Bokaro)",
+    "source_url": "",
+    "as_of": "2025-11-27",
+    "notes": "No effluent figure is published for BTPS. NGT affidavit list: electric power 1x500 MW + 1x210 MW per day; water pollution control \"Ash pond with re-circulation system\". Once-through cooling water, if any, is thermal water, not trade effluent, and no cooling-water volume is published \u2014 nothing is entered. History: Lok Sabha Q 162 (20.11.2000) records an ash-dyke breach at BTPS No. 2 Pond No. 1; the Minister's answer states no ash was released into the Damodar, and an April 2000 oil-storage-tank leak spilt \"some quantity of oil\" into the river with negligible loss. A 06.08.2026 Lok Sabha answer records FGD installed at BTPS (commercial operation 22.06.2024) and ash-water recirculation / wastewater recycling systems."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1197099,
+     23.7553585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Damodar Valley Corporation, Chandrapura Thermal Power Station, Chandrapura",
+    "industry_type": "thermal power station (NGT affidavit lists 630 MW: 2x250 MW & 1x130 MW)",
+    "town": "Chandrapura",
+    "state": "Jharkhand",
+    "drain_name": "",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Chandrapura centroid (sibling geocode_all.json); plant-gate coordinates not published",
+    "source_name": "NGT OA 200/2014 affidavit of Jharkhand, 27.11.2025 \u2014 list of major industrial units (Bokaro); DC Bokaro compliance report annexures, NGT OA 200/2014 (DVC CTPS compliance form)",
+    "source_url": "",
+    "as_of": "2025-11-27",
+    "notes": "No effluent figure is published for CTPS. NGT affidavit list: electricity 630 MW (2x250 MW & 1x130 MW); water pollution control \"Ash pond with re-circulation system\". The DVC CTPS compliance form in the DC Bokaro annexures (June 2024) is a scanned form whose OCR is largely illegible; no effluent volume could be read from it. Published leachate studies of CTPS pond ash (2000; DOAJ) report leachate trace elements within IS:2490 limits and state the ash-pond disposal-point effluent \"does not pose any environmental problem\" from leaching \u2014 a quality claim, not a volume. Once-through cooling water, if any, is thermal water, not trade effluent, and no cooling-water volume is published."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1197099,
+     23.7553585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tenughat Thermal Power Station (Tenughat Vidyut Nigam Ltd), Lalpania",
+    "industry_type": "thermal power station (2x210 MW)",
+    "town": "Tenughat",
+    "state": "Jharkhand",
+    "drain_name": "",
+    "effluent_mld": 3.0,
+    "effluent_source": "Expected effluent generation (~3 MLD with both 210 MW units running) stated by Tenughat Vidyut Nigam Ltd in its letter to the Deputy Commissioner, Bokaro (June 2024, in reply to DC letter 22.06.2024); ETP 4 MLD under installation, zero liquid discharge by reuse claimed \u2014 not a measured discharge",
+    "coord_status": "Tenughat centroid (sibling geocode_all.json); the plant address is P.O. TTPS, Lalpania \u2014 Lalpania centroid is 23.7402273, 85.7517641 (sibling file), ~0.7 km away; plant-gate coordinates not published",
+    "source_name": "Tenughat Thermal Power Station letter to the Deputy Commissioner, Bokaro (in reply to DC letter no. 932 dated 22.06.2024), reproduced in the DC Bokaro compliance report annexures, NGT OA 200/2014",
+    "source_url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/Annexures%20in%20Compliance%20Report%20of%20DC,%20Bokaro%20in%20OA%20No%20200%20of%202014%20(MC%20Mehta%20Union%20of%20India%20&%20Ors.).pdf",
+    "as_of": "2024-06-30",
+    "notes": "\"About 3 MLD of effluent is expected to be generated in the Plant while both our Units (2x210 MW) are in running condition.\" An ETP of 4 MLD capacity (activated sludge process) was under installation at the time of the letter (civil/mechanical tank work complete, pipelines and equipment in process); all plant-area effluent lines were to be terminated in the ETP collection tank, treated and reused in the plant, achieving zero liquid discharge for plant-area effluents. An ash-water recirculation system (work order 15.03.2024, M/s Hydrotech Paryavaran (India) Pvt. Ltd.) was also being installed for ZLD of ash water. The 3 MLD is an EXPECTED generation figure stated by the operator before the ETP was complete \u2014 not a measured discharge, and not the volume reaching the river (the letter claims ZLD by reuse). as_of 2024-06-30 is the end of the month of the June 2024 compliance filing; the letter itself is undated in the filed copy."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.7543455,
+     23.7469287
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Damodar Valley Corporation, Mejia Thermal Power Station, Mejia",
+    "industry_type": "thermal power station (DVC)",
+    "town": "Mejia",
+    "state": "West Bengal",
+    "drain_name": "",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Mejia town centroid (Nominatim: Mejia, Mejhia, Bankura, West Bengal; work/geocode_industries_damodar.json); plant-gate coordinates not published",
+    "source_name": "NGT order 14.02.2023, Legal Aid Services-West Bengal vs Union of India & Ors. (I.A. 230/2022/EZ)",
+    "source_url": "",
+    "as_of": "2023-02-14",
+    "notes": "No effluent figure is published for Mejia TPS. The NGT case concerns fly-ash handling, not liquid effluent: ash stored in ponds that were overflowing, \"ash laden water from ash pond to the canal\", an ash-dyke breach since 2007, and compensation assessed at Rs 128,56,80,000 in total (Rs 7,92,02,355 for affected farmers plus Rs 5.71 crore already disbursed). No ash-pond discharge volume is published, so no figure is entered. Once-through cooling water, if any, is thermal water, not trade effluent."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.1074838,
+     23.5730629
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Damodar Valley Corporation, Durgapur thermal power stations (DSTPS operating; DTPS retired)",
+    "industry_type": "thermal power station (DVC; Durgapur Steel Thermal Power Station 2x500 MW operating since 2012-13; Durgapur Thermal Power Station 210 MW unit retired Dec 2022)",
+    "town": "Durgapur",
+    "state": "West Bengal",
+    "drain_name": "",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Durgapur city centroid (sibling geocode_all.json); plant-gate coordinates not published",
+    "source_name": "WB ADDA MPR June 2020 (Asansol-Durgapur Development Authority)",
+    "source_url": "",
+    "as_of": "2020-06-30",
+    "notes": "No effluent figure is published for DVC's Durgapur plants. The ADDA MPR June 2020 lists a \"DVC (1.32 MLD)\" STP/ETP among Durgapur's existing 13.82 MLD STP/ETP capacity \u2014 a CAPACITY, not a flow, and the MPR does not say which DVC plant it belongs to, so it is recorded here, not as an effluent figure. The old Durgapur Thermal Power Station (units 1-2 closed after a 1985 fire; unit 3 retired Oct 2016; unit 4, 210 MW, retired Dec 2022) no longer operates; the operating plant is the Durgapur Steel Thermal Power Station (2x500 MW, commissioned May 2012 and Mar 2013). Once-through cooling water, if any, is thermal water, not trade effluent."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.3380425,
+     23.5350475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Durgapur Projects Ltd (DPL) Thermal Power Station, Durgapur",
+    "industry_type": "thermal power station with coke oven batteries, by-product plant and coal washery (WBPDCL subsidiary since 2019)",
+    "town": "Durgapur",
+    "state": "West Bengal",
+    "drain_name": "",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Durgapur city centroid (sibling geocode_all.json); plant-gate coordinates not published",
+    "source_name": "WB ADDA MPR June 2020 (Asansol-Durgapur Development Authority)",
+    "source_url": "",
+    "as_of": "2020-06-30",
+    "notes": "No effluent figure is published for DPL. The ADDA MPR June 2020 lists a \"DPL (5 MLD)\" STP/ETP among Durgapur's existing 13.82 MLD STP/ETP capacity \u2014 a CAPACITY, not a flow. DPL (established 1958, now a WBPDCL subsidiary) runs coke oven batteries, a by-product plant, a coal washery and thermal units (110 + 300 + 250 MW operating), plus a water works treating DVC water from Durgapur Barrage. Once-through cooling water, if any, is thermal water, not trade effluent."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.3380425,
+     23.5350475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Piparwar Ashoka OCP mine water, Piparwar (CCL)",
+    "industry_type": "coal mine \u2014 open-cast project, mine water",
+    "town": "Piparwar",
+    "state": "Jharkhand",
+    "drain_name": "Damodar",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Piparwar centroid (work/geocode_drains_damodar.json: CHP Piparwar, Tandwa, Chatra); plant-gate coordinates not published",
+    "source_name": "JSPCB, Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018), industrial effluent tables",
+    "source_url": "https://www.readkong.com/page/action-plan-for-rejuvenation-of-damodar-river-in-jharkhand-4667456",
+    "as_of": "2019",
+    "notes": "JSPCB industrial effluent table for the Damodar lists Piparwar Ashoka OCP mine water discharge as \"Not Known\" \u2014 the row records the unit's existence and its discharge route; no figure is invented. Same discharge is rowed in drains.csv as an industrial drain (flow in flow_raw only, no BOD load assigned); do NOT add this figure to any drains total."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0525323,
+     23.7353878
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bachara Underground mine water, Bachra (CCL)",
+    "industry_type": "coal mine \u2014 underground, mine water",
+    "town": "Bachra",
+    "state": "Jharkhand",
+    "drain_name": "Damodar",
+    "effluent_mld": 0.8,
+    "effluent_source": "Reported discharge (mine water) in the JSPCB action plan; the plan does not state whether the figure is measured or estimated \u2014 it is not a measured discharge and carries no BOD load",
+    "coord_status": "Bachra centroid (work/geocode_drains_damodar.json: Bachra, Keredari, Hazaribagh \u2014 the sibling drains file uses the same point); plant-gate coordinates not published",
+    "source_name": "JSPCB, Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018), industrial effluent tables",
+    "source_url": "https://www.readkong.com/page/action-plan-for-rejuvenation-of-damodar-river-in-jharkhand-4667456",
+    "as_of": "2019",
+    "notes": "JSPCB industrial effluent table for the Damodar: Bachara Underground mine water, 800 KLD max (min not known). Same discharge is rowed in drains.csv as an industrial drain (flow in flow_raw only, no BOD load assigned); do NOT add this figure to any drains total."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0711288,
+     23.6905539
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Urimari Birsa OCP mine water, Urimari (CCL)",
+    "industry_type": "coal mine \u2014 open-cast project, mine water",
+    "town": "Urimari",
+    "state": "Jharkhand",
+    "drain_name": "Damodar",
+    "effluent_mld": 0.4,
+    "effluent_source": "Reported discharge (mine water) in the JSPCB action plan; the plan does not state whether the figure is measured or estimated \u2014 it is not a measured discharge and carries no BOD load",
+    "coord_status": "Urimari centroid (work/geocode_drains_damodar.json: Urimari, Barkagaon, Hazaribagh); plant-gate coordinates not published",
+    "source_name": "JSPCB, Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018), industrial effluent tables",
+    "source_url": "https://www.readkong.com/page/action-plan-for-rejuvenation-of-damodar-river-in-jharkhand-4667456",
+    "as_of": "2019",
+    "notes": "JSPCB industrial effluent table for the Damodar: Urimari Birsa OCP mine water, 400 KLD max / 300 KLD min \u2014 the MAX is used here and the min is recorded in this note. Same discharge is rowed in drains.csv as an industrial drain (flow in flow_raw only, no BOD load assigned); do NOT add this figure to any drains total."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3146643,
+     23.6922488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Urimari OCP mine water, Urimari (CCL)",
+    "industry_type": "coal mine \u2014 open-cast project, mine water",
+    "town": "Urimari",
+    "state": "Jharkhand",
+    "drain_name": "Damodar",
+    "effluent_mld": 0.4,
+    "effluent_source": "Reported discharge (mine water) in the JSPCB action plan; the plan does not state whether the figure is measured or estimated \u2014 it is not a measured discharge and carries no BOD load",
+    "coord_status": "Urimari centroid (work/geocode_drains_damodar.json: Urimari, Barkagaon, Hazaribagh); plant-gate coordinates not published",
+    "source_name": "JSPCB, Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018), industrial effluent tables",
+    "source_url": "https://www.readkong.com/page/action-plan-for-rejuvenation-of-damodar-river-in-jharkhand-4667456",
+    "as_of": "2019",
+    "notes": "JSPCB industrial effluent table for the Damodar: Urimari OCP mine water, 400 KLD (min not known). A separate JSPCB sewer-drain row for Urimari Colliery (200 KLD) is a different flow (colliery sewage) and is rowed in drains.csv, not here. Same discharge is rowed in drains.csv as an industrial drain (flow in flow_raw only, no BOD load assigned); do NOT add this figure to any drains total."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3146643,
+     23.6922488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Karma OCP mine water, Karma (CCL)",
+    "industry_type": "coal mine \u2014 open-cast project, mine water",
+    "town": "Karma",
+    "state": "Jharkhand",
+    "drain_name": "Damodar",
+    "effluent_mld": 0.624,
+    "effluent_source": "Reported discharge (mine water) in the JSPCB action plan; the plan does not state whether the figure is measured or estimated \u2014 it is not a measured discharge and carries no BOD load",
+    "coord_status": "Karma has no Nominatim hit (the bare hit is a wrong place in Godda district, 25.15, 87.48); plotted at the Urimari centroid, the nearest geocoded colliery locality in the same Barkagaon coalfield \u2014 same fallback as the drains file; plant-gate coordinates not published",
+    "source_name": "JSPCB, Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018), industrial effluent tables",
+    "source_url": "https://www.readkong.com/page/action-plan-for-rejuvenation-of-damodar-river-in-jharkhand-4667456",
+    "as_of": "2019",
+    "notes": "JSPCB industrial effluent table for the Damodar: Karma OCP mine water, 624 KLD (min not known). Same discharge is rowed in drains.csv as an industrial drain (flow in flow_raw only, no BOD load assigned); do NOT add this figure to any drains total."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3146643,
+     23.6922488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Giddi \"A\" mine water, Giddi (CCL)",
+    "industry_type": "coal mine \u2014 mine water",
+    "town": "Giddi",
+    "state": "Jharkhand",
+    "drain_name": "Damodar",
+    "effluent_mld": 1.05,
+    "effluent_source": "Reported discharge (mine water) in the JSPCB action plan; the plan does not state whether the figure is measured or estimated \u2014 it is not a measured discharge and carries no BOD load",
+    "coord_status": "Giddi has no Nominatim hit; plotted at the Urimari centroid, the nearest geocoded colliery locality in the same Barkagaon coalfield \u2014 same fallback as the drains file; plant-gate coordinates not published",
+    "source_name": "JSPCB, Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018), industrial effluent tables",
+    "source_url": "https://www.readkong.com/page/action-plan-for-rejuvenation-of-damodar-river-in-jharkhand-4667456",
+    "as_of": "2019",
+    "notes": "JSPCB industrial effluent table for the Damodar: Giddi \"A\" mine water, 1,050 KLD (min not known). A separate JSPCB sewer-drain row for Giddi Colliery (1,525 KLD) is a different flow (colliery sewage) and is rowed in drains.csv, not here. Same discharge is rowed in drains.csv as an industrial drain (flow in flow_raw only, no BOD load assigned); do NOT add this figure to any drains total."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3146643,
+     23.6922488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Giddi \"C\" mine water, Giddi (CCL)",
+    "industry_type": "coal mine \u2014 mine water",
+    "town": "Giddi",
+    "state": "Jharkhand",
+    "drain_name": "Damodar",
+    "effluent_mld": 0.3,
+    "effluent_source": "Reported discharge (mine water) in the JSPCB action plan; the plan does not state whether the figure is measured or estimated \u2014 it is not a measured discharge and carries no BOD load",
+    "coord_status": "Giddi has no Nominatim hit; plotted at the Urimari centroid, the nearest geocoded colliery locality in the same Barkagaon coalfield \u2014 same fallback as the drains file; plant-gate coordinates not published",
+    "source_name": "JSPCB, Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018), industrial effluent tables",
+    "source_url": "https://www.readkong.com/page/action-plan-for-rejuvenation-of-damodar-river-in-jharkhand-4667456",
+    "as_of": "2019",
+    "notes": "JSPCB industrial effluent table for the Damodar: Giddi \"C\" mine water, 300 KLD (min not known). Same discharge is rowed in drains.csv as an industrial drain (flow in flow_raw only, no BOD load assigned); do NOT add this figure to any drains total."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3146643,
+     23.6922488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Religarha OCP mine water, Religarha (CCL)",
+    "industry_type": "coal mine \u2014 open-cast project, mine water",
+    "town": "Religarha",
+    "state": "Jharkhand",
+    "drain_name": "Damodar",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Religarha has no Nominatim hit; plotted at the Urimari centroid, the nearest geocoded colliery locality in the same Barkagaon coalfield \u2014 same fallback as the drains file; plant-gate coordinates not published",
+    "source_name": "JSPCB, Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018), industrial effluent tables",
+    "source_url": "https://www.readkong.com/page/action-plan-for-rejuvenation-of-damodar-river-in-jharkhand-4667456",
+    "as_of": "2019",
+    "notes": "JSPCB industrial effluent table for the Damodar lists Religarha OCP mine water discharge as \"Not Known\" \u2014 the row records the unit's existence and its discharge route; no figure is invented. Same discharge is rowed in drains.csv as an industrial drain (flow in flow_raw only, no BOD load assigned); do NOT add this figure to any drains total."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3146643,
+     23.6922488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rajrappa OCP mine water, Rajrappa (CCL)",
+    "industry_type": "coal mine \u2014 open-cast project, mine water",
+    "town": "Rajrappa",
+    "state": "Jharkhand",
+    "drain_name": "Damodar",
+    "effluent_mld": 0.05,
+    "effluent_source": "Reported discharge (mine water) in the JSPCB action plan; the plan does not state whether the figure is measured or estimated \u2014 it is not a measured discharge and carries no BOD load",
+    "coord_status": "Rajrappa centroid (sibling geocode_all.json); plant-gate coordinates not published",
+    "source_name": "JSPCB, Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018), industrial effluent tables",
+    "source_url": "https://www.readkong.com/page/action-plan-for-rejuvenation-of-damodar-river-in-jharkhand-4667456",
+    "as_of": "2019",
+    "notes": "JSPCB industrial effluent table for the Damodar: Rajrappa OCP mine water, 50 KLD (min not known). A separate JSPCB sewer-drain row for Rajrappa Colony (CCL) (1,500 KLD) is a different flow (colony sewage) and is rowed in drains.csv, not here. Same discharge is rowed in drains.csv as an industrial drain (flow in flow_raw only, no BOD load assigned); do NOT add this figure to any drains total."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.7105362,
+     23.6320271
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sayal \"D\" OCP, Sayal (CCL)",
+    "industry_type": "coal mine \u2014 open-cast project, mine water",
+    "town": "Sayal",
+    "state": "Jharkhand",
+    "drain_name": "Nalkari (tributary of the Damodar)",
+    "effluent_mld": 4.86,
+    "effluent_source": "Reported discharge (mine water) in the JSPCB action plan; the plan does not state whether the figure is measured or estimated \u2014 it is not a measured discharge and carries no BOD load",
+    "coord_status": "Sayal centroid (work/geocode_drains_damodar.json: Sayal, Patratu, Ramgarh); plant-gate coordinates not published",
+    "source_name": "JSPCB, Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018), industrial effluent tables",
+    "source_url": "https://www.readkong.com/page/action-plan-for-rejuvenation-of-damodar-river-in-jharkhand-4667456",
+    "as_of": "2019",
+    "notes": "JSPCB industrial effluent table for the Nalkari: Sayal \"D\" OCP, 4,860 KLD (min not known) \u2014 the largest single mine-water figure in the basin. Same discharge is rowed in drains.csv as an industrial drain (flow in flow_raw only, no BOD load assigned); do NOT add this figure to any drains total."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3230753,
+     23.6867445
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sayunda \"D\" mine water, Saunda (CCL)",
+    "industry_type": "coal mine \u2014 mine water",
+    "town": "Saunda",
+    "state": "Jharkhand",
+    "drain_name": "Nalkari (tributary of the Damodar)",
+    "effluent_mld": 2.43,
+    "effluent_source": "Reported discharge (mine water) in the JSPCB action plan; the plan does not state whether the figure is measured or estimated \u2014 it is not a measured discharge and carries no BOD load",
+    "coord_status": "\"Sayunda\" has no Nominatim hit; plotted at the Saunda centroid (work/geocode_drains_damodar.json: Saunda, Patratu, Ramgarh) \u2014 the JSPCB sewer table spells the same locality \"Saunda\"; plant-gate coordinates not published",
+    "source_name": "JSPCB, Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018), industrial effluent tables",
+    "source_url": "https://www.readkong.com/page/action-plan-for-rejuvenation-of-damodar-river-in-jharkhand-4667456",
+    "as_of": "2019",
+    "notes": "JSPCB industrial effluent table for the Nalkari: Sayunda \"D\" mine water, 2,430 KLD (min not known). Same discharge is rowed in drains.csv as an industrial drain (flow in flow_raw only, no BOD load assigned); do NOT add this figure to any drains total."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.326932,
+     23.6645525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bhurkhunda Colliery, Bhurkunda (CCL)",
+    "industry_type": "coal mine \u2014 colliery",
+    "town": "Bhurkunda",
+    "state": "Jharkhand",
+    "drain_name": "Nalkari (tributary of the Damodar)",
+    "effluent_mld": 0.032,
+    "effluent_source": "Reported discharge (mine water) in the JSPCB action plan; the plan does not state whether the figure is measured or estimated \u2014 it is not a measured discharge and carries no BOD load",
+    "coord_status": "Bhurkunda centroid (sibling geocode_all.json: \"Bhurkunda, Ramgarh, Jharkhand\", 23.6573383, 85.351855 \u2014 the bare \"Bhurkunda\" hit is a wrong place in Sahibganj district, 174 km away, and is NOT used); plant-gate coordinates not published",
+    "source_name": "JSPCB, Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018), industrial effluent tables",
+    "source_url": "https://www.readkong.com/page/action-plan-for-rejuvenation-of-damodar-river-in-jharkhand-4667456",
+    "as_of": "2019",
+    "notes": "JSPCB industrial effluent table for the Nalkari: Bhurkhunda Colliery, 32 KLD (min not known). A separate JSPCB sewer-drain row for Bhurkhunda Colliery (312 KLD) is a different flow (colliery sewage) and is rowed in drains.csv, not here. Same discharge is rowed in drains.csv as an industrial drain (flow in flow_raw only, no BOD load assigned); do NOT add this figure to any drains total."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.351855,
+     23.6573383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Moonidih Coal Washery (BCCL), Moonidih",
+    "industry_type": "coal washery",
+    "town": "Moonidih",
+    "state": "Jharkhand",
+    "drain_name": "Damodar (washery effluent; the paper does not name the receiving drain)",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Published GPS from the washery-effluent paper (23.74180 N, 86.28160 E); NOT a town centroid and NOT plant-gate coordinates \u2014 the paper calls it the washery sampling site",
+    "source_name": "Studies on physico-chemical parameters of the two coal washeries effluent near Damodar River of district Bokaro, Jharkhand, The Bioscan 19(2): 122-130, 2024",
+    "source_url": "https://www.slideshare.net/slideshow/studies-on-physico-chemical-parameters-of-the-two-coal-washeries-effluent/272321171",
+    "as_of": "2024-10-01",
+    "notes": "No discharge volume is published for Moonidih washery, so no effluent figure is given. What the paper publishes (monthly sampling Nov 2021-Oct 2022): effluent BOD 1.84 mg/l, DO 6.47 mg/l, TDS 776.07 mg/l, turbidity 29.55 NTU, sulphate 55.0 mg/l, nitrate 8.24 mg/l, chloride 78.38 mg/l; WQI 77.59 (\"very poor\" quality). A 2009 Lok Sabha answer states all CCL/BCCL washeries were converted to closed circuit with \"no effluent being discharged without treatment into the feeder nallahs\" \u2014 the paper's sampling of washery effluent shows effluent exists to sample; the discharged volume remains unpublished."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.2816,
+     23.7418
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dugda Coal Washery (BCCL), Dugda",
+    "industry_type": "coal washery",
+    "town": "Dugda",
+    "state": "Jharkhand",
+    "drain_name": "Damodar (washery effluent; the paper does not name the receiving drain)",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Published GPS from the washery-effluent paper (23.73760 N, 86.1512 E); NOT a town centroid and NOT plant-gate coordinates \u2014 the paper calls it the washery sampling site",
+    "source_name": "Studies on physico-chemical parameters of the two coal washeries effluent near Damodar River of district Bokaro, Jharkhand, The Bioscan 19(2): 122-130, 2024; NGT OA 200/2014 affidavit of Jharkhand, 27.11.2025 \u2014 list of major industrial units (Bokaro)",
+    "source_url": "https://www.slideshare.net/slideshow/studies-on-physico-chemical-parameters-of-the-two-coal-washeries-effluent/272321171",
+    "as_of": "2024-10-01",
+    "notes": "No discharge volume is published for Dugda washery, so no effluent figure is given. Paper (monthly sampling Nov 2021-Oct 2022): effluent BOD 1.83 mg/l, DO 6.17 mg/l, TDS 656.70 mg/l, turbidity 24.43 NTU, sulphate 56.31 mg/l, nitrate 7.21 mg/l, chloride 72.49 mg/l; WQI 55.19 (\"poor\" quality). NGT affidavit list: washed power coal 15,000 MT/month, washed coal 12,000 MT/month, slurry 3,000 MT/month; water pollution control \"Slurry Settling pond with re-circulation system\"."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1512,
+     23.7376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chasnalla Coal Washery (SAIL IISCO), Chasnalla",
+    "industry_type": "coal washery",
+    "town": "Chasnalla",
+    "state": "Jharkhand",
+    "drain_name": "",
+    "effluent_mld": "",
+    "effluent_source": "",
+    "coord_status": "Chasnalla centroid (Nominatim: SAIL Chasnalla ADM Building, Baliapur, Dhanbad; work/geocode_industries_damodar.json); plant-gate coordinates not published",
+    "source_name": "UD&HD Department report in NGT OA 200/2014 (M.C. Mehta Vs Union of India) \u2014 lists \"M/s. Chasnalla Coal Washery, SAIL (IISCO), Dhanbad\"",
+    "source_url": "",
+    "as_of": "2025-11-27",
+    "notes": "No effluent figure or discharge route is published for Chasnalla washery. It is named in the UD&HD NGT OA 200/2014 report's industry list for the Dhanbad area; the 2009 Lok Sabha answer on BCCL/CCL washeries (closed-circuit conversion, no untreated discharge to feeder nallahs) is the only published statement on washery discharge practice in the basin, and it gives no per-washery volume."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.4455976,
+     23.6646976
+    ]
+   }
+  }
+ ]
+}

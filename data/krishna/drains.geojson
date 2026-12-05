@@ -1,0 +1,1193 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sheri Nalla",
+    "town": "Sangli",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 27 MLD, length 2.60 km, width 2.5 m, depth 2.5 m (Table 8); BOD avg. 33 mg/l, COD avg. 106 mg/l (Table 9). Outfall near Vasantdada Patil Samadhi, Sangli. The nalla was plugged and its effluent pumped and disposed downstream of the K.T. weir (IJSR study, Sangli-Haripur stretch) \u2014 still untreated discharge to the river, so Untapped. [plotted at GPS published in Sangli case study: 16\u00b050'54.01\"N 74\u00b039'12.87\"E]",
+    "flow_mld": 27.0,
+    "bod_load_tpd": 0.89,
+    "bod_mg_l": 33.0,
+    "cod_mg_l": 106.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.653575,
+     16.8483361
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sidharth Nagar Nalla",
+    "town": "Sangli",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 5 MLD, length 0.30 km, width 0.5 m, depth 0.5 m (Table 8); BOD 92 mg/l, COD 224 mg/l (Table 9). Outfall downstream of Sangliwadi Bandhara. [plotted at Sangli]",
+    "flow_mld": 5.0,
+    "bod_load_tpd": 0.46,
+    "bod_mg_l": 92.0,
+    "cod_mg_l": 224.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.5867654,
+     17.1726928
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Haripur Nalla",
+    "town": "Sangli",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 20 MLD, length 0.74 km, width 2.5 m, depth 2.0 m (Table 8); BOD avg. 30 mg/l, COD avg. 109 mg/l (Table 9). Outfall downstream of Sangliwadi Bandhara, at Haripur. [plotted at Haripur]",
+    "flow_mld": 20.0,
+    "bod_load_tpd": 0.6,
+    "bod_mg_l": 30.0,
+    "cod_mg_l": 109.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.5374654,
+     16.8475241
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Miraj Nalla",
+    "town": "Miraj",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 20 MLD, length 10.00 km, width 4.0 m, depth 4.0 m (Table 8); BOD avg. 43 mg/l, COD avg. 140 mg/l (Table 9). Outfall near Miraj Ghat. [plotted at Miraj]",
+    "flow_mld": 20.0,
+    "bod_load_tpd": 0.86,
+    "bod_mg_l": 43.0,
+    "cod_mg_l": 140.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.7108947,
+     16.8585161
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mhaishal Nalla",
+    "town": "Mhaishal",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.2 MLD, length 0.97 km, width 0.5 m, depth 0.5 m (Table 8); BOD 60 mg/l, COD 208 mg/l (Table 9). At Mhaishal, Tal. Miraj. [plotted at Mhaisal]",
+    "flow_mld": 0.2,
+    "bod_load_tpd": 0.01,
+    "bod_mg_l": 60.0,
+    "cod_mg_l": 208.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.703936,
+     16.7464156
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dhavali Nalla",
+    "town": "Dhavali",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.5 MLD, length 3.00 km, width 0.6 m, depth 0.6 m (Table 8); BOD 4 mg/l, COD 20 mg/l (Table 9). Near Dhavali village, Tal. Miraj. [plotted at Dhavali \u2014 Nominatim hit is a road name in Miraj, approximate]",
+    "flow_mld": 0.5,
+    "bod_load_tpd": 0.0,
+    "bod_mg_l": 4.0,
+    "cod_mg_l": 20.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.6498675,
+     16.8084961
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dhamani Nalla",
+    "town": "Dhamni",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1.0 MLD, length 3.70 km, width 0.6 m, depth 0.8 m (Table 8); BOD 5 mg/l, COD 32 mg/l (Table 9). At Dhamni, Tal. Miraj. [plotted at Dhamani \u2014 Nominatim hit is a road name in Miraj, approximate]",
+    "flow_mld": 1.0,
+    "bod_load_tpd": 0.01,
+    "bod_mg_l": 5.0,
+    "cod_mg_l": 32.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.578496,
+     16.8279195
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Padmale-Mouje Disgraj Nalla",
+    "town": "Padmale",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 2.5 MLD, length 8.00 km, width 1.0 m, depth 0.8 m (Table 8); BOD 3 mg/l, COD 12 mg/l (Table 9). Between Padmale and Mouje Digraj. [plotted at Padmale]",
+    "flow_mld": 2.5,
+    "bod_load_tpd": 0.01,
+    "bod_mg_l": 3.0,
+    "cod_mg_l": 12.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.5437866,
+     16.8913752
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Brahmnal Nalla",
+    "town": "Brahmnal",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1.5 MLD, length 6.00 km, width 1.0 m, depth 1.0 m (Table 8); BOD 3 mg/l, COD 12 mg/l (Table 9). At Brahmnal, Tal. Palus. [plotted at Bramhanal]",
+    "flow_mld": 1.5,
+    "bod_load_tpd": 0.0,
+    "bod_mg_l": 3.0,
+    "cod_mg_l": 12.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.51123,
+     16.9431239
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sukhawadi Nalla",
+    "town": "Sukhawadi",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.8 MLD, length 1.60 km, width 1.0 m, depth 1.0 m (Table 8); BOD 4 mg/l, COD 16 mg/l (Table 9). At Sukhawadi, Tal. Palus. [plotted at Sukhawadi]",
+    "flow_mld": 0.8,
+    "bod_load_tpd": 0.0,
+    "bod_mg_l": 4.0,
+    "cod_mg_l": 16.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.5593839,
+     16.8720649
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sarali Nalla",
+    "town": "Chopadewadi",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1.5 MLD, length 3.40 km, width 1.0 m, depth 2.0 m (Table 8); BOD 3 mg/l, COD 12 mg/l (Table 9). Near Chopdewadi, Tal. Palus. [plotted at Palus \u2014 Chopadewadi not found in Nominatim]",
+    "flow_mld": 1.5,
+    "bod_load_tpd": 0.0,
+    "bod_mg_l": 3.0,
+    "cod_mg_l": 12.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1268372,
+     16.264932
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bhilawadi Nalla",
+    "town": "Bhilawadi",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1.0 MLD, length 3.80 km, width 1.5 m, depth 1.0 m (Table 8); BOD 4 mg/l, COD 20 mg/l (Table 9). At Bhilawadi, Tal. Palus. [plotted at Bhilawadi]",
+    "flow_mld": 1.0,
+    "bod_load_tpd": 0.0,
+    "bod_mg_l": 4.0,
+    "cod_mg_l": 20.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.5155173,
+     17.0080619
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Anugdewadi Nalla",
+    "town": "Anugdewadi",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.3 MLD, length 2.30 km, width 2.0 m, depth 3.0 m (Table 8); BOD 3 mg/l, COD 16 mg/l (Table 9). At Anugdewadi, Tal. Palus. [plotted at Palus \u2014 Anugdewadi not found in Nominatim] [plotted at Palus \u2014 village not found in Nominatim]",
+    "flow_mld": 0.3,
+    "bod_load_tpd": 0.0,
+    "bod_mg_l": 3.0,
+    "cod_mg_l": 16.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.4365833,
+     17.0449956
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dudhondi Nalla",
+    "town": "Dudhondi",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1.0 MLD, length 7.30 km, width 1.5 m, depth 1.0 m (Table 8); BOD 5 mg/l, COD 28 mg/l (Table 9). Near Dudhondi, Tal. Palus. [plotted at Dudhondi]",
+    "flow_mld": 1.0,
+    "bod_load_tpd": 0.01,
+    "bod_mg_l": 5.0,
+    "cod_mg_l": 28.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.3841362,
+     17.0990794
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Takari Nalla",
+    "town": "Takari",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1.0 MLD, length 1.50 km, width 2.0 m, depth 1.5 m (Table 8); BOD 3 mg/l, COD 16 mg/l (Table 9). Near pumping station, Takari, Tal. Walwa. [plotted at Takari]",
+    "flow_mld": 1.0,
+    "bod_load_tpd": 0.0,
+    "bod_mg_l": 3.0,
+    "cod_mg_l": 16.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.3564343,
+     17.1335316
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dudhari Nalla",
+    "town": "Dudhari",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.5 MLD, length 2.80 km, width 2.0 m, depth 1.0 m (Table 8); BOD 3 mg/l, COD 12 mg/l (Table 9). At Dudhari village, Tal. Walwa. [plotted at Walwa \u2014 Dudhari not found in Nominatim] [plotted at Walwa \u2014 village not found in Nominatim]",
+    "flow_mld": 0.5,
+    "bod_load_tpd": 0.0,
+    "bod_mg_l": 3.0,
+    "cod_mg_l": 12.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2806334,
+     17.0196483
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rethareharnax Nalla",
+    "town": "Rethareharnax",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.4 MLD, length 0.70 km, width 1.0 m, depth 1.0 m (Table 8); BOD 4 mg/l, COD 16 mg/l (Table 9). At Rathareharnax, Tal. Walwa. [plotted at Walwa \u2014 Rethareharnax not found in Nominatim] [plotted at Walwa \u2014 village not found in Nominatim]",
+    "flow_mld": 0.4,
+    "bod_load_tpd": 0.0,
+    "bod_mg_l": 4.0,
+    "cod_mg_l": 16.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2806334,
+     17.0196483
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Yedemachindra Nalla",
+    "town": "Bicud",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.8 MLD, length 3.00 km, width 1.0 m, depth 1.0 m (Table 8); BOD 5 mg/l, COD 20 mg/l (Table 9). Near Bicud, Tal. Walwa. [plotted at Bichud]",
+    "flow_mld": 0.8,
+    "bod_load_tpd": 0.0,
+    "bod_mg_l": 5.0,
+    "cod_mg_l": 20.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.3032193,
+     17.1313375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Narshingpur Nalla",
+    "town": "Narshingpur",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.3 MLD, length 0.20 km, width 1.0 m, depth 1.0 m (Table 8); BOD 180 mg/l, COD 592 mg/l (Table 9) \u2014 the highest BOD in the table after Kasabe Digraj, suggesting industrial influence; MPCB does not attribute a source. At Narshingpur, Tal. Walwa. [plotted at Walwa \u2014 Narshingpur not found in Nominatim] [plotted at Walwa \u2014 village not found in Nominatim]",
+    "flow_mld": 0.3,
+    "bod_load_tpd": 0.05,
+    "bod_mg_l": 180.0,
+    "cod_mg_l": 592.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2806334,
+     17.0196483
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kasegaon Nalla",
+    "town": "Kasegaon",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1.0 MLD, length 10.00 km, width 1.0 m, depth 2.5 m (Table 8); BOD 3 mg/l, COD 12 mg/l (Table 9). Near Malked village, Tal. Walwa. [plotted at Kasegaon]",
+    "flow_mld": 1.0,
+    "bod_load_tpd": 0.0,
+    "bod_mg_l": 3.0,
+    "cod_mg_l": 12.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1866897,
+     17.1260345
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bahe Nalla",
+    "town": "Bahe",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 3.5 MLD, length 12.00 km, width 2.5 m, depth 2.0 m (Table 8); BOD 5 mg/l, COD 12 mg/l (Table 9). At Bahe, Tal. Walwa. [plotted at Bahe]",
+    "flow_mld": 3.5,
+    "bod_load_tpd": 0.02,
+    "bod_mg_l": 5.0,
+    "cod_mg_l": 12.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2800617,
+     17.1100514
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Farnewadi Nalla",
+    "town": "Farnewadi",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 2.0 MLD, length 6.00 km, width 1.5 m, depth 2.5 m (Table 8); BOD 8 mg/l, COD 40 mg/l (Table 9). Between Farnewadi and Borgaon, Tal. Walwa. [plotted at Farnewadi]",
+    "flow_mld": 2.0,
+    "bod_load_tpd": 0.02,
+    "bod_mg_l": 8.0,
+    "cod_mg_l": 40.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.3133773,
+     17.0933496
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Borgaon Nalla",
+    "town": "Borgaon",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1.0 MLD, length 1.20 km, width 1.5 m, depth 2.5 m (Table 8); BOD 10 mg/l, COD 44 mg/l (Table 9). At Borgaon, Tal. Walwa. [plotted at Borgaon]",
+    "flow_mld": 1.0,
+    "bod_load_tpd": 0.01,
+    "bod_mg_l": 10.0,
+    "cod_mg_l": 44.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.3271688,
+     17.0893417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hal Nalla",
+    "town": "Walwa",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 3.8 MLD, length 6.70 km, width 2.5 m, depth 2.5 m (Table 8); BOD 12 mg/l, COD 18 mg/l (Table 9). At Walwa, Tal. Walwa. [plotted at Walwa]",
+    "flow_mld": 3.8,
+    "bod_load_tpd": 0.05,
+    "bod_mg_l": 12.0,
+    "cod_mg_l": 18.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2806334,
+     17.0196483
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nagthane Nalla",
+    "town": "Nagthane",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1.0 MLD, length 9.60 km, width 2.5 m, depth 2.0 m (Table 8); BOD 3.4 mg/l, COD 16.0 mg/l (Table 9). At Nagthane, Tal. Palus. [plotted at Nagthane]",
+    "flow_mld": 1.0,
+    "bod_load_tpd": 0.0,
+    "bod_mg_l": 3.4,
+    "cod_mg_l": 16.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.4031262,
+     17.0254266
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mardwadi Nalla",
+    "town": "Mardwadi",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 1.5 MLD, length 6.00 km, width 1.5 m, depth 1.0 m (Table 8); BOD 52 mg/l, COD 188 mg/l (Table 9). Near Mardwadi village, Tal. Walwa. [plotted at Walwa \u2014 Mardwadi not found in Nominatim] [plotted at Walwa \u2014 village not found in Nominatim]",
+    "flow_mld": 1.5,
+    "bod_load_tpd": 0.08,
+    "bod_mg_l": 52.0,
+    "cod_mg_l": 188.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2806334,
+     17.0196483
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tung Nalla",
+    "town": "Tung",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.5 MLD, length 1.00 km, width 1.0 m, depth 1.0 m (Table 8); BOD 5 mg/l, COD 20 mg/l (Table 9). At Tung, Tal. Miraj. [plotted at Tung]",
+    "flow_mld": 0.5,
+    "bod_load_tpd": 0.0,
+    "bod_mg_l": 5.0,
+    "cod_mg_l": 20.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.4802024,
+     16.9306307
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kasabe Digraj Nalla",
+    "town": "Kasabe Digraj",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Discharge 0.5 MLD, length 0.80 km, width 0.5 m, depth 1.0 m (Table 8); BOD 190 mg/l, COD 828 mg/l (Table 9) \u2014 the highest BOD/COD in the table, suggesting industrial influence; MPCB does not attribute a source. At Kasabe Digraj, Tal. Miraj. [plotted at Digraj]",
+    "flow_mld": 0.5,
+    "bod_load_tpd": 0.1,
+    "bod_mg_l": 190.0,
+    "cod_mg_l": 828.0,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.5241022,
+     16.9127864
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Wai Municipal Council Nalla",
+    "town": "Wai",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No discharge published; BOD min 20.0, max 270 mg/l; COD min 60, max 310 mg/l (Table 9). Wai Municipal Council sewage through various nallas, length approx. 1.5 km, width 2.5 m (Table 8). [plotted at Wai]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.9192535,
+     17.9423742
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ranmala Nalla",
+    "town": "Satara",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "Venna",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No discharge published; BOD min 20.0, max 310 mg/l; COD min 70, max 440 mg/l (Table 9). Satara domestic effluent through Ranmala Nalla, length 4.23 km, width 3.5 m (Table 8). Discharges to the Venna river, which joins the Krishna at Karad \u2014 folded in as group Venna, not main stem. [plotted at Satara]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2982781,
+     17.6361289
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Malkapur Municipal Council Nalla",
+    "town": "Malkapur",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No discharge published; BOD min 20, max 300 mg/l; COD min 55, max 280 mg/l (Table 9). Malkapur Municipal Council sewage through nalla, length approx. 1.0 km, width 1.5 m (Table 8). [plotted at Malkapur]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1734616,
+     17.2593488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Podacha Odha",
+    "town": "Karad",
+    "state": "Maharashtra",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No discharge published; BOD min 20.0, max 150 mg/l; COD min 35, max 200 mg/l (Table 9). Karad Municipal Council sewage through Podacha Odha, length 1.4 km, width 2.5 m (Table 8). [plotted at Karad]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Maharashtra Pollution Control Board, Action Plan for Rejuvenation of Polluted Stretch of River Krishna (2019), Tables 8 & 9 (discharge and BOD/COD; monitoring 2016-2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1822147,
+     17.2852127
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rabakavi-Banahatti Nala",
+    "town": "Rabakavi-Banahatti",
+    "state": "Karnataka",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; one of 3 drains identified and monitored on the Asangi-Krishna stretch (listed as 'RabakaviBanahatti at Asangi'). The 9.2 MLD Rabakavi-Banahatti STP was under commissioning in July 2020 and operating by Aug 2022 (Karnataka MPR Aug 2022); per-drain interception is unpublished, so Untapped. [plotted at Jamakhandi \u2014 Rabakavi-Banahatti not found in Nominatim]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Karnataka State Pollution Control Board, Monthly Progress Report, July 2020 (NGT OA 673/2018), Asangi-Krishna stretch (Tamadaddi to Chikkapdasalagi, Bagalkot district)",
+    "as_of": "2020-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.4129474,
+     15.6699137
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Terdal Nala",
+    "town": "Terdal",
+    "state": "Karnataka",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; one of 3 drains identified and monitored on the Asangi-Krishna stretch. A 0.75 MLD STP for Terdal was at DPR stage in Aug 2022. [plotted at Terdal]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Karnataka State Pollution Control Board, Monthly Progress Report, July 2020 (NGT OA 673/2018), Asangi-Krishna stretch (Tamadaddi to Chikkapdasalagi, Bagalkot district)",
+    "as_of": "2020-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.0526166,
+     16.4967904
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jamakhandi Nala",
+    "town": "Jamakhandi",
+    "state": "Karnataka",
+    "source_type": "Domestic",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; one of 3 drains identified and monitored on the Asangi-Krishna stretch. [plotted at Jamakhandi]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Karnataka State Pollution Control Board, Monthly Progress Report, July 2020 (NGT OA 673/2018), Asangi-Krishna stretch (Tamadaddi to Chikkapdasalagi, Bagalkot district)",
+    "as_of": "2020-07"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.2932185,
+     16.5064643
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Budameru Diversion Channel",
+    "town": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "source_type": "Mixed",
+    "river": "Krishna",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 9.2 mg/l (Nov 2017), 9.8 (Oct 2017), 11 (Apr 2017), 5.4 (Oct 2015) at CPCB NWMP station 3051, Budameru canal near bridge at NH-5, Keesarapalli (APPCB NWMP monthly data). Flood-diversion channel, not a municipal drain: carries Budameru water (which skirts Vijayawada's north side) into the Krishna upstream of Prakasam Barrage (AP GO Ms No. 30, 18 Feb 2009). No single BOD value is published, so bod_mg_l is left blank and the monthly values are recorded here. [plotted at Vijayawada \u2014 Keesarapalli not found in Nominatim] [plotted at Vijayawada \u2014 village not found in Nominatim]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB NWMP station 3051 (APPCB NWMP monthly data, Oct 2015 \u2013 Nov 2017); Government of Andhra Pradesh, Irrigation & CAD Dept, G.O.Ms.No. 30, 18 Feb 2009 (Budameru Diversion Channel joins the Krishna)",
+    "as_of": "2017-11"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.6238204,
+     16.5191525
+    ]
+   }
+  }
+ ]
+}

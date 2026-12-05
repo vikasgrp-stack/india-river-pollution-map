@@ -1,0 +1,1391 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Mahabaleshwar",
+    "state": "Maharashtra",
+    "population_2011": 13393,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 89.72,
+    "sex_ratio": 920,
+    "urban_pct": 18.99,
+    "rural_pct": 81.01,
+    "urban_rural_basis": "Satara district, Census 2011 (urban 18.99%)",
+    "livelihoods": "{\"cultivators_pct\": 43.2, \"agricultural_labourers_pct\": 21.9, \"household_industry_pct\": 2.9, \"other_workers_pct\": 31.9, \"basis\": \"Satara district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — cultivators and farm labourers are two-thirds of the district workforce; services and trade about a third.\"}",
+    "mla_name": "Makrand Laxmanrao Jadhav (Patil)",
+    "mla_party": "NCP",
+    "constituency": "Wai",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Maharashtra 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "River source town. Population 13,393 (M Cl, census2011.co.in); Wikipedia 12,737 is the 2001 figure — not used. Area not found (Wikipedia 137.15 km2 unverified as town area — not used). In Wai AC: Mahabaleshwar taluka villages fall in Wai AC (ECI code 256).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.6575799,
+     17.9242764
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Wai",
+    "state": "Maharashtra",
+    "population_2011": 36025,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": 3.63,
+    "population_density_per_sqkm": 9924,
+    "literacy_pct": 88.85,
+    "sex_ratio": 987,
+    "urban_pct": 18.99,
+    "rural_pct": 81.01,
+    "urban_rural_basis": "Satara district, Census 2011 (urban 18.99%)",
+    "livelihoods": "{\"cultivators_pct\": 43.2, \"agricultural_labourers_pct\": 21.9, \"household_industry_pct\": 2.9, \"other_workers_pct\": 31.9, \"basis\": \"Satara district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — cultivators and farm labourers are two-thirds of the district workforce; services and trade about a third.\"}",
+    "mla_name": "Makrand Laxmanrao Jadhav (Patil)",
+    "mla_party": "NCP",
+    "constituency": "Wai",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Maharashtra 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 36,025 (M Cl); literacy 88.85% effective (census2011.co.in). censusindia2011.com town page 791 is Songirwadi CT, not Wai — not used.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.9192535,
+     17.9423742
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Satara",
+    "state": "Maharashtra",
+    "population_2011": 120195,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": 8.15,
+    "population_density_per_sqkm": 14748,
+    "literacy_pct": 92.17,
+    "sex_ratio": 966,
+    "urban_pct": 18.99,
+    "rural_pct": 81.01,
+    "urban_rural_basis": "Satara district, Census 2011 (urban 18.99%)",
+    "livelihoods": "{\"cultivators_pct\": 43.2, \"agricultural_labourers_pct\": 21.9, \"household_industry_pct\": 2.9, \"other_workers_pct\": 31.9, \"basis\": \"Satara district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — cultivators and farm labourers are two-thirds of the district workforce; services and trade about a third.\"}",
+    "mla_name": "Shivendraraje Abhaysinhraje Bhonsle",
+    "mla_party": "BJP",
+    "constituency": "Satara",
+    "mla_election_year": 2024,
+    "mla_source": "ECI-compiled winners (Wikipedia constituency article citing ECI results); absent from the MyNeta winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2 MLA: Satara AC absent from the MyNeta Maharashtra winners table served 27 Nov 2026; winner per ECI-compiled results (Wikipedia 2024 Maharashtra election + IndiaVotes). Population 120,195 (M Cl); Wikipedia 137,283 and prose 120,079 (2001) not used. Coordinates are Wikipedia; the Nominatim point (17.636, 74.298) is wrong — it is Satara Road, east of the town — not used.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.0183,
+     17.6805
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Koregaon",
+    "state": "Maharashtra",
+    "population_2011": 24690,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 13.95,
+    "population_density_per_sqkm": 1770,
+    "literacy_pct": 88.55,
+    "sex_ratio": 969,
+    "urban_pct": 18.99,
+    "rural_pct": 81.01,
+    "urban_rural_basis": "Satara district, Census 2011 (urban 18.99%)",
+    "livelihoods": "{\"cultivators_pct\": 43.2, \"agricultural_labourers_pct\": 21.9, \"household_industry_pct\": 2.9, \"other_workers_pct\": 31.9, \"basis\": \"Satara district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming dominates — cultivators and farm labourers are two-thirds of the district workforce; services and trade about a third.\"}",
+    "mla_name": "Mahesh Sambhajiraje Shinde",
+    "mla_party": "Shiv Sena",
+    "constituency": "Koregaon",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Maharashtra 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 24,690 (CT, M 12,538 / F 12,152). Wikipedia infobox 36,680 and prose 26,987 are wrong/provisional — not used. Area 13.95 km2 (khulee, Census 2011).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1490683,
+     17.6919946
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Karad",
+    "state": "Maharashtra",
+    "population_2011": 53879,
+    "population_basis": "Census 2011 (M Cl)",
+    "area_km2": 2.54,
+    "population_density_per_sqkm": 21212,
+    "literacy_pct": 89.05,
+    "sex_ratio": 986,
+    "urban_pct": 25.49,
+    "rural_pct": 74.51,
+    "urban_rural_basis": "Sangli district, Census 2011 (urban 25.49%)",
+    "livelihoods": "{\"cultivators_pct\": 39.5, \"agricultural_labourers_pct\": 23.9, \"household_industry_pct\": 3.4, \"other_workers_pct\": 33.2, \"basis\": \"Sangli district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is the largest employer; services and trade about a third of workers.\"}",
+    "mla_name": "Manoj Bhimrao Ghorpade",
+    "mla_party": "BJP",
+    "constituency": "Karad North",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Maharashtra 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Effective literacy 89.05% computed from citypopulation.de A7+ counts (43,131 literate of 48,435 aged 7+); censusindia2011.com 80.05% is the crude rate. Population 53,879 (M Cl). Wikipedia 74,355 is town + surrounding villages — not used.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1822147,
+     17.2852127
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Malkapur",
+    "state": "Maharashtra",
+    "population_2011": 31671,
+    "population_basis": "Census 2011 (NP)",
+    "area_km2": 8.7,
+    "population_density_per_sqkm": 3640,
+    "literacy_pct": 88.14,
+    "sex_ratio": 937,
+    "urban_pct": 25.49,
+    "rural_pct": 74.51,
+    "urban_rural_basis": "Sangli district, Census 2011 (urban 25.49%)",
+    "livelihoods": "{\"cultivators_pct\": 39.5, \"agricultural_labourers_pct\": 23.9, \"household_industry_pct\": 3.4, \"other_workers_pct\": 33.2, \"basis\": \"Sangli district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is the largest employer; services and trade about a third of workers.\"}",
+    "mla_name": "Dr Atulbaba Suresh Bhosale",
+    "mla_party": "BJP",
+    "constituency": "Karad South",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Maharashtra 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 31,671 (NP, M 16,352 / F 15,319). Effective literacy 88.14% (census2011.co.in towns list); a DCHB-based paper gives literates 24,762 of 31,671 (crude 78.18%) — not used as effective. Area 8.70 km2 (Nagar Panchayat limit, Geospatial World). censusindia2011.com 9,317 is a ward/part figure — not used. In Karad South AC: a Karad South MLA office post (1 Mar 2026) lists Malkapur among Karad South villages — confirm against the ECI delimitation schedule.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1734616,
+     17.2593488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kirloskarwadi",
+    "state": "Maharashtra",
+    "population_2011": "",
+    "population_basis": "",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": 25.49,
+    "rural_pct": 74.51,
+    "urban_rural_basis": "Sangli district, Census 2011 (urban 25.49%)",
+    "livelihoods": "{\"cultivators_pct\": 39.5, \"agricultural_labourers_pct\": 23.9, \"household_industry_pct\": 3.4, \"other_workers_pct\": 33.2, \"basis\": \"Sangli district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is the largest employer; services and trade about a third of workers.\"}",
+    "mla_name": "Kadam Vishwajit Patangrao",
+    "mla_party": "INC",
+    "constituency": "Palus-Kadegaon",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Maharashtra 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "No Census 2011 population found: a CT in 1981 (pop 20,512, DCHB Sangli 1981) but not among Sangli district’s 7 towns in 2011 — declassified; no 2011 village figure retrieved. Population, literacy, sex ratio and area left blank per the build rules. In Palus-Kadegaon AC (Palus taluk).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.4215602,
+     17.0834306
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Islampur",
+    "state": "Maharashtra",
+    "population_2011": 67391,
+    "population_basis": "Census 2011 (M Cl, Uran Islampur)",
+    "area_km2": 40.42,
+    "population_density_per_sqkm": 1667,
+    "literacy_pct": 87.88,
+    "sex_ratio": 957,
+    "urban_pct": 25.49,
+    "rural_pct": 74.51,
+    "urban_rural_basis": "Sangli district, Census 2011 (urban 25.49%)",
+    "livelihoods": "{\"cultivators_pct\": 39.5, \"agricultural_labourers_pct\": 23.9, \"household_industry_pct\": 3.4, \"other_workers_pct\": 33.2, \"basis\": \"Sangli district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is the largest employer; services and trade about a third of workers.\"}",
+    "mla_name": "Jayant Rajaram Patil",
+    "mla_party": "NCP-Sharadchandra Pawar",
+    "constituency": "Islampur",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Maharashtra 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode (Uran Ishwarpur)",
+    "notes": "Population 67,391 (M Cl, Uran Islampur). Area 40.42 km2.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2661719,
+     17.0502198
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sangli",
+    "state": "Maharashtra",
+    "population_2011": 502793,
+    "population_basis": "Census 2011 (Sangli-Miraj-Kupwad M Corp)",
+    "area_km2": 118.2,
+    "population_density_per_sqkm": 4254,
+    "literacy_pct": 85.91,
+    "sex_ratio": 982,
+    "urban_pct": 25.49,
+    "rural_pct": 74.51,
+    "urban_rural_basis": "Sangli district, Census 2011 (urban 25.49%)",
+    "livelihoods": "{\"cultivators_pct\": 39.5, \"agricultural_labourers_pct\": 23.9, \"household_industry_pct\": 3.4, \"other_workers_pct\": 33.2, \"basis\": \"Sangli district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is the largest employer; services and trade about a third of workers.\"}",
+    "mla_name": "Dhananjay Hari Gadgil",
+    "mla_party": "BJP",
+    "constituency": "Sangli",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Maharashtra 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Population 502,793 (Sangli-Miraj-Kupwad M Corp). UA 513,961 not used. Wikipedia infobox 502,697 is provisional — not used. Area 118.2 km2. Coordinates are Wikipedia; the Nominatim point (17.173, 74.587) is ~35 km north of the city — not used.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.5631,
+     16.8544
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Madhavnagar",
+    "state": "Maharashtra",
+    "population_2011": 11168,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": 2.59,
+    "population_density_per_sqkm": 4312,
+    "literacy_pct": 86.88,
+    "sex_ratio": 966,
+    "urban_pct": 25.49,
+    "rural_pct": 74.51,
+    "urban_rural_basis": "Sangli district, Census 2011 (urban 25.49%)",
+    "livelihoods": "{\"cultivators_pct\": 39.5, \"agricultural_labourers_pct\": 23.9, \"household_industry_pct\": 3.4, \"other_workers_pct\": 33.2, \"basis\": \"Sangli district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is the largest employer; services and trade about a third of workers.\"}",
+    "mla_name": "Dr. Suresh(Bhau) Dagadu Khade",
+    "mla_party": "BJP",
+    "constituency": "Miraj (SC)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Maharashtra 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 11,168 (CT). In Miraj AC: the 1974 gazette lists Madhavnagar (Urban Area) in Miraj constituency; the 2008 delimitation schedule excerpt names Miraj AC’s revenue circles without naming Madhavnagar — confirm against the ECI delimitation schedule.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.5866647,
+     16.8762785
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kupwad",
+    "state": "Maharashtra",
+    "population_2011": "",
+    "population_basis": "",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": 25.49,
+    "rural_pct": 74.51,
+    "urban_rural_basis": "Sangli district, Census 2011 (urban 25.49%)",
+    "livelihoods": "{\"cultivators_pct\": 39.5, \"agricultural_labourers_pct\": 23.9, \"household_industry_pct\": 3.4, \"other_workers_pct\": 33.2, \"basis\": \"Sangli district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farming is the largest employer; services and trade about a third of workers.\"}",
+    "mla_name": "Dhananjay Hari Gadgil",
+    "mla_party": "BJP",
+    "constituency": "Sangli",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Maharashtra 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "No separate Census 2011 figure: part of Sangli-Miraj-Kupwad M Corp (502,793, counted under Sangli). Population, literacy, sex ratio and area left blank. mapsofindia 35,376 is a PIN-code-area figure, not a Census town figure — not used. Constituency: the 2008 delimitation order splits the corporation’s wards between Sangli AC (wards 1–3, 10–25, 38–53, 61–69) and Miraj AC (wards 4–9, 26–37, 54–60); Kupwad is assigned to Sangli AC (Sangli revenue circle, eastern part of the corporation) — confirm against the corporation ward map.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.6216977,
+     16.8697261
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Jamkhandi",
+    "state": "Karnataka",
+    "population_2011": 68938,
+    "population_basis": "Census 2011 (CMC)",
+    "area_km2": 9.39,
+    "population_density_per_sqkm": 7342,
+    "literacy_pct": 79.26,
+    "sex_ratio": 1031,
+    "urban_pct": 31.64,
+    "rural_pct": 68.36,
+    "urban_rural_basis": "Bagalkot district, Census 2011 (urban 31.64%)",
+    "livelihoods": "{\"cultivators_pct\": 24.0, \"agricultural_labourers_pct\": 37.1, \"household_industry_pct\": 5.5, \"other_workers_pct\": 33.5, \"basis\": \"Bagalkot district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is the largest single group; cultivators about a quarter, services and trade about a third.\"}",
+    "mla_name": "Jagadeesh Shivayya Gudagunti",
+    "mla_party": "BJP",
+    "constituency": "Jamkhandi",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Karnataka 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 68,938 (CMC). Wikipedia prose 68,398 is the 2001 figure — not used. In Bagalkot district (2011), not Bijapur.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.2932185,
+     16.5064643
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Almatti",
+    "state": "Karnataka",
+    "population_2011": 9209,
+    "population_basis": "Census 2011 (Almatti village)",
+    "area_km2": 2.74,
+    "population_density_per_sqkm": 3361,
+    "literacy_pct": 76.22,
+    "sex_ratio": 1003,
+    "urban_pct": 23.05,
+    "rural_pct": 76.95,
+    "urban_rural_basis": "Bijapur district, Census 2011 (urban 23.05%)",
+    "livelihoods": "{\"cultivators_pct\": 28.3, \"agricultural_labourers_pct\": 37.9, \"household_industry_pct\": 2.7, \"other_workers_pct\": 31.1, \"basis\": \"Bijapur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour and cultivators are two-thirds of workers; services and trade about a third.\"}",
+    "mla_name": "Shivanand Patil",
+    "mla_party": "INC",
+    "constituency": "Basavana Bagevadi",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Karnataka 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia dam coordinates (Nominatim returned nothing)",
+    "notes": "Population 9,209 (Almatti village, M 4,598 / F 4,611). Coordinates are the Almatti Dam coordinates (Wikipedia) — Nominatim returned nothing for the settlement. onefivenine crude literacy 66.1% not used; effective 76.22% from census2011.co.in village data. In Basavana Bagevadi AC (Basavana Bagevadi taluk).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8883,
+     16.3319
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kudalasangama",
+    "state": "Karnataka",
+    "population_2011": "",
+    "population_basis": "",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": 31.64,
+    "rural_pct": 68.36,
+    "urban_rural_basis": "Bagalkot district, Census 2011 (urban 31.64%)",
+    "livelihoods": "{\"cultivators_pct\": 24.0, \"agricultural_labourers_pct\": 37.1, \"household_industry_pct\": 5.5, \"other_workers_pct\": 33.5, \"basis\": \"Bagalkot district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is the largest single group; cultivators about a quarter, services and trade about a third.\"}",
+    "mla_name": "Kashappanavara Vijayanand Shivashankrappa",
+    "mla_party": "INC",
+    "constituency": "Hungund",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Karnataka 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode (Kudalasangama CHC)",
+    "notes": "No Census 2011 population found (onefivenine village page carries no demographics; DCHB Bijapur Part B not extracted). Population, literacy, sex ratio and area left blank per the build rules. Pilgrimage village at the Krishna–Malaprabha confluence. In Hungund AC (Hungund taluk).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.048277,
+     16.1996094
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Gadwal",
+    "state": "Telangana",
+    "population_2011": 63177,
+    "population_basis": "Census 2011 (M + OG)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 71.57,
+    "sex_ratio": 978,
+    "urban_pct": 14.99,
+    "rural_pct": 85.01,
+    "urban_rural_basis": "Mahbubnagar district, Census 2011 (urban 14.99%)",
+    "livelihoods": "{\"cultivators_pct\": 27.3, \"agricultural_labourers_pct\": 44.7, \"household_industry_pct\": 2.8, \"other_workers_pct\": 25.2, \"basis\": \"Mahbubnagar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is the largest group at nearly half of workers; cultivators over a quarter.\"}",
+    "mla_name": "Bandla Krishna Mohan Reddy",
+    "mla_party": "BRS",
+    "constituency": "Gadwal",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 63,177 (M + OG) — the municipality-alone figure is 57,569 (literacy 71.39%, SR 980); M+OG used, consistent with the Chambal file’s Dholpur/Sheopur M+OG usage. Effective literacy 71.57% (populationindia.com town PCA row 802925, M 31,935 / F 31,242). Party flag: MyNeta 2023 says BRS; the Wikipedia Gadwal article lists the MLA as INC — likely a later party switch; the election result stands. Area not found.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.7946371,
+     16.2347032
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Alampur",
+    "state": "Telangana",
+    "population_2011": 12609,
+    "population_basis": "Census 2011 (Alampur village)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 70.46,
+    "sex_ratio": 857,
+    "urban_pct": 14.99,
+    "rural_pct": 85.01,
+    "urban_rural_basis": "Mahbubnagar district, Census 2011 (urban 14.99%)",
+    "livelihoods": "{\"cultivators_pct\": 27.3, \"agricultural_labourers_pct\": 44.7, \"household_industry_pct\": 2.8, \"other_workers_pct\": 25.2, \"basis\": \"Mahbubnagar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is the largest group at nearly half of workers; cultivators over a quarter.\"}",
+    "mla_name": "Vijayudu",
+    "mla_party": "BRS",
+    "constituency": "Alampur (SC)",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 12,609 (Alampur village, M 6,790 / F 5,819). Effective literacy 70.46% computed (literates 7,913 of 11,230 aged 7+; child 0–6 = 1,379). Area not found.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.1350753,
+     15.8799583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kollapur",
+    "state": "Telangana",
+    "population_2011": 4732,
+    "population_basis": "Census 2011 (Kollapur village)",
+    "area_km2": 11.51,
+    "population_density_per_sqkm": 411,
+    "literacy_pct": 67.18,
+    "sex_ratio": 1068,
+    "urban_pct": 14.99,
+    "rural_pct": 85.01,
+    "urban_rural_basis": "Mahbubnagar district, Census 2011 (urban 14.99%)",
+    "livelihoods": "{\"cultivators_pct\": 27.3, \"agricultural_labourers_pct\": 44.7, \"household_industry_pct\": 2.8, \"other_workers_pct\": 25.2, \"basis\": \"Mahbubnagar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is the largest group at nearly half of workers; cultivators over a quarter.\"}",
+    "mla_name": "Jupally Krishna Rao",
+    "mla_party": "INC",
+    "constituency": "Kollapur",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 4,732 (Kollapur village, M 2,288 / F 2,444). Effective literacy 67.18% computed (literates 2,878 of 4,284 aged 7+; child 0–6 = 448). Mandal 67,687 and Wikipedia 44,186 (region) NOT used. Area 11.51 km2 (1,151 ha, Census village record via vill.co.in).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.3194833,
+     16.1061268
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Srisailam",
+    "state": "Andhra Pradesh",
+    "population_2011": 21452,
+    "population_basis": "Census 2011 (Srisailam Project (RFC) Township CT)",
+    "area_km2": 5.96,
+    "population_density_per_sqkm": 3599,
+    "literacy_pct": 75.62,
+    "sex_ratio": 819,
+    "urban_pct": 28.35,
+    "rural_pct": 71.65,
+    "urban_rural_basis": "Kurnool district, Census 2011 (urban 28.35%)",
+    "livelihoods": "{\"cultivators_pct\": 15.3, \"agricultural_labourers_pct\": 51.1, \"household_industry_pct\": 3.0, \"other_workers_pct\": 30.6, \"basis\": \"Kurnool district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is over half the workforce; cultivators about a sixth.\"}",
+    "mla_name": "Budda Rajasekhara Reddy",
+    "mla_party": "TDP",
+    "constituency": "Srisailam",
+    "mla_election_year": 2024,
+    "mla_source": "ECI-compiled winners (Wikipedia constituency article citing ECI results); absent from the MyNeta winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 21,452 (Srisailam Project (RFC) Township CT, M 11,793 / F 9,659). Effective literacy 75.62% (literates 14,608 of 19,317 aged 7+). Mandal 31,834 NOT used; Srisailam village 10,288 is a different settlement; the Nandyal district table figure 23,257 is the 2001 figure — not used. In 2011 Kurnool district (now Nandyal). Tier 2 MLA: Srisailam AC absent from the MyNeta Telangana winners table served 27 Nov 2026.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.8725703,
+     16.0750457
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Nagarjuna Sagar",
+    "state": "Telangana",
+    "population_2011": 15887,
+    "population_basis": "Census 2011 (Vijayapuri North CT) — the dam township",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 79.91,
+    "sex_ratio": 1049,
+    "urban_pct": 18.99,
+    "rural_pct": 81.01,
+    "urban_rural_basis": "Nalgonda district, Census 2011 (urban 18.99%)",
+    "livelihoods": "{\"cultivators_pct\": 18.7, \"agricultural_labourers_pct\": 49.5, \"household_industry_pct\": 2.6, \"other_workers_pct\": 29.2, \"basis\": \"Nalgonda district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is about half the workforce; cultivators under a fifth.\"}",
+    "mla_name": "Kunduru Jayaveer",
+    "mla_party": "INC",
+    "constituency": "Nagarjuna Sagar",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia dam coordinates",
+    "notes": "Population 15,887 is Vijayapuri North CT (Census 2011, Nalgonda district, code 577407) — the dam township; Nagarjuna Sagar has no separate Census 2011 town record (not among Nalgonda district’s 17 towns in 2011). Effective literacy 79.91% (literates 11,393 of 14,257 aged 7+; M 7,752 / F 8,135). Coordinates are the dam coordinates (Wikipedia); the Nominatim point (16.495, 79.221) is Vijayapuri South, downstream — not used. Vijayapuri South village is the same dam cluster and is not a separate row. Area not found.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.31167,
+     16.57556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Amaravati",
+    "state": "Andhra Pradesh",
+    "population_2011": "",
+    "population_basis": "",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": 33.81,
+    "rural_pct": 66.19,
+    "urban_rural_basis": "Guntur district, Census 2011 (urban 33.81%)",
+    "livelihoods": "{\"cultivators_pct\": 12.7, \"agricultural_labourers_pct\": 51.6, \"household_industry_pct\": 2.0, \"other_workers_pct\": 33.8, \"basis\": \"Guntur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is over half the workforce; services and trade about a third.\"}",
+    "mla_name": "Nara Lokesh",
+    "mla_party": "TDP",
+    "constituency": "Mangalagiri",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode (Amaravati capital city)",
+    "notes": "No 2011 census-town record: the capital city is 25 villages across Thullur/Mangalagiri/Tadepalli mandals (area 217.23 km2, ~103,000 per Wikipedia rounded estimate) — not a Census town figure, so population, literacy, sex ratio and area are blank. Thullur village itself is 7,794 — not used as the Amaravati figure. Coordinates are the capital-city point (Nominatim). In Mangalagiri AC; the historic Amaravathi village falls in Pedakurapadu AC — note the ambiguity.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.5153928,
+     16.5109564
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Mangalagiri",
+    "state": "Andhra Pradesh",
+    "population_2011": 73613,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 17.53,
+    "population_density_per_sqkm": 4199,
+    "literacy_pct": 76.16,
+    "sex_ratio": 1015,
+    "urban_pct": 33.81,
+    "rural_pct": 66.19,
+    "urban_rural_basis": "Guntur district, Census 2011 (urban 33.81%)",
+    "livelihoods": "{\"cultivators_pct\": 12.7, \"agricultural_labourers_pct\": 51.6, \"household_industry_pct\": 2.0, \"other_workers_pct\": 33.8, \"basis\": \"Guntur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is over half the workforce; services and trade about a third.\"}",
+    "mla_name": "Nara Lokesh",
+    "mla_party": "TDP",
+    "constituency": "Mangalagiri",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 73,613 (M, M 36,532 / F 37,081). M+OG 107,197 NOT used. Area 17.53 km2 (1969 municipality extent, 32 wards; Wikipedia/Alchetron + andhraonline.in) — the 42.84 km2 figure is the post-2021 corporation extent, not used; khulee 40.65 km2 pairs with the M+OG figure, not used.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.5688069,
+     16.4318209
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Tadepalli",
+    "state": "Andhra Pradesh",
+    "population_2011": 54406,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 25.45,
+    "population_density_per_sqkm": 2138,
+    "literacy_pct": 75.93,
+    "sex_ratio": 1004,
+    "urban_pct": 33.81,
+    "rural_pct": 66.19,
+    "urban_rural_basis": "Guntur district, Census 2011 (urban 33.81%)",
+    "livelihoods": "{\"cultivators_pct\": 12.7, \"agricultural_labourers_pct\": 51.6, \"household_industry_pct\": 2.0, \"other_workers_pct\": 33.8, \"basis\": \"Guntur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is over half the workforce; services and trade about a third.\"}",
+    "mla_name": "Nara Lokesh",
+    "mla_party": "TDP",
+    "constituency": "Mangalagiri",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode (PHC, Tadepalli)",
+    "notes": "Population 54,406 (M, Census spelling Tadepalle, M 27,149 / F 27,257). M+OG/UA 64,149 NOT used. Area 25.45 km2 (2009 municipality, Wikipedia). In Mangalagiri AC.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.6030851,
+     16.4917611
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "population_2011": 1034358,
+    "population_basis": "Census 2011 (M Corp)",
+    "area_km2": 61.88,
+    "population_density_per_sqkm": 16716,
+    "literacy_pct": 81.24,
+    "sex_ratio": 995,
+    "urban_pct": 40.8,
+    "rural_pct": 59.2,
+    "urban_rural_basis": "Krishna district, Census 2011 (urban 40.8%)",
+    "livelihoods": "{\"cultivators_pct\": 7.3, \"agricultural_labourers_pct\": 49.1, \"household_industry_pct\": 2.4, \"other_workers_pct\": 41.2, \"basis\": \"Krishna district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is about half the workforce; services and trade over 40%.\"}",
+    "mla_name": "Bonda Umamaheswara Rao",
+    "mla_party": "TDP",
+    "constituency": "Vijayawada Central",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 1,034,358 (M Corp). UA/M+OG not used. Wikipedia prose 1,048,240 not used. Area 61.88 km2 (Census A-4 via globemetrics); a 59.7 km2 variant exists — noted. City-centre seat is Vijayawada Central; East (Gadde Rama Mohan, TDP) and West (Yalamanchili Satyanarayana Chowdary, BJP) not used.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.6238204,
+     16.5191525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Jaggayyapeta",
+    "state": "Andhra Pradesh",
+    "population_2011": 53530,
+    "population_basis": "Census 2011 (M, Jaggaiahpet)",
+    "area_km2": 23.5,
+    "population_density_per_sqkm": 2278,
+    "literacy_pct": 79.15,
+    "sex_ratio": 1021,
+    "urban_pct": 40.8,
+    "rural_pct": 59.2,
+    "urban_rural_basis": "Krishna district, Census 2011 (urban 40.8%)",
+    "livelihoods": "{\"cultivators_pct\": 7.3, \"agricultural_labourers_pct\": 49.1, \"household_industry_pct\": 2.4, \"other_workers_pct\": 41.2, \"basis\": \"Krishna district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is about half the workforce; services and trade over 40%.\"}",
+    "mla_name": "Rajagopal Sreeram (Tataiah)",
+    "mla_party": "TDP",
+    "constituency": "Jaggayyapeta",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 53,530 (M, Jaggaiahpet, M 26,484 / F 27,046). Effective literacy 79.15%. Area 23.50 km2 (municipality, Wikipedia/khulee); Grokipedia 23.05 and infobox 60 km2 conflict — recorded. censusindia2011 crude 70.97% not used. On the Paleru tributary, but the centroid is 7.78 km from the main stem, so Tier 1.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.098646,
+     16.8930111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Ibrahimpatnam",
+    "state": "Andhra Pradesh",
+    "population_2011": 29432,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 78.37,
+    "sex_ratio": 1150,
+    "urban_pct": 40.8,
+    "rural_pct": 59.2,
+    "urban_rural_basis": "Krishna district, Census 2011 (urban 40.8%)",
+    "livelihoods": "{\"cultivators_pct\": 7.3, \"agricultural_labourers_pct\": 49.1, \"household_industry_pct\": 2.4, \"other_workers_pct\": 41.2, \"basis\": \"Krishna district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is about half the workforce; services and trade over 40%.\"}",
+    "mla_name": "Vasantha Venkata Krishna Prasad",
+    "mla_party": "TDP",
+    "constituency": "Mylavaram",
+    "mla_election_year": 2024,
+    "mla_source": "ECI-compiled winners (Wikipedia constituency article citing ECI results); absent from the MyNeta winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 29,432 (CT, M 13,690 / F 15,742). Effective literacy 78.37% (literates 20,673 of 26,380 aged 7+). censusindia2011 town-page header 11,187 is Guntupalle CT mislabelled (its own ward table shows 29,432) — not used. Distinct from Rangareddy Ibrahimpatnam village 17,345 — not used. Tier 2 MLA: Mylavaram AC absent from the MyNeta Andhra Pradesh winners table served 27 Nov 2026. Area not found.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.5225271,
+     16.5940017
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kondapalli",
+    "state": "Andhra Pradesh",
+    "population_2011": 33373,
+    "population_basis": "Census 2011 (CT, Kondapalle)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 77.99,
+    "sex_ratio": 990,
+    "urban_pct": 40.8,
+    "rural_pct": 59.2,
+    "urban_rural_basis": "Krishna district, Census 2011 (urban 40.8%)",
+    "livelihoods": "{\"cultivators_pct\": 7.3, \"agricultural_labourers_pct\": 49.1, \"household_industry_pct\": 2.4, \"other_workers_pct\": 41.2, \"basis\": \"Krishna district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is about half the workforce; services and trade over 40%.\"}",
+    "mla_name": "Vasantha Venkata Krishna Prasad",
+    "mla_party": "TDP",
+    "constituency": "Mylavaram",
+    "mla_election_year": 2024,
+    "mla_source": "ECI-compiled winners (Wikipedia constituency article citing ECI results); absent from the MyNeta winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 33,373 (CT, Kondapalle, M 16,772 / F 16,601). Effective literacy 77.99% (census2011.co.in towns list). censusindia2011 ward page 11,187 is Ibrahimpatnam CT mislabelled — not used. Tier 2 MLA: Mylavaram AC absent from the MyNeta table. Area and child count not retrieved.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.5468796,
+     16.6237078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Repalle",
+    "state": "Andhra Pradesh",
+    "population_2011": 50866,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 10.97,
+    "population_density_per_sqkm": 4637,
+    "literacy_pct": 81.32,
+    "sex_ratio": 1086,
+    "urban_pct": 33.81,
+    "rural_pct": 66.19,
+    "urban_rural_basis": "Guntur district, Census 2011 (urban 33.81%)",
+    "livelihoods": "{\"cultivators_pct\": 12.7, \"agricultural_labourers_pct\": 51.6, \"household_industry_pct\": 2.0, \"other_workers_pct\": 33.8, \"basis\": \"Guntur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is over half the workforce; services and trade about a third.\"}",
+    "mla_name": "Anagani Satya Prasad",
+    "mla_party": "TDP",
+    "constituency": "Repalle",
+    "mla_election_year": 2024,
+    "mla_source": "ECI-compiled winners (Wikipedia constituency article citing ECI results); absent from the MyNeta winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode (CHC, Repalle)",
+    "notes": "Population 50,866 (M, M 24,385 / F 26,481). Effective literacy 81.32% (literates 37,862 of 46,558 aged 7+). censusindia2011 crude 74.43% not used. Tier 2 MLA: Repalle AC absent from the MyNeta Andhra Pradesh winners table served 27 Nov 2026. Bhattiprolu mandal is in Vemuru AC, not Repalle AC (Repalle AC = Nizampatnam, Nagaram, Cherukupalle, Repalle mandals).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.8349857,
+     16.0211696
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bhattiprolu",
+    "state": "Andhra Pradesh",
+    "population_2011": 11092,
+    "population_basis": "Census 2011 (village)",
+    "area_km2": 25.15,
+    "population_density_per_sqkm": 441,
+    "literacy_pct": 74.85,
+    "sex_ratio": 1010,
+    "urban_pct": 33.81,
+    "rural_pct": 66.19,
+    "urban_rural_basis": "Guntur district, Census 2011 (urban 33.81%)",
+    "livelihoods": "{\"cultivators_pct\": 12.7, \"agricultural_labourers_pct\": 51.6, \"household_industry_pct\": 2.0, \"other_workers_pct\": 33.8, \"basis\": \"Guntur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is over half the workforce; services and trade about a third.\"}",
+    "mla_name": "Ananda Babu Nakka",
+    "mla_party": "TDP",
+    "constituency": "Vemuru (SC)",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 11,092 (village, M 5,518 / F 5,574). Effective literacy 74.85% (villageinfo.in). censusindia2011 village page 8,376 is Addepalli village — not used. mapsofindia crude 67.8% not used. Area 25.15 km2 (2,515 ha, Wikipedia). In Vemuru (SC) AC: Bhattiprolu mandal is one of the 5 mandals under Vemuru AC.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.7824214,
+     16.0996333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Avanigadda",
+    "state": "Andhra Pradesh",
+    "population_2011": 23737,
+    "population_basis": "Census 2011 (village)",
+    "area_km2": 13.39,
+    "population_density_per_sqkm": 1773,
+    "literacy_pct": 81.39,
+    "sex_ratio": 985,
+    "urban_pct": 40.8,
+    "rural_pct": 59.2,
+    "urban_rural_basis": "Krishna district, Census 2011 (urban 40.8%)",
+    "livelihoods": "{\"cultivators_pct\": 7.3, \"agricultural_labourers_pct\": 49.1, \"household_industry_pct\": 2.4, \"other_workers_pct\": 41.2, \"basis\": \"Krishna district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is about half the workforce; services and trade over 40%.\"}",
+    "mla_name": "Buddhaprasad Mandali",
+    "mla_party": "Janasena Party",
+    "constituency": "Avanigadda",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 23,737 (village, M 11,958 / F 11,779). Effective literacy 81.39% (villageinfo.in). Mandal 40,986 NOT used; censusindia2011 village page 2,187 is a part/ward trap — not used. Area 13.39 km2 (1,339 ha).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9150772,
+     16.0193432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Nagayalanka",
+    "state": "Andhra Pradesh",
+    "population_2011": 9321,
+    "population_basis": "Census 2011 (village)",
+    "area_km2": 12.6,
+    "population_density_per_sqkm": 740,
+    "literacy_pct": 83.56,
+    "sex_ratio": 922,
+    "urban_pct": 40.8,
+    "rural_pct": 59.2,
+    "urban_rural_basis": "Krishna district, Census 2011 (urban 40.8%)",
+    "livelihoods": "{\"cultivators_pct\": 7.3, \"agricultural_labourers_pct\": 49.1, \"household_industry_pct\": 2.4, \"other_workers_pct\": 41.2, \"basis\": \"Krishna district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is about half the workforce; services and trade over 40%.\"}",
+    "mla_name": "Buddhaprasad Mandali",
+    "mla_party": "Janasena Party",
+    "constituency": "Avanigadda",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 9,321 (village, M 4,851 / F 4,470). Effective literacy 83.56% (literates 7,167 of 8,577 aged 7+; child 0–6 = 744). Mandal 47,899 NOT used. Area 12.60 km2 (1,260 ha).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9177121,
+     15.9489671
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Challapalli",
+    "state": "Andhra Pradesh",
+    "population_2011": 17067,
+    "population_basis": "Census 2011 (village, Challapalle)",
+    "area_km2": 4.66,
+    "population_density_per_sqkm": 3662,
+    "literacy_pct": 83.28,
+    "sex_ratio": 1086,
+    "urban_pct": 40.8,
+    "rural_pct": 59.2,
+    "urban_rural_basis": "Krishna district, Census 2011 (urban 40.8%)",
+    "livelihoods": "{\"cultivators_pct\": 7.3, \"agricultural_labourers_pct\": 49.1, \"household_industry_pct\": 2.4, \"other_workers_pct\": 41.2, \"basis\": \"Krishna district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is about half the workforce; services and trade over 40%.\"}",
+    "mla_name": "Buddhaprasad Mandali",
+    "mla_party": "Janasena Party",
+    "constituency": "Avanigadda",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 17,067 (village, Census spelling Challapalle, M 8,183 / F 8,884; Wikipedia prose 17,069 is a 2-person variant — 17,067 used). Effective literacy 83.28%. mapsofindia PIN figure 12,925 is a different locality (Lakshmipuram) — not used. Mandal 53,540 NOT used. Area 4.66 km2 (466 ha, villageinfo.in/Wikipedia). Child count not retrieved.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9301805,
+     16.1167972
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Ghantasala",
+    "state": "Andhra Pradesh",
+    "population_2011": 9248,
+    "population_basis": "Census 2011 (village)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 75.06,
+    "sex_ratio": 1017,
+    "urban_pct": 40.8,
+    "rural_pct": 59.2,
+    "urban_rural_basis": "Krishna district, Census 2011 (urban 40.8%)",
+    "livelihoods": "{\"cultivators_pct\": 7.3, \"agricultural_labourers_pct\": 49.1, \"household_industry_pct\": 2.4, \"other_workers_pct\": 41.2, \"basis\": \"Krishna district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is about half the workforce; services and trade over 40%.\"}",
+    "mla_name": "Buddhaprasad Mandali",
+    "mla_party": "Janasena Party",
+    "constituency": "Avanigadda",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 9,248 (village, M 4,585 / F 4,663). Effective literacy 75.06% (literates 6,427 of 8,562 aged 7+; child 0–6 = 686). censusindia2011 village page 64 is a part trap — not used. Area blank: 12.21 km2 is implied by the Wikipedia density (757.4/km2) but no sourced area was found — not asserted.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9462937,
+     16.1701401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Mopidevi",
+    "state": "Andhra Pradesh",
+    "population_2011": 7438,
+    "population_basis": "Census 2011 (village)",
+    "area_km2": 10.15,
+    "population_density_per_sqkm": 733,
+    "literacy_pct": 75.15,
+    "sex_ratio": 895,
+    "urban_pct": 40.8,
+    "rural_pct": 59.2,
+    "urban_rural_basis": "Krishna district, Census 2011 (urban 40.8%)",
+    "livelihoods": "{\"cultivators_pct\": 7.3, \"agricultural_labourers_pct\": 49.1, \"household_industry_pct\": 2.4, \"other_workers_pct\": 41.2, \"basis\": \"Krishna district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is about half the workforce; services and trade over 40%.\"}",
+    "mla_name": "Buddhaprasad Mandali",
+    "mla_party": "Janasena Party",
+    "constituency": "Avanigadda",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 7,438 (village, M 3,925 / F 3,513). Effective literacy 75.15%. censusindia2011 village page 857 is a part trap — not used. Mandal 35,967 NOT used. Area 10.15 km2 (1,015 ha, Census village record).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.9272822,
+     16.064595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Hamsaladeevi",
+    "state": "Andhra Pradesh",
+    "population_2011": 4831,
+    "population_basis": "Census 2011 (Ullipalem village) — proxy for Hamsaladeevi",
+    "area_km2": 22.5,
+    "population_density_per_sqkm": 215,
+    "literacy_pct": 66.7,
+    "sex_ratio": 966,
+    "urban_pct": 40.8,
+    "rural_pct": 59.2,
+    "urban_rural_basis": "Krishna district, Census 2011 (urban 40.8%)",
+    "livelihoods": "{\"cultivators_pct\": 7.3, \"agricultural_labourers_pct\": 49.1, \"household_industry_pct\": 2.4, \"other_workers_pct\": 41.2, \"basis\": \"Krishna district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is about half the workforce; services and trade over 40%.\"}",
+    "mla_name": "Buddhaprasad Mandali",
+    "mla_party": "Janasena Party",
+    "constituency": "Avanigadda",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 4,831 is Ullipalem village (code 589793) — Hamsaladeevi has no separate Census village; it is the Hamsala Deevi gram panchayat whose only village is Ullipalem. Effective literacy 66.70% (literates 2,943 of 4,412 aged 7+; M 2,457 / F 2,374; child 0–6 = 419). onefivenine 5,332 is the 2001 figure — not used. Area 22.50 km2 (2,250 ha). In Avanigadda AC (Koduru mandal).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.0958493,
+     15.9912796
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bagalkot",
+    "state": "Karnataka",
+    "population_2011": 111933,
+    "population_basis": "Census 2011 (CMC)",
+    "area_km2": 49.06,
+    "population_density_per_sqkm": 2282,
+    "literacy_pct": 85.4,
+    "sex_ratio": 985,
+    "urban_pct": 31.64,
+    "rural_pct": 68.36,
+    "urban_rural_basis": "Bagalkot district, Census 2011 (urban 31.64%)",
+    "livelihoods": "{\"cultivators_pct\": 24.0, \"agricultural_labourers_pct\": 37.1, \"household_industry_pct\": 5.5, \"other_workers_pct\": 33.5, \"basis\": \"Bagalkot district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is the largest single group; cultivators about a quarter, services and trade about a third.\"}",
+    "mla_name": "Umesh Hullappa Meti",
+    "mla_party": "INC",
+    "constituency": "Bagalkot",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Karnataka winners list — by-election row, 9 Apr 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Tier 2: centroid 23.43 km from the river; district HQ. Population 111,933 (CMC, M 56,378 / F 55,555). Infobox total 112,090 is a provisional variant — not used; mapsofindia 60,930 is a part trap; censusindia2011 crude 75.24% not used. Area 49.06 km2 (Wikipedia). MLA: Umesh Hullappa Meti won the 9 Apr 2026 by-election (98,919 votes, margin 22,332 over BJP) after H. Y. Meti’s death — Karnataka Gazette notification 4 May 2026; the MyNeta Karnataka table carries both the 2023 winner (Meti Hullappa Yamanappa, INC, sno 12) and the by-election row (sno 13). Sitting MLA as of Nov 2026 is Umesh Hullappa Meti, INC, election year 2026.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.6999315,
+     16.1793224
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Yadgir",
+    "state": "Karnataka",
+    "population_2011": 74294,
+    "population_basis": "Census 2011 (CMC)",
+    "area_km2": 14.95,
+    "population_density_per_sqkm": 4969,
+    "literacy_pct": 74.41,
+    "sex_ratio": 1008,
+    "urban_pct": 18.79,
+    "rural_pct": 81.21,
+    "urban_rural_basis": "Yadgir district, Census 2011 (urban 18.79%)",
+    "livelihoods": "{\"cultivators_pct\": 29.1, \"agricultural_labourers_pct\": 42.8, \"household_industry_pct\": 2.4, \"other_workers_pct\": 25.7, \"basis\": \"Yadgir district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour and cultivators are nearly three-quarters of workers.\"}",
+    "mla_name": "Channareddy Patil Tunnur",
+    "mla_party": "INC",
+    "constituency": "Yadgir",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Karnataka 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2: district HQ; centroid 27.52 km from the river (Wikipedia coordinates 16.7625, 77.1442). The Nominatim point (16.5744, 76.9254, 5.14 km) is wrong — it is ~30 km southwest of the town — and was NOT used. Population 74,294 (CMC, M 37,008 / F 37,286). Effective literacy 74.41% computed (literates 47,361 of 63,652 aged 7+); the 63.75% figure is the crude rate — not used. Area 14.95 km2.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.1441861,
+     16.76251611
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Raichur",
+    "state": "Karnataka",
+    "population_2011": 234073,
+    "population_basis": "Census 2011 (CMC)",
+    "area_km2": 43.85,
+    "population_density_per_sqkm": 5338,
+    "literacy_pct": 77.65,
+    "sex_ratio": 989,
+    "urban_pct": 25.42,
+    "rural_pct": 74.58,
+    "urban_rural_basis": "Raichur district, Census 2011 (urban 25.42%)",
+    "livelihoods": "{\"cultivators_pct\": 27.1, \"agricultural_labourers_pct\": 42.5, \"household_industry_pct\": 2.1, \"other_workers_pct\": 28.3, \"basis\": \"Raichur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour and cultivators are nearly 70% of workers.\"}",
+    "mla_name": "Dr. S. Shivaraj Patil",
+    "mla_party": "BJP",
+    "constituency": "Raichur",
+    "mla_election_year": 2023,
+    "mla_source": "ECI-compiled winners (Wikipedia constituency article citing ECI results); absent from the MyNeta winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2: centroid 20.18 km from the river; district HQ. Population 234,073 (CMC, M 117,657 / F 116,416). District 1,928,812 NOT used. Area 43.85 km2 (citypopulation.de). Tier 2 MLA: Raichur AC absent from the MyNeta Karnataka winners table served 27 Nov 2026 (only Raichur Rural (ST) is present — a different seat); winner per ECI-compiled results (Wikipedia Raichur AC citing ECI). Coordinates are Wikipedia (16.20, 77.34); the Nominatim point (16.0547, 76.9004) is wrong — not used.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.34,
+     16.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Wanaparthy",
+    "state": "Telangana",
+    "population_2011": 60949,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 77.91,
+    "sex_ratio": 935,
+    "urban_pct": 14.99,
+    "rural_pct": 85.01,
+    "urban_rural_basis": "Mahbubnagar district, Census 2011 (urban 14.99%)",
+    "livelihoods": "{\"cultivators_pct\": 27.3, \"agricultural_labourers_pct\": 44.7, \"household_industry_pct\": 2.8, \"other_workers_pct\": 25.2, \"basis\": \"Mahbubnagar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is the largest group at nearly half of workers; cultivators over a quarter.\"}",
+    "mla_name": "Megha Reddy Tudi",
+    "mla_party": "INC",
+    "constituency": "Wanaparthy",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Tier 2: centroid 12.07 km from the river; district HQ. Population 60,949 (M, M 31,501 / F 29,448). District-govt site figure 70,416 is a conflicting later figure — not used. mapsofindia crude 70.1% not used. Area blank: ~27 km2 (Ladin Wikipedia) is tentative and unverified — not asserted.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.9864473,
+     16.2852944
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Kurnool",
+    "state": "Andhra Pradesh",
+    "population_2011": 430214,
+    "population_basis": "Census 2011 (M Corp)",
+    "area_km2": 49.3,
+    "population_density_per_sqkm": 8726,
+    "literacy_pct": 77.06,
+    "sex_ratio": 1013,
+    "urban_pct": 28.35,
+    "rural_pct": 71.65,
+    "urban_rural_basis": "Kurnool district, Census 2011 (urban 28.35%)",
+    "livelihoods": "{\"cultivators_pct\": 15.3, \"agricultural_labourers_pct\": 51.1, \"household_industry_pct\": 3.0, \"other_workers_pct\": 30.6, \"basis\": \"Kurnool district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is over half the workforce; cultivators about a sixth.\"}",
+    "mla_name": "T.G. Bharath",
+    "mla_party": "TDP",
+    "constituency": "Kurnool",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2: centroid 19.03 km from the river; district HQ. Population 430,214 (M Corp). Wikipedia 425,214 not used. Coordinates are Wikipedia (15.8283, 78.0377); Nominatim (18.48 km) is close but the Wikipedia point is the town centre. Area 49.3 km2.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.0377,
+     15.8283
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Suryapet",
+    "state": "Telangana",
+    "population_2011": 105531,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 83.09,
+    "sex_ratio": 1025,
+    "urban_pct": 18.99,
+    "rural_pct": 81.01,
+    "urban_rural_basis": "Nalgonda district, Census 2011 (urban 18.99%)",
+    "livelihoods": "{\"cultivators_pct\": 18.7, \"agricultural_labourers_pct\": 49.5, \"household_industry_pct\": 2.6, \"other_workers_pct\": 29.2, \"basis\": \"Nalgonda district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is about half the workforce; cultivators under a fifth.\"}",
+    "mla_name": "Guntakandla Jagadish Reddy",
+    "mla_party": "BRS",
+    "constituency": "Suryapet",
+    "mla_election_year": 2023,
+    "mla_source": "MyNeta (ADR) Telangana 2023 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Tier 2: centroid 48.56 km from the river; district HQ — the furthest Tier 2 town, kept as the task-named town for this stretch. Population 105,531 (M, M 52,111 / F 53,420). UA/M+OG 106,805 NOT used. Wikipedia infobox 105,250 and prose 115,250 are variants — not used. Tehsil 155,422 NOT used. Area blank: 35 km2 (infobox) vs 54 km2 (prose) conflict — unresolved. Coordinates are Wikipedia (17.14, 79.6167); Nominatim gave 38.85 km — the Wikipedia point is the town centre.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.6167,
+     17.14
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Narasaraopet",
+    "state": "Andhra Pradesh",
+    "population_2011": 116250,
+    "population_basis": "Census 2011 (M)",
+    "area_km2": 7.65,
+    "population_density_per_sqkm": 15196,
+    "literacy_pct": 79.59,
+    "sex_ratio": 977,
+    "urban_pct": 33.81,
+    "rural_pct": 66.19,
+    "urban_rural_basis": "Guntur district, Census 2011 (urban 33.81%)",
+    "livelihoods": "{\"cultivators_pct\": 12.7, \"agricultural_labourers_pct\": 51.6, \"household_industry_pct\": 2.0, \"other_workers_pct\": 33.8, \"basis\": \"Guntur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is over half the workforce; services and trade about a third.\"}",
+    "mla_name": "Aravinda Babu Chadalavada",
+    "mla_party": "TDP",
+    "constituency": "Narasaraopet",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Tier 2: centroid 43.90 km from the river; district HQ. Population 116,250 (M, M 58,809 / F 57,441). M+OG/UA 117,489 NOT used. Wikipedia prose 116,329 with inconsistent M/F not used. Area 7.65 km2 (Wikipedia municipality). censusindia2011 crude 72.04% not used.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.0472879,
+     16.2389242
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Guntur",
+    "state": "Andhra Pradesh",
+    "population_2011": 647508,
+    "population_basis": "Census 2011 (M Corp)",
+    "area_km2": 45.8,
+    "population_density_per_sqkm": 14138,
+    "literacy_pct": 80.4,
+    "sex_ratio": 1019,
+    "urban_pct": 33.81,
+    "rural_pct": 66.19,
+    "urban_rural_basis": "Guntur district, Census 2011 (urban 33.81%)",
+    "livelihoods": "{\"cultivators_pct\": 12.7, \"agricultural_labourers_pct\": 51.6, \"household_industry_pct\": 2.0, \"other_workers_pct\": 33.8, \"basis\": \"Guntur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Farm labour is over half the workforce; services and trade about a third.\"}",
+    "mla_name": "Galla Madhavi",
+    "mla_party": "TDP",
+    "constituency": "Guntur West",
+    "mla_election_year": 2024,
+    "mla_source": "MyNeta (ADR) Andhra Pradesh 2024 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Tier 2: centroid 28.54 km from the river; district HQ. Population 647,508 (M Corp, M 320,720 / F 326,788). UA/M+OG 670,073 NOT used (citypopulation.de uses 670,073 as its town figure — trap). Wikipedia infobox 743,354 and area 159.46 km2 are the post-2011 expanded corporation — NOT used. Area 45.8 km2 (Census A-4 via globemetrics). City-centre seat is Guntur West; Guntur East (Mohammed Naseer Ahmed, TDP) not used.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.4541588,
+     16.2915189
+    ]
+   }
+  }
+ ]
+}

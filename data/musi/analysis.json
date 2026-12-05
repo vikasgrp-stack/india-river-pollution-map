@@ -1,0 +1,173 @@
+{
+ "river": {
+  "name": "Musi",
+  "osm_relation": 11083180,
+  "centreline_length_km": 295.7,
+  "published_length_km": 250,
+  "length_note": "OSM centreline as built is 295.7 km (LAEA on the full line; 290.9 km by haversine on the simplified line); the published figure is 250 km (Wikipedia infobox; ~240 km in other summaries). The ~46 km gap is unresolved — see river_NOTES.md.",
+  "from": "Ananthagiri Hills, Vikarabad district, Telangana (77.9985, 17.3167)",
+  "to": "Krishna river at Vadapally/Wazirabad, Nalgonda district, Telangana (79.6739, 16.6925)",
+  "corridor_buffer_km": 10,
+  "buffer_area_km2": 5646
+ },
+ "drains": {
+  "count": 14,
+  "by_data_status": {
+   "measured": 0,
+   "estimated": 1,
+   "unmeasured": 13
+  },
+  "measured": {
+   "count": 0,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "direct": {
+    "count": 0,
+    "flow_mld": 0.0,
+    "bod_tpd": 0.0,
+    "note": "No measured drain exists in the Musi basin — no drain anywhere has a published BOD."
+   },
+   "subsidiary": {
+    "count": 0,
+    "flow_mld": 0.0,
+    "bod_tpd": 0.0
+   }
+  },
+  "estimated": {
+   "count": 1,
+   "flow_mld": 50.0,
+   "bod_tpd": 12.5,
+   "direct": {
+    "count": 0,
+    "flow_mld": 0.0,
+    "bod_tpd": 0.0,
+    "note": "No estimated drain discharges directly to the river."
+   },
+   "subsidiary": {
+    "count": 1,
+    "flow_mld": 50.0,
+    "bod_tpd": 12.5,
+    "note": "The single estimated drain (Kukatpally nala) is a Hussain Sagar feeder: it reaches the Musi only via the lake's surplus channel, and I&D diverts much of its flow to STPs. Its 50 MLD is a published peak-hour excess rate, not a daily average, so 12.5 TPD is an upper bound. Kept in a separate subtotal; the direct estimated total is 0."
+   }
+  },
+  "unmeasured": {
+   "count": 13,
+   "flow_mld": 0.0,
+   "bod_tpd": 0.0,
+   "note": "No flow published for any unmeasured drain; no BOD load is assigned to any of them."
+  },
+  "note": "Measured and estimated totals are separate and are never summed into a single \"total pollution\" figure. The headline finding is that the Musi has NO measured drain load at all: unlike the Hindon, there is no CPCB drain-monitoring report for the Musi, so no drain anywhere has a published BOD.",
+  "tapped_status": {
+   "Untapped": 8,
+   "Partially tapped": 6
+  },
+  "top_10_by_bod_tpd": [
+   {
+    "drain": "Kukatpally nala",
+    "town": "Hyderabad",
+    "state": "Telangana",
+    "bod_tpd": 12.5,
+    "flow_mld": 50.0,
+    "data_status": "estimated"
+   }
+  ],
+  "top_towns_by_bod_tpd_measured_direct": []
+ },
+ "stps": {
+  "count": 108,
+  "by_state": {
+   "Telangana": 108
+  },
+  "capacity_mld_total": 2971.76,
+  "operational_status": {
+   "operational": 47,
+   "not in operation": 2,
+   "under construction": 42,
+   "proposed": 17
+  },
+  "utilised_mld_known_plants": 46,
+  "utilised_mld_total": 1364.44,
+  "utilised_mld_unknown_plants": 62,
+  "utilised_mld_assessed_capacity": 1876.96,
+  "utilisation_pct_of_assessed": 72.7,
+  "ngt_compliant": 0,
+  "ngt_non_compliant": 0,
+  "ngt_compliance_null": 108,
+  "moefcc_compliant": 0,
+  "moefcc_non_compliant": 0,
+  "moefcc_compliance_null": 108,
+  "budgets": {
+   "undisclosed": 105,
+   "disclosed": 3,
+   "partially disclosed": 0,
+   "sanctioned_cost_crore_disclosed": 278.33,
+   "funds_utilised_crore_disclosed": 0.0,
+   "note": "funds_released_crore is blank for all 108 plants — nothing published. The Rs 7,345.12 crore Musi rejuvenation project (G.O.Rt.No.664, 09-07-2026) has no per-STP allocation published, so it appears in the notes only, not on any budget row."
+  },
+  "note": "0 plants are shown meeting NGT or MoEFCC norms — entirely a data limit: no published per-plant NGT/MoEFCC grading exists for any Musi plant, so both columns are blank throughout rather than guessed. The state's single Complied/Meeting flag is recorded per plant in stps_NOTES.md. 3 trial-run plants (Nagole 320, Amberpet 212.5, Attapur-1 64 MLD) are counted operational and flagged — they are treating sewage. STP ids use the fresh STP-MUS-### prefix; no collision with any other river file."
+ },
+ "water_quality": {
+  "stations": 12,
+  "bod_trend": null,
+  "series_years": null,
+  "note": "Per-year columns are non-comparable snapshots from different sources, not a time series — do not chart them as a trend. 2017–2020 are one published value per station per year from TSPCB via NGT (the report never states mean vs max); 2021 is single-month grabs (November snapshot). bod_trend and bod_change_pct are blank for every station. No pH before 2021, no faecal coliform before 2021 (only total coliform 2017–2020), no faecal streptococci or TN/TP anywhere, no real-time stations.",
+  "worst_station": {
+   "station_code": "MUS-03",
+   "station": "River Musi at Moosarambagh Bridge, Hyderabad",
+   "bod_latest_mg_l": 11.0,
+   "do_latest_mg_l": 0.3
+  },
+  "highest_bod_annual": {
+   "station_code": "MUS-03",
+   "bod_mg_l": 44.0,
+   "year": 2019,
+   "note": "Highest BOD in any per-year column (annual value as published)."
+  },
+  "highest_bod_cpcb_annexure_max": {
+   "station_code": "MUS-03",
+   "bod_mg_l": 66.0,
+   "note": "CPCB Nov 2022 Annexure I, maximum over 2019 & 2021 combined; cannot be split by year, so it is in wq_NOTES.md, not the per-year columns."
+  },
+  "worst_stretch": "Bapughat to Rudravelly, Kasaniguda to Valigonda, max BOD 66.0 mg/l (CPCB, Nov 2022, Table 28; data years 2019 & 2021)",
+  "do_nil_stations": 0,
+  "do_nil_ever_stations": 4,
+  "do_nil_ever_station_codes": [
+   "MUS-02",
+   "MUS-03",
+   "MUS-04",
+   "MUS-06"
+  ],
+  "fc_latest_max_mpn_100ml": {
+   "station_code": "MUS-04",
+   "value": 110.0
+  },
+  "priority_class": "CPCB Priority I (most polluted class), continuously since at least 2010",
+  "confluence_note": "MUS-12 is the Krishna at Wadapally — the confluence reference point at the end of TSPCB's Musi monitoring run, not a Musi station. No station exists upstream of Osman Sagar, so no origin row was invented."
+ },
+ "people": {
+  "towns": 30,
+  "towns_with_population_2011": 30,
+  "towns_with_mla": 30,
+  "summed_town_population_2011": 7894946,
+  "note": "28 towns inside the 10 km buffer plus Bhongir (11.67 km) and Nalgonda (30.70 km) as Tier-2 district HQs. The summed town population is NOT the corridor population; see population below."
+ },
+ "population": {
+  "corridor_10km_ghsl_2020": 8500352,
+  "corridor_10km_worldpop_2020": null,
+  "worldpop_status": "pending: remote /vsicurl read failed (Range downloading not supported by this server!); local India file in ../sabarmati/work/worldpop_ind_2020.tif is incomplete (463478845 of 1,650,056,866 bytes); re-run this script once a complete copy is available",
+  "buffer_area_km2": 5646,
+  "cells_in_buffer_ghsl": 6904
+ },
+ "industries": {
+  "rows": 5,
+  "district_aggregate_rows": 1,
+  "cluster_cetp_rows_without_effluent": 4,
+  "units_total": 520,
+  "effluent_mld_total_generation": 9.65,
+  "note": "One aggregate row carries the basin effluent figure (TSPCB 15.09.2020 via NGT OA 426/2018 order 22.02.2021); 4 CETP rows carry capacities but no effluent figure, so the basin total is counted exactly once. Effluent generation is not a measured discharge and is never added to any drain load."
+ },
+ "drain_courses": {
+  "rows": 0,
+  "note": "No Musi drain course can be drawn honestly from the sources available: Nominatim has no entry for any named Musi nala, and Overpass is unreachable from this VM (HTTP 406). See drain_courses_NOTES.md."
+ }
+}

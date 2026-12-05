@@ -1,0 +1,397 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-DAM-001",
+    "plant_name": "BSL Bokaro 31.5 MLD",
+    "town": "Bokaro Steel City",
+    "state": "Jharkhand",
+    "technology": "Lagoon",
+    "capacity_mld": 31.5,
+    "operational_status": "operational",
+    "utilised_mld": 25.2,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Bokaro Steel City, NH320, Bokaro, Chas, Bokaro, Jharkhand, 827011, India",
+    "source": "Jharkhand MPR, Jul-Aug 2026 (NMCG, NGT OA 673/2018) (Bokaro 5 STPs 32.8 MLD, utilisation 80%; this plant is the 31.5 MLD BSL plant within that count \u2014 see NOTES); Jharkhand MPR, May 2025 (NMCG, NGT OA 673/2018) (same 32.8 MLD / 80%); Jharkhand MPR, Sep 2020 (NMCG) ('31.5 MLD Lagoon Based STP is under operation by Bokaro Steel Limited'); utilised 25.20 MLD = 80% of 31.5 MLD (derived from the published Bokaro-wide 80% utilisation \u2014 see NOTES); no CPCB 2021 row \u2014 the inventory's Jharkhand annexure (12 rows) has no Bokaro entry",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.0839161,
+     23.6579595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-DAM-002",
+    "plant_name": "Bokaro 1.3 MLD (4 STPs)",
+    "town": "Bokaro Steel City",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": 1.3,
+    "operational_status": "operational",
+    "utilised_mld": 1.04,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Bokaro Steel City, NH320, Bokaro, Chas, Bokaro, Jharkhand, 827011, India",
+    "source": "Jharkhand MPR, Jul-Aug 2026 (NMCG, NGT OA 673/2018) (Bokaro 5 STPs 32.8 MLD, utilisation 80% \u2014 the 31.5 MLD BSL plant plus 4 further JSPCB-counted plants totalling 1.3 MLD, no per-plant breakdown published; grouped row); utilised 1.04 MLD = 80% of 1.3 MLD (derived from the published Bokaro-wide 80% utilisation \u2014 see NOTES)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.0839161,
+     23.6579595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-DAM-003",
+    "plant_name": "Dhanbad 0.64 MLD (14 STPs)",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": 0.64,
+    "operational_status": "operational",
+    "utilised_mld": 0.51,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Dhanbad, Dhanbad-Cum-Kenduadih-Cum-Jagata, Dhanbad, Jharkhand, 826001, India",
+    "source": "Jharkhand MPR, Jul-Aug 2026 (NMCG, NGT OA 673/2018) (Dhanbad 14 STPs 0.64 MLD, utilisation 80% \u2014 JSPCB-counted small units, no per-plant breakdown published; grouped row); Jharkhand MPR, May 2025 (NMCG, NGT OA 673/2018) (same 14 / 0.64 MLD / 80%); utilised 0.51 MLD = 80% of 0.64 MLD (derived from the published Dhanbad-wide 80% utilisation \u2014 see NOTES); the pre-2023 MPRs listed a single Dhanbad unit of 50 KLD (0.05 MLD) \u2014 superseded by the 14-unit JSPCB count",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.4309638,
+     23.7952809
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-DAM-004",
+    "plant_name": "Phusro 10 MLD",
+    "town": "Phusro",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": 10,
+    "operational_status": "operational",
+    "utilised_mld": 4.4,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Phusro, Bermo, Bokaro, Jharkhand, 828102, India",
+    "source": "Jharkhand MPR, Jul-Aug 2026 (NMCG, NGT OA 673/2018) (Phusro 14 MLD operational, utilised 44%, Complying \u2014 detail table row: '14 MLD 44% Yes Yes'); UD&HD, Govt. of Jharkhand, report in NGT OA 200/2014 (M.C. Mehta) Table 2 (Phusro I&D and STP works: 'two Sewerage Treatment Plants (STP) of 4 MLD and 10 MLD capacity', sanction 15/12/2020, work awarded, construction from 28.06.2023); NMCG (@namamigange) Instagram, 20-Jan-2026 ('newly commissioned ten-million-litre-per-day STP' intercepting the Joria and Bodhi streams); utilised 4.40 MLD = 44% of 10 MLD (derived from the published Phusro-wide 44% utilisation \u2014 see NOTES); technology not published for the built plants (the superseded 2020 DPR described SBR 14 MLD + Phytorid 1 MLD)",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.9755003,
+     23.7601823
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-DAM-005",
+    "plant_name": "Phusro 4 MLD",
+    "town": "Phusro",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": 4,
+    "operational_status": "operational",
+    "utilised_mld": 1.76,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Phusro, Bermo, Bokaro, Jharkhand, 828102, India",
+    "source": "Jharkhand MPR, Jul-Aug 2026 (NMCG, NGT OA 673/2018) (Phusro 14 MLD operational, utilised 44%, Complying \u2014 detail table row: '14 MLD 44% Yes Yes'); UD&HD, Govt. of Jharkhand, report in NGT OA 200/2014 (M.C. Mehta) Table 2 (Phusro I&D and STP works: 'two Sewerage Treatment Plants (STP) of 4 MLD and 10 MLD capacity', sanction 15/12/2020); NMCG (@namamigange) Instagram, 06-Feb-2026 (4 MLD STP 'in its final stage', commissioning deadline 25-Feb-2026); utilised 1.76 MLD = 44% of 4 MLD (derived from the published Phusro-wide 44% utilisation \u2014 see NOTES); the Jul-Aug 2026 MPR lists Phusro as operational, so the 4 MLD plant is coded operational here",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.9755003,
+     23.7601823
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-DAM-006",
+    "plant_name": "Ramgarh 17 MLD",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": 17,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ramgarh, Jharkhand, India",
+    "source": "Jharkhand MPR, Jul-Aug 2026 (NMCG, NGT OA 673/2018) (Ramgarh NP 40 MLD under construction, 66% physical progress, completion Dec 2026); NGT OA 200/2014 compliance affidavit, Govt. of Jharkhand, 27-Nov-2025 para 10 (Ramgarh: 'two Sewage Treatment Plants (STPs) of 17 MLD and 23 MLD capacities, respectively, which are being developed under the Namami Gange Mission (NMCG)', targeted Mar 2026, 'land and financial allocations ... have already been sanctioned'); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Jharkhand) row 9 (Ramgarh 40 MLD proposed, Damodar Phusro road bridge to Turio, Priority V); which of the two capacities serves the northern vs southern zone is not published \u2014 see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-DAM-007",
+    "plant_name": "Ramgarh 23 MLD",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": 23,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ramgarh, Jharkhand, India",
+    "source": "Jharkhand MPR, Jul-Aug 2026 (NMCG, NGT OA 673/2018) (Ramgarh NP 40 MLD under construction, 66% physical progress, completion Dec 2026); NGT OA 200/2014 compliance affidavit, Govt. of Jharkhand, 27-Nov-2025 para 10 (Ramgarh: 'two Sewage Treatment Plants (STPs) of 17 MLD and 23 MLD capacities, respectively, which are being developed under the Namami Gange Mission (NMCG)', targeted Mar 2026); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Jharkhand) row 9 (Ramgarh 40 MLD proposed); the Mar 2026 target in the affidavit has slipped to Dec 2026 in the Jul-Aug 2026 MPR \u2014 see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-DAM-008",
+    "plant_name": "Dhanbad 18 MLD",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": 18,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Dhanbad, Dhanbad-Cum-Kenduadih-Cum-Jagata, Dhanbad, Jharkhand, 826001, India",
+    "source": "NMCG 46th Executive Committee, 23-Dec-2022 (PIB PRID 1886724) (Dhanbad: 'construction of 5 STPs of total 192 MLD capacity (18+21+75+60+18), interception & diversion and other works at an estimated cost of Rs. 808.33 crore'); Jharkhand MPR, Jul-Aug 2026 (NMCG, NGT OA 673/2018) (Dhanbad MC 192 MLD under construction, completion Dec 2028; no physical-progress % published); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Jharkhand) row 7 (Dhanbad 144 MLD proposed \u2014 superseded by the approved 192 MLD scheme); plant names/locations within Dhanbad are not published \u2014 rows are capacity-only, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.4309638,
+     23.7952809
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-DAM-009",
+    "plant_name": "Dhanbad 21 MLD",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": 21,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Dhanbad, Dhanbad-Cum-Kenduadih-Cum-Jagata, Dhanbad, Jharkhand, 826001, India",
+    "source": "NMCG 46th Executive Committee, 23-Dec-2022 (PIB PRID 1886724) (Dhanbad: 5 STPs of total 192 MLD capacity (18+21+75+60+18), Rs 808.33 cr); Jharkhand MPR, Jul-Aug 2026 (NMCG, NGT OA 673/2018) (Dhanbad MC 192 MLD under construction, completion Dec 2028); plant names/locations within Dhanbad are not published \u2014 capacity-only row, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.4309638,
+     23.7952809
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-DAM-010",
+    "plant_name": "Dhanbad 75 MLD",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": 75,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Dhanbad, Dhanbad-Cum-Kenduadih-Cum-Jagata, Dhanbad, Jharkhand, 826001, India",
+    "source": "NMCG 46th Executive Committee, 23-Dec-2022 (PIB PRID 1886724) (Dhanbad: 5 STPs of total 192 MLD capacity (18+21+75+60+18), Rs 808.33 cr); Jharkhand MPR, Jul-Aug 2026 (NMCG, NGT OA 673/2018) (Dhanbad MC 192 MLD under construction, completion Dec 2028); plant names/locations within Dhanbad are not published \u2014 capacity-only row, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.4309638,
+     23.7952809
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-DAM-011",
+    "plant_name": "Dhanbad 60 MLD",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": 60,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Dhanbad, Dhanbad-Cum-Kenduadih-Cum-Jagata, Dhanbad, Jharkhand, 826001, India",
+    "source": "NMCG 46th Executive Committee, 23-Dec-2022 (PIB PRID 1886724) (Dhanbad: 5 STPs of total 192 MLD capacity (18+21+75+60+18), Rs 808.33 cr); Jharkhand MPR, Jul-Aug 2026 (NMCG, NGT OA 673/2018) (Dhanbad MC 192 MLD under construction, completion Dec 2028); plant names/locations within Dhanbad are not published \u2014 capacity-only row, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.4309638,
+     23.7952809
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-DAM-012",
+    "plant_name": "Dhanbad 18 MLD",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "technology": "",
+    "capacity_mld": 18,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Dhanbad, Dhanbad-Cum-Kenduadih-Cum-Jagata, Dhanbad, Jharkhand, 826001, India",
+    "source": "NMCG 46th Executive Committee, 23-Dec-2022 (PIB PRID 1886724) (Dhanbad: 5 STPs of total 192 MLD capacity (18+21+75+60+18), Rs 808.33 cr \u2014 two of the five plants are 18 MLD each, so this file carries two identical 'Dhanbad 18 MLD' rows, as in the Chambal file's two 'Indore 120 MLD' rows); Jharkhand MPR, Jul-Aug 2026 (NMCG, NGT OA 673/2018) (Dhanbad MC 192 MLD under construction, completion Dec 2028); plant names/locations within Dhanbad are not published \u2014 capacity-only row, see NOTES",
+    "as_of": "2026-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.4309638,
+     23.7952809
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-DAM-013",
+    "plant_name": "Durgapur City Centre 1 MLD",
+    "town": "Durgapur",
+    "state": "West Bengal",
+    "technology": "",
+    "capacity_mld": 1,
+    "operational_status": "operational",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Durgapur, Faridpur Durgapur, Paschim Bardhaman, West Bengal, 713200, India",
+    "source": "West Bengal MPR, Dec 2025-Feb 2026 (NMCG, NGT OA 673/2018) (operational STPs, #59: 'Damodar, DMC, Durgapur City Centre, 1.00 MLD' \u2014 the only Damodar-basin STP in the state's operational list); Asansol Durgapur Development Authority MPR, Jun 2020 (NMCG, OA 673/2018) (Durgapur existing STP/ETP list: DMC 1 MLD, DSP 6 MLD, DPL 5 MLD, ABL 0.5 MLD, DVC 1.32 MLD, total 13.82 MLD \u2014 the four industrial plants are ETPs, excluded here, see NOTES); no utilisation, technology or compliance figure is published for this plant in any source read; no CPCB 2021 row \u2014 no Damodar town appears in the inventory's West Bengal annexure",
+    "as_of": "2026-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.3380425,
+     23.5350475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-DAM-014",
+    "plant_name": "Durgapur/Asansol 4 MLD",
+    "town": "Durgapur",
+    "state": "West Bengal",
+    "technology": "",
+    "capacity_mld": 4,
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Durgapur, Faridpur Durgapur, Paschim Bardhaman, West Bengal, 713200, India",
+    "source": "West Bengal MPR, Dec 2025-Feb 2026 (NMCG, NGT OA 673/2018) (STPs under tendering/proposal stage, #12: 'Damodar & Barakar, MED, Durgapur/Asansol, 4.00 MLD'); town coded Durgapur (listed first); the same MPR's Annexure note says treated effluent is planned for re-use in DVC after completion and commissioning of the upcoming Asansol and Durgapur STP project; the ADDA Jun 2020 plan figures (DMC 80 MLD, AMC 175 MLD by 2035) are planning targets, not sanctioned capacities \u2014 see NOTES",
+    "as_of": "2026-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.3380425,
+     23.5350475
+    ]
+   }
+  }
+ ]
+}

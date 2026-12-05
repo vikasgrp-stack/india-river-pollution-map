@@ -1,0 +1,1741 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-001",
+    "plant_name": "Oxizone Park (I L Township) 2 MLD",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 2,
+    "operational_status": "operational",
+    "utilised_mld": 1.8,
+    "ngt_compliant": "True",
+    "moefcc_compliant": "True",
+    "inspection_date": "2024-02",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Kota, Ladpura Tehsil, Kota, Rajasthan, 324001, India",
+    "source": "NGT OA 189/2023(CZ) judgment, 16-Oct-2025 p.32 table (Oxizone Park 2 MLD, Operational); Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-2 row 85 + Annexure-8 row 102 (I L Township 2 MLD SBR, utilised 1.80, COD 22.8, Under Limit); RSPCB sampling of all 8 Kota STPs 07/12/13-Feb-2024: 6 meet prescribed standards, 2 fail (Balita 30, Sajidheda 30)",
+    "as_of": "2025-10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-002",
+    "plant_name": "Sajidehra 30 MLD",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 30,
+    "operational_status": "operational",
+    "utilised_mld": 30,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2024-02",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Kota, Ladpura Tehsil, Kota, Rajasthan, 324001, India",
+    "source": "NGT OA 189/2023(CZ) judgment, 16-Oct-2025 p.32 table (Sajidehra 30 MLD, Operational); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Rajasthan) row 30 (30 MLD SBR, commissioned 2016, utilised 7-8 MLD, Non-Complying; treated water via Sajidheda nallah to Chambal upstream of Kota Barrage); Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-2 row 81 (Sajidhera (Kishorepura Ladpura) 30 MLD SBR, utilised 30.00) + Annexure-8 row 98 (COD 35.6, Under Limit); RSPCB sampling Feb 2024: fails prescribed standards (TSS 39 vs 20, N 12.72 vs 10)",
+    "as_of": "2025-10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-003",
+    "plant_name": "Balita 30 MLD",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 30,
+    "operational_status": "operational",
+    "utilised_mld": 22.73,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2024-02",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Kota, Ladpura Tehsil, Kota, Rajasthan, 324001, India",
+    "source": "NGT OA 189/2023(CZ) judgment, 16-Oct-2025 p.32 table (Balita 30 MLD, Operational); Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-2 row 80 (Balita (UIT) 30 MLD SBR, utilised 22.73) + Annexure-8 row 99 (COD 28.0, Under Limit); RSPCB sampling Feb 2024: fails prescribed standards (phosphate 1.48 vs 1); no CPCB 2021 row \u2014 post-2021 plant, technology taken from OA606",
+    "as_of": "2025-10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-004",
+    "plant_name": "Balita 6 MLD",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 6,
+    "operational_status": "operational",
+    "utilised_mld": 4,
+    "ngt_compliant": "True",
+    "moefcc_compliant": "True",
+    "inspection_date": "2024-02",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Kota, Ladpura Tehsil, Kota, Rajasthan, 324001, India",
+    "source": "NGT OA 189/2023(CZ) judgment, 16-Oct-2025 p.32 table (Balita 6 MLD, Operational); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Rajasthan) row 31 (Balita 6 MLD SBR, Non-Operational in Mar 2021, Non-Complying); Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-2 row 84 (Balita Ladpura 6 MLD SBR, utilised 4.00) + Annexure-8 row 101 (COD 29.71, Under Limit); RSPCB sampling Feb 2024: among the 6 meeting prescribed standards; Namami Gange project O&M item (b/c) covers a 6 MLD STP (NGT judgment para 32)",
+    "as_of": "2025-10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-005",
+    "plant_name": "Balita 15 MLD",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 15,
+    "operational_status": "operational",
+    "utilised_mld": 2.9,
+    "ngt_compliant": "True",
+    "moefcc_compliant": "True",
+    "inspection_date": "2024-02",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Kota, Ladpura Tehsil, Kota, Rajasthan, 324001, India",
+    "source": "NGT OA 189/2023(CZ) judgment, 16-Oct-2025 p.32 table (Balita 15 MLD, Operational; one of the three new STPs, with Oxyzone 2 and Dhakadkhedi 40); Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-2 row 125 (Balita 15 MLD SBR, utilised 2.90) + Annexure-8 row 125 (COD 44.0, Under Limit); RSPCB sampling Feb 2024: among the 6 meeting prescribed standards; one of the 5 RUIDP STPs (78 MLD total)",
+    "as_of": "2025-10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-006",
+    "plant_name": "Kala Talab 15 MLD",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 15,
+    "operational_status": "operational",
+    "utilised_mld": 12,
+    "ngt_compliant": "True",
+    "moefcc_compliant": "True",
+    "inspection_date": "2024-02",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Kota, Ladpura Tehsil, Kota, Rajasthan, 324001, India",
+    "source": "NGT OA 189/2023(CZ) judgment, 16-Oct-2025 p.32 table (Kala Talab 15 MLD, Operational); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Rajasthan) row 134 (15 MLD SBR proposed at Kala Talab, Dhakar Kheri); Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-2 row 83 (Kala Talab 15 MLD SBR, utilised 12.00) + Annexure-8 row 100 (COD 24.8, Under Limit); RSPCB sampling Feb 2024: among the 6 meeting prescribed standards; one of the 5 RUIDP STPs (78 MLD total)",
+    "as_of": "2025-10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-007",
+    "plant_name": "Dhakadkeri 40 MLD",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 40,
+    "operational_status": "operational",
+    "utilised_mld": 11.35,
+    "ngt_compliant": "True",
+    "moefcc_compliant": "True",
+    "inspection_date": "2024-02",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Kota, Ladpura Tehsil, Kota, Rajasthan, 324001, India",
+    "source": "NGT OA 189/2023(CZ) judgment, 16-Oct-2025 p.32 table (Dhakadkeri 40 MLD, Operational; one of the three new STPs); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Rajasthan) row 132 (40 MLD SBR proposed at Dhakar Kheri); Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-2 row 126 (Dhakarkhedi 40 MLD SBR, utilised 11.35) + Annexure-8 row 126 (COD 21.2, Under Limit); RSPCB sampling Feb 2024: among the 6 meeting prescribed standards; one of the 5 RUIDP STPs (78 MLD total)",
+    "as_of": "2025-10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-008",
+    "plant_name": "Dhakadkeri 20 MLD",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "technology": "ASP",
+    "capacity_mld": 20,
+    "operational_status": "operational",
+    "utilised_mld": 17.82,
+    "ngt_compliant": "True",
+    "moefcc_compliant": "True",
+    "inspection_date": "2024-02",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Kota, Ladpura Tehsil, Kota, Rajasthan, 324001, India",
+    "source": "NGT OA 189/2023(CZ) judgment, 16-Oct-2025 p.32 table (Dhakadkeri 20 MLD, 'Under upgradation since Jan 2024'); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Rajasthan) row 44 (Kota 20 MLD ASP, commissioned 2013, utilised 12-18 MLD, Non-Complying \u2014 identified as this plant by capacity match, the only 20 MLD Kota plant in the inventory); Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-2 row 82 (Dhakarkhedi 20 MLD ASP, utilised 17.82) + Annexure-8 row 118 (Under Upgradation); RSPCB sampled all 8 Kota STPs Feb 2024 and this plant was among the 6 meeting prescribed standards; coded operational (it was sampled treating sewage) with the upgradation status recorded here",
+    "as_of": "2025-10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-009",
+    "plant_name": "Tagawali 10 MLD",
+    "town": "Dholpur",
+    "state": "Rajasthan",
+    "technology": "UASB",
+    "capacity_mld": 10,
+    "operational_status": "operational",
+    "utilised_mld": 9.8,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "2025-01",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Dhaulpur, Dhaulpur Tehsil, Dhaulpur, Rajasthan, 328001, India",
+    "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Rajasthan) row 27 (Dholpur 10 MLD UASB, commissioned Jan-16, utilised 10, Complying); Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-2 row 37 (Tagawali 10 MLD UASB, utilised 9.80) + Annexure-8 row 17 (BOD 7.8, COD 31.47, Under Limit)",
+    "as_of": "2025-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.896749,
+     26.7010642
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-010",
+    "plant_name": "Shekhupur 3 MLD",
+    "town": "Dholpur",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 3,
+    "operational_status": "operational",
+    "utilised_mld": 1.75,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "2025-01",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Dhaulpur, Dhaulpur Tehsil, Dhaulpur, Rajasthan, 328001, India",
+    "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Rajasthan) row 67 (Dholpur 3 MLD SBR, commissioned Feb-18, utilised 3, complying); Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-2 row 38 (Shekhupur 3 MLD SBR, utilised 1.75) + Annexure-8 row 18 (Under Limit)",
+    "as_of": "2025-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.896749,
+     26.7010642
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-011",
+    "plant_name": "Devpura 8 MLD",
+    "town": "Bundi",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 8,
+    "operational_status": "operational",
+    "utilised_mld": 8,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "2025-01",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Bundi, Rajasthan, India",
+    "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Rajasthan) row 32 (Bundi 8 MLD SBR, commissioned 2018, utilised 2-3 MLD, Non-Complying; treated water to a natural nallah); Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-2 row 26 (Devpura 8 MLD SBR, utilised 8.00) + Annexure-8 row 95 (BOD 8.6, COD 30.05, TSS 9.44, FC 165, Under Limit)",
+    "as_of": "2025-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7361471,
+     25.4367659
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-012",
+    "plant_name": "Gagron Road 6 MLD",
+    "town": "Jhalawar",
+    "state": "Rajasthan",
+    "technology": "ASP",
+    "capacity_mld": 6,
+    "operational_status": "operational",
+    "utilised_mld": 5.46,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2025-01",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Jhalawar, Rajasthan, India",
+    "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Rajasthan) row 47 (Jhalawar Faisalpur 6 MLD ASP, commissioned 2016, Non-operational in Mar 2021, Non-Complying); Rajasthan MPR, Oct 2021 (NMCG) Annexure (Gagron Road 6 MLD, operational, utilised 2.40, Oct 2021); Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-2 row 71 (Gagron Road 6 MLD ASP, utilised 5.46) + Annexure-8 row 96 (BOD 15.0, COD 85.0, TSS 55.0, FC 97; 'As per Designed Parameters (Under Upgradation)'); graded ngt False / moefcc True per-parameter (BOD 15 > NGT 10, TSS 55 > NGT 20; BOD < MoEFCC 30, TSS < MoEFCC 100, FC < 1,000)",
+    "as_of": "2025-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.5221078,
+     24.3132368
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-013",
+    "plant_name": "Girdharpura 3 MLD",
+    "town": "Jhalrapatan",
+    "state": "Rajasthan",
+    "technology": "ASP",
+    "capacity_mld": 3,
+    "operational_status": "operational",
+    "utilised_mld": 2.5,
+    "ngt_compliant": "False",
+    "moefcc_compliant": "True",
+    "inspection_date": "2025-01",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Jhalrapatan, Jhalrapatan Tehsil, Jhalawar, Rajasthan, 326023, India",
+    "source": "Rajasthan MPR, Oct 2021 (NMCG) Annexure (Girdharpura 3 MLD ASP, operational, utilised 1.60, Oct 2021; CTE issued for existing STP with upgradation under RUIDP Phase-III); Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-2 row 72 (Girdharpura 3 MLD ASP, utilised 2.50) + Annexure-8 row 97 (BOD 13.4, COD 84.0, TSS 44.0, FC 230; 'As per Designed Parameters (Under Upgradation)'); graded ngt False / moefcc True per-parameter (BOD 13.4 > NGT 10, TSS 44 > NGT 20; BOD < MoEFCC 30, TSS < MoEFCC 100, FC 230 < 1,000); no CPCB 2021 row \u2014 Jhalrapatan is absent from the inventory",
+    "as_of": "2025-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.1735064,
+     24.5419929
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-014",
+    "plant_name": "Bundi 6.5 MLD",
+    "town": "Bundi",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 6.5,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Bundi, Rajasthan, India",
+    "source": "Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-1 (Bundi: 1 STP under construction, 6.5 MLD) + Annexure-3 row 24 (Bundi, within existing STP campus, SBR, 6.5 MLD)",
+    "as_of": "2025-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7361471,
+     25.4367659
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-015",
+    "plant_name": "Dholpur 10 MLD",
+    "town": "Dholpur",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 10,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Dhaulpur, Dhaulpur Tehsil, Dhaulpur, Rajasthan, 328001, India",
+    "source": "Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-1 (Dholpur: 1 STP under construction, 10 MLD) + Annexure-3 row 29 (Dholpur, near Kushal Lake, SBR, 10 MLD)",
+    "as_of": "2025-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.896749,
+     26.7010642
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-016",
+    "plant_name": "Jhalawar 1.5 MLD",
+    "town": "Jhalawar",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 1.5,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Jhalawar, Rajasthan, India",
+    "source": "Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-1 (Jhalawar: 1 STP under construction, 1.5 MLD) + Annexure-3 row 45 (Jhalawar, near Central Jail, SBR, 1.5 MLD)",
+    "as_of": "2025-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.5221078,
+     24.3132368
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-017",
+    "plant_name": "Jharniya Basti 1.5 MLD",
+    "town": "Keshoraipatan",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 1.5,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Keshoraipatan, Keshoraipatan Tehsil, Bundi, Rajasthan, 323600, India",
+    "source": "Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-1 (Keshoraipatan: 2 STPs under construction, 4 MLD total) + Annexure-3 row 57 (Keshoraipatan, Jharniya Basti Ward No.6, SBR, 1.5 MLD)",
+    "as_of": "2025-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.9399658,
+     25.2915232
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-018",
+    "plant_name": "Ambedkar Nagar 2.5 MLD",
+    "town": "Keshoraipatan",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 2.5,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Keshoraipatan, Keshoraipatan Tehsil, Bundi, Rajasthan, 323600, India",
+    "source": "Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-1 (Keshoraipatan: 2 STPs under construction, 4 MLD total) + Annexure-3 row 58 (Keshoraipatan, Ward No. 17, Ambedkar Nagar Road, SBR, 2.5 MLD)",
+    "as_of": "2025-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.9399658,
+     25.2915232
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-019",
+    "plant_name": "Rawatbhata 4 MLD",
+    "town": "Rawatbhata",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 4,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Rawatbhata, Rawatbhata Tehsil, Chittorgarh, Rajasthan, India",
+    "source": "Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-3 row 60 (Rawatbhata, SBR, 4 MLD); Rawatbhata is the Rana Pratap Sagar dam town on the Chambal in Kota district; no operational STP is listed for it in any source read",
+    "as_of": "2025-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.5883278,
+     24.9345886
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-020",
+    "plant_name": "Baran Banganga 4 MLD",
+    "town": "Baran",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 4,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Baran, Rajasthan, India",
+    "source": "Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-3 row 26 (Baran, near Banganga River, SBR, 4 MLD); the Baran-district Banganga is a Parbati tributary (not the Jaipur Banganga that joins the Yamuna) \u2014 see stps_NOTES.md",
+    "as_of": "2025-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.6821985,
+     24.9208165
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-021",
+    "plant_name": "Baran Gopalpura 7 MLD",
+    "town": "Baran",
+    "state": "Rajasthan",
+    "technology": "SBR",
+    "capacity_mld": 7,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Baran, Rajasthan, India",
+    "source": "Govt. of Rajasthan compliance report in NGT OA 606/2018, filed 28-Jan-2025 Annexure-3 row 71 (Baran, Gopalpura, SBR, 7 MLD)",
+    "as_of": "2025-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.6821985,
+     24.9208165
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-022",
+    "plant_name": "Kabit Khedi 12 MLD",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "UASB",
+    "capacity_mld": 12,
+    "operational_status": "operational",
+    "utilised_mld": 10.07,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 17 (Kabit Khedi 12 MLD, utilised 10.07, NRCP 2004 & 2006, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 14 (Indore 12 MLD, operational, utilised 10.82); CSE SFD Lite Report, Indore, Sep 2020 (12 MLD UASB, commissioned 2006, run by Aqua Gases); MP MPR Apr 2023 listed this plant Non-Compliant \u2014 see NOTES",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-023",
+    "plant_name": "Kabit Khedi 245 MLD",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "SBR",
+    "capacity_mld": 245,
+    "operational_status": "operational",
+    "utilised_mld": 206.86,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 18 (Kabit Khedi 245 MLD, utilised 206.86, reuse 75.17, JNNURM 2016, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 12 (Indore 245 MLD, operational, utilised 220.87); CSE SFD Lite Report, Indore, Sep 2020 (245 MLD SBR, commissioned 2016, run by Enviro Control Associates); operator now Va Tech Wabag (IMC fined it Rs 5 lakh, Nov 2026, for delayed maintenance \u2014 Times of India via search)",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-024",
+    "plant_name": "Kabit Khedi 78 MLD",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "UASB",
+    "capacity_mld": 78,
+    "operational_status": "operational",
+    "utilised_mld": 67.94,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 19 (Kabit Khedi 78 MLD, utilised 67.94, NRCP 2004 & 2006, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 13 (Indore 78 MLD, operational, utilised 70.32); CSE SFD Lite Report, Indore, Sep 2020 (78 MLD UASB, commissioned 2006, run by Aqua Gases); MP MPR Apr 2023 listed this plant Non-Compliant \u2014 see NOTES",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-025",
+    "plant_name": "Hukma Khedi 7 MLD",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 7,
+    "operational_status": "operational",
+    "utilised_mld": 6.08,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 20 (Hukma Khedi (Indore-1) 7 MLD, utilised 6.08, reuse 3.52, AMRUT 1.0, Compliant); one of the seven new STPs built along the Khan/Saraswati; technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-026",
+    "plant_name": "Prateek Setu 8 MLD",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 8,
+    "operational_status": "operational",
+    "utilised_mld": 7.08,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 21 (Prateek Setu (Indore-1) 8 MLD, utilised 7.08, reuse 3.50, AMRUT 1.0, Compliant); one of the seven new STPs built along the Khan/Saraswati; technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-027",
+    "plant_name": "Radhaswami 6 MLD",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 6,
+    "operational_status": "operational",
+    "utilised_mld": 5.3,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 22 (Radhaswami (Indore-1) 6 MLD, utilised 5.30, reuse 2.71, AMRUT 1.0, Compliant); one of the seven new STPs built along the Khan/Saraswati; technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-028",
+    "plant_name": "Zoo 35 MLD",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 35,
+    "operational_status": "operational",
+    "utilised_mld": 21.74,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 23 (Zoo (Indore-1) 35 MLD, utilised 21.74, reuse 8.80, AMRUT 1.0, Compliant); CPCB 2021 row 46 (Indore 35 MLD work in progress); one of the seven new STPs along the Khan/Saraswati; technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-029",
+    "plant_name": "Naharbhandara 11 MLD",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 11,
+    "operational_status": "operational",
+    "utilised_mld": 10.31,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 24 (Naharbhandara (Indore-1) 11 MLD, utilised 10.31, reuse 6.52, AMRUT 1.0, Compliant); CPCB 2021 row 47 (Indore 11 MLD work in progress); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-030",
+    "plant_name": "C.P. Shekhar Nagar 10 MLD",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 10,
+    "operational_status": "operational",
+    "utilised_mld": 7.58,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 25 (C.P. Shekhar Nagar 10 MLD, utilised 7.58, reuse 4.95, Smart City, Compliant); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-031",
+    "plant_name": "Sirpur 20 MLD",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 20,
+    "operational_status": "operational",
+    "utilised_mld": 8.67,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 77 (Sirpur 20 MLD, utilised 8.67, IMC, Compliant); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-032",
+    "plant_name": "Pipliyana 0.5 MLD",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 0.5,
+    "operational_status": "operational",
+    "utilised_mld": 0.33,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 78 (Pipliyana 0.5 MLD, utilised 0.33, reuse 0.11, IMC, Compliant); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-033",
+    "plant_name": "Nanda Nagar Mendki 14 MLD",
+    "town": "Dewas",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 14,
+    "operational_status": "operational",
+    "utilised_mld": 2.3,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Dewas, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 28 (Nanda Nagar, Mendki 14 MLD, utilised 2.30, reuse 0.80, UIDSSMT, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 98 (Dewas 14 MLD under construction); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2940408,
+     22.8057498
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-034",
+    "plant_name": "Balawali 12 MLD",
+    "town": "Dewas",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 12,
+    "operational_status": "operational",
+    "utilised_mld": 2.32,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Dewas, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 29 (Balawali 12 MLD, utilised 2.32, reuse 2.00, UIDSSMT, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 10 (Dewas 12 MLD, operational, utilised 2.6); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2940408,
+     22.8057498
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-035",
+    "plant_name": "Saroday Nagar 22 MLD",
+    "town": "Dewas",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 22,
+    "operational_status": "operational",
+    "utilised_mld": 5.1,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Dewas, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 30 (Saroday Nagar 22 MLD, utilised 5.10, reuse 1.78, UIDSSMT, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 99 (Dewas 22 MLD under construction); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2940408,
+     22.8057498
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-036",
+    "plant_name": "Ujjain 83 MLD",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 83,
+    "operational_status": "operational",
+    "utilised_mld": 78,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ujjain, Ujjain NagarTahsil, Ujjain, Madhya Pradesh, 456001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 31 (Ujjain (M Corp.) 83 MLD, utilised 78.00, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 17 (Ujjain 83 MLD, operational, utilised 64); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-037",
+    "plant_name": "Salsa Village 92.5 MLD",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 92.5,
+    "operational_status": "operational",
+    "utilised_mld": 22,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ujjain, Ujjain NagarTahsil, Ujjain, Madhya Pradesh, 456001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 32 (Salsa Village 92.5 MLD, utilised 22.00, reuse 0.89, AMRUT 1.0, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 76 (Ujjain 92.5 MLD work in progress); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-038",
+    "plant_name": "Bus Stand 7 MLD",
+    "town": "Neemuch",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 7,
+    "operational_status": "operational",
+    "utilised_mld": 2.71,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Neemuch, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 33 (Neemuch Bus Stand 7 MLD, utilised 2.71, reuse 0.34, AMRUT 1.0, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 58 (Neemuch 7 MLD work in progress); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.1829,
+     24.6305517
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-039",
+    "plant_name": "Ravanrundi 9.5 MLD",
+    "town": "Neemuch",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 9.5,
+    "operational_status": "operational",
+    "utilised_mld": 2.9,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Neemuch, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 34 (Neemuch Ravanrundi 9.5 MLD, utilised 2.90, reuse 0.12, AMRUT 1.0, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 59 (Neemuch 9.5 MLD work in progress); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.1829,
+     24.6305517
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-040",
+    "plant_name": "Khetalpur 16 MLD",
+    "town": "Ratlam",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 16,
+    "operational_status": "operational",
+    "utilised_mld": 13.1,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ratlam, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 35 (Ratlam Khetalpur 16 MLD, utilised 13.10, reuse 3.89, AMRUT 1.0, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 60 (Ratlam 16 MLD work in progress); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.9551534,
+     23.50222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-041",
+    "plant_name": "Trenching Ground 21.5 MLD",
+    "town": "Ratlam",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 21.5,
+    "operational_status": "operational",
+    "utilised_mld": 9.21,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ratlam, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 36 (Ratlam Trenching Ground 21.5 MLD, utilised 9.21, reuse 2.76, AMRUT 1.0, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 61 (Ratlam 21.5 MLD work in progress); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.9551534,
+     23.50222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-042",
+    "plant_name": "Ward 4 Atarsuma 25 MLD",
+    "town": "Morena",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 25,
+    "operational_status": "operational",
+    "utilised_mld": 8.1,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Morena, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 47 (Morena Ward No. 4, Atarsuma Area 25 MLD, utilised 8.10, reuse 5.00, AMRUT 1.0, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 54 (Morena 25 MLD work in progress); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.8612721,
+     26.3849794
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-043",
+    "plant_name": "Bhind 12 MLD",
+    "town": "Bhind",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 12,
+    "operational_status": "operational",
+    "utilised_mld": 7,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Bhind, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 48 (Bhind 12 MLD, utilised 7.00, reuse 7.00, AMRUT 1.0, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 23 (Bhind 12 MLD work in progress); technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.6863189,
+     26.3518828
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-044",
+    "plant_name": "Shajapur 11.2 MLD",
+    "town": "Shajapur",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 11.2,
+    "operational_status": "operational",
+    "utilised_mld": 7,
+    "ngt_compliant": "",
+    "moefcc_compliant": "True",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Shajapur, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 64 (Shajapur 11.2 MLD, utilised 7.00, reuse 1.40, World Bank, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 79 (Shajapur 11.1 MLD work in progress); Shajapur town is on the Chillar, a Kalisindh tributary \u2014 see NOTES; technology not published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.6074794,
+     23.4171002
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-045",
+    "plant_name": "Indore 120 MLD (2 STPs)",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 120,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 224 (Indore, 120 MLD, 2 STPs, physical progress 13.79%, work in progress, completion Mar-27, AMRUT 2.0); grouped row \u2014 only the 2-plant aggregate capacity is published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-046",
+    "plant_name": "Indore 40 MLD",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 40,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 242 (Indore, 40 MLD, 1 STP, physical progress 20.06%, work in progress, completion Aug-27, AMRUT 2.0); counted in the Jan 2025 MPR's 'Indore 3 STPs 195 MLD NMCG' group \u2014 scheme label differs between MPR vintages, see NOTES",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-047",
+    "plant_name": "Indore 35 MLD",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 35,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 243 (Indore, 35 MLD, 1 STP, physical progress 8.53%, work in progress, completion Jul-27, NMCG); one of the three new Namami Gange STPs for the Kanh/Saraswati cleanup",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-048",
+    "plant_name": "Indore 120 MLD",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 120,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 244 (Indore, 120 MLD, 1 STP, physical progress 18%, work in progress, completion Jul-27, NMCG); one of the three new Namami Gange STPs for the Kanh/Saraswati cleanup",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-049",
+    "plant_name": "Nagda 16 MLD",
+    "town": "Nagda",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 16,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Nagda, Nagda Tahsil, Ujjain, Madhya Pradesh, 456335, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 245 (Nagda, 16 MLD, 1 STP, physical progress 2%, work in progress, completion Jul-28, NMCG); Nagda is on the Chambal main stem",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.4191114,
+     23.4578957
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-050",
+    "plant_name": "Nagda 2 MLD",
+    "town": "Nagda",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 2,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Nagda, Nagda Tahsil, Ujjain, Madhya Pradesh, 456335, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 246 (Nagda, 2 MLD, 1 STP, physical progress 2%, work in progress, completion Jul-28, NMCG)",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.4191114,
+     23.4578957
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-051",
+    "plant_name": "Juna Nagda 1.35 MLD",
+    "town": "Nagda",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 1.35,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Nagda, Nagda Tahsil, Ujjain, Madhya Pradesh, 456335, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 231 (Nagda, Juna Nagda, 1.35 MLD, 1 STP, physical progress 20%, work in progress, completion Jul-27, AMRUT 2.0)",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.4191114,
+     23.4578957
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-052",
+    "plant_name": "Ujjain 8 MLD",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 8,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ujjain, Ujjain NagarTahsil, Ujjain, Madhya Pradesh, 456001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 232 (Ujjain, 8 MLD, 1 STP, physical progress 0%, work in progress, completion Mar-27, AMRUT 2.0)",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-053",
+    "plant_name": "Bhind 17.9 MLD",
+    "town": "Bhind",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 17.9,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Bhind, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 239 (Bhind, 17.9 MLD, 1 STP, physical progress 0%, work in progress, completion Jul-27, AMRUT 2.0)",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.6863189,
+     26.3518828
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-054",
+    "plant_name": "Neemuch 1.85 MLD",
+    "town": "Neemuch",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 1.85,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Neemuch, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 229 (Neemuch, 1.85 MLD, 1 STP, physical progress 0%, work in progress, completion Jul-27, AMRUT 2.0)",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.1829,
+     24.6305517
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-055",
+    "plant_name": "Mandsaur 24 MLD",
+    "town": "Mandsaur",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 24,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Mandsaur, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 228 (Mandsaur, 24 MLD, 1 STP, physical progress 14%, work in progress, completion Jul-27, AMRUT 2.0); Mandsaur town is on the Shivna, a Chambal tributary \u2014 see NOTES",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.385692,
+     24.2628148
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-056",
+    "plant_name": "Mhowgaon 3 MLD",
+    "town": "Mhowgaon",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 3,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Mhow, Madhya Pradesh, India (Mhowgaon has no Nominatim entry; Mhow, ~3 km away, used as the centroid)",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 83 (Mhowgaon, 3 MLD, 1 STP, physical progress 0%, work in progress, completion Sep-27, SBM 2.0); Mhowgaon is at the Chambal headwaters near Mhow (Janapav)",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7686558,
+     22.5586725
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-057",
+    "plant_name": "Sheopur 6 MLD",
+    "town": "Sheopur",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 6,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Sheopur, Sheopur Tahsil, Sheopur, Madhya Pradesh, 476337, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 196 (Sheopur, 6 MLD, 1 STP, physical progress 0%, work in progress, completion Aug-26, SBM 2.0); Sheopur town drains via the Seep to the Parbati, a Chambal tributary \u2014 see NOTES",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.6954843,
+     25.6656611
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-058",
+    "plant_name": "Badnagar 4 MLD",
+    "town": "Badnagar",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 4,
+    "operational_status": "under construction",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Badnagar Tahsil, Ujjain, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 105 (Badnagar, 4 MLD, 1 STP, physical progress 0%, work in progress, completion Sep-27, SBM 2.0); Badnagar is on the Chamla in the Kshipra catchment \u2014 see NOTES",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.4493728,
+     23.0640179
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-059",
+    "plant_name": "Ujjain 24.38 MLD (2 STPs)",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 24.38,
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Ujjain, Ujjain NagarTahsil, Ujjain, Madhya Pradesh, 456001, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-III row 1 (Ujjain, 2 STPs, 24.38 MLD, Re-tendered, NMCG); grouped row \u2014 only the 2-plant aggregate capacity is published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-060",
+    "plant_name": "Dewas 1.5 MLD (2 STPs)",
+    "town": "Dewas",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 1.5,
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Dewas, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-III row 11 (Dewas, 2 STPs, 1.5 MLD, Tender in Progress, AMRUT 2.0); grouped row \u2014 only the 2-plant aggregate capacity is published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.2940408,
+     22.8057498
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-061",
+    "plant_name": "Morena 21 MLD (2 STPs)",
+    "town": "Morena",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 21,
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Morena, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-III row 17 (Morena, 2 STPs, 21 MLD, Tender in progress, AMRUT 2.0); grouped row \u2014 only the 2-plant aggregate capacity is published",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.8612721,
+     26.3849794
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "STP-CHA-062",
+    "plant_name": "Sanwer 12 MLD (2 STPs)",
+    "town": "Sanwer",
+    "state": "Madhya Pradesh",
+    "technology": "",
+    "capacity_mld": 12,
+    "operational_status": "proposed",
+    "utilised_mld": "",
+    "ngt_compliant": "",
+    "moefcc_compliant": "",
+    "inspection_date": "",
+    "data_status": "measured",
+    "coord_accuracy": "town-centroid",
+    "geocode_display_name": "Sanwer, Sanwer Tahsil, Indore, Madhya Pradesh, India",
+    "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-III row 19 (Sawer, 2 STPs, 12 MLD, Under Approval, Vishesh Nidhi); grouped row \u2014 only the 2-plant aggregate capacity is published; Sanwer (spelled Sawer in the MPR) is on the Kshipra upstream of Ujjain",
+    "as_of": "2026-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8466312,
+     22.9778614
+    ]
+   }
+  }
+ ]
+}

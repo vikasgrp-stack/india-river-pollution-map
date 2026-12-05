@@ -1,0 +1,2678 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Arigada Prabha Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 1.08 MLD; to be tapped to the 17 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 1.08,
+    "bod_load_tpd": 0.27,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Arigada Serbhukhi Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.77 MLD; to be tapped to the 17 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.77,
+    "bod_load_tpd": 0.19,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "A17-0 Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.52 MLD; to be tapped to the 17 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.52,
+    "bod_load_tpd": 0.13,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "D-20 Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.13 MLD; to be tapped to the 17 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.13,
+    "bod_load_tpd": 0.03,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cantonment area Hesla ward no-1, Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.3 MLD; to be tapped to the 17 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.3,
+    "bod_load_tpd": 0.07,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "A17-1, Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.04 MLD; to be tapped to the 17 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.04,
+    "bod_load_tpd": 0.01,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "A17-3, Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.03 MLD; to be tapped to the 17 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.03,
+    "bod_load_tpd": 0.01,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cantonment area Nayi Saray ward no.-2",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.11 MLD; to be tapped to the 17 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.11,
+    "bod_load_tpd": 0.03,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "A17-2, Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.33 MLD; to be tapped to the 17 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.33,
+    "bod_load_tpd": 0.08,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "A17-5, Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.03 MLD; to be tapped to the 17 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.03,
+    "bod_load_tpd": 0.01,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rauta Rahta Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 1.8 MLD; to be tapped to the 17 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 1.8,
+    "bod_load_tpd": 0.45,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Govaudhara Govardhan Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 4.09 MLD — largest Ramgarh drain; to be tapped to the 17 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 4.09,
+    "bod_load_tpd": 1.02,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chaingada Dhobdhab Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 1.42 MLD; to be tapped to the 23 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 1.42,
+    "bod_load_tpd": 0.35,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Near Chingada Ward no 17",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 1.27 MLD; to be tapped to the 23 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 1.27,
+    "bod_load_tpd": 0.32,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Barkaskana serbhukhi Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.91 MLD; name as printed (likely Barkakana); to be tapped to the 23 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.91,
+    "bod_load_tpd": 0.23,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cantonment Area Chotakana ward no 7",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.09 MLD; to be tapped to the 23 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.09,
+    "bod_load_tpd": 0.02,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "A23-0 Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.07 MLD; to be tapped to the 23 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.07,
+    "bod_load_tpd": 0.02,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cantonment Area Camp 17 ward no 7",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.07 MLD; to be tapped to the 23 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.07,
+    "bod_load_tpd": 0.02,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cantonment area near intake point ward no 7",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.07 MLD; to be tapped to the 23 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.07,
+    "bod_load_tpd": 0.02,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "A23-2, Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.06 MLD; to be tapped to the 23 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.06,
+    "bod_load_tpd": 0.01,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cantonment Area Chandi chowk ward no 3",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.08 MLD; to be tapped to the 23 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.08,
+    "bod_load_tpd": 0.02,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cantonment Area near new bridge Nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.64 MLD; to be tapped to the 23 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.64,
+    "bod_load_tpd": 0.16,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cantonment Area Garhbandh ward no 4",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.55 MLD; to be tapped to the 23 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.55,
+    "bod_load_tpd": 0.14,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "A23-3, nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.1 MLD; to be tapped to the 23 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.1,
+    "bod_load_tpd": 0.03,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "A23-4, nallah",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.05 MLD; to be tapped to the 23 MLD STP (functional Mar-26) [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.05,
+    "bod_load_tpd": 0.01,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure III — DC Ramgarh report, Aug 2025 (25 drains, flows 0.03-4.09 MLD)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bachra Colliery drain",
+    "town": "Bachra",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Max flow 15,946.8 KLD; sewer drain from Bachra Colliery into the Damodar [plotted at Bachra, Keredari, Hazaribagh, Jharkhand, India]",
+    "flow_mld": 15.9468,
+    "bod_load_tpd": 3.99,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.07113,
+     23.69055
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Urimari Colliery drain",
+    "town": "Urimari",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 200 KLD; sewer drain from Urimari Colliery into the Damodar [plotted at Urimari, Barkagaon, Hazaribagh, Jharkhand, India]",
+    "flow_mld": 0.2,
+    "bod_load_tpd": 0.05,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.31466,
+     23.69225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sayal Colliery drain",
+    "town": "Sayal",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow not known; sewer drain from Sayal Colliery into the Damodar [plotted at Sayal, Patratu, Ramgarh, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.32308,
+     23.68674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Giddi Colliery drain",
+    "town": "Giddi",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1,525 KLD; sewer drain from Giddi Colliery into the Damodar [plotted at Urimari, Jharkhand, India — Giddi locality not found on Nominatim; colliery lies in the Barkagaon coalfield around Urimari/Sayal]",
+    "flow_mld": 1.525,
+    "bod_load_tpd": 0.38,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.31466,
+     23.69225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bhurkunda Colliery drain",
+    "town": "Bhurkunda",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 312 KLD; sewer drain from Bhurkunda Colliery into the Damodar [plotted at Bhurkunda, Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.312,
+    "bod_load_tpd": 0.08,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.351855,
+     23.6573383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Barkakhana Railway Colony drain",
+    "town": "Barkakana",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow not known; sewer drain from Barkakhana Railway Colony into the Damodar; colony name as printed (town plotted as Barkakana) [plotted at Barkakana, Ramgarh, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.4517696,
+     23.6187565
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ramgarh Cantt drain",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow not known; sewer drain from Ramgarh Cantonment into the Damodar [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ramgarh Township drain",
+    "town": "Ramgarh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow not known; sewer drain from Ramgarh Township into the Damodar [plotted at Ramgarh, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.5215989,
+     23.693479
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rajrappa Colony (CCL) drain",
+    "town": "Rajrappa",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1,500 KLD; sewer drain from Rajrappa Colony (CCL) into the Damodar [plotted at Rajrappa, Ramgarh, Jharkhand, India]",
+    "flow_mld": 1.5,
+    "bod_load_tpd": 0.38,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.7105362,
+     23.6320271
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Piparwar Ashoka OCP mine water",
+    "town": "Piparwar",
+    "state": "Jharkhand",
+    "source_type": "Industrial",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow not known; industrial effluent (mine water) from Piparwar Ashoka OCP into the Damodar [plotted at Piparwar, Tandwa, Chatra, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.05253,
+     23.73539
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bachara underground mine water",
+    "town": "Bachra",
+    "state": "Jharkhand",
+    "source_type": "Industrial",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 800 KLD (mine water, no BOD published — no load assigned); industrial effluent from Bachara underground mine into the Damodar [plotted at Bachra, Keredari, Hazaribagh, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.07113,
+     23.69055
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Urimari Birsa OCP mine water",
+    "town": "Urimari",
+    "state": "Jharkhand",
+    "source_type": "Industrial",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 400 KLD max / 300 KLD min (mine water, no BOD published — no load assigned); industrial effluent from Urimari Birsa OCP into the Damodar [plotted at Urimari, Barkagaon, Hazaribagh, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.31466,
+     23.69225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Urimari OCP mine water",
+    "town": "Urimari",
+    "state": "Jharkhand",
+    "source_type": "Industrial",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 400 KLD (mine water, no BOD published — no load assigned); industrial effluent from Urimari OCP into the Damodar [plotted at Urimari, Barkagaon, Hazaribagh, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.31466,
+     23.69225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Karma OCP mine water",
+    "town": "Karma",
+    "state": "Jharkhand",
+    "source_type": "Industrial",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 624 KLD (mine water, no BOD published — no load assigned); industrial effluent from Karma OCP into the Damodar [plotted at Urimari, Jharkhand, India — Karma locality not found on Nominatim (the bare hit is a wrong place in Godda district); colliery lies in the Barkagaon coalfield around Urimari/Sayal]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.31466,
+     23.69225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Giddi \"A\" mine water",
+    "town": "Giddi",
+    "state": "Jharkhand",
+    "source_type": "Industrial",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1,050 KLD (mine water, no BOD published — no load assigned); industrial effluent from Giddi \"A\" into the Damodar [plotted at Urimari, Jharkhand, India — Giddi locality not found on Nominatim; colliery lies in the Barkagaon coalfield around Urimari/Sayal]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.31466,
+     23.69225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Giddi \"C\" mine water",
+    "town": "Giddi",
+    "state": "Jharkhand",
+    "source_type": "Industrial",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 300 KLD (mine water, no BOD published — no load assigned); industrial effluent from Giddi \"C\" into the Damodar [plotted at Urimari, Jharkhand, India — Giddi locality not found on Nominatim; colliery lies in the Barkagaon coalfield around Urimari/Sayal]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.31466,
+     23.69225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Religarha OCP mine water",
+    "town": "Religarha",
+    "state": "Jharkhand",
+    "source_type": "Industrial",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow not known; industrial effluent (mine water) from Religarha OCP into the Damodar [plotted at Urimari, Jharkhand, India — Religarha locality not found on Nominatim; colliery lies in the Barkagaon coalfield around Urimari/Sayal]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.31466,
+     23.69225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rajrappa OCP mine water",
+    "town": "Rajrappa",
+    "state": "Jharkhand",
+    "source_type": "Industrial",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 50 KLD (mine water, no BOD published — no load assigned); industrial effluent from Rajrappa OCP into the Damodar [plotted at Rajrappa, Ramgarh, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.7105362,
+     23.6320271
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Patratu PTPS Colony drain",
+    "town": "Patratu",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Nalkari",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow not known; sewer drain from Patratu PTPS Colony into the Nalkari [plotted at Patratu, Ramgarh, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3056514,
+     23.6668568
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Patratu Railway Colony drain",
+    "town": "Patratu",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Nalkari",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow not known; sewer drain from Patratu Railway Colony into the Nalkari [plotted at Patratu, Ramgarh, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3056514,
+     23.6668568
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Saunda \"D\" Colony drain",
+    "town": "Saunda",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Nalkari",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Min flow 40 KLD (max not known); sewer drain from Saunda \"D\" Colony into the Nalkari [plotted at Saunda, Patratu, Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.04,
+    "bod_load_tpd": 0.01,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method) — on the published MINIMUM flow only (40 KLD min, max not published); lower bound",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.32693,
+     23.66455
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Central Saunda Colony drain",
+    "town": "Saunda",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Nalkari",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Min flow 106 KLD (max not known); sewer drain from Central Saunda Colony into the Nalkari [plotted at Saunda, Patratu, Ramgarh, Jharkhand, India]",
+    "flow_mld": 0.106,
+    "bod_load_tpd": 0.03,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method) — on the published MINIMUM flow only (106 KLD min, max not published); lower bound",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.32693,
+     23.66455
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sayal \"D\" OCP mine water",
+    "town": "Sayal",
+    "state": "Jharkhand",
+    "source_type": "Industrial",
+    "river": "Damodar",
+    "group": "Nalkari",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 4,860 KLD (mine water, no BOD published — no load assigned); industrial effluent from Sayal \"D\" OCP into the Nalkari [plotted at Sayal, Patratu, Ramgarh, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.32308,
+     23.68674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sayunda \"D\" mine water",
+    "town": "Saunda",
+    "state": "Jharkhand",
+    "source_type": "Industrial",
+    "river": "Damodar",
+    "group": "Nalkari",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 2,430 KLD (mine water, no BOD published — no load assigned); industrial effluent from Sayunda \"D\" into the Nalkari [plotted at Saunda, Patratu, Ramgarh, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.32693,
+     23.66455
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bhurkhunda Colliery mine water",
+    "town": "Bhurkunda",
+    "state": "Jharkhand",
+    "source_type": "Industrial",
+    "river": "Damodar",
+    "group": "Nalkari",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 32 KLD (mine water, no BOD published — no load assigned); industrial effluent from Bhurkhunda Colliery into the Nalkari; name as printed [plotted at Bhurkunda, Ramgarh, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.351855,
+     23.6573383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hazaribagh Town drain",
+    "town": "Hazaribagh",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Konar",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow not known; sewer drain from Hazaribagh Town into the Konar [plotted at Hazaribagh, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.4912231,
+     24.0866962
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Konar Colony drain",
+    "town": "Konar",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Konar",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow not known; sewer drain from Konar Colony into the Konar [plotted at Konar Nadi, Kathara, Gumia, Bokaro, Jharkhand, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "JSPCB Action Plan for Rejuvenation of Damodar River in Jharkhand (NGT OA 673/2018)",
+    "as_of": "2019"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.79542,
+     23.88708
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bharra Colony Ward 01 (Bharra Basti)",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 0.5 MLD; open drain; taken into DPR, to be tapped by Dec 2026 [plotted at GPS published by NEERI for the Bharra Colony drain near bridge, 23.653137N 86.166906E]",
+    "flow_mld": 0.5,
+    "bod_load_tpd": 0.12,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains); CSIR-NEERI Site Visit and Feasibility Report of Chas (Jharkhand), site visit 04/03/2020, in Jharkhand MPR June 2020 Annexure-4",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.166906,
+     23.653137
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bharra Colony Ward 01 (Ranchi & Sah Muhalla)",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 0.46 MLD; open drain; taken into DPR, to be tapped by Dec 2026 [plotted at GPS published by NEERI for the Bharra Colony drain near bridge, 23.653137N 86.166906E]",
+    "flow_mld": 0.46,
+    "bod_load_tpd": 0.12,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains); CSIR-NEERI Site Visit and Feasibility Report of Chas (Jharkhand), site visit 04/03/2020, in Jharkhand MPR June 2020 Annexure-4",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.166906,
+     23.653137
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bharra Colony Ward 01 (Mazid Road Imambada)",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 0.65 MLD; open drain; taken into DPR, to be tapped by Dec 2026 [plotted at GPS published by NEERI for the Bharra Colony (Niche muhalla) drain, Masjid Road, 23.659372N 86.167077E]",
+    "flow_mld": 0.65,
+    "bod_load_tpd": 0.16,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains); CSIR-NEERI Site Visit and Feasibility Report of Chas (Jharkhand), site visit 04/03/2020, in Jharkhand MPR June 2020 Annexure-4",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.167077,
+     23.659372
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chira Chas Ward 02 (K K Singh Colony)",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.82 MLD; open drain; taken into DPR, to be tapped by Dec 2026 [plotted at GPS published by NEERI for the Chira Chas drain near Pandey Bridge, 23.658781N 86.172989E]",
+    "flow_mld": 1.82,
+    "bod_load_tpd": 0.46,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains); CSIR-NEERI Site Visit and Feasibility Report of Chas (Jharkhand), site visit 04/03/2020, in Jharkhand MPR June 2020 Annexure-4",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.172989,
+     23.658781
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chira Chas Ward 02 (Basant Vihar, Prapti Estate)",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 0.95 MLD; open drain; taken into DPR, to be tapped by Dec 2026 [plotted at GPS published by NEERI for the Chira Chas drain near Pandey Bridge, 23.658781N 86.172989E]",
+    "flow_mld": 0.95,
+    "bod_load_tpd": 0.24,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains); CSIR-NEERI Site Visit and Feasibility Report of Chas (Jharkhand), site visit 04/03/2020, in Jharkhand MPR June 2020 Annexure-4",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.172989,
+     23.658781
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Big Drain Azad Nagar Ward 09",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.85 MLD; covered drain; taken into DPR, to be tapped by Dec 2026 [plotted at Chas, Bokaro, Jharkhand, India]",
+    "flow_mld": 1.85,
+    "bod_load_tpd": 0.46,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1679581,
+     23.5975274
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gaush Nagar Kadri Mohalla Ward 10",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.88 MLD; open drain; taken into DPR, to be tapped by Dec 2026 [plotted at Chas, Bokaro, Jharkhand, India]",
+    "flow_mld": 1.88,
+    "bod_load_tpd": 0.47,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1679581,
+     23.5975274
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kailash Nagar Ward 11",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.10 MLD; covered drain; taken into DPR, to be tapped by Dec 2026 [plotted at GPS published by NEERI for the Bhojpur Colony drains site (Kailash Nagar, Bhojpur Colony, Ispat Colony, Ram Nagar), 23.645775N 86.166118E]",
+    "flow_mld": 1.1,
+    "bod_load_tpd": 0.28,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains); CSIR-NEERI Site Visit and Feasibility Report of Chas (Jharkhand), site visit 04/03/2020, in Jharkhand MPR June 2020 Annexure-4",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.166118,
+     23.645775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bhojpur Colony Ward 12",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.53 MLD; open drain; taken into DPR, to be tapped by Dec 2026 [plotted at GPS published by NEERI for the Bhojpur Colony drains site, 23.645775N 86.166118E]",
+    "flow_mld": 1.53,
+    "bod_load_tpd": 0.38,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains); CSIR-NEERI Site Visit and Feasibility Report of Chas (Jharkhand), site visit 04/03/2020, in Jharkhand MPR June 2020 Annexure-4",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.166118,
+     23.645775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ispat Colony Ward 13",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.65 MLD; open drain; taken into DPR, to be tapped by Dec 2026 [plotted at GPS published by NEERI for the Bhojpur Colony drains site, 23.645775N 86.166118E]",
+    "flow_mld": 1.65,
+    "bod_load_tpd": 0.41,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains); CSIR-NEERI Site Visit and Feasibility Report of Chas (Jharkhand), site visit 04/03/2020, in Jharkhand MPR June 2020 Annexure-4",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.166118,
+     23.645775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ram Nagar Colony Ward 14",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 2.3 MLD; open drain; taken into DPR, to be tapped by Dec 2026 [plotted at GPS published by NEERI for the Bhojpur Colony drains site, 23.645775N 86.166118E]",
+    "flow_mld": 2.3,
+    "bod_load_tpd": 0.57,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains); CSIR-NEERI Site Visit and Feasibility Report of Chas (Jharkhand), site visit 04/03/2020, in Jharkhand MPR June 2020 Annexure-4",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.166118,
+     23.645775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kunwar Singh Colony Ward 22",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.91 MLD; open drain; taken into DPR, to be tapped by Dec 2026 [plotted at Chas, Bokaro, Jharkhand, India]",
+    "flow_mld": 1.91,
+    "bod_load_tpd": 0.48,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1679581,
+     23.5975274
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Near Surya Chowk Ward 23",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.08 MLD; covered drain; taken into DPR, to be tapped by Dec 2026 [plotted at Chas, Bokaro, Jharkhand, India]",
+    "flow_mld": 1.08,
+    "bod_load_tpd": 0.27,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1679581,
+     23.5975274
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Near Bandhgora Ward 24",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 2.38 MLD; open drain; taken into DPR, to be tapped by Dec 2026 [plotted at Chas, Bokaro, Jharkhand, India]",
+    "flow_mld": 2.38,
+    "bod_load_tpd": 0.59,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1679581,
+     23.5975274
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Telidih Basti Ward 29",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.9 MLD; open drain; taken into DPR, to be tapped by Dec 2026 [plotted at Chas, Bokaro, Jharkhand, India]",
+    "flow_mld": 1.9,
+    "bod_load_tpd": 0.47,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.1679581,
+     23.5975274
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Singarijoriya",
+    "town": "Chas",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Garga",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 12 MLD — NEERI direct field measurement (site visit 04/03/2020); the DC Bokaro table gives 10 MLD for the same drain (recorded alternate, see NOTES); open drain; taken into DPR, to be tapped by Dec 2026 [plotted at GPS published by NEERI for Singar Joriya Nallah, 23.652907N 86.177256E]",
+    "flow_mld": 12.0,
+    "bod_load_tpd": 3.0,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CSIR-NEERI Site Visit and Feasibility Report of Chas (Jharkhand), site visit 04/03/2020, in Jharkhand MPR June 2020 Annexure-4; NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains)",
+    "as_of": "2020-03"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.177256,
+     23.652907
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Joriya",
+    "town": "Phusro",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 8.39 MLD; pH avg 7.03, BOD 54 mg/l, COD 227.25 mg/l (the BOD/COD cell continues at the top of the next printed page — read as the overflow of this row's water-quality cell, see NOTES); to be tapped to a 10 MLD STP, NMCG-funded, functional Sep-25 [plotted at Phusro, Bermo, Bokaro, Jharkhand, India]",
+    "flow_mld": 8.39,
+    "bod_load_tpd": 0.45,
+    "bod_mg_l": 54.0,
+    "cod_mg_l": 227.25,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.9755,
+     23.76018
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bodhi",
+    "town": "Phusro",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 6.78 MLD; pH avg 7.22, BOD 35.25 mg/l, COD 176.25 mg/l; to be tapped to a 4 MLD STP, NMCG-funded, functional Sep-25 [plotted at Phusro, Bermo, Bokaro, Jharkhand, India]",
+    "flow_mld": 6.78,
+    "bod_load_tpd": 0.24,
+    "bod_mg_l": 35.25,
+    "cod_mg_l": 176.25,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.9755,
+     23.76018
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ghityatand",
+    "town": "Phusro",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 2.74 MLD; pH avg 7.13, BOD 26.12 mg/l, COD 138.87 mg/l; to be tapped to a 10 MLD STP, NMCG-funded, functional Sep-25 [plotted at Phusro, Bermo, Bokaro, Jharkhand, India]",
+    "flow_mld": 2.74,
+    "bod_load_tpd": 0.07,
+    "bod_mg_l": 26.12,
+    "cod_mg_l": 138.87,
+    "data_status": "measured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure IV — DC Bokaro report, 13.08.2025 (Chas 16 drains; Phusro 3 drains)",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.9755,
+     23.76018
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Katri River",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.18 m3/s, 15.46 MLD; avg sewage design flow for 2026: 14 MLD; JUIDCO classifies Katri as a river whose polluted flow is intercepted as a drain [plotted at Dhanbad, Jharkhand, India]",
+    "flow_mld": 15.46,
+    "bod_load_tpd": 3.87,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure V — DC Dhanbad letter 12.08.2025, updated report till 08.08.2025 (7 drain rows, avg flows 0.549-42.102 MLD), via JUIDCO July 2023 tender",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.4309638,
+     23.7952809
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Vasudev River",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.003 m3/s, 0.298 MLD; avg sewage design flow for 2026: 17 MLD; JUIDCO classifies Vasudev as a river whose polluted flow is intercepted as a drain [plotted at Dhanbad, Jharkhand, India]",
+    "flow_mld": 0.298,
+    "bod_load_tpd": 0.07,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure V — DC Dhanbad letter 12.08.2025, updated report till 08.08.2025 (7 drain rows, avg flows 0.549-42.102 MLD), via JUIDCO July 2023 tender",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.4309638,
+     23.7952809
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Matkuria System",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.063 m3/s, 5.480 MLD; the DC report lists TWO Matkuria System rows (this one and a 32.627 MLD row) sharing one 2026 design flow of 60 MLD — kept as printed, see NOTES [plotted at Matkuria, Dhanbad, Jharkhand, India]",
+    "flow_mld": 5.48,
+    "bod_load_tpd": 1.37,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure V — DC Dhanbad letter 12.08.2025, updated report till 08.08.2025 (7 drain rows, avg flows 0.549-42.102 MLD), via JUIDCO July 2023 tender",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.41226,
+     23.78864
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Matkuria System",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.378 m3/s, 32.627 MLD; the DC report lists TWO Matkuria System rows (this one and a 5.480 MLD row) sharing one 2026 design flow of 60 MLD — kept as printed, see NOTES [plotted at Matkuria, Dhanbad, Jharkhand, India]",
+    "flow_mld": 32.627,
+    "bod_load_tpd": 8.16,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure V — DC Dhanbad letter 12.08.2025, updated report till 08.08.2025 (7 drain rows, avg flows 0.549-42.102 MLD), via JUIDCO July 2023 tender",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.41226,
+     23.78864
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Joriya Nalla",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.487 m3/s, 42.102 MLD — largest Dhanbad drain; the DC report lists TWO Joriya rows (this one and a 10.521 MLD \"Joriya Nala\" row) sharing one 2026 design flow of 48 MLD — kept as printed, see NOTES [plotted at Loyabad, Dhanbad, Jharkhand, India — Joriya Nallah flows past Ekda/Loyabad]",
+    "flow_mld": 42.102,
+    "bod_load_tpd": 10.53,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure V — DC Dhanbad letter 12.08.2025, updated report till 08.08.2025 (7 drain rows, avg flows 0.549-42.102 MLD), via JUIDCO July 2023 tender",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.3537139,
+     23.7851288
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Joriya Nala",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.122 m3/s, 10.521 MLD; the DC report lists TWO Joriya rows (this one and a 42.102 MLD \"Joriya Nalla\" row) sharing one 2026 design flow of 48 MLD — kept as printed, see NOTES [plotted at Loyabad, Dhanbad, Jharkhand, India]",
+    "flow_mld": 10.521,
+    "bod_load_tpd": 2.63,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure V — DC Dhanbad letter 12.08.2025, updated report till 08.08.2025 (7 drain rows, avg flows 0.549-42.102 MLD), via JUIDCO July 2023 tender",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.3537139,
+     23.7851288
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Baliapur Govindpur Nala",
+    "town": "Dhanbad",
+    "state": "Jharkhand",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Avg flow 0.006 m3/s, 0.549 MLD; avg sewage design flow for 2026: 14 MLD [plotted at Baliapur, Dhanbad, Jharkhand, India]",
+    "flow_mld": 0.549,
+    "bod_load_tpd": 0.14,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT OA 200/2014 supplementary affidavit (Jharkhand), Annexure V — DC Dhanbad letter 12.08.2025, updated report till 08.08.2025 (7 drain rows, avg flows 0.549-42.102 MLD), via JUIDCO July 2023 tender",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.5043529,
+     23.7313763
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nunia Nallah",
+    "town": "Asansol",
+    "state": "West Bengal",
+    "source_type": "Domestic",
+    "river": "Damodar",
+    "group": "Nunia",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; tributary of the Damodar, now effectively an open drain carrying untreated municipal sewage (WQI 351.78, May 2022 study); named in CPCB PRS 2022 via the station \"Damodar at Narainpur after confl. of Nunia Nallah\" [plotted at Asansol, West Bengal, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB PRS 2022 (station: Damodar at Narainpur after confl. of Nunia Nallah); WQI study, ResearchGate, May 2022 (WQI 351.78)",
+    "as_of": "2022"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.9745586,
+     23.686864
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tamla Nala",
+    "town": "Asansol",
+    "state": "West Bengal",
+    "source_type": "Industrial",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; COD 316.8 mg/l at discharge point, pH 10.23 (2013 study), exceeding inland-surface-water norms; natural channel draining into the Damodar near Mujher Mana Village, receives industrial wastewater; named in CPCB PRS 2022 via the station \"Damodar near Mujher Mana Village after conf. of Tamla Nallah\" [plotted at Asansol, West Bengal, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": 316.8,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB PRS 2022 (station: Damodar near Mujher Mana Village after conf. of Tamla Nallah); COD 316.8 mg/l, pH 10.23 at discharge point — Inderscience academic paper, 2013",
+    "as_of": "2022"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.9745586,
+     23.686864
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "IISCO Steel Plant outfalls",
+    "town": "Burnpur",
+    "state": "West Bengal",
+    "source_type": "Industrial",
+    "river": "Damodar",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; at least 3 outfalls of SAIL IISCO Steel Plant (Burnpur) into the Damodar — one row for the outfall cluster, not split (individual outfalls are not named in the source); named in CPCB PRS 2022 via the station \"Damodar at D/S of IISCO after 3rd outfall at Dhenna Village\" [plotted at Burnpur, West Bengal, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "CPCB PRS 2022 (station: Damodar at D/S of IISCO after 3rd outfall at Dhenna Village)",
+    "as_of": "2022"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.9420671,
+     23.667122
+    ]
+   }
+  }
+ ]
+}

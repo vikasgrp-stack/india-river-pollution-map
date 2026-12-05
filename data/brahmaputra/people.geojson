@@ -1,0 +1,797 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Tuting",
+    "state": "Arunachal Pradesh",
+    "population_2011": 2733,
+    "population_basis": "Census 2011 (Tuting H.Q. village)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 72.13,
+    "sex_ratio": 484,
+    "urban_pct": 18.52,
+    "rural_pct": 81.48,
+    "urban_rural_basis": "Upper Siang district, Census 2011 (urban 18.52%)",
+    "livelihoods": "{\"cultivators_pct\": 56.5, \"agricultural_labourers_pct\": 4.6, \"household_industry_pct\": 3.3, \"other_workers_pct\": 35.6, \"basis\": \"Upper Siang district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Cultivators are over half the workforce; services and trade about a third.\"}",
+    "mla_name": "Alo Libang",
+    "mla_party": "BJP",
+    "constituency": "Tuting-Yingkiong",
+    "mla_election_year": 2024,
+    "mla_source": "ECI-compiled winners (travelindia-guide.com ECI-based 2024 results table; IndiaVotes 2024 MLA list); MyNeta has no Arunachal Pradesh 2024 winners page",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Tuting H.Q. village (code 263944), Upper Siang district — the circle HQ on the Siang; there is no Census town at Tuting. Population 2,733 (M 1,842 / F 891); sex ratio 484 reflects a large male workforce/military presence. Effective literacy 72.13% (census2011.co.in village page; children 0–6 = 236); censusindia2011.com 65.9% is the crude rate — not used. Tuting circle/tehsil population 5,207 NOT used. Area not reported (village record area 0) — left blank.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.8925,
+     28.9923
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Pasighat",
+    "state": "Arunachal Pradesh",
+    "population_2011": 24656,
+    "population_basis": "Census 2011 (NT)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 79.6,
+    "sex_ratio": 975,
+    "urban_pct": 27.85,
+    "rural_pct": 72.15,
+    "urban_rural_basis": "East Siang district, Census 2011 (urban 27.85%)",
+    "livelihoods": "{\"cultivators_pct\": 50.2, \"agricultural_labourers_pct\": 8.9, \"household_industry_pct\": 1.2, \"other_workers_pct\": 39.7, \"basis\": \"East Siang district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Cultivators are half the workforce; services and trade about two-fifths.\"}",
+    "mla_name": "Tapi Darang",
+    "mla_party": "NPEP",
+    "constituency": "Pasighat East",
+    "mla_election_year": 2024,
+    "mla_source": "ECI-compiled winners (travelindia-guide.com ECI-based 2024 results table; IndiaVotes 2024 MLA list); MyNeta has no Arunachal Pradesh 2024 winners page",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 24,656 (NT, M 12,482 / F 12,174). Effective literacy 79.60% (literates A7+ 17,305 of 21,741). Tehsil population 36,354 NOT used. Area blank: Wikipedia-implied 16.39 km2 and arunachalonline 14.60 km2 conflict — unresolved.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.3325,
+     28.059
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sadiya",
+    "state": "Assam",
+    "population_2011": 10305,
+    "population_basis": "Census 2011 (Chapakhowa Town CT)",
+    "area_km2": 5.41,
+    "population_density_per_sqkm": 1905,
+    "literacy_pct": 85.09,
+    "sex_ratio": 934,
+    "urban_pct": 19.94,
+    "rural_pct": 80.06,
+    "urban_rural_basis": "Tinsukia district, Census 2011 (urban 19.94%)",
+    "livelihoods": "{\"cultivators_pct\": 26.8, \"agricultural_labourers_pct\": 8.6, \"household_industry_pct\": 2.4, \"other_workers_pct\": 62.2, \"basis\": \"Tinsukia district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade about three-fifths of workers; cultivators about a quarter.\"}",
+    "mla_name": "Bolin Chetia",
+    "mla_party": "BJP",
+    "constituency": "Sadiya",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Census town is Chapakhowa Town (CT), code 290058 — the row is named Sadiya (the historic town/taluk HQ) with the Census-town name in the basis. Population 10,305 (M 5,327 / F 4,978). Effective literacy 85.09% (populationindia.com PCA row); censusindia2011.com 75.87% is the crude rate — not used. Area 5.41 km2 (Sadiya circle urban area, DCHB). Sadiya taluk population 102,434 NOT used.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.6752,
+     27.8338
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Tinsukia",
+    "state": "Assam",
+    "population_2011": 116322,
+    "population_basis": "Census 2011 (MB+OG)",
+    "area_km2": 19.51,
+    "population_density_per_sqkm": 5962,
+    "literacy_pct": 88.7,
+    "sex_ratio": 867,
+    "urban_pct": 19.94,
+    "rural_pct": 80.06,
+    "urban_rural_basis": "Tinsukia district, Census 2011 (urban 19.94%)",
+    "livelihoods": "{\"cultivators_pct\": 26.8, \"agricultural_labourers_pct\": 8.6, \"household_industry_pct\": 2.4, \"other_workers_pct\": 62.2, \"basis\": \"Tinsukia district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade about three-fifths of workers; cultivators about a quarter.\"}",
+    "mla_name": "Pulok Gohain",
+    "mla_party": "BJP",
+    "constituency": "Tinsukia",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 116,322 (MB+OG, M 62,303 / F 54,019). Effective literacy 88.7% (literates A7+ 92,858 of 104,689). Wikipedia infobox 126,389 is the UA (126,505) — not used; censusindia2011.com ward page 6,821 is Bahbari Gaon CT — not used. Area 19.51 km2.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.3602,
+     27.488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dibrugarh",
+    "state": "Assam",
+    "population_2011": 145488,
+    "population_basis": "Census 2011 (MB+OG)",
+    "area_km2": 15.5,
+    "population_density_per_sqkm": 9386,
+    "literacy_pct": 89.36,
+    "sex_ratio": 932,
+    "urban_pct": 18.38,
+    "rural_pct": 81.62,
+    "urban_rural_basis": "Dibrugarh district, Census 2011 (urban 18.38%)",
+    "livelihoods": "{\"cultivators_pct\": 24.1, \"agricultural_labourers_pct\": 10.9, \"household_industry_pct\": 2.6, \"other_workers_pct\": 62.4, \"basis\": \"Dibrugarh district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade employ almost two-thirds of workers; farming about a third.\"}",
+    "mla_name": "Prasanta Phukan",
+    "mla_party": "BJP",
+    "constituency": "Dibrugarh",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 145,488 (MB+OG, DCHB; MB alone 139,565, UA 154,296 — not used). Effective literacy 89.36% (literates 117,975 of 132,027 aged 7+; children 0–6 = 13,461). Wikipedia prose sex ratio 961 and literates 113,822 are stale/wrong — not used. Area 15.50 km2 (DCHB).",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.9019,
+     27.4845
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Jorhat",
+    "state": "Assam",
+    "population_2011": 126736,
+    "population_basis": "Census 2011 (MB+OG)",
+    "area_km2": 53.5,
+    "population_density_per_sqkm": 2369,
+    "literacy_pct": 89.12,
+    "sex_ratio": 935,
+    "urban_pct": 20.19,
+    "rural_pct": 79.81,
+    "urban_rural_basis": "Jorhat district, Census 2011 (urban 20.19%)",
+    "livelihoods": "{\"cultivators_pct\": 29.3, \"agricultural_labourers_pct\": 10.7, \"household_industry_pct\": 6.3, \"other_workers_pct\": 53.8, \"basis\": \"Jorhat district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade over half of workers; cultivators about three-tenths.\"}",
+    "mla_name": "Hitendra Nath Goswami",
+    "mla_party": "BJP",
+    "constituency": "Jorhat",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 126,736 (MB+OG, M 65,489 / F 61,247). Effective literacy 89.12% (literates A7+ 101,887 of 114,323). MB alone 71,782 and UA 229,136 NOT used. Area 53.50 km2.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.208,
+     26.7578
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sivasagar",
+    "state": "Assam",
+    "population_2011": 50781,
+    "population_basis": "Census 2011 (MB)",
+    "area_km2": 10.95,
+    "population_density_per_sqkm": 4638,
+    "literacy_pct": 91.82,
+    "sex_ratio": 886,
+    "urban_pct": 9.56,
+    "rural_pct": 90.44,
+    "urban_rural_basis": "Sivasagar district, Census 2011 (urban 9.56%)",
+    "livelihoods": "{\"cultivators_pct\": 28.4, \"agricultural_labourers_pct\": 10, \"household_industry_pct\": 3, \"other_workers_pct\": 58.6, \"basis\": \"Sivasagar district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade over half of workers; cultivators over a quarter.\"}",
+    "mla_name": "Akhil Gogoi",
+    "mla_party": "Raijor Dal",
+    "constituency": "Sibsagar",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 50,781 (MB, M 26,925 / F 23,856). Effective literacy 91.82% (literates 42,044 of 45,788 aged 7+). Wikipedia 283,190 / 1,151,050 are district/UA confusions — not used. Area 10.95 km2. MyNeta lists the party as Raijor Dal (2021: contested as independent).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.6394,
+     26.9835
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "North Lakhimpur",
+    "state": "Assam",
+    "population_2011": 59814,
+    "population_basis": "Census 2011 (MB)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 85.67,
+    "sex_ratio": 939,
+    "urban_pct": 8.76,
+    "rural_pct": 91.24,
+    "urban_rural_basis": "Lakhimpur district, Census 2011 (urban 8.76%)",
+    "livelihoods": "{\"cultivators_pct\": 55.7, \"agricultural_labourers_pct\": 10.2, \"household_industry_pct\": 2.6, \"other_workers_pct\": 31.6, \"basis\": \"Lakhimpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Cultivators are over half the workforce; services and trade about a third.\"}",
+    "mla_name": "Manab Deka",
+    "mla_party": "BJP",
+    "constituency": "Lakhimpur",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Population 59,814 (MB, M 30,847 / F 28,967). Effective literacy 85.67% (literates 45,287; children 0–6 = 6,950). Wikipedia prose 105,376 is wrong — not used. Area blank (Wikipedia infobox 15 km2 unverified as the 2011 MB area — not asserted). Coordinates are Wikipedia (27.2414, 94.1056); the Nominatim first hit is the railway station (27.2544, 94.1120) — not used.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.1056,
+     27.2414
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dhemaji",
+    "state": "Assam",
+    "population_2011": 12816,
+    "population_basis": "Census 2011 (TC)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 91.52,
+    "sex_ratio": 967,
+    "urban_pct": 7.04,
+    "rural_pct": 92.96,
+    "urban_rural_basis": "Dhemaji district, Census 2011 (urban 7.04%)",
+    "livelihoods": "{\"cultivators_pct\": 73.2, \"agricultural_labourers_pct\": 6.1, \"household_industry_pct\": 2.3, \"other_workers_pct\": 18.5, \"basis\": \"Dhemaji district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Cultivators are nearly three-quarters of workers; services under a fifth.\"}",
+    "mla_name": "Ranoj Pegu",
+    "mla_party": "BJP",
+    "constituency": "Dhemaji (ST)",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Population 12,816 (TC, M 6,514 / F 6,302). Effective literacy 91.52% (census2011.co.in towns list); censusindia2011.com 81.27% is the crude rate — not used. Area not found. Coordinates are Wikipedia (27.48, 94.58); the Nominatim point (27.5946, 94.7255) is the district-boundary centroid, ~15 km off — not used.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.58,
+     27.48
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Biswanath Chariali",
+    "state": "Assam",
+    "population_2011": 19145,
+    "population_basis": "Census 2011 (TC)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 90.88,
+    "sex_ratio": 959,
+    "urban_pct": 9.04,
+    "rural_pct": 90.96,
+    "urban_rural_basis": "Sonitpur district, Census 2011 (urban 9.04%)",
+    "livelihoods": "{\"cultivators_pct\": 32.3, \"agricultural_labourers_pct\": 14.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 49.4, \"basis\": \"Sonitpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade about half of workers; cultivators about a third.\"}",
+    "mla_name": "Pallab Lochan Das",
+    "mla_party": "BJP",
+    "constituency": "Biswanath",
+    "mla_election_year": 2026,
+    "mla_source": "ECI-compiled winners (The Daily Jagran Assam 2026 winner list; IndiaVotes full 2026 results); row absent from the MyNeta Assam 2026 winners table served 27 Nov 2026",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Population 19,145 (TC, M 9,771 / F 9,374). Effective literacy 90.88% (populationindia.com PCA row / census2011.co.in towns list); censusindia2011.com 82.08% is the crude rate — not used. Variant 18,662 (Statistical Handbook Assam 2011) noted, not used. Area not found. Coordinates are Wikipedia (26.7278, 93.1517); the Nominatim first hit is a hospital (26.7267, 93.1478) — close but not the town centre.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     93.1517,
+     26.7278
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Tezpur",
+    "state": "Assam",
+    "population_2011": 75540,
+    "population_basis": "Census 2011 (MB+OG)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 92.3,
+    "sex_ratio": 950,
+    "urban_pct": 9.04,
+    "rural_pct": 90.96,
+    "urban_rural_basis": "Sonitpur district, Census 2011 (urban 9.04%)",
+    "livelihoods": "{\"cultivators_pct\": 32.3, \"agricultural_labourers_pct\": 14.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 49.4, \"basis\": \"Sonitpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade about half of workers; cultivators about a third.\"}",
+    "mla_name": "Prithiraj Rava",
+    "mla_party": "AGP",
+    "constituency": "Tezpur",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Population 75,540 (MB+OG, M 38,740 / F 36,800). Effective literacy 92.3% (MB+OG, populationindia.com PCA row); MB proper 58,559 (literacy 91.5%) noted, not used. UA 102,505 NOT used. Area not found. Coordinates are Wikipedia (26.6283, 92.7997); the Nominatim point (26.6230, 92.7976) is ~600 m south — the Wikipedia point is the town centre.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.7997,
+     26.6283
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dhekiajuli",
+    "state": "Assam",
+    "population_2011": 21579,
+    "population_basis": "Census 2011 (MB)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 90.04,
+    "sex_ratio": 945,
+    "urban_pct": 9.04,
+    "rural_pct": 90.96,
+    "urban_rural_basis": "Sonitpur district, Census 2011 (urban 9.04%)",
+    "livelihoods": "{\"cultivators_pct\": 32.3, \"agricultural_labourers_pct\": 14.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 49.4, \"basis\": \"Sonitpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade about half of workers; cultivators about a third.\"}",
+    "mla_name": "Ashok Singhal",
+    "mla_party": "BJP",
+    "constituency": "Dhekiajuli",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 21,579 (MB, 51.42% male). Effective literacy 90.04% (census2011.co.in towns list); Wikipedia 81.41% is the crude rate — not used. Statistical Handbook Assam 2011 table gives 21,375 — variant, not used. Area not found.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.4785,
+     26.7302
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Gohpur",
+    "state": "Assam",
+    "population_2011": 12223,
+    "population_basis": "Census 2011 (TC)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 86.52,
+    "sex_ratio": 955,
+    "urban_pct": 9.04,
+    "rural_pct": 90.96,
+    "urban_rural_basis": "Sonitpur district, Census 2011 (urban 9.04%)",
+    "livelihoods": "{\"cultivators_pct\": 32.3, \"agricultural_labourers_pct\": 14.9, \"household_industry_pct\": 3.3, \"other_workers_pct\": 49.4, \"basis\": \"Sonitpur district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade about half of workers; cultivators about a third.\"}",
+    "mla_name": "Utpal Borah",
+    "mla_party": "BJP",
+    "constituency": "Gohpur",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 12,223 (TC, M 6,253 / F 5,970; populationindia.com PCA row code 801574). The 8,038 figure on censusindia2011.com is only the part of the TC inside Gohpur tehsil — not the town total. Effective literacy 86.52%; sex ratio 955. Wikipedia infobox 265,867 is the subdivision — not used. Area not found.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     93.6971,
+     26.8844
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Nagaon",
+    "state": "Assam",
+    "population_2011": 121628,
+    "population_basis": "Census 2011 (MB+OG)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 88.91,
+    "sex_ratio": 973,
+    "urban_pct": 13.09,
+    "rural_pct": 86.91,
+    "urban_rural_basis": "Nagaon district, Census 2011 (urban 13.09%)",
+    "livelihoods": "{\"cultivators_pct\": 35.3, \"agricultural_labourers_pct\": 20, \"household_industry_pct\": 3.9, \"other_workers_pct\": 40.8, \"basis\": \"Nagaon district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade about two-fifths of workers; cultivators about a third, farm labour a fifth.\"}",
+    "mla_name": "Rupak Sarmah",
+    "mla_party": "BJP",
+    "constituency": "Nagaon-Batadraba",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Population 121,628 (MB+OG, M 61,642 / F 59,986). Effective literacy 88.91%; MB proper 117,722 (literacy 89.15%) noted. UA 148,496 NOT used; Wikipedia prose 147,231 / 155,889 are wrong — not used. Area not found. Coordinates are Wikipedia (26.3504, 92.6796); the Nominatim point (26.3314, 92.7525) is the municipal-boundary centroid, ~7 km east — not used. Constituency renamed Nowgong → Nagaon-Batadraba in the 2023 delimitation.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.6796,
+     26.3504
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Silghat",
+    "state": "Assam",
+    "population_2011": 1228,
+    "population_basis": "Census 2011 (Silghat Town village)",
+    "area_km2": 0.27,
+    "population_density_per_sqkm": 4548,
+    "literacy_pct": 90.18,
+    "sex_ratio": 928,
+    "urban_pct": 13.09,
+    "rural_pct": 86.91,
+    "urban_rural_basis": "Nagaon district, Census 2011 (urban 13.09%)",
+    "livelihoods": "{\"cultivators_pct\": 35.3, \"agricultural_labourers_pct\": 20, \"household_industry_pct\": 3.9, \"other_workers_pct\": 40.8, \"basis\": \"Nagaon district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade about two-fifths of workers; cultivators about a third, farm labour a fifth.\"}",
+    "mla_name": "Keshab Mahanta",
+    "mla_party": "AGP",
+    "constituency": "Kaliabor",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Silghat Town village (code 284202), Kaliabor circle, Nagaon district — a village-basis row (Krishna precedent: Almatti). Population 1,228 (M 637 / F 591). Effective literacy 90.18% (census2011.co.in village page; children 0–6 = 108); censusindia2011.com 82.25% is the crude rate — not used. Area 0.27 km2 (27.05 ha). mapsofindia PIN-page figure 1,587 is a PIN-area figure — not used. In Kaliabor AC (Kaliabor sub-division).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.9261,
+     26.6014
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Majuli",
+    "state": "Assam",
+    "population_2011": "",
+    "population_basis": "",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": "",
+    "sex_ratio": "",
+    "urban_pct": 20.19,
+    "rural_pct": 79.81,
+    "urban_rural_basis": "Jorhat district, Census 2011 (urban 20.19%)",
+    "livelihoods": "{\"cultivators_pct\": 29.3, \"agricultural_labourers_pct\": 10.7, \"household_industry_pct\": 6.3, \"other_workers_pct\": 53.8, \"basis\": \"Jorhat district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade over half of workers; cultivators about three-tenths.\"}",
+    "mla_name": "Bhuban Gam",
+    "mla_party": "BJP",
+    "constituency": "Majuli (ST)",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode (Garamur, Majuli)",
+    "notes": "No Census town exists on Majuli island; the row marks Garhmur, the subdivisional HQ, and carries no Census population (Majuli circle rural population 167,304 is NOT a town figure and is not used as one). The Garhmur-area villages are Garamur Phutuki Chapori 2,820, Garmur Satra 2,386 and Garamur Jugi Pathar 2,248 — none is the HQ town, so no village figure is substituted. District is Jorhat (2011 geography).",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.1574,
+     26.9803
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Guwahati",
+    "state": "Assam",
+    "population_2011": 957352,
+    "population_basis": "Census 2011 (M Corp)",
+    "area_km2": 219.1,
+    "population_density_per_sqkm": 4369,
+    "literacy_pct": 91.47,
+    "sex_ratio": 933,
+    "urban_pct": 82.7,
+    "rural_pct": 17.3,
+    "urban_rural_basis": "Kamrup Metropolitan district, Census 2011 (urban 82.7%)",
+    "livelihoods": "{\"cultivators_pct\": 5.1, \"agricultural_labourers_pct\": 3.5, \"household_industry_pct\": 2.5, \"other_workers_pct\": 88.9, \"basis\": \"Kamrup Metropolitan district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade are nearly nine-tenths of workers; farming is marginal.\"}",
+    "mla_name": "Vijay Kumar Gupta",
+    "mla_party": "BJP",
+    "constituency": "Guwahati Central",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 957,352 (M Corp). Effective literacy 91.47% (census2011.co.in). UA 962,334 NOT used (populationindia.com lists 962,334 as its Guwahati row — the M Corp + outgrowth figure — not used). Area 219.1 km2 (Census A-4 via globemetrics). City-centre seat is Guwahati Central (Vijay Kumar Gupta, BJP, 2026); Gauhati East was abolished in the 2023 delimitation and its central-city areas (Panbazar, Fancy Bazar, Paltan Bazar, Rupnagar, Rehabari) moved to Guwahati Central — the city also spans New Guwahati, Dispur, Jalukbari and Dimoria.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.7539,
+     26.1806
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "North Guwahati",
+    "state": "Assam",
+    "population_2011": 10328,
+    "population_basis": "Census 2011 (TC)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 93.68,
+    "sex_ratio": 1030,
+    "urban_pct": 82.7,
+    "rural_pct": 17.3,
+    "urban_rural_basis": "Kamrup Metropolitan district, Census 2011 (urban 82.7%)",
+    "livelihoods": "{\"cultivators_pct\": 5.1, \"agricultural_labourers_pct\": 3.5, \"household_industry_pct\": 2.5, \"other_workers_pct\": 88.9, \"basis\": \"Kamrup Metropolitan district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade are nearly nine-tenths of workers; farming is marginal.\"}",
+    "mla_name": "Himanta Biswa Sarma",
+    "mla_party": "BJP",
+    "constituency": "Jalukbari",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 10,328 (TC, M 5,088 / F 5,240). Effective literacy 93.68% (populationindia.com PCA row code 801626). censusindia2011.com town-page header 8,855 is Amin Gaon CT mislabelled (its own ward table sums to 10,328) — not used. Area not found. In Jalukbari AC: the post-delimitation Jalukbari constituency includes the North Guwahati Municipal Board area.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.7144,
+     26.2469
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Sualkuchi",
+    "state": "Assam",
+    "population_2011": 13898,
+    "population_basis": "Census 2011 (CT)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 92.99,
+    "sex_ratio": 1041,
+    "urban_pct": 9.38,
+    "rural_pct": 90.62,
+    "urban_rural_basis": "Kamrup district, Census 2011 (urban 9.38%)",
+    "livelihoods": "{\"cultivators_pct\": 29.5, \"agricultural_labourers_pct\": 15.8, \"household_industry_pct\": 11, \"other_workers_pct\": 43.6, \"basis\": \"Kamrup district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade over two-fifths of workers; cultivators about three-tenths, farm labour about a sixth.\"}",
+    "mla_name": "Prakash Chandra Das",
+    "mla_party": "AGP",
+    "constituency": "Hajo-Sualkuchi (SC)",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 13,898 (CT, M 6,809 / F 7,089). Effective literacy 92.99% (populationindia.com PCA row). censusindia2011.com town-page header 7,628 is Bamun Sualkuchi CT mislabelled — not used. The silk-weaving town on the north bank, ~30 km west of Guwahati. Area not found. In Hajo-Sualkuchi (SC) AC.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.5709,
+     26.1699
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Goalpara",
+    "state": "Assam",
+    "population_2011": 53430,
+    "population_basis": "Census 2011 (MB)",
+    "area_km2": 12.76,
+    "population_density_per_sqkm": 4187,
+    "literacy_pct": 83.77,
+    "sex_ratio": 981,
+    "urban_pct": 13.69,
+    "rural_pct": 86.31,
+    "urban_rural_basis": "Goalpara district, Census 2011 (urban 13.69%)",
+    "livelihoods": "{\"cultivators_pct\": 34.9, \"agricultural_labourers_pct\": 20.9, \"household_industry_pct\": 4, \"other_workers_pct\": 40.2, \"basis\": \"Goalpara district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade two-fifths of workers; cultivators about a third, farm labour a fifth.\"}",
+    "mla_name": "Abul Kalam Rasheed Alam",
+    "mla_party": "INC",
+    "constituency": "Goalpara East",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "mapsofindia coordinates",
+    "notes": "Population 53,430 (MB, M 26,970 / F 26,460). Effective literacy 83.77% (literates A7+ 39,627 of 47,305). Area 12.76 km2 (citypopulation.de; the municipal-board site says 12.79 km2 and claims pop 55,535 — not used). Coordinates are mapsofindia (26.1927, 90.6239); the Nominatim point (26.0492, 90.6002) is ~16 km south, in the district boundary — not used.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.6239,
+     26.1927
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Bongaigaon",
+    "state": "Assam",
+    "population_2011": 67322,
+    "population_basis": "Census 2011 (MB)",
+    "area_km2": 14.31,
+    "population_density_per_sqkm": 4705,
+    "literacy_pct": 88.18,
+    "sex_ratio": 957,
+    "urban_pct": 14.86,
+    "rural_pct": 85.14,
+    "urban_rural_basis": "Bongaigaon district, Census 2011 (urban 14.86%)",
+    "livelihoods": "{\"cultivators_pct\": 32.6, \"agricultural_labourers_pct\": 18.5, \"household_industry_pct\": 3.7, \"other_workers_pct\": 45.1, \"basis\": \"Bongaigaon district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade about 45% of workers; cultivators about a third.\"}",
+    "mla_name": "Diptimayee Choudhury",
+    "mla_party": "AGP",
+    "constituency": "Bongaigaon",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 67,322 (MB, M 34,401 / F 32,921). Effective literacy 88.18% (literates A7+ 53,548 of 60,728). UA 109,810 / 129,894 NOT used. Area 14.31 km2.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.558,
+     26.48
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Gauripur",
+    "state": "Assam",
+    "population_2011": 25124,
+    "population_basis": "Census 2011 (TC)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 87.78,
+    "sex_ratio": 944,
+    "urban_pct": 10.45,
+    "rural_pct": 89.55,
+    "urban_rural_basis": "Dhubri district, Census 2011 (urban 10.45%)",
+    "livelihoods": "{\"cultivators_pct\": 30.7, \"agricultural_labourers_pct\": 25.5, \"household_industry_pct\": 4.2, \"other_workers_pct\": 39.6, \"basis\": \"Dhubri district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade two-fifths of workers; cultivators about three-tenths, farm labour a quarter.\"}",
+    "mla_name": "Abdus Sobahan Ali Sarkar",
+    "mla_party": "INC",
+    "constituency": "Gauripur",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 25,124 (TC, M 12,923 / F 12,201). Effective literacy 87.78% (literates A7+ 19,876 of 22,643). censusindia2011.com Gauripur page header wrongly repeats Dhubri's 63,388 — trap, not used. Area not found.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     89.9647,
+     26.0865
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Dhubri",
+    "state": "Assam",
+    "population_2011": 63388,
+    "population_basis": "Census 2011 (MB)",
+    "area_km2": 4.23,
+    "population_density_per_sqkm": 14985,
+    "literacy_pct": 86.83,
+    "sex_ratio": 970,
+    "urban_pct": 10.45,
+    "rural_pct": 89.55,
+    "urban_rural_basis": "Dhubri district, Census 2011 (urban 10.45%)",
+    "livelihoods": "{\"cultivators_pct\": 30.7, \"agricultural_labourers_pct\": 25.5, \"household_industry_pct\": 4.2, \"other_workers_pct\": 39.6, \"basis\": \"Dhubri district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Services and trade two-fifths of workers; cultivators about three-tenths, farm labour a quarter.\"}",
+    "mla_name": "Baby Begum",
+    "mla_party": "INC",
+    "constituency": "Dhubri",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Wikipedia article coordinates",
+    "notes": "Population 63,388 (MB, M 32,175 / F 31,213). Effective literacy 86.83% (literates A7+ 49,602 of 57,124). Wikipedia infobox 63,338 is a 50-person typo — not used. Area 4.23 km2. Coordinates are Wikipedia (26.02, 90.00); the Nominatim point (26.1323, 90.1250) is ~13 km northeast — not used.",
+    "featured": "True"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.0,
+     26.02
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "town": "Morigaon",
+    "state": "Assam",
+    "population_2011": 29164,
+    "population_basis": "Census 2011 (MB)",
+    "area_km2": "",
+    "population_density_per_sqkm": "",
+    "literacy_pct": 89.42,
+    "sex_ratio": 971,
+    "urban_pct": 7.66,
+    "rural_pct": 92.34,
+    "urban_rural_basis": "Morigaon district, Census 2011 (urban 7.66%)",
+    "livelihoods": "{\"cultivators_pct\": 44.9, \"agricultural_labourers_pct\": 21.6, \"household_industry_pct\": 4.1, \"other_workers_pct\": 29.4, \"basis\": \"Morigaon district, Census 2011 Primary Census Abstract, main+marginal workers\", \"plain_language\": \"Cultivators and farm labourers are two-thirds of workers; services under a third.\"}",
+    "mla_name": "Rama Kanta Dewri",
+    "mla_party": "BJP",
+    "constituency": "Morigaon",
+    "mla_election_year": 2026,
+    "mla_source": "MyNeta (ADR) Assam 2026 winners list",
+    "data_vintage": "Census 2011; MLA as of Nov 2026",
+    "coord_source": "Nominatim geocode",
+    "notes": "Population 29,164 (MB; Census spelling Marigaon, M 14,793 / F 14,371). Effective literacy 89.42% (literates A7+ 23,174 of 25,917). Assam cities-list variant 29,182 not used; Wikipedia infobox mislabels 29,164 as 2001. Area not found.",
+    "featured": "False"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.3421,
+     26.2522
+    ]
+   }
+  }
+ ]
+}

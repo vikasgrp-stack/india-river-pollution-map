@@ -1,0 +1,1325 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shaji Dada ka Bada Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; one of the principal discharge points, catchment of Balita + Dhakadkhedi STP clusters; untreated black sewage flowing directly into the Chambal (inspection 07.08.2025, GPS 25°9'29\"N 75°49'17\"E and 25°10'22\"N 75°49'53\"E; plotted at first point) [plotted at GPS published in NGT judgment]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8213889,
+     25.1580556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Adharshila ka Bada Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 18 mg/l, COD 84 mg/l (RSPCB, untrapped drains); major outlet, central Kota, catchment of Balita + Dhakadkhedi STP clusters; continuous untreated flow into the Chambal (inspection 07.08.2025, GPS 25°9'31\"N 75°49'13\"E and 25°9'33\"N 75°49'14\"E; plotted at first point) [plotted at GPS published in NGT judgment]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 18.0,
+    "cod_mg_l": 84.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal; RSPCB, Regional Office Kota — sampling of untrapped drains (BOD/COD), as reproduced in NGT judgment 16 Oct 2025, OA 189/2023(CZ); Nagar Nigam Kota letter 15 Feb 2024",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8202778,
+     25.1586111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "RAC ka Chhota Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 29.6 mg/l, COD 165 mg/l (RSPCB, \"RAC Nallah\"); household wastewater from RAC campus; waterfall-like cascade of untreated sewage directly into the Chambal (inspection 07.08.2025, GPS 25°9'9\"N 75°48'45\"E to 25°9'14\"N 75°48'52\"E; plotted at first point) [plotted at GPS published in NGT judgment]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 29.6,
+    "cod_mg_l": 165.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal; RSPCB, Regional Office Kota — sampling of untrapped drains (BOD/COD), as reproduced in NGT judgment 16 Oct 2025, OA 189/2023(CZ); Nagar Nigam Kota letter 15 Feb 2024",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8125,
+     25.1525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shivpuri ka Sabse Bada Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; one of the largest drains of Kota, northern sector, catchment of Sajidehra + Balita STP clusters; uncontrolled untreated discharge into the Chambal (inspection 07.08.2025; GPS as printed in the judgment, 25°9'29\"N 75°49'17\"E, is identical to the Shaji Dada coordinate — likely a copying error in the petition, treat as approximate) [plotted at GPS published in NGT judgment]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8213889,
+     25.1580556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Railway Station - Sanjay Nagar Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; major drainage channel near Kota Railway Station + Sanjay Nagar, catchment of Balita + Dhakadkhedi STP clusters; unabated untreated black sewage into the Chambal (inspection 07-08.08.2025) [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nyaypura Main Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; primary outlet, central Kota, catchment of Sajidehra + Balita STP clusters; untreated foul-smelling sewage into the Chambal (inspection 08.08.2025) [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sakatpura Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; southern belt, catchment of Balita + Dhakadkhedi STP clusters; continuous untreated black sewage into the Chambal (inspection 07.08.2025) [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kishorepura Muktidham Nallah",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 35.2 mg/l, COD 172 mg/l (RSPCB, untrapped drains); part of the Kishorepura cluster (inspection 07-08.08.2025) [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 35.2,
+    "cod_mg_l": 172.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "RSPCB, Regional Office Kota — sampling of untrapped drains (BOD/COD), as reproduced in NGT judgment 16 Oct 2025, OA 189/2023(CZ); Nagar Nigam Kota letter 15 Feb 2024; NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2024-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kishorepura Gurjar Mohallah Nallah",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 37.4 mg/l, COD 184 mg/l (RSPCB, untrapped drains) — highest BOD in the RSPCB table; part of the Kishorepura cluster (inspection 07-08.08.2025) [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 37.4,
+    "cod_mg_l": 184.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "RSPCB, Regional Office Kota — sampling of untrapped drains (BOD/COD), as reproduced in NGT judgment 16 Oct 2025, OA 189/2023(CZ); Nagar Nigam Kota letter 15 Feb 2024; NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2024-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dostpura Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; part of the Kishorepura / Dostpura / Harijan Basti / Khelri Phatak / Gaundi cluster, older city, catchment of Sajidehra + Balita + Kala Talab STP clusters; untreated sewage into the Chambal (inspection 07-08.08.2025) [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Harijan Basti Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; part of the Kishorepura / Dostpura / Harijan Basti / Khelri Phatak / Gaundi cluster (inspection 07-08.08.2025) [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khelri Phatak Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; part of the Kishorepura / Dostpura / Harijan Basti / Khelri Phatak / Gaundi cluster (inspection 07-08.08.2025) [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gaundi Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; part of the Kishorepura / Dostpura / Harijan Basti / Khelri Phatak / Gaundi cluster (inspection 07-08.08.2025) [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nyaypura Chhoti Poliya Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; small direct outlet close to the riverbank, catchment of Sajidehra STP cluster; untreated sewage into the Chambal with no interception (inspection 07.08.2025) [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kulhadi Smashan Ghat Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; Chambal Riverfront near the cremation ground, catchment of Balita + Oxizone Park STP clusters; heavy untreated discharge into the Chambal (inspection 07.08.2025) [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khai Road Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; Riverfront eastern side (Khai Road), catchment of Balita + Dhakadkhedi STP clusters; one of the biggest discharge points, voluminous untreated flow into the Chambal (inspection 07.08.2025) [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Amarnivas Mahal Major Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; adjacent to Amarnivas Mahal on the Riverfront, catchment of Balita + Oxizone Park STP clusters; heavy untreated sewage into the Chambal (inspection 07.08.2025) [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2025-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Godavaridham Nallah",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 11.1 mg/l, COD 46 mg/l (RSPCB, untrapped drains); bio-filtration plant at Godawaridham was under construction per the 2017 NGT order [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 11.1,
+    "cod_mg_l": 46.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "RSPCB, Regional Office Kota — sampling of untrapped drains (BOD/COD), as reproduced in NGT judgment 16 Oct 2025, OA 189/2023(CZ); Nagar Nigam Kota letter 15 Feb 2024",
+    "as_of": "2024-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hazira Basti Nallah",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 6.7 mg/l, COD 27 mg/l (RSPCB, untrapped drains) — lowest BOD in the RSPCB table [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 6.7,
+    "cod_mg_l": 27.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "RSPCB, Regional Office Kota — sampling of untrapped drains (BOD/COD), as reproduced in NGT judgment 16 Oct 2025, OA 189/2023(CZ); Nagar Nigam Kota letter 15 Feb 2024",
+    "as_of": "2024-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sajidheda Nallah",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Partially tapped",
+    "flow_raw": "No flow published; BOD 20.6 mg/l, COD 96 mg/l (RSPCB, sampled as an untrapped drain, Feb 2024); a 1200 m closed conduit carries Sajidehra flow to the 30 MLD STP receiving chamber (Rajasthan MPR July 2020), so partially intercepted — intercepted share unquantified, no river load assigned [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 20.6,
+    "cod_mg_l": 96.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "RSPCB, Regional Office Kota — sampling of untrapped drains (BOD/COD), as reproduced in NGT judgment 16 Oct 2025, OA 189/2023(CZ); Nagar Nigam Kota letter 15 Feb 2024; Rajasthan Monthly Progress Report, July 2020 (NGT OA 673/2018), Annexure-I: Rejuvenation Action Plan for Chambal and Banas",
+    "as_of": "2024-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hussaini Nagar ka Nala",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Domestic",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow published; BOD 22.3 mg/l, COD 111 mg/l (RSPCB, untrapped drains) [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": 22.3,
+    "cod_mg_l": 111.0,
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "RSPCB, Regional Office Kota — sampling of untrapped drains (BOD/COD), as reproduced in NGT judgment 16 Oct 2025, OA 189/2023(CZ); Nagar Nigam Kota letter 15 Feb 2024",
+    "as_of": "2024-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "KSTPS Mix Drain I",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Industrial",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; carries boiler blow-down, cooling-tower bleed (Stage IV/V), DM reject and domestic effluent of Kota Super Thermal Power Station into the Chambal; RSPCB consolidated analysis found mix-drain parameters within prescribed limits; ETP 7200 KLD under installation, OTC cooling (Stage I-III) without cooling towers [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2024-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "KSTPS Mix Drain II",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Industrial",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; second mix drain of Kota Super Thermal Power Station into the Chambal; RSPCB consolidated analysis found mix-drain parameters within prescribed limits [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2024-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kansua Nallah",
+    "town": "Kota",
+    "state": "Rajasthan",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Chandraloi",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No nallah flow or BOD published; combined treated effluent of DCM Shriram Integrated Complex + Shriram Rayons travels ~2.5 km in closed conduits and amalgamates with untreated domestic sewage of nearby habitation at Kansua Nallah; Shriram Rayons permitted to discharge 4125 KLD treated wastewater into the drain (RSPCB consent, meeting standards most of the time); nallah merges with Chandraloi + Alania rivers, ultimately the Chambal [plotted at Kota, Rajasthan, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT judgment 16 Oct 2025, OA 189/2023(CZ) (Babu Lal Jajoo vs State of Rajasthan & Ors.), Central Zonal Bench, Bhopal",
+    "as_of": "2024-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8574194,
+     25.1737019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Grasim industrial drain (Juna Nagda)",
+    "town": "Nagda",
+    "state": "Madhya Pradesh",
+    "source_type": "Industrial",
+    "river": "Chambal",
+    "group": "main stem",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; industrial drain from Grasim Industries (Chemical Division / Staple Fibre Division), Birlagram, meets the Chambal at Juna Nagda; unit on zero liquid discharge (MEE + ATFD) since 2018 and no wastewater discharge was found during the Joint Committee visit 23-24 Aug 2023 — rowed as the named industrial outfall with its disputed status, not as a current load [plotted at Nagda, Madhya Pradesh, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "NGT orders, OA 02/2023(CZ) (09 Feb 2023) and OA 120/124/2024(CZ) (29 May 2024); Joint Committee inspection report 21 Sep 2023 (OA 02/2023)",
+    "as_of": "2023-08"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.4191114,
+     23.4578957
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nanakheda Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Kshipra",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 2.75 MLD observed 1996 (design flow 2011: 3.36 MLD); no BOD published [plotted at Ujjain, Madhya Pradesh, India]",
+    "flow_mld": 2.75,
+    "bod_load_tpd": 0.69,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Ujjain City Development Plan for JNNURM (Table 8-12, Major City level drains Inventory)",
+    "as_of": "1996"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Alakhadham Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Kshipra",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 3.03 MLD observed 1996 (design flow 2011: 3.71 MLD); no BOD published [plotted at Ujjain, Madhya Pradesh, India]",
+    "flow_mld": 3.03,
+    "bod_load_tpd": 0.76,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Ujjain City Development Plan for JNNURM (Table 8-12, Major City level drains Inventory)",
+    "as_of": "1996"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shastrinagar Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Kshipra",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 3.55 MLD observed 1996 (design flow 2011: 4.34 MLD); no BOD published [plotted at Ujjain, Madhya Pradesh, India]",
+    "flow_mld": 3.55,
+    "bod_load_tpd": 0.89,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Ujjain City Development Plan for JNNURM (Table 8-12, Major City level drains Inventory)",
+    "as_of": "1996"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hanuman Naka Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Kshipra",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 7.73 MLD observed 1996 (design flow 2011: 9.45 MLD); no BOD published; CDP names Hanuman nallah among the unlined canals carrying wastewater into the Kshipra [plotted at Ujjain, Madhya Pradesh, India]",
+    "flow_mld": 7.73,
+    "bod_load_tpd": 1.93,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Ujjain City Development Plan for JNNURM (Table 8-12, Major City level drains Inventory)",
+    "as_of": "1996"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rajivratna Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Kshipra",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 0.82 MLD observed 1996 (design flow 2011: 1.00 MLD); no BOD published [plotted at Ujjain, Madhya Pradesh, India]",
+    "flow_mld": 0.82,
+    "bod_load_tpd": 0.2,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Ujjain City Development Plan for JNNURM (Table 8-12, Major City level drains Inventory)",
+    "as_of": "1996"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Somwaria Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Kshipra",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 8.34 MLD observed 1996 (design flow 2011: 10.20 MLD); no BOD published; CDP names Sombaria nallah among the unlined canals carrying wastewater into the Kshipra [plotted at Ujjain, Madhya Pradesh, India]",
+    "flow_mld": 8.34,
+    "bod_load_tpd": 2.08,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Ujjain City Development Plan for JNNURM (Table 8-12, Major City level drains Inventory)",
+    "as_of": "1996"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Piplinaka Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Kshipra",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 3.88 MLD observed 1996 (design flow 2011: 6.34 MLD); no BOD published [plotted at Ujjain, Madhya Pradesh, India]",
+    "flow_mld": 3.88,
+    "bod_load_tpd": 0.97,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Ujjain City Development Plan for JNNURM (Table 8-12, Major City level drains Inventory)",
+    "as_of": "1996"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hammalwadi Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Kshipra",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 3.17 MLD observed 1996 (design flow 2011: 3.93 MLD); no BOD published [plotted at Ujjain, Madhya Pradesh, India]",
+    "flow_mld": 3.17,
+    "bod_load_tpd": 0.79,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Ujjain City Development Plan for JNNURM (Table 8-12, Major City level drains Inventory)",
+    "as_of": "1996"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Indira Nagar Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Kshipra",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.93 MLD observed 1996 (design flow 2011: 2.28 MLD); no BOD published [plotted at Ujjain, Madhya Pradesh, India]",
+    "flow_mld": 1.93,
+    "bod_load_tpd": 0.48,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Ujjain City Development Plan for JNNURM (Table 8-12, Major City level drains Inventory)",
+    "as_of": "1996"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Siddhawat Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Kshipra",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 1.80 MLD observed 1996 (design flow 2011: 2.20 MLD); no BOD published [plotted at Ujjain, Madhya Pradesh, India]",
+    "flow_mld": 1.8,
+    "bod_load_tpd": 0.45,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Ujjain City Development Plan for JNNURM (Table 8-12, Major City level drains Inventory)",
+    "as_of": "1996"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jaisinghpura Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Kshipra",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "Flow 0.08 MLD observed 1996 (design flow 2011: 0.09 MLD); no BOD published [plotted at Ujjain, Madhya Pradesh, India]",
+    "flow_mld": 0.08,
+    "bod_load_tpd": 0.02,
+    "bod_mg_l": 250,
+    "cod_mg_l": "",
+    "data_status": "estimated",
+    "estimation_method": "Flow x 250 mg/l raw-sewage BOD (Ganga v1.1 estimation method)",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Ujjain City Development Plan for JNNURM (Table 8-12, Major City level drains Inventory)",
+    "as_of": "1996"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ganda Nallah",
+    "town": "Ujjain",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Kshipra",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; CDP names Ganda nallah with Hanuman and Sombaria among the unlined canals carrying wastewater into the Kshipra [plotted at Ujjain, Madhya Pradesh, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Ujjain City Development Plan for JNNURM (Table 8-12, Major City level drains Inventory)",
+    "as_of": "1996"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7716562,
+     23.1885131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Piliakhal Nalla",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Khan",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; flows through populated eastern Indore, joins River Khan at Kulkarni Bhatta; kachcha (unlined) nalla, waterlogged round the year [plotted at Indore, Madhya Pradesh, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Indore City Resilience Strategy (JnNURM-era, c. 2012) — nallas joining River Khan",
+    "as_of": "2012"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Palasia Nalla",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Khan",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; flows through populated western Indore, joins River Khan near Sukhaliya village; kachcha (unlined) nalla [plotted at Indore, Madhya Pradesh, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Indore City Resilience Strategy (JnNURM-era, c. 2012) — nallas joining River Khan",
+    "as_of": "2012"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bhamori Nalla",
+    "town": "Indore",
+    "state": "Madhya Pradesh",
+    "source_type": "Mixed",
+    "river": "Chambal",
+    "group": "Khan",
+    "tapped": "False",
+    "tapped_status": "Untapped",
+    "flow_raw": "No flow or BOD published; flows through populated eastern Indore, joins River Khan at Kabit Khedi; kachcha (unlined) nalla [plotted at Indore, Madhya Pradesh, India]",
+    "flow_mld": "",
+    "bod_load_tpd": "",
+    "bod_mg_l": "",
+    "cod_mg_l": "",
+    "data_status": "unmeasured",
+    "estimation_method": "",
+    "population_2011": "",
+    "population_source": "",
+    "bod_below_detection": "False",
+    "coords_corrected": "False",
+    "source": "Indore City Resilience Strategy (JnNURM-era, c. 2012) — nallas joining River Khan",
+    "as_of": "2012"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8681996,
+     22.7203616
+    ]
+   }
+  }
+ ]
+}
