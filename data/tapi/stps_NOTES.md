@@ -274,6 +274,54 @@ Nominatim, stored in `geocode_tapi.json` (reproducible via
 the town centre — kept and noted. Tarsadi has no geocode entry: the plant
 is excluded (see above).
 
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **13 of 84 plants
+are now plotted at their actual sites**
+(`coord_accuracy: "satellite-verified"`, 1,794.59 of 2,111.15 MLD
+operational, 85.0% of operational capacity). All 13 are MEDIUM
+confidence: the campus is positively identified on satellite imagery,
+but co-located units within a campus are not separately attributable,
+so each campus's plants share one campus-centroid point. No plant-site
+coordinates are published for any Tapi STP; the verified sites below
+come from satellite imagery, not a published coordinate — except
+Bamroli, where a published study's coordinates land on the campus.
+
+- **Singanpore campus, Surat (21.2212, 72.8150)** — STP-TAP-016 (255 MLD). Place pin at campus west edge; two sub-clusters (upper round clarifiers + aeration, lower 4 dark clarifiers + SBR basins + 3 white digesters).
+- **Karanj campus, Surat (21.2046, 72.8605)** — STP-TAP-017 (211 MLD). Place pin in middle of large campus (aeration grid, round clarifiers, white digesters).
+- **Bhatar campus, Surat (21.1589, 72.8159)** — STP-TAP-018 (277 MLD). Place pin at NW edge; 115 MLD pin at east edge — same campus (augmentation).
+- **Anjana campus, Surat (21.1824, 72.8503)** — STP-TAP-019 (122 MLD). Place pin at NE corner of tree-screened campus (round clarifiers, aeration grid, 3 white digesters).
+- **Bamroli campus, Surat (21.1224, 72.8141)** — STP-TAP-020 (215 MLD). ResearchGate BTEX study coordinates (72º48'56"E, 21º7'24"N) land on the campus: 8 large dark round UASB reactors (2x4) + aeration blocks + TTP buildings.
+- **Bhesan campus, Surat (21.2204, 72.7642)** — STP-TAP-021 (200 MLD). Place pin in middle of large campus (N cluster: 4 dark clarifiers + digesters + grid; S cluster: 2 large dark tanks + green circular tank + SBR basins). Jetpur dyeing CETP is a separate nearby site, not this plant.
+- **Asarama campus, Surat (21.2001, 72.7333)** — STP-TAP-023 (37.5 MLD). Place pin at NE edge; small compound S of SH168 (2 dark round tanks, clarifier with arms, dark rectangular MBBR/SBR basins).
+- **Dindoli campus, Surat (21.1464, 72.8617)** — STP-TAP-024 (167 MLD). Southern complex (4 dark rectangular SBR basins + round tanks + aeration grid). The "Dindoli Water Treatment Plant" pin ~500 m north is the separate WTP compound — NOT the STP.
+- **Variav-Kosad campus, Surat (21.2577, 72.8437)** — STP-TAP-025 (220 MLD). The "Variyav sewage treatment plant" pin is in Variav village (no footprint); the plant is at the Chhaprabhatta/Ganeshpura pin (west edge of large campus: round clarifiers, aeration grids, dark basins).
+- **Nandurbar campus (21.3862, 74.2148)** — STP-TAP-008 (17.5 MLD). Place pin lands exactly on small compound (2 round green clarifiers + small buildings, beside a nala); MPCB Aug 2023 gives 21.39N 74.21E. See flag below: CSV says SBR, footprint shows clarifiers.
+- **Kamrej campus (21.2736, 72.9794)** — STP-TAP-028 (50.09 MLD, grouped row). Place pin at east edge of walled compound (rectangular basins, one dark basin, small white buildings). This is the Kamrej 1 unit (18.5 MLD); the Kolvad/Vav-1 unit (16.09 MLD) was not separately located and the 15.5 MLD future component is not built.
+- **Kathor campus (21.2890, 72.9448)** — STP-TAP-032 (16 MLD). Place pin on village-edge road; small compound just south (2 green rectangular basins + small buildings).
+- **Vyara campus (21.1066, 73.4002)** — STP-TAP-039 (6.5 MLD). Place listing pin lands on circular clarifier with rotating arms + small buildings/basins south; compact compound (~80x60 m).
+
+Not verified (71 plants — coords left as town centroids, reason in each row's `notes`):
+- **Surat, big plants not found:** Khajod 55 (no pin; landfill-adjacent candidate is a coal terminal), Gavier 53 (pin lands on a compound with no tanks; north-bank ponds are on the wrong bank), Varachha 51.72 under trial run (pins at a pumping station / in farmland; Gujarat MPR Aug 2026: work 100% complete but non-operational, private land issue for FP allotment).
+- **Maharashtra towns:** Burhanpur Boharda 21 + Burhanpur 4.5 (no footprint in two wide frames), Jalgaon Shivajinagar 48 (MPCB May 2025 documented coords show only farmland; place pin lands in dense housing — contradictory leads), Shirpur 12.5 (place pin misplaced on the Tapi bank beside NMIMS college).
+- **Kamrej cluster village plants:** Valak 43.24, Bhartana 22.7, Dhoran Pardi 13.18, Pasodara 10.02, Sevni 5.18, Ghala 1.39 — no place pins; no footprint in the two z15 wide frames covering the cluster; small SUDA village plants (completed 2022–24) not identifiable at this resolution.
+- **Other towns:** Bardoli 11.3 (no footprint in two wide frames; white circle near the river bridge is a stadium), Mandvi 3.5 (no footprint in town wide frame), Songadh 4.5 (no footprint; completed Sep 2022, imagery may predate it; JK Paper mill SW is an ETP, not the municipal STP), Bodhan 1.3 (small village plant, no pin, no frames spent).
+- **≤1 MLD (15):** Dungra 0.52, Kolibharthana 0.36, Kholeshwar 0.38, Karjan 0.76, Timba 0.75, Jat Bharthana 0.17, Maachi 0.16, Dhatva 0.34, Khanjroli 0.29, Vaghecha 0.28, Bhamaiya 0.17, Mori 0.15, Tarsada 0.82, Punagam/Unn Kosadi 0.65, Gamtalav Bujrang/Uskhed Khurd 0.45 — packaged/small village units, structurally unverifiable on satellite; no frames spent.
+- **Under construction (5):** Burhanpur 18, Dhule 17 + 40, Amalner 12.6, Pachora 9 — no construction footprint found in the town wide frames.
+- **Proposed (34):** Nepanagar 3 + 0.7, Multai 0.85, Bhusawal 11, Chopda 15, Mandvi villages 0.08–0.82 (18 rows), Bardoli villages 0.08–2.64 (4 rows), Surat Valak 100, Kosad 90, Gothan 42, Kanakpur-Kansad 53, Saniya Hemad 42, Mota Varachha 143, Kadodara 8 — nothing built; no frames spent.
+
+Flags (data decisions for the user, not fixed in this pass):
+- **Nandurbar technology mismatch:** file lists STP-TAP-008 as SBR, but the footprint shows round clarifiers with no rectangular SBR basins distinguishable. Worth a data check.
+- **Jalgaon contradictory leads:** MPCB May 2025 gives 21.05887, 75.56490 (Gat No.413,390 Jalgaon Shiwar) but that point is farmland on imagery; the place pin (21.012369, 75.563782) lands in dense housing. Neither lead verifies.
+- **Bhartana may be an SPS, not an STP:** Gujarat MPR Table-1 calls STP-TAP-033 "Bharthana SPS 1 at TPS-83".
+- **Kamrej grouped row:** STP-TAP-028 (50.09 MLD) is a grouped row (Kamrej 1 18.5 + Kolvad/Vav-1 16.09 + 15.5 future); only the Kamrej 1 site was located. The point is the Kamrej 1 site, not a 50.09 MLD campus.
+- **Varachha non-operational:** Gujarat MPR Aug 2026 says the 51.72 MLD plant is 100% complete but non-operational over a private land issue for FP allotment; only ~50 m of raw-sewage intake line pending. Its "under trial run" status should be re-checked.
+- **Pachora town centroid ~1.5 km NW of the actual town** (town at ~20.646, 75.412); left as-is per protocol.
+- **Dindoli WTP vs STP:** the "Dindoli Water Treatment Plant" place pin (~500 m north of the verified STP) is a separate WTP compound; do not merge the two.
+- **Variav pin misplaced:** the "Variyav sewage treatment plant" pin sits in Variav village with no footprint; the plant is ~1.5 km SE at Chhaprabhatta/Ganeshpura.
+- **Surat's five textile CETPs (322.2 MLD) do NOT discharge to the Tapi** and are not municipal STPs; no CETP footprint was used for any verification. Jetpur dyeing CETP near Bhesan is a separate site.
+
 ## Per-plant trace
 
 | id | Plant | Town | Cap (MLD) | Util (MLD) | Status | Source table |

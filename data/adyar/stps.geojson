@@ -16,18 +16,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "13.08404",
-    "longitude": "80.28274",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "13.0346",
+    "longitude": "80.1932",
     "geocode_display_name": "Chennai, Tamil Nadu, India",
-    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Adyar River, S.No. 8 (54 MLD, utilised 47.34 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CMWSSB plant; technology ASP and commissioning 01-10-2014 per CPCB National Inventory of Sewage Treatment Plants 2021 (March 2021, cpcb.nic.in), \u00a74.30 Tamil Nadu annexure row 10 (54 MLD, Compiled)",
-    "as_of": "2026-07"
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) — §IV, Adyar River, S.No. 8 (54 MLD, utilised 47.34 MLD, Operation, Complied — TNPCB MPR compliance status, not an NGT grade); CMWSSB plant; technology ASP and commissioning 01-10-2014 per CPCB National Inventory of Sewage Treatment Plants 2021 (March 2021, cpcb.nic.in), §4.30 Tamil Nadu annexure row 10 (54 MLD, Compiled)",
+    "as_of": "2026-07",
+    "coord_source": "Esri World Imagery + CSE India Nesapakkam STP page (13°02'10.0\"N 80°11'37.4\"E), verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Large 45-acre walled campus near Jafferkhanpet: round clarifiers, white digester domes, rectangular basins; CSE coordinate lands inside the campus; 4 co-located units (54 + 50 + 40 + 10 MLD) not separately attributable."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     80.28274,
-     13.08404
+     80.1932,
+     13.0346
     ]
    }
   },
@@ -46,18 +49,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "13.08404",
-    "longitude": "80.28274",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "13.0346",
+    "longitude": "80.1932",
     "geocode_display_name": "Chennai, Tamil Nadu, India",
-    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Adyar River, S.No. 9 (50 MLD, utilised 52.11 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CMWSSB plant; utilised 52.11 MLD EXCEEDS the 50 MLD installed capacity as published in the MPR \u2014 recorded exactly as published, not corrected (the same over-capacity pattern appears in the Buckingham Canal block: Perungudi 54 MLD utilised 54.82, 60 MLD utilised 63.38, Sholinganallur 18 MLD utilised 20.14). No matching row in the CPCB 2021 inventory \u2014 only the 40 / 54 / 23 MLD Nesapakkam units appear there \u2014 so the 50 MLD unit post-dates the inventory and no process technology is published",
-    "as_of": "2026-07"
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) — §IV, Adyar River, S.No. 9 (50 MLD, utilised 52.11 MLD, Operation, Complied — TNPCB MPR compliance status, not an NGT grade); CMWSSB plant; utilised 52.11 MLD EXCEEDS the 50 MLD installed capacity as published in the MPR — recorded exactly as published, not corrected (the same over-capacity pattern appears in the Buckingham Canal block: Perungudi 54 MLD utilised 54.82, 60 MLD utilised 63.38, Sholinganallur 18 MLD utilised 20.14). No matching row in the CPCB 2021 inventory — only the 40 / 54 / 23 MLD Nesapakkam units appear there — so the 50 MLD unit post-dates the inventory and no process technology is published",
+    "as_of": "2026-07",
+    "coord_source": "Esri World Imagery + CSE India Nesapakkam STP page (13°02'10.0\"N 80°11'37.4\"E), verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Large 45-acre walled campus near Jafferkhanpet: round clarifiers, white digester domes, rectangular basins; CSE coordinate lands inside the campus; 4 co-located units (54 + 50 + 40 + 10 MLD) not separately attributable."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     80.28274,
-     13.08404
+     80.1932,
+     13.0346
     ]
    }
   },
@@ -76,18 +82,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "13.08404",
-    "longitude": "80.28274",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "13.0346",
+    "longitude": "80.1932",
     "geocode_display_name": "Chennai, Tamil Nadu, India",
-    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Adyar River, S.No. 7 (40 MLD, utilised 39.5 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CMWSSB plant; technology ASP and commissioning 20-05-2006 per CPCB National Inventory of Sewage Treatment Plants 2021 (March 2021, cpcb.nic.in), \u00a74.30 Tamil Nadu annexure row 9 (40 MLD, Compiled)",
-    "as_of": "2026-07"
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) — §IV, Adyar River, S.No. 7 (40 MLD, utilised 39.5 MLD, Operation, Complied — TNPCB MPR compliance status, not an NGT grade); CMWSSB plant; technology ASP and commissioning 20-05-2006 per CPCB National Inventory of Sewage Treatment Plants 2021 (March 2021, cpcb.nic.in), §4.30 Tamil Nadu annexure row 9 (40 MLD, Compiled)",
+    "as_of": "2026-07",
+    "coord_source": "Esri World Imagery + CSE India Nesapakkam STP page (13°02'10.0\"N 80°11'37.4\"E), verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Large 45-acre walled campus near Jafferkhanpet: round clarifiers, white digester domes, rectangular basins; CSE coordinate lands inside the campus; 4 co-located units (54 + 50 + 40 + 10 MLD) not separately attributable."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     80.28274,
-     13.08404
+     80.1932,
+     13.0346
     ]
    }
   },
@@ -106,18 +115,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "13.08404",
-    "longitude": "80.28274",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "13.0346",
+    "longitude": "80.1932",
     "geocode_display_name": "Chennai, Tamil Nadu, India",
-    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Adyar River, S.No. 10 (10 MLD, utilised 9.33 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CMWSSB tertiary unit; TTUF (tertiary treatment ultrafiltration) is in the MPR plant name. Absent from the CPCB 2021 inventory \u2014 zero \"TTUF\" matches in the whole document. No process technology beyond TTUF published",
-    "as_of": "2026-07"
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) — §IV, Adyar River, S.No. 10 (10 MLD, utilised 9.33 MLD, Operation, Complied — TNPCB MPR compliance status, not an NGT grade); CMWSSB tertiary unit; TTUF (tertiary treatment ultrafiltration) is in the MPR plant name. Absent from the CPCB 2021 inventory — zero \"TTUF\" matches in the whole document. No process technology beyond TTUF published",
+    "as_of": "2026-07",
+    "coord_source": "Esri World Imagery + CSE India Nesapakkam STP page (13°02'10.0\"N 80°11'37.4\"E), verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Large 45-acre walled campus near Jafferkhanpet: round clarifiers, white digester domes, rectangular basins; CSE coordinate lands inside the campus; 4 co-located units (54 + 50 + 40 + 10 MLD) not separately attributable."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     80.28274,
-     13.08404
+     80.1932,
+     13.0346
     ]
    }
   },
@@ -140,8 +152,11 @@
     "latitude": "13.08404",
     "longitude": "80.28274",
     "geocode_display_name": "Chennai, Tamil Nadu, India",
-    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Adyar River, S.No. 11 (4 MLD, utilised 3.61 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CRRT modular unit; no process technology published (MSTP = modular STP, a form factor, not a process). Absent from the CPCB 2021 inventory \u2014 \"Todd Hunter\" zero matches in the whole document",
-    "as_of": "2026-07"
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) — §IV, Adyar River, S.No. 11 (4 MLD, utilised 3.61 MLD, Operation, Complied — TNPCB MPR compliance status, not an NGT grade); CRRT modular unit; no process technology published (MSTP = modular STP, a form factor, not a process). Absent from the CPCB 2021 inventory — \"Todd Hunter\" zero matches in the whole document",
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: 4 MLD modular MSTP (10 x 0.4 MLD packaged units, Todd Hunter Nagar, Saidapet); no distinct footprint in satellite search (z16 frame over Todd Hunter Nagar) — packaged units have no identifiable footprint."
    },
    "geometry": {
     "type": "Point",
@@ -170,8 +185,11 @@
     "latitude": "13.08404",
     "longitude": "80.28274",
     "geocode_display_name": "Chennai, Tamil Nadu, India",
-    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) \u2014 \u00a7IV, Adyar River, S.No. 12 (0.6 MLD, utilised 0.59 MLD, Operation, Complied \u2014 TNPCB MPR compliance status, not an NGT grade); CRRT modular unit; no process technology published (MSTP = modular STP, a form factor, not a process). Absent from the CPCB 2021 inventory \u2014 \"Kotturpuram\" zero matches in the whole document",
-    "as_of": "2026-07"
+    "source": "TN MPR in NGT OA 673/2018, July 2026 (NMCG) — §IV, Adyar River, S.No. 12 (0.6 MLD, utilised 0.59 MLD, Operation, Complied — TNPCB MPR compliance status, not an NGT grade); CRRT modular unit; no process technology published (MSTP = modular STP, a form factor, not a process). Absent from the CPCB 2021 inventory — \"Kotturpuram\" zero matches in the whole document",
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: 0.6 MLD modular MSTP (packaged unit at Kotturpuram); no distinct footprint identifiable on satellite — no frames spent."
    },
    "geometry": {
     "type": "Point",

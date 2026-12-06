@@ -318,3 +318,20 @@ file either.
   Wikipedia (25.920, 86.792) within ~0.3 km. The Nominatim administrative
   points (25.7806, 86.9365 and 25.9259, 86.8204) are district centroids —
   not used.
+
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **0 of 3 plants
+verified** — there is no operational STP in the Bihar Kosi basin in any
+source consulted, so no plant site exists to find on imagery.
+
+- **Supaul 12.1 MLD (STP-KOS-001, under construction, 8–10%)** — no
+  construction footprint found in satellite search (z15 town-centroid
+  wide frame + z15 west frame toward the Kosi). At 8–10% physical
+  progress (LoA issued Oct 2024) no basins may exist yet in the
+  imagery.
+- **Proposed (2):** Madhepura 10.73 MLD (STP-KOS-002), Saharsa 18.69 MLD
+  (STP-KOS-003) — DPR-stage rows, DPRs returned by NMCG with
+  observations and not re-submitted; nothing built; no satellite search
+  made.

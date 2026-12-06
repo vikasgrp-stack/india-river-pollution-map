@@ -83,6 +83,59 @@ appears, re-check utilisation first.
 - Theni Allinagaram, Ramanathapuram: town centroids (Wikipedia town
   coordinates).
 
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **1 of 7 plants
+is now plotted at its actual site** (`coord_accuracy:
+"satellite-verified"`, 125.00 of 212.48 MLD, 58.8% of capacity).
+MEDIUM confidence: the campus is positively identified on satellite
+imagery, but no place pin lands on it, so the identification rests
+on footprint + place + scale.
+
+- **Vellakkal campus (9.8715, 78.1034)** — STP-VAI-001 (Avaniyapuram,
+  125 MLD SBR). Walled compound at the Vellakkal sewage farm beside
+  the irrigation tank: 6 large dark rectangular SBR (C-Tech) basins
+  (~180x160 m) + round tank. Matches the documented plant: Madurai
+  City Development Plan / IJCIET put the 125 MLD SBR plant at the
+  Vellakkal sewage farm with an irrigation tank alongside, and the
+  IRJET Vellakkal dump-site study's GPS sampling points cluster
+  around the same ground (9.87–9.88, 78.08–78.11). The old
+  "locality" point (9.8805, 78.1134) sat ~1.5 km north-east in
+  Avaniyapuram town; the plant itself is at Vellakkal.
+
+Not verified (6 plants — coords left as before, reason in each row's
+`notes`):
+- **Madurai:** Sakkimangalam 45.7 (no footprint found; z15 wide
+  frames over east Madurai + z17 close frame over the sewage-farm
+  fields; no place pin found).
+- **Theni district:** Theni Allinagaram 12.05 (no footprint in
+  z15 wide frames over the town or at Koduvilarpatti, the Theni
+  corporate plan 2008 STP site at 9.9489, 77.4443; south frames
+  partly cloud-obscured over the Koduvilarpatti/Unjampatti area);
+  Chinnamanur 3.99 (no footprint; 3.99 MLD ASP plant has no distinct
+  footprint identifiable at this scale); Bodinayakkanur 12.08 (no
+  footprint); Periyakulam 5.47 (no footprint).
+- **Ramanathapuram 8.19:** the Google Maps place pin "Sewage
+  Treatment Plant" (9.3641, 78.8550) lands on an institutional
+  campus (white-roofed blocks, no basins or ponds) — no treatment
+  footprint at the pin, and none in the z15 wide frame over the
+  town. The pin is not the plant; the plant's site is still
+  unlocated.
+
+Flags (data decisions for the user, not fixed in this pass):
+- **Ramanathapuram pin is wrong, not just unhelpful** — a live
+  place pin exists for the town's STP but points at a campus with
+  no treatment works. If the pin is ever re-checked, do not trust
+  it without imagery.
+- **Theni imagery is cloud-obscured** over the most likely STP
+  ground (Koduvilarpatti/Unjampatti, south of Theni town). The
+  Theni plant may be findable on a clearer imagery vintage.
+- **Sakkimangalam's old note** (above) calls the plant "a Madurai
+  locality south of the city"; the sewage farm and the searched
+  ground are east/south-east of the city. The exact site is still
+  unlocated either way.
+
 ## Excluded / not rowed
 
 - **Madurai north-of-Vaigai scheme** (308 km network, 3 pumping

@@ -16,18 +16,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "22.2309255",
-    "longitude": "84.8678705",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "22.2154",
+    "longitude": "84.8060",
     "geocode_display_name": "Rourkela, Raurkela (M), Sundargarh, Odisha, 769001, India",
     "source": "Odisha MPR in NGT OA 673/2018, Jul 2026 (NMCG) https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/34_Odisha - MPR July 2026.pdf — 'Details of each existing STP in the State' table #11 (Ruptala Balughat 40 MLD, utilised 17.1 MLD, 'Partly Commissioned since Feb, 2021', O&M by WATCO from June, 2022, 'Running Smoothly'); 'Details of partly commissioned / under construction STPs' table (Rourkela 40 MLD, commissioned since February 2021, 2,768 house sewer connections, network completed, house sewer connection June 2027); same row, same figures in the Jun 2026 and Feb 2026 MPRs; CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Odisha annexure, Odisha annexure #13 (Rourkela Ruptala 40 MLD, SBR, under construction by OWSSB 2019 — technology only; status and utilisation superseded by the 2026 MPRs, see NOTES); Rourkela sewage generation 44.95 MLD (MPR Jul/Jun 2026 §II); the plant's outlet is the single row in the MPR's 'Characteristic of Drain falling on Brahmani River' table (Jun 2026: pH 7.3, BOD 3.8, COD 19.0, TSS 14.0, TC <1.8, FC <1.8) — effluent lab values, not a per-plant NGT/MoEFCC grade, so the compliance columns are left blank, see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "Esri World Imagery + Google Maps place data (\"40 MLD Sewage Treatment Plant\" pin 22.2138, 84.8070) + OSPCB consent to establish (40 MLD SBR, Mauza R.T.U-41, Rourkela), verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Walled compound on the Brahmani south bank at Ruptala-Balughat: 4 dark rectangular SBR basins (2x2) + round tank; place pin lands ~200 m SE of the basins, on the same site."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     84.8678705,
-     22.2309255
+     84.806,
+     22.2154
     ]
    }
   },
@@ -51,7 +54,10 @@
     "longitude": "84.8395870",
     "geocode_display_name": "Sector- 14 Pani Tanki, Ring Road, Chhend, Rourkela, Sundargarh, Odisha, 769015, India",
     "source": "Ministry of Steel (@steelminindia) Instagram post, 31 Aug 2025 ('30 MLD Sewage Treatment Plant Inaugurated for a Cleaner, Greener Township', SAIL Rourkela Steel Plant) https://www.instagram.com/p/DOAtULyiW9q/ — inauguration 27 Aug 2025; Newsmantra, 'Sewage Treatment Plant of SAIL, Rourkela Steel Plant enters 2nd phase of trial', 27 Jun 2025 https://newsmantra.in/sewage-treatment-plant-of-sail-rourkela-steel-plant-enters-2nd-phase-of-trial/ (30 MLD, MBBR, ~Rs 96 crore, contract June 2023 to consortium M/s B. G. Patel + M/s Oasis EPC Solution Ltd, 5-year O&M, first trial phase Apr 2025, commissioning expected 3rd week of July 2025) and 'Sewage Treatment Plant of SAIL, Rourkela Steel Plant nearing completion' https://newsmantra.in/sewage-treatment-plant-of-sail-rourkela-steel-plant-nearing-completion/ (same figures; 90% civil works, on SPCB advice). NON-MUNICIPAL township plant — NOT in the MPR's 12-STP / 373.50 MLD state list; see NOTES. Whether its treated effluent reaches the Brahmani is NOT stated in these sources — recorded as a gap, no discharge point assumed. SAIL RSP facilities page (sail.co.in) notes RSP targets Zero Liquid Discharge with a lagoon polishing pond discharging to the Brahmani — the lagoon, not this STP, is the stated Brahmani discharge; see NOTES. Coordinates are the Sector-14 locality node, not the plant gate — see raw/geocode_brahmani.json",
-    "as_of": "2025-08"
+    "as_of": "2025-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin or published site for the 30 MLD MBBR township STP (inaugurated Aug 2025); a walled construction site with one round tank sits immediately north of the Sector-14 oxidation ponds (22.2663, 84.8400, seen in z17 frame) but no MBBR basin block is visible and the site identity is unconfirmed — candidate lead, not a verification."
    },
    "geometry": {
     "type": "Point",
@@ -81,7 +87,10 @@
     "longitude": "85.2111736",
     "geocode_display_name": "Talcher, Colliery, Angul, Odisha, 759100, India",
     "source": "Odisha MPR in NGT OA 673/2018, Jul 2026 (NMCG) https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/34_Odisha - MPR July 2026.pdf — §III: 'WWTP (in Non-sewered city at Talcher) : 2 MLD', listed separately from the 12 STPs / 373.50 MLD; 'Capacity of grey water treatment in WWTP (1 no at Talcher) – 2 MLD'; same wording in the Jun 2026 and Feb 2026 MPRs; CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Odisha annexure, Odisha annexure #14 (Talcher Mandapal 2 MLD, WSP, Operational 2018, utilised 2 MLD, 'Discharged to River Brahmani' — the technology, utilisation and receiving-water figures, all 2021-vintage; no utilisation figure is published in the 2026 MPRs, see NOTES). No per-plant NGT/MoEFCC grade is published, so the compliance columns are left blank, see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: 2 MLD WSP (grey-water WWTP) at Mandapal; no identifiable pond complex in satellite search around Talcher (z15 town frame) — the area has many mining/industrial ponds, so attribution would be ambiguous, and the Mandapal locality has no published location."
    },
    "geometry": {
     "type": "Point",

@@ -389,11 +389,13 @@ Notes on the trace:
 
 ## Coordinates
 
-All 62 points are **town centroids**
+Before the satellite pass below, all 62 points were **town centroids**
 (`coord_accuracy: "town-centroid"`), geocoded via Nominatim
 27 Nov 2026 (`work/geocode_results.json`). No plant-site coordinates are
-published for any Chambal STP. Plants in the same town share a centroid;
-the site's marker-spread logic separates them on the map. Exceptions:
+published for any Chambal STP; the verified site below comes from
+satellite imagery, not a published coordinate. Plants in the same town share a
+centroid; the site's marker-spread logic separates them on the map.
+Exceptions:
 **Mhowgaon** has no Nominatim entry, so it is plotted at **Mhow**
 (22.5586725, 75.7686558), ~3 km away, and the display name says so.
 **Badnagar** is plotted at the Badnagar Tahsil centroid (23.0640179,
@@ -401,6 +403,55 @@ the site's marker-spread logic separates them on the map. Exceptions:
 a different place and was discarded. Name variants seen in sources:
 Sajidheda/Sajidehra/Sajidhera; Dhakar Kheri/Dhakadkeri/Dhakadkhedi;
 Oxizone/Oxizone Park/Oxyzone; Sanwer/Sawer; Kshipra/Shipra; Khan/Kanh.
+
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **3 of 62 plants
+are now plotted at their actual site**
+(`coord_accuracy: "satellite-verified"`, 335.00 of 946.20 MLD
+operational, 35.4% of operational capacity). All 3 are MEDIUM
+confidence: the campus is positively identified on satellite imagery,
+but co-located units within the campus are not separately
+attributable, so the three plants share one campus-centroid point.
+
+- **Kabit Khedi campus, Indore (22.7699, 75.8723)** — STP-CHA-022 (12 MLD UASB), STP-CHA-023 (245 MLD SBR), STP-CHA-024 (78 MLD UASB). Large treatment campus on the Khan: rectangular SBR basins east of the road, UASB/clarifier compound with 3 round clarifiers west, long lagoon between; Google Maps place pin "Kabit Khedi Sewerage Treatment Plant" (22.769945, 75.872272) lands on the campus.
+
+Not verified (59 plants — coords left as town centroids, reason in each row's `notes`):
+- **Kota (8 operational):** Oxizone Park 2, Sajidehra 30, Balita 30 + 6 + 15, Kala Talab 15, Dhakadkeri 40 + 20 — no footprint found in 6 z15 wide frames over the city and the southern/SW outskirts (one rectangular compound south of the city, 25.1185, 75.8497, checked at z17 and ruled out as a plotted residential colony); no place pin found for any Kota plant.
+- **Dholpur (2):** Tagawali 10, Shekhupur 3 — no footprint found in the town-wide frame (partial cloud cover).
+- **Bundi (1):** Devpura 8 — no footprint found in the town-wide frame.
+- **Jhalawar (1):** Gagron Road 6 — no footprint found (city frame + frame at the CSV centroid).
+- **Jhalrapatan (1):** Girdharpura 3 — no footprint found in the town-wide frame.
+- **Indore, small riverside plants (7):** Hukma Khedi 7, Prateek Setu 8, Radhaswami 6, Naharbhandara 11, C.P. Shekhar Nagar 10 — no footprint found in the city-wide, Bijalpur/Saraswati and Zoo frames; no place pins. Zoo 35 — no compound where the Khan enters Kamla Nehru Zoo (CZA annual report location). Sirpur 20 — no footprint around Sirpur Lake; the STP is reported within 50 m of the lake's full tank level and contested before NGT (OA 57/2024). Pipliyana 0.5 — ≤1 MLD packaged unit, structurally unverifiable.
+- **Dewas (3):** Nanda Nagar Mendki 14, Balawali 12, Saroday Nagar 22 — no footprint found (frame at the CSV centroid + frame over the real city).
+- **Ujjain (2):** Ujjain 83, Salsa Village 92.5 — no footprint found (city frame + z17 close frame over the NW pond complex, which proved to be irrigation/fish ponds + south frame toward Salsa village).
+- **Neemuch (2):** Bus Stand 7, Ravanrundi 9.5 — no footprint found (frame at the CSV centroid + frame over the real city).
+- **Ratlam (2):** Khetalpur 16, Trenching Ground 21.5 — no footprint found (frame at the CSV centroid + frame over the real city).
+- **Morena (1):** Ward 4 Atarsuma 25 — no footprint found (city frame + south frame).
+- **Bhind (1):** Bhind 12 — no footprint found in the city frame.
+- **Shajapur (1):** Shajapur 11.2 — no footprint found in 3 wide frames.
+- **Under construction (22):** Bundi 6.5, Dholpur 10, Jhalawar 1.5, Keshoraipatan 1.5 + 2.5, Rawatbhata 4, Baran 4 + 7, Indore 120 (2 STPs) + 40 + 35 + 120, Nagda 16 + 2 + 1.35, Ujjain 8, Bhind 17.9, Neemuch 1.85, Mandsaur 24, Mhowgaon 3, Sheopur 6, Badnagar 4 — no construction footprint found for any of the ones with a checkable site; Ujjain 8, Bhind 17.9, Neemuch 1.85, Mhowgaon 3, Sheopur 6 and Badnagar 4 are at 0% physical progress per MP MPR Mar 2026, so nothing is built to find; the four Indore plants have no published site locality.
+- **Proposed (4):** Ujjain 24.38 (2 STPs), Dewas 1.5 (2 STPs), Morena 21 (2 STPs), Sanwer 12 (2 STPs) — nothing built.
+
+**Flag — town centroids that are not the town:** the pass found the
+Nominatim centroid lands far from the actual town for 8 towns (all
+left as-is per protocol §6 — the centroid is only corrected when a
+plant at that town is verified). Real town vs CSV centroid: Dewas
+22.96, 76.06 vs 22.8057, 76.2940 (~28 km); Neemuch 24.47, 74.87 vs
+24.6306, 75.1829 (~36 km); Ratlam 23.33, 75.04 vs 23.5022, 74.9552
+(~19 km); Jhalawar 24.60, 76.16 vs 24.3132, 76.5221 (~40 km);
+Mandsaur 24.072, 75.069 (Wikipedia) vs 24.2628, 75.3857 (~28 km);
+Baran 25.10, 76.51 vs 24.9208, 76.6822 (~25 km, centroid in the
+Parbati floodplain); Morena 26.50, 78.00 vs 26.3850, 77.8613 (~18 km);
+Bhind 26.56, 78.79 vs 26.3519, 78.6863 (~25 km). Shajapur's centroid
+is ~2 km off (town centre ~23.44, 76.62) and Bundi's ~9 km east of the
+town. Every other town's centroid was confirmed on imagery (Kota,
+Dholpur, Jhalrapatan, Indore, Ujjain, Keshoraipatan, Rawatbhata,
+Nagda). Sheopur and Mhowgaon were not frame-checked (both plants at
+0% progress, nothing built to find). The wrong centroids mean the map's
+marker-spread dots for those towns sit in farmland, not in the town —
+a data fix for a later pass, not this one.
 
 ## Gaps — what is genuinely unpublished
 

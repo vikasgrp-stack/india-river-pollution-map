@@ -21,7 +21,10 @@
     "longitude": "79.9873763",
     "geocode_display_name": "Nellore, Nellore Mandal, Sri Potti Sri Ramulu Nellore District, Andhra Pradesh, 524001, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) existing-STP table #39 (Janardhan Reddy Colony, 07/2019, 5.00 MLD, utilised 1.59, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (AP row 30: Nellore Janardhan Reddy Colony, Dec-19, 5 MLD, utilised 3.00, ASP, Complied) — commissioning-date conflict 07/2019 (MPR) vs Dec-19 (inventory) and utilisation conflict 1.59 vs 3.00; the newer MPR figures are used, see NOTES",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in satellite search around Nellore (z15 town, pin-A, pin-B and east/river-offset wide frames + z17 close on pin A); both Google Maps place pins are duds — pin A (14.4221, 80.0116) lands on paddy fields, pin B (14.4626, 80.0257) lands in dense housing; the dark rectangular ponds east of town are aquaculture, not treatment."
    },
    "geometry": {
     "type": "Point",
@@ -51,7 +54,10 @@
     "longitude": "79.9873763",
     "geocode_display_name": "Nellore, Nellore Mandal, Sri Potti Sri Ramulu Nellore District, Andhra Pradesh, 524001, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) existing-STP table #40 (Allepuram, 07/2021, 55.00 MLD, utilised 19.00, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (AP rows 60-61: Nellore Allipuram 55 MLD ASP and Drivers Colony 11 MLD ASP, both under construction in Mar 2021); Aug 2025 MPR gave Allepuram utilisation 55.00 MLD — the Feb 2026 figure 19.00 MLD is a sharp fall and is used as the latest; see NOTES",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in satellite search around Nellore (z15 town, pin-A, pin-B and east/river-offset wide frames + z17 close on pin A); both Google Maps place pins are duds — pin A (14.4221, 80.0116) lands on paddy fields, pin B (14.4626, 80.0257) lands in dense housing; a 55 MLD ASP plant would be a large campus and none was seen anywhere in the searched area."
    },
    "geometry": {
     "type": "Point",
@@ -81,7 +87,10 @@
     "longitude": "79.9873763",
     "geocode_display_name": "Nellore, Nellore Mandal, Sri Potti Sri Ramulu Nellore District, Andhra Pradesh, 524001, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) existing-STP table #41 (Drivers Colony, 11.00 MLD, utilised 0.00, Operational, compliance blank — 'HSCs will be given by the MC and STP will be made functional by Aug-2025'); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (AP row 61: Drivers Colony 11 MLD ASP, under construction in Mar 2021)",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in satellite search around Nellore (z15 town, pin-A, pin-B and east/river-offset wide frames + z17 close on pin A); both Google Maps place pins are duds — pin A (14.4221, 80.0116) lands on paddy fields, pin B (14.4626, 80.0257) lands in dense housing."
    },
    "geometry": {
     "type": "Point",
@@ -111,7 +120,10 @@
     "longitude": "78.0097071",
     "geocode_display_name": "Tadipatri, Tadipatri Mandal, Anantapuramu District, Andhra Pradesh, 515411, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) existing-STP table #33 (Tadipatri Gannevaripalle, 8.00 MLD, utilised 5.00, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (AP row 38: Ananthapur, CP Colony Tadipatri, Oct-10, 8 MLD, utilised 6.50, waste stabilization ponds, Complied) — utilisation conflict 5.00 (Feb 2026 MPR) vs 6.50 (Mar 2021 inventory); the newer MPR figure is used, see NOTES",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no waste-stabilisation-pond complex found in satellite search around Tadipatri/Gannevaripalle (z15 town-wide frame + crops over the Gannevaripalle panchayat area at 14.9034, 78.0152); the one walled rectangular plot north of the Pennar (~14.9237, 78.0122) is dry bare ground with no water cells in a z17 close frame — not a WSP."
    },
    "geometry": {
     "type": "Point",
@@ -141,7 +153,10 @@
     "longitude": "78.0097071",
     "geocode_display_name": "Tadipatri, Tadipatri Mandal, Anantapuramu District, Andhra Pradesh, 515411, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) existing-STP table #32 (Tadipatri Gannevaripalle, 3.50 MLD, utilised 0.40, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (AP row 39: Yellanur, Tadipatri, Oct-10, 3.50 MLD, utilised 1.50, waste stabilization ponds, Complied) — utilisation conflict 0.40 vs 1.50; the newer MPR figure is used, see NOTES",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no waste-stabilisation-pond complex found in satellite search around Tadipatri/Gannevaripalle (z15 town-wide frame + crops over the Gannevaripalle panchayat area at 14.9034, 78.0152); the one walled rectangular plot north of the Pennar (~14.9237, 78.0122) is dry bare ground with no water cells in a z17 close frame — not a WSP."
    },
    "geometry": {
     "type": "Point",
@@ -171,7 +186,10 @@
     "longitude": "78.2265949",
     "geocode_display_name": "Pulivendula, Pulivendla Mandal, YSR Kadapa District, Andhra Pradesh, 516390, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) existing-STP table #31 (Pulivendula Rotarypuram, 10.00 MLD, utilised 4.50, Operational, compliance blank — 'Laying of UGD lines is under progress and is in slow progress due to delay in payment'); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (AP row 37: Kadappa, Pulivendula, Jan-09, 6.50 MLD, utilised 2.00, oxidation pond, Complied) — CAPACITY conflict 10.00 vs 6.50 MLD; the newer MPR figure is used and the 2009 plant is recorded as the alternate in NOTES; technology is left blank because the 6.5 MLD plant's oxidation-pond technology cannot be assumed to describe the 10 MLD plant",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no oxidation-pond complex found in satellite search around Pulivendula (z15 town-wide frame + NE/SW crops); the dark water body east of town is a natural tank on the stream, not a treatment pond."
    },
    "geometry": {
     "type": "Point",
@@ -201,7 +219,10 @@
     "longitude": "79.9873763",
     "geocode_display_name": "Nellore, Nellore Mandal, Sri Potti Sri Ramulu Nellore District, Andhra Pradesh, 524001, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) APTIDCO housing-colony existing-STP table #117 (Nellore Akkacheruvupadu, 1.60 MLD, utilised 0.80, Operational; compliance column carries a trial-run note, not a Complied grade — see NOTES); MoHUA AMRUT portal approved-project list for Nellore: 3.90 MLD STP at Akkacheruvupadu-II, Kallurupalli-II & Kondlapudi-II & III, Rs 13.86 crore, Project Completed",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: 1.6 MLD APTIDCO housing-colony unit; no distinct footprint identifiable on satellite (no frames spent)."
    },
    "geometry": {
     "type": "Point",
@@ -231,7 +252,10 @@
     "longitude": "79.9873763",
     "geocode_display_name": "Nellore, Nellore Mandal, Sri Potti Sri Ramulu Nellore District, Andhra Pradesh, 524001, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) APTIDCO housing-colony existing-STP table #118 (Nellore Kallurpalli-II, 1.10 MLD, utilised 0.65, Operational; compliance column unreadable — see NOTES); MoHUA AMRUT portal: part of the 3.90 MLD / Rs 13.86 crore Nellore APTIDCO cluster, Project Completed",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: 1.1 MLD APTIDCO housing-colony unit; no distinct footprint identifiable on satellite (no frames spent)."
    },
    "geometry": {
     "type": "Point",
@@ -261,7 +285,10 @@
     "longitude": "79.9873763",
     "geocode_display_name": "Nellore, Nellore Mandal, Sri Potti Sri Ramulu Nellore District, Andhra Pradesh, 524001, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) APTIDCO housing-colony existing-STP table #119 (Nellore Kondapudi II & III, 1.20 MLD, utilised 0.60, Operational; compliance column unreadable — see NOTES); MoHUA AMRUT portal: part of the 3.90 MLD / Rs 13.86 crore Nellore APTIDCO cluster, Project Completed",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: 1.2 MLD APTIDCO housing-colony unit; no distinct footprint identifiable on satellite (no frames spent)."
    },
    "geometry": {
     "type": "Point",
@@ -291,7 +318,10 @@
     "longitude": "78.0097071",
     "geocode_display_name": "Tadipatri, Tadipatri Mandal, Anantapuramu District, Andhra Pradesh, 515411, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) APTIDCO housing-colony existing-STP table #126 (Tadipathri Gannevaripalli, 2.75 MLD, utilised 1.00, operational status and compliance both printed as '-' — recorded here as 'not in operation' with the MPR's dash noted, see NOTES; the 1.00 MLD utilisation is printed alongside the dash and is carried as published, not treated as evidence of operation)",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: not in operation; 2.75 MLD APTIDCO housing-colony unit with no distinct footprint identifiable on satellite (no frames spent)."
    },
    "geometry": {
     "type": "Point",
@@ -321,7 +351,10 @@
     "longitude": "78.8216861",
     "geocode_display_name": "Kadapa, Kadapa Mandal, YSR Kadapa District, Andhra Pradesh, 516001, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) under-construction (ENC) table #18 (Kadapa Nanepally, 1 STP, 20.00 MLD, 99% physical progress, completion Oct-26, I&D/house-service-connections Yes, Work in progress); the same plant was OPERATIONAL in CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (AP row 36: Kadappa Nanepalli, Aug-12, 20 MLD, utilised 4.00, waste stabilization ponds, Complied) and in the Aug 2024 MPR ('existing STP has become redundant for Rehabilitation'); it is therefore rowed as under construction (rehabilitation), not operational; the 4.00 MLD utilisation is NOT carried as current utilisation",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction (rehabilitation, 99% per Feb 2026 MPR); no construction footprint found in satellite search around Kadapa (z15 town-wide + north/Nanepally wide frames) — neither the old oxidation ponds nor new SBR basins are visible; Nanepally village is ~5 km north of Kadapa town and was searched around the Nanapalli kunta pin (14.5030, 78.8522)."
    },
    "geometry": {
     "type": "Point",
@@ -351,7 +384,10 @@
     "longitude": "77.6065039",
     "geocode_display_name": "Anantapur, Anantapur Mandal, Anantapuramu District, Andhra Pradesh, 515001, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) under-construction (ENC) table #12 (Anantapuramu, Thadakaleru River near Somaladoddi village, 1 STP, 10.00 MLD, 0% physical progress, completion Mar-28, 'Retenders to be invited'); the same site/name also appears in the MPR's AMRUT 2.0 proposed list as a 25 MLD STP (see STP-PEN-019) — possible double-count of one scheme, flagged in NOTES",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction, 0% physical progress per Feb 2026 MPR (\"retenders to be invited\") — nothing built to find on satellite (no frames spent)."
    },
    "geometry": {
     "type": "Point",
@@ -381,7 +417,10 @@
     "longitude": "77.7208432",
     "geocode_display_name": "Dharmavaram, Dharmavaram Mandal, Sri Sathya Sai District, Andhra Pradesh, 515671, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) under-construction (ENC) table #13 (Dharmavaram, near LCK puram, 1 STP, 4.00 MLD, 0% physical progress, completion Mar-28, 'Retenders to be invited'); Dharmavaram mandal is drained by the Chitravathi, a Pennar tributary (Wikipedia, Chitravathi River)",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction, 0% physical progress per Feb 2026 MPR (\"retenders to be invited\") — nothing built to find on satellite (no frames spent)."
    },
    "geometry": {
     "type": "Point",
@@ -411,7 +450,10 @@
     "longitude": "78.8216861",
     "geocode_display_name": "Kadapa, Kadapa Mandal, YSR Kadapa District, Andhra Pradesh, 516001, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) under-construction (APTIDCO) table #43 (Kadapa Chinnachowk-I, 1 STP, 1.00 MLD, 75% physical progress, completion Mar-27, AMRUT 2.0, Work in progress); MoHUA AMRUT portal: 'APTIDCO — Providing 2.00 MLD STP at Chinnachowk-I & Chalamareddypalli-II at Kadapa, Rs 8.04 crore, Contract Awarded' — the 2.00 MLD / Rs 8.04 crore covers this plant and STP-PEN-015 jointly; no per-plant split is published",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction; 1 MLD APTIDCO housing-colony unit, no distinct footprint identifiable on satellite (no frames spent)."
    },
    "geometry": {
     "type": "Point",
@@ -441,7 +483,10 @@
     "longitude": "78.8216861",
     "geocode_display_name": "Kadapa, Kadapa Mandal, YSR Kadapa District, Andhra Pradesh, 516001, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) under-construction (APTIDCO) table #44 (Kadapa, location printed 'Chalama reddypalli -I', 1 STP, 1.00 MLD, 75% physical progress, completion Mar-27, AMRUT 2.0, Work in progress); MoHUA AMRUT portal: part of the 2.00 MLD / Rs 8.04 crore Chinnachowk-I & Chalamareddypalli-II award — the full name 'Chalamareddypalli' is from the AMRUT portal, the MPR prints it truncated; see NOTES",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction; 1 MLD APTIDCO housing-colony unit, no distinct footprint identifiable on satellite (no frames spent)."
    },
    "geometry": {
     "type": "Point",
@@ -471,7 +516,10 @@
     "longitude": "77.492635",
     "geocode_display_name": "Hindupuram, Hindupur Mandal, Sri Sathya Sai District, Andhra Pradesh, 515201, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) under-construction (APTIDCO) table #24 (Hindupur Kotipi-II, 1 STP, 0.70 MLD, 72% physical progress, completion Mar-27, AMRUT 2.0, Work in progress)",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction; 0.7 MLD APTIDCO housing-colony unit, no distinct footprint identifiable on satellite (no frames spent)."
    },
    "geometry": {
     "type": "Point",
@@ -501,7 +549,10 @@
     "longitude": "77.6065039",
     "geocode_display_name": "Anantapur, Anantapur Mandal, Anantapuramu District, Andhra Pradesh, 515001, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) under-construction (APTIDCO) table #25 (Ananthapur Pandameru-3, 1 STP, 1.25 MLD, 70% physical progress, completion Mar-27, AMRUT 2.0, Work in progress)",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction; 1.25 MLD APTIDCO housing-colony unit, no distinct footprint identifiable on satellite (no frames spent)."
    },
    "geometry": {
     "type": "Point",
@@ -531,7 +582,10 @@
     "longitude": "77.7208432",
     "geocode_display_name": "Dharmavaram, Dharmavaram Mandal, Sri Sathya Sai District, Andhra Pradesh, 515671, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) under-construction (APTIDCO) table #23 (Dharmavaram Regatipalli-II, 1 STP, 0.75 MLD, 72% physical progress, completion Mar-27, AMRUT 2.0, Work in progress)",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction; 0.75 MLD APTIDCO housing-colony unit, no distinct footprint identifiable on satellite (no frames spent)."
    },
    "geometry": {
     "type": "Point",
@@ -561,7 +615,10 @@
     "longitude": "77.6065039",
     "geocode_display_name": "Anantapur, Anantapur Mandal, Anantapuramu District, Andhra Pradesh, 515001, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) AMRUT 2.0 proposed-STP list #12 (Anathapuramu, Tadakaleru, 1 STP, 25.00 MLD, completion Mar-28, 'Tender to be called', Work Grounded); the same site/name also appears as a 10 MLD under-construction STP (see STP-PEN-012) — possible double-count of one scheme, flagged in NOTES",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed; nothing built (no frames spent). Possible double-count of the 10 MLD under-construction scheme at the same site (STP-PEN-012) — see NOTES."
    },
    "geometry": {
     "type": "Point",
@@ -591,7 +648,10 @@
     "longitude": "77.492635",
     "geocode_display_name": "Hindupuram, Hindupur Mandal, Sri Sathya Sai District, Andhra Pradesh, 515201, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) AMRUT 2.0 proposed-STP list #13 (Hindupur, RTC Colony, 1 STP, 28.00 MLD, completion Mar-28, 'Tender to be called', Work Grounded)",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed; nothing built (no frames spent)."
    },
    "geometry": {
     "type": "Point",
@@ -621,7 +681,10 @@
     "longitude": "78.8216861",
     "geocode_display_name": "Kadapa, Kadapa Mandal, YSR Kadapa District, Andhra Pradesh, 516001, India",
     "source": "Andhra Pradesh MPR in NGT OA 673/2018, Feb 2026 (NMCG) AMRUT 2.0 proposed-STP list #15 (Kadapa, 1 STP, 15.00 MLD, completion Mar-28, 'Tender to be called', Work Grounded); no location within Kadapa is named in the MPR for this proposed plant — it is NOT the Nanepally rehabilitation (STP-PEN-011, 20 MLD), which is a separate row",
-    "as_of": "2026-02"
+    "as_of": "2026-02",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed; no location within Kadapa is named in the MPR and nothing is built (no frames spent)."
    },
    "geometry": {
     "type": "Point",

@@ -190,6 +190,47 @@ gives plant-site coordinates; none were invented. Towns: Bokaro Steel City
 (23.5350475, 87.3380425). The Durgapur/Asansol proposed row is geocoded to
 Durgapur (listed first in the MPR).
 
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **0 of 14 plants are
+plotted at their actual sites** — every row stays a town centroid, with the
+reason recorded in its `notes` field (`coord_source` /
+`coord_confidence` left blank). **0 of 48.44 MLD operational capacity
+verified.**
+
+- **BSL Bokaro 31.5 MLD lagoon plant (STP-DAM-001)** — no lagoon footprint
+  found in three z15 wide frames (township centre; south toward Garga Dam;
+  west toward Chas), and no place pin exists. The SAIL EC compliance
+  report confirms the lagoon plant's capacity (31.972 MLD) but gives no
+  site location. The steel plant's own water reservoirs are a confusion
+  risk, so no candidate was claimed.
+- **Phusro 10 + 4 MLD (STP-DAM-004, STP-DAM-005)** — no treatment
+  footprint found (z15 wide centre + z16 town centre + z15 riverbank
+  offset toward the Damodar). Both plants were only commissioned in
+  Jan–Feb 2026 (NMCG), so the imagery may predate the build.
+- **Ramgarh 17 + 23 MLD, under construction (STP-DAM-006, STP-DAM-007)**
+  — no construction footprint found (z15 wide centre + z16 town centre +
+  z15 south offset); no published site location for either plant.
+- **Grouped small units (STP-DAM-002 Bokaro 1.3 MLD / 4 units; STP-DAM-003
+  Dhanbad 0.64 MLD / 14 units)** — no per-plant breakdown is published;
+  individual units are sub-1 MLD scale with no distinct footprint
+  identifiable on satellite. No frames spent.
+- **Dhanbad 192 MLD, under construction (STP-DAM-008–012)** — no plant
+  names or locations are published for any of the five plants (NMCG 46th
+  EC capacity-only approval), so no satellite search was possible.
+- **Durgapur City Centre 1 MLD (STP-DAM-013)** — sub-1 MLD packaged
+  unit, no distinct footprint identifiable on satellite; no place pin or
+  published site location. No frames spent.
+- **Durgapur/Asansol 4 MLD, proposed (STP-DAM-014)** — nothing built; no
+  satellite search (WB MPR: under tendering/proposal stage).
+
+The `coord_source`, `coord_confidence` and `notes` columns were added to
+`stps.csv` and `stps.geojson` by this pass (CSV↔GeoJSON cross-check: 0
+mismatches; no other column changed). Local verification (local server +
+Playwright, Damodar filter) still to run: with no verified plants, all 14
+markers remain stacked on the 5 town centroids, as before.
+
 ## Biggest gaps (for the coordinator)
 
 1. No per-plant effluent lab values for ANY Damodar STP — NGT compliance

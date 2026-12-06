@@ -176,13 +176,42 @@ published for any Adyar plant — `inspection_date` is blank on all rows.
 ## Coordinates
 
 All 6 plants are in Chennai; no plant-gate coordinates are published.
-Town centroid used for all rows, `coord_accuracy` "town-centroid":
+Town centroid was used for all rows before the satellite pass below,
+`coord_accuracy` "town-centroid":
 **Chennai, Tamil Nadu, India — 13.08404, 80.28274** (same Chennai town
 centroid as `data/cooum/`; map.geocode, matched_level CITY, relevance
-100, 2026-11-29). All 6 rows therefore share one coordinate pair;
+100, 2026-11-29). All 6 rows therefore shared one coordinate pair;
 downstream wiring spreads same-centroid plants on a tiny spiral
 (established convention). The plant localities (Nesapakkam, Todd Hunter
 Nagar, Kotturpuram) are in the plant names.
+
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **4 of 6 plants are
+now plotted at their actual site** (`coord_accuracy`:
+"satellite-verified", 154.00 of 158.60 MLD, 97.1% of capacity), all
+MEDIUM confidence: the campus is positively identified on satellite
+imagery, but co-located units within the campus are not separately
+attributable, so the campus's plants share one campus-centroid point.
+
+- **Nesapakkam campus (13.0346, 80.1932)** — STP-ADY-001 (54 MLD ASP),
+  STP-ADY-002 (50 MLD), STP-ADY-003 (40 MLD ASP), STP-ADY-004 (10 MLD
+  TTUF). Large 45-acre walled campus near Jafferkhanpet: round
+  clarifiers, white digester domes, rectangular basins; the CSE India
+  Nesapakkam STP page gives the site as 13°02'10.0"N 80°11'37.4"E,
+  landing inside the campus. The 23 MLD Nesapakkam unit is NOT in this
+  file (it vanished from the July 2026 MPR without note) and is not
+  rowed — the campus point covers only the four rowed units.
+
+Not verified (2 plants — coords left as the Chennai town centroid,
+reason in each row's `notes`):
+- **Todd Hunter Nagar MSTP 4 MLD (STP-ADY-005)** — modular packaged
+  unit (10 x 0.4 MLD, Saidapet); no distinct footprint in satellite
+  search (z16 frame over Todd Hunter Nagar) — packaged units have no
+  identifiable footprint.
+- **Kotturpuram MSTP 0.6 MLD (STP-ADY-006)** — modular packaged unit;
+  no distinct footprint identifiable on satellite — no frames spent.
 
 ## Biggest gaps
 

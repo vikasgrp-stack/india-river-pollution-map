@@ -16,18 +16,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "20.4686000",
-    "longitude": "85.8792000",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "20.4836",
+    "longitude": "85.8099",
     "geocode_display_name": "Cuttack, Cuttack (M.Corp.) P.S, Cuttack, Odisha, 753001, India",
     "source": "Odisha MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each existing STP in the State' table #1 (CDA-Bidanasi 36 MLD, utilised 28.42 MLD, O&M by OISIP/JICA Cuttack, 'Running Smoothly'); 'Details of partly commissioned / under construction STPs' table (CDA, Cuttack 36 MLD, commissioned 27.11.2019, house sewer connections to Jun 2027); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Odisha annexure #7 (Cuttack CDA 36 MLD ASP, Under Construction by OISIP/JICA 2018, utilised 10 — superseded status and utilisation, see NOTES); NIUA (2018), Urban Wastewater Management in Odisha (JICA project building two STPs at Bidanasi and Matgajpur, ASP technology)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "Esri World Imagery + WABAG (CDA Sector 01, 36 MLD ASP), verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Two large dark-green circular clarifiers with rotating bridges + rectangular basins and sludge drying beds west of the road, in CDA Sector 1; WABAG: 36 MLD ASP + anaerobic sludge digestion, dedicated Dec 2018."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     85.8792,
-     20.4686
+     85.8099,
+     20.4836
     ]
    }
   },
@@ -46,18 +49,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "20.4686000",
-    "longitude": "85.8792000",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "20.4432",
+    "longitude": "85.9366",
     "geocode_display_name": "Cuttack, Cuttack (M.Corp.) P.S, Cuttack, Odisha, 753001, India",
     "source": "Odisha MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each existing STP in the State' table #2 (Mattagajpur 33 MLD, utilised 0, O&M by WATCO, 'STP is under shut down as drainage work is going on JICA project'); Odisha MPR in NGT OA 673/2018, Feb 2026 (NMCG) (same row, same wording); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Odisha annexure #8 (Cuttack Mattagajpur 33 MLD WSP, Operational 2006, utilised 33, discharged to River Kathajodi — superseded status and utilisation, see NOTES); NIUA (2018), Urban Wastewater Management in Odisha (33 MLD facility at Madgajpur 'defunct for a long time' at 2018)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "Esri World Imagery + Google Maps place data, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Large rectangular waste-stabilisation pond field at Mattagajpur; Google Maps \"MLD Sewage Treatment Plant\" pin lands on it. Plant is SHUT DOWN per Odisha MPR Jul 2026 (drainage work under JICA project) - footprint verified, status stays \"not in operation\"."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     85.8792,
-     20.4686
+     85.9366,
+     20.4432
     ]
    }
   },
@@ -76,18 +82,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "20.4686000",
-    "longitude": "85.8792000",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "20.4406",
+    "longitude": "85.9383",
     "geocode_display_name": "Cuttack, Cuttack (M.Corp.) P.S, Cuttack, Odisha, 753001, India",
     "source": "Odisha MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each existing STP in the State' table #3 (Mattagajpur 16 MLD, utilised 14.64 MLD, O&M by OISIP/JICA Cuttack, 'Running Smoothly'); 'Details of partly commissioned / under construction STPs' table (Mattagajpur 16 MLD ASP, commissioned 01.03.2022, house sewer connections to Jun 2027); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Odisha annexure #6 (Cuttack Matgajpur 16 MLD ASP, Under Construction by OISIP/JICA 2019 — superseded status, see NOTES)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "Esri World Imagery + Google Maps place data (WABAG \"STP 2 Plant\"), verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Modern compound SE of the WSP pond field: rectangular basins + round clarifiers; WABAG \"STP 2 Plant\" pin lands on it."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     85.8792,
-     20.4686
+     85.9383,
+     20.4406
     ]
    }
   },
@@ -106,18 +115,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "21.4765150",
-    "longitude": "84.0076678",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "21.4319",
+    "longitude": "83.9892",
     "geocode_display_name": "Sambalpur City, NH53, Sambalpur, Odisha, 768005, India",
     "source": "Odisha MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each existing STP in the State' table #12 (Sambalpur 40 MLD, utilised 22 MLD, WATCO from 21.03.2023, 'Interception and Diversion of Dhobijhor nallah'); 'Details of partly commissioned / under construction STPs' table (Sambalpur 40 MLD, 'STP is commissioned during December, 2022 and treating around 25 MLD wastewater from Dhobijore nallah' — 25 MLD conflicts with the 22 MLD utilised figure in the detail table, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Odisha annexure #11 (Sambalpur Dhanupalli 40 MLD, Under Construction by OWSSB 2019, technology blank — superseded status, see NOTES); NIUA (2018), Urban Wastewater Management in Odisha (Sambalpur STP, DPR technology ASP; DPR capacity 42 MLD — superseded capacity, see NOTES)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "Esri World Imagery + Google Maps place data + WATCO tender (40 MLD STP Campus, Bhatra, Dhanupali), verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Walled treatment compound by the Mahanadi at Bhatra, Dhanupali: rectangular basins, round clarifier, green water; place pin \"Sewage Treatment Plant\" lands on it."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     84.0076678,
-     21.476515
+     83.9892,
+     21.4319
     ]
    }
   },
@@ -136,18 +148,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "22.0785627",
-    "longitude": "82.1476475",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "22.0711",
+    "longitude": "82.2173",
     "geocode_display_name": "Bilaspur, Bilaspur Tahsil, Bilaspur, Chhattisgarh, 495004, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #1 (Chilhati, Bilaspur, 17 MLD, utilised 14.68 MLD, Operational, Complied); polluted-stretch table (River Arpa: Chilhati 17 MLD, Operational, Completed); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Chhattisgarh annexure #1 (Bilaspur Chilhati 17 MLD ASP, Operational, commissioned 13-04-2013, utilised 2.5 — superseded utilisation, see NOTES)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "Esri World Imagery + Google Maps place data (\"Sewerage Treatment Plant Chilhati\"), verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Compact walled compound on the north bank of the Arpa at Chilhati village: dark round clarifier (~30 m) + rectangular basins; place pin lands on the compound. Footprint is small for 17 MLD but pin, place and structures agree."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     82.1476475,
-     22.0785627
+     82.2173,
+     22.0711
     ]
    }
   },
@@ -171,7 +186,10 @@
     "longitude": "82.1476475",
     "geocode_display_name": "Bilaspur, Bilaspur Tahsil, Bilaspur, Chhattisgarh, 495004, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #2 (Domuhani, Bilaspur, 54 MLD, utilised 24.66 MLD, Operational, Complied); polluted-stretch table (River Arpa: Domuhani 54 MLD, Operational, Completed); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Chhattisgarh annexure #2 (Bilaspur Domuhani 54 MLD ASP, Operational, commissioned 03-01-2018, utilised 1.5 — superseded utilisation, see NOTES)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no treatment footprint found in satellite search around Bilaspur (city + east Arpa + south wide frames; one riverbank candidate crop-zoomed - ponds/scrub, not an STP). Documented operational (CG MPR Jul 2026, utilised 24.66 MLD); site unlocated."
    },
    "geometry": {
     "type": "Point",
@@ -201,7 +219,10 @@
     "longitude": "82.1476475",
     "geocode_display_name": "Bilaspur, Bilaspur Tahsil, Bilaspur, Chhattisgarh, 495004, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #3 (Koni, Bilaspur, 6.0 MLD, utilised 3.52 MLD, Operational, Complied); polluted-stretch table (River Arpa: Koni 6 MLD, Operational, Completed); absent from Chhattisgarh MPR in NGT OA 673/2018, Jun 2025 (NMCG) operational table (22 plants / 446 MLD) and from CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 — first listed in the Jul 2026 MPR, see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no treatment footprint found in town-wide frames over Bilaspur (city + south); 6 MLD unit not distinguishable at z15."
    },
    "geometry": {
     "type": "Point",
@@ -231,7 +252,10 @@
     "longitude": "82.1476475",
     "geocode_display_name": "Bilaspur, Bilaspur Tahsil, Bilaspur, Chhattisgarh, 495004, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #4 (Pachrighat, Bilaspur, 1.0 MLD, utilised 1.0 MLD, Operational, Complied); polluted-stretch table (River Arpa: Pachrighat 1 MLD, Operational, Completed); absent from Chhattisgarh MPR in NGT OA 673/2018, Jun 2025 (NMCG) operational table and from CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 — first listed in the Jul 2026 MPR, see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: 1 MLD plant - structurally unverifiable on satellite (no distinct footprint at this scale); no frames spent."
    },
    "geometry": {
     "type": "Point",
@@ -261,7 +285,10 @@
     "longitude": "81.2332055",
     "geocode_display_name": "Kawardha, Kawardha Tahsil, Kabirdham, Chhattisgarh, 491995, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #5 (Mini Mata Chowk, Kawardha, 2.1 MLD, utilised 1.8 MLD, Operational, Complied); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Chhattisgarh annexure #3 (Kawardha, Near Mini Mata Chowk, 2.1 MLD ASP, Operational 2013, utilised 1.65 — superseded utilisation, see NOTES); Chhattisgarh MPR in NGT OA 673/2018, Jun 2025 (NMCG) narrative (Kawardha 2.1 MLD STP operational at Mini Mata Chowk)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no treatment footprint identified in town-wide frame over Kawardha (candidate complex north of town crop-zoomed - sheds/fields, not an STP)."
    },
    "geometry": {
     "type": "Point",
@@ -291,7 +318,10 @@
     "longitude": "81.6336993",
     "geocode_display_name": "Raipur, Raipur Tahsil, Raipur, Chhattisgarh, 493332, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #6 (Bhatagaon, Raipur, 6.0 MLD, utilised 5.77 MLD, Operational, Complied); polluted-stretch table (River Kharun: Bhatagaon 6.0 MLD, Operational, Completed); Chhattisgarh MPR in NGT OA 673/2018, Jun 2025 (NMCG) narrative (Raipur 4 STPs, 206 MLD combined, SBR technology: Chandandih 75, Kara 35, Nimora 90, Bhatagaon 6.0 — technology basis, see NOTES); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row — Raipur's four STPs postdate the inventory",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no treatment footprint found in extensive Raipur search (12+ frames); 6 MLD biotower unit cannot be distinguished from the adjacent Bhatagaon water filter plant complex (WTP clarifiers at 21.2165, 81.6319) - identity ambiguous, not verified per protocol."
    },
    "geometry": {
     "type": "Point",
@@ -321,7 +351,10 @@
     "longitude": "81.6336993",
     "geocode_display_name": "Raipur, Raipur Tahsil, Raipur, Chhattisgarh, 493332, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #7 (Kara, Raipur, 35 MLD, utilised 33.85 MLD, Operational, Complied); polluted-stretch table (River Kharun: Kara 35.0 MLD, Operational, Completed); Chhattisgarh MPR in NGT OA 673/2018, Jun 2025 (NMCG) narrative (Raipur 4 STPs, 206 MLD combined, SBR technology — see NOTES); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no treatment footprint found in extensive Raipur search; CECB consent gives Plot No. 233, Village Kara - village frame shows fields + steel-industry buildings, no SBR basins."
    },
    "geometry": {
     "type": "Point",
@@ -351,7 +384,10 @@
     "longitude": "81.6336993",
     "geocode_display_name": "Raipur, Raipur Tahsil, Raipur, Chhattisgarh, 493332, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #8 (Nimora, Raipur, 90 MLD, utilised 68.57 MLD, Operational, Complied); polluted-stretch table (River Kharun: Nimora 90.0 MLD, Operational, Completed); Chhattisgarh MPR in NGT OA 673/2018, Jun 2025 (NMCG) narrative (Raipur 4 STPs, 206 MLD combined, SBR technology — see NOTES); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no treatment footprint found in extensive Raipur search; two Nimora villages exist (Nimora-2 Abhanpur 21.1446, 81.7258 and Nimora-1 Dharsiwa, ~14 km north of Raipur HQ) and neither frame shows an STP; geocoder \"Nimora Road, Rawabhata\" (21.3207, 81.6378) also shows nothing. Site unlocated."
    },
    "geometry": {
     "type": "Point",
@@ -381,7 +417,10 @@
     "longitude": "81.6336993",
     "geocode_display_name": "Raipur, Raipur Tahsil, Raipur, Chhattisgarh, 493332, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #9 (Chandandih, Raipur, 75 MLD, utilised 56.78 MLD, Operational, Complied); polluted-stretch table (River Kharun: Chandandih 75.0 MLD, Operational, Completed); Chhattisgarh MPR in NGT OA 673/2018, Jun 2025 (NMCG) narrative (Raipur 4 STPs, 206 MLD combined, SBR technology — see NOTES); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no treatment footprint found in extensive Raipur search; village frame (Chandandih, Tatibandh 21.2608, 81.5488) shows only polyhouse/shade-net agriculture, no SBR basins."
    },
    "geometry": {
     "type": "Point",
@@ -411,7 +450,10 @@
     "longitude": "83.3529534",
     "geocode_display_name": "Raigarh, Chhattisgarh, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #10 (Banjipali, Raigarh, 25 MLD, utilised 19.47 MLD, Operational, Complied); polluted-stretch table (River Kelo: Banjipali 25.0 MLD, Operational, Completed); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row; Chhattisgarh MPR in NGT OA 673/2018, Jun 2025 (NMCG) narrative (4 AMRUT STPs of 63.2 MLD in Raigarh, Rajnandgaon and Jagdalpur — Banjipali is one of them, see NOTES)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no treatment footprint found in two wide frames over Raigarh (city + south); NGT Joint Committee report (Oct 2024) confirms the 25 MLD SBR plant operational since 27.05.2022 - site unlocated."
    },
    "geometry": {
     "type": "Point",
@@ -441,7 +483,10 @@
     "longitude": "83.3529534",
     "geocode_display_name": "Raigarh, Chhattisgarh, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #11 (Bade Atarmoda, 7.0 MLD, utilised 5.10 MLD, Operational, Complied); polluted-stretch table (River Kelo: 'Bade Atarmoda' 7.0 MLD under Raigarh ULB, Operational, Completed — town assignment basis, see NOTES); Chhattisgarh MPR in NGT OA 673/2018, Jun 2025 (NMCG) operational table #9 (Bade Atarmoda, Raigarh, 7 MLD, utilised 4.0 MLD); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no treatment footprint found in two wide frames over Raigarh (city + south); NGT Joint Committee report confirms the 7 MLD SBR plant operational since 27.06.2022 - site unlocated."
    },
    "geometry": {
     "type": "Point",
@@ -471,7 +516,10 @@
     "longitude": "83.3529534",
     "geocode_display_name": "Raigarh, Chhattisgarh, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #22 (Kirodimalnagar, 5 MLD, utilised 1 MLD, Operational, Complied); Kirodimal Nagar is a locality of Raigarh city — town assignment, see NOTES; no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no treatment footprint found in wide frame over Kirodimal Nagar town (west of Raigarh); file lists it as a Raigarh-city locality but Kirodimal Nagar is a separate town ~15 km west of Raigarh - see flag in NOTES."
    },
    "geometry": {
     "type": "Point",
@@ -501,7 +549,10 @@
     "longitude": "81.0291540",
     "geocode_display_name": "Rajnandgaon, Rajnandgaon Tahsil, Rajnandgaon, Chhattisgarh, 491441, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #13 (Mohad, Rajnandgaon, 6.2 MLD, utilised 4.71 MLD, Operational, Complied); polluted-stretch table (River Seonath: Rajnandgaon, Mohad 6.2 MLD, Operational, Completed); Chhattisgarh MPR in NGT OA 673/2018, Jun 2025 (NMCG) operational table #11 (Mohad, Rajnandgaon, 6.2 MLD, utilised 3.0 MLD); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no treatment footprint found in wide frames over Rajnandgaon town and the SE outskirts (Mohar village 21.06, 81.07); the \"Mohad\" site name is ambiguous - two Mohad villages in the district (Ambagarh 20.7530, 80.8002; Dongargaon 20.9582, 80.8163) are 30-60 km from the city and implausible for a city STP - see flag in NOTES."
    },
    "geometry": {
     "type": "Point",
@@ -531,7 +582,10 @@
     "longitude": "81.86469",
     "geocode_display_name": "Gobra Nawapara, Abhanpur, Chhattisgarh, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #14 (Nawapara, 7.6 MLD, utilised 2.8 MLD, Operational, Complied); polluted-stretch table (River Mahanadi: Nawapara 7.6 MLD, Operational, Completed); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no treatment footprint found in wide frame over Gobra Nawapara; the row's town-centroid (20.9729, 81.8647) points at Rajim, ~25 km south of Nawapara - see flag in NOTES."
    },
    "geometry": {
     "type": "Point",
@@ -561,7 +615,10 @@
     "longitude": "81.8796833",
     "geocode_display_name": "Rajim, Rajim Tahsil, Gariaband, Chhattisgarh, 493885, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #15 (Rajim, 2.8 MLD, utilised 1.2 MLD, Operational, Complied); polluted-stretch table (River Mahanadi: Rajim 2.8 MLD, Operational, Completed); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no treatment footprint found in wide frame over Rajim (Mahanadi-Pairi confluence town)."
    },
    "geometry": {
     "type": "Point",
@@ -591,7 +648,10 @@
     "longitude": "81.54928",
     "geocode_display_name": "Dhamtari, Chhattisgarh, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #16 (Dhamtari, 19.6 MLD, utilised 6.8 MLD, Operational, Complied); polluted-stretch table (River Mahanadi: Dhamtari 19.6 MLD, Operational, Completed); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no treatment footprint found at Mujgahan village (CECB consent: Khasra 1348/1372, Village Mujgahan, ~4 km north of Dhamtari); wide frame over the village + z17 close on the one candidate compound (20.7371, 81.5144) - shade-net/solar agriculture, not an STP."
    },
    "geometry": {
     "type": "Point",
@@ -621,7 +681,10 @@
     "longitude": "81.7714198",
     "geocode_display_name": "Atal Nagar-Nava Raipur, Arang Tahsil, Raipur, Chhattisgarh, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #17 (Nava Raipur-Zone 2, 10 MLD, utilised 2.1 MLD, Operational, Complied); polluted-stretch table (River Kharun: Nava Raipur Zone 2, 10.0 MLD, Operational, Completed); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no treatment footprint identified in two wide frames over Nava Raipur central/southern sectors; zone site unlocated within the planned city."
    },
    "geometry": {
     "type": "Point",
@@ -651,7 +714,10 @@
     "longitude": "81.7714198",
     "geocode_display_name": "Atal Nagar-Nava Raipur, Arang Tahsil, Raipur, Chhattisgarh, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #18 (Nava Raipur-Zone 3, 7.0 MLD, utilised 0.7 MLD, Operational, Complied); polluted-stretch table (River Kharun: Nava Raipur Zone 3, 7.0 MLD, Operational, Completed); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no treatment footprint identified in two wide frames over Nava Raipur central/southern sectors; zone site unlocated within the planned city."
    },
    "geometry": {
     "type": "Point",
@@ -681,7 +747,10 @@
     "longitude": "81.7714198",
     "geocode_display_name": "Atal Nagar-Nava Raipur, Arang Tahsil, Raipur, Chhattisgarh, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #19 (Nava Raipur-Zone 4, 10.0 MLD, utilised 4.0 MLD, Operational, Complied); polluted-stretch table (River Kharun: Nava Raipur Zone 4, 10.0 MLD, Operational, Completed); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no treatment footprint identified in two wide frames over Nava Raipur central/southern sectors; zone site unlocated within the planned city."
    },
    "geometry": {
     "type": "Point",
@@ -711,7 +780,10 @@
     "longitude": "81.7714198",
     "geocode_display_name": "Atal Nagar-Nava Raipur, Arang Tahsil, Raipur, Chhattisgarh, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #20 (Nava Raipur-Zone Sector 19, 1.2 MLD, utilised 1.2 MLD, Operational, Complied); polluted-stretch table (River Kharun: Nava Raipur Sector 19, 1.2 MLD, Operational, Completed); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: 1.2 MLD plant - near the structural limit for satellite identification; no place pin; no footprint identified in wide frames over Nava Raipur."
    },
    "geometry": {
     "type": "Point",
@@ -736,18 +808,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "21.2120677",
-    "longitude": "81.3732849",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "21.1796",
+    "longitude": "81.3582",
     "geocode_display_name": "Bhilai, Durg Tahsil, Durg, Chhattisgarh, 490001, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #21 (Bhilai Steel Plant, Bhilai, 30 MLD, utilised 26 MLD, Operational, Complied); steel-plant township STP — see NOTES (Bokaro precedent); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "Esri World Imagery + Google Maps place data (\"30 MLD Sewage Treatment Plant BSP\") + SAIL compliance report (30 MLD sewage recycling plant, Sector-5), verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Treatment compound in the Sector-5 greenbelt: two large dark circular clarifiers + rectangular basins and sludge beds; place pin lands on the clarifiers. SAIL: 30 MLD sewage recycling plant treating township sewage."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     81.3732849,
-     21.2120677
+     81.3582,
+     21.1796
     ]
    }
   },
@@ -771,7 +846,10 @@
     "longitude": "81.4932111",
     "geocode_display_name": "Kanker, Kanker Tahsil, Uttar Bastar Kanker, Chhattisgarh, 494334, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #23 (Kanker, 7.7 MLD, utilised 3.18 MLD, Operational, Complied); polluted-stretch table (Kanker 7.7 MLD, Operational, Completed); Kanker town is on the Dudh River, a Mahanadi tributary — basin basis, see NOTES; no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no treatment footprint found in wide frame over Kanker town; older CG MPRs list this plant as under construction (13-35% through 2022-2024) while the Jul 2026 MPR lists it operational - status discrepancy, see flag in NOTES."
    },
    "geometry": {
     "type": "Point",
@@ -801,7 +879,10 @@
     "longitude": "81.7031289",
     "geocode_display_name": "Simga, Simga Tahsil, Baloda Bazar, Chhattisgarh, 493101, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #24 (Simga, 2.8 MLD, utilised 1.01 MLD, Operational, Complied); polluted-stretch table (River Seonath: Simga, Kachandur 2.8 MLD, Operational, Completed); no CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 row",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no treatment footprint found in wide frame over Simga (town sits at the frame's SE edge on the Seonath)."
    },
    "geometry": {
     "type": "Point",
@@ -831,7 +912,10 @@
     "longitude": "82.6460412",
     "geocode_display_name": "Champa, Champa Tahsil, Janjgir-Champa, Chhattisgarh, 495671, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of each operational STPs in the State' table #25 (Champa, 5.3 MLD, utilised 0.75 MLD, Operational, Complied); polluted-stretch table (River Hasdeo: Champa 5.3 MLD, Operational, Completed); absent from Chhattisgarh MPR in NGT OA 673/2018, Jun 2025 (NMCG) operational table (22 plants / 446 MLD) and from CPCB National Inventory of Sewage Treatment Plants, Mar 2021 2021 — first listed in the Jul 2026 MPR, see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no treatment footprint found in wide frame over Champa (Hasdeo east bank); CG MPR Jul 2024 stretch table lists Champa 5.3 MLD as under construction while the Jul 2026 MPR lists it operational - status discrepancy, see flag in NOTES."
    },
    "geometry": {
     "type": "Point",
@@ -861,7 +945,10 @@
     "longitude": "81.7714198",
     "geocode_display_name": "Atal Nagar-Nava Raipur, Arang Tahsil, Raipur, Chhattisgarh, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of under construction STP in the State' table #1 (Nava Raipur-Zone 1, Raipur, 10 MLD, 98% completed, stay order by High Court, work of balance sewerage network under progress, ECT 31/12/2026); polluted-stretch table (River Kharun: Nava Raipur Zone 1, 10.0 MLD, Under Construction, 31/12/2026)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction (98% complete per CG MPR Jul 2026, High Court stay order, ECT 31/12/2026); no construction footprint found in wide frames over Nava Raipur."
    },
    "geometry": {
     "type": "Point",
@@ -891,7 +978,10 @@
     "longitude": "82.1476475",
     "geocode_display_name": "Bilaspur, Bilaspur Tahsil, Bilaspur, Chhattisgarh, 495004, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of under construction STP in the State' table #2 (Mangla B, Bilaspur, 10 MLD, 90%, ECT 30/11/2026); polluted-stretch table (River Arpa: Mangla B 10 MLD, Under Construction, 30/11/2026)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction (90% per CG MPR Jul 2026, ECT 30/11/2026); no construction footprint found in town-wide frames over Bilaspur; Mangla locality not separately identifiable."
    },
    "geometry": {
     "type": "Point",
@@ -921,7 +1011,10 @@
     "longitude": "82.1476475",
     "geocode_display_name": "Bilaspur, Bilaspur Tahsil, Bilaspur, Chhattisgarh, 495004, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of under construction STP in the State' table #3 (Mangla D, Bilaspur, 6 MLD, 100%, 'Under Trail Run', ECT 31/12/2025); polluted-stretch table (River Arpa: Mangla D 6 MLD, Under Trial Run, 31/12/2025)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under trial run (100% per CG MPR Jul 2026); no footprint found in town-wide frames over Bilaspur; Mangla locality not separately identifiable."
    },
    "geometry": {
     "type": "Point",
@@ -951,7 +1044,10 @@
     "longitude": "81.2851077",
     "geocode_display_name": "Durg, Durg Tahsil, Durg, Chhattisgarh, 491001, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of under construction STP in the State' table #4 (Durg Zone 1, 47 MLD, work order issued 04/12/2025, site survey done, work progress 5%, ETC 27 months from date of contract award); section II narrative (Durg 77.0 MLD proposed under AMRUT budget); classified 'proposed' per the MPR section III summary (13 proposed STPs, 343.7 MLD) — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed - nothing built to verify; no frames spent. (CG MPR Jul 2026: work order 04/12/2025, 5% progress - construction has started; re-check in a later pass.)"
    },
    "geometry": {
     "type": "Point",
@@ -981,7 +1077,10 @@
     "longitude": "81.2851077",
     "geocode_display_name": "Durg, Durg Tahsil, Durg, Chhattisgarh, 491001, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of under construction STP in the State' table #5 (Durg Zone 2, 30 MLD, work order issued 04/12/2025, work progress 5%, ETC 27 months from date of contract award); section II narrative (Durg 77.0 MLD proposed under AMRUT budget); classified 'proposed' per the MPR section III summary — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed - nothing built to verify; no frames spent. (Work order 04/12/2025, 5% progress per CG MPR Jul 2026.)"
    },
    "geometry": {
     "type": "Point",
@@ -1011,7 +1110,10 @@
     "longitude": "81.3732849",
     "geocode_display_name": "Bhilai, Durg Tahsil, Durg, Chhattisgarh, 490001, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of under construction STP in the State' table #6 (Bhilai, 150 MLD, work order issued 10/07/2025, work progress 7%, ETC 27 months from date of contract award); section II narrative (Bhilai 150 MLD proposed under AMRUT budget); polluted-stretch table (River Seonath: Bhilai 150 MLD, work order 10/07/2025, ETC 27 months); classified 'proposed' per the MPR section III summary — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed - nothing built to verify; no frames spent. (Work order 10/07/2025, 7% progress; new STP near Kachandur village per press reports - re-check in a later pass.)"
    },
    "geometry": {
     "type": "Point",
@@ -1041,7 +1143,10 @@
     "longitude": "82.7110855",
     "geocode_display_name": "Korba, Korba Tahsil, Korba, Chhattisgarh, 495677, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of under construction STP in the State' table #7 (Korba, Pragati Nagar, 33 MLD, work order issued 05/08/2025, work progress 50%, ETC 27 months from date of contract award); polluted-stretch table (River Hasdeo: Korba, Pragati Nagar, 33.0 MLD, work order 05/08/2025, AMRUT 2.0, civil construction work has been started); Chhattisgarh MPR in NGT OA 673/2018, Jun 2025 (NMCG) narrative ('State is developing 01 STP of 33 MLD capacity in coordination with M/s NTPC at Korba' — see NOTES); classified 'proposed' per the MPR section III summary despite 50% progress — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed - nothing built to verify; no frames spent. (Work order 05/08/2025, 50% progress, civil construction started per CG MPR Jul 2026 - the most advanced of the proposed rows; re-check in a later pass.)"
    },
    "geometry": {
     "type": "Point",
@@ -1071,7 +1176,10 @@
     "longitude": "81.0291540",
     "geocode_display_name": "Rajnandgaon, Rajnandgaon Tahsil, Rajnandgaon, Chhattisgarh, 491441, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of under construction STP in the State' table #11 (Rajnandgaon Zone 1, 15 MLD, work order issued 11/07/2025, ETC 27 months from date of contract award); polluted-stretch table (River Seonath: Rajnandgaon, Kanharpuri 15 MLD, work order 11/07/2025, AMRUT 2.0, civil construction work has been started); section II narrative (Rajnandgaon 41.0 MLD proposed under AMRUT budget); classified 'proposed' per the MPR section III summary — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed - nothing built to verify; no frames spent. (Work order 11/07/2025; stretch-table site \"Kanharpuri\", civil construction started per CG MPR Jul 2026.)"
    },
    "geometry": {
     "type": "Point",
@@ -1101,7 +1209,10 @@
     "longitude": "81.0291540",
     "geocode_display_name": "Rajnandgaon, Rajnandgaon Tahsil, Rajnandgaon, Chhattisgarh, 491441, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of under construction STP in the State' table #12 (Rajnandgaon Zone 2, 26 MLD, work order issued 11/07/2025, work progress 27%, ETC 27 months from date of contract award); polluted-stretch table (River Seonath: Rajnandgaon, 'Mohara near Sindai' 26 MLD, work order 11/07/2025, ETC 27 months); section II narrative (Rajnandgaon 41.0 MLD proposed under AMRUT budget); classified 'proposed' per the MPR section III summary — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed - nothing built to verify; no frames spent. (Work order 11/07/2025, 27% progress; stretch-table site \"Mohara near Sindai\" per CG MPR Jul 2026.)"
    },
    "geometry": {
     "type": "Point",
@@ -1131,7 +1242,10 @@
     "longitude": "82.9598290",
     "geocode_display_name": "Sakti, Sakti Tahsil, Sakti, Chhattisgarh, 495689, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Detail of other under construction / proposed STPs in the State' table #1 (Sakti, 4.0 MLD, 5th call of tender invited 08/04/2026, under tendering process, ECT 2 years from date of tender award); section II narrative (Sakti 4.0 MLD proposed under state budget); polluted-stretch table (River Mahanadi: Sakti 4.0 MLD, under tendering process, state budget); Sakti town is in the Mand River drainage system — basin basis, see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed - under tendering (5th call invited 08/04/2026 per CG MPR Jul 2026); nothing built to verify; no frames spent."
    },
    "geometry": {
     "type": "Point",
@@ -1161,7 +1275,10 @@
     "longitude": "82.59349",
     "geocode_display_name": "Shivrinarayan, Nawagarh, Chhattisgarh, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Detail of other under construction / proposed STPs in the State' table #3 (Shivrinarayan, 2.2 MLD, 4th call of tender invited, under tendering process, ECT 2 years from date of tender award); section II narrative (Shivrinarayan 2.2 MLD proposed under state budget); polluted-stretch table (River Mahanadi: Shivrinarayan 2.2 MLD, under tendering process, state budget)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed - under tendering (4th call invited per CG MPR Jul 2026); nothing built to verify; no frames spent."
    },
    "geometry": {
     "type": "Point",
@@ -1191,7 +1308,10 @@
     "longitude": "83.2335",
     "geocode_display_name": "Chandrapur, Dabhara, Chhattisgarh, India",
     "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Detail of other under construction / proposed STPs in the State' table #4 (Chandrapur, 1.7 MLD, under tendering process, ECT 2 years from date of tender award); section II narrative (Chandrapur 1.7 MLD proposed under state budget); polluted-stretch table (River Mahanadi: Chandrapur 1.7 MLD, under tendering process, state budget); Chandrapur is at the Mand–Mahanadi confluence — basin basis, see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed - under tendering per CG MPR Jul 2026; nothing built to verify; no frames spent."
    },
    "geometry": {
     "type": "Point",

@@ -379,3 +379,20 @@ file, is absent from the Ganga file — no overlap, no move needed.
   review if a plant-gate coordinate is ever published.
 - **Bariyarpur** could not be geocoded (no Nominatim/Photon result);
   it is excluded on district-basin grounds without a coordinate.
+
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **0 of 4 plants
+verified** — there is no operational STP in the Gandak file, so no
+plant site exists to find on imagery.
+
+- **Hajipur 22 MLD (STP-GAN-004, under construction, 93.05%)** — no
+  treatment or construction footprint found in satellite search (z15
+  town-centroid wide frame + z15 south-west frame toward the Gandak
+  bank). The MPR says 93% complete, so the plant should exist; either
+  the imagery predates construction or the site lies outside the two
+  frames. Worth a re-check against newer imagery or a published site.
+- **Proposed (3):** Chhitauni 2.5 MLD (STP-GAN-001), Khadda 1.6 MLD
+  (STP-GAN-002), Dudahi 2.5 MLD (STP-GAN-003) — DPR-stage rows under
+  SBM 2.0, nothing built; no satellite search made.

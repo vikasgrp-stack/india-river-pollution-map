@@ -498,3 +498,83 @@ straight geographic north-to-south list.
 - The 39 geocoded towns include Sohagpur and Majhauli, which were
   geocoded as contingency before their MPR rows were located — both now
   have rows (STP-SON-013, STP-SON-022).
+
+## Coordinates — satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **0 of 49 plants
+verified — no plant is plotted at an actual site** (0 of 25.23 MLD
+operational capacity). All 49 rows keep `coord_accuracy:
+"town-centroid"` with the reason in each row's `notes`; the three
+provenance columns (`coord_source`, `coord_confidence`, `notes`) were
+added to `stps.csv` / `stps.geojson` by this pass. This is the first
+river in the pass with a zero result, and it is an honest one: the
+Son's only two operational plants are both small (6.5 and 18.73 MLD)
+and neither could be found on imagery, and 38 of 49 rows are proposed
+plants with nothing built.
+
+- **Maner 6.5 MLD SBR (STP-SON-049, operational).** A Bihar State
+  Pollution Control Board consent document gives the STP at
+  Mauza-Mohanpur, 25.6385, 84.8972 — but that point lands in a village
+  with no visible footprint (z17 close), and town-south z16 and
+  north-to-rivers z15 frames show nothing either. The plant is small
+  (5,496 sq m total area) and may be hidden under tree cover, or the
+  imagery may predate its June 2024 completion.
+- **Singrauli (NTPC) 18.73 MLD (STP-SON-033, operational).** No
+  treatment footprint found in the z15 wide frame over NTPC
+  Shaktinagar township and plant. See flag below — the capacity itself
+  is in question.
+- **Singrauli municipal, 3 plants (STP-SON-030/031/032, under
+  construction, 95/85/98%).** One real treatment footprint WAS found:
+  **24.0829, 82.6680** — a Google Maps "Sewage Treatment Plant" pin
+  lands on it (2 large dark rectangular basins + green maturation pond
+  + 4 round clarifiers, at the east edge of Navjivan Vihar by the
+  railway). It is NOT plotted, because it cannot be attributed between
+  Ward 32 Navjivan Vihar (10 MLD) and Ward 43 Near Nirvah Colony
+  (11 MLD): Nirvah Colony has no locatable map presence (no place pin,
+  no search hit), and no footprint was found at Waidhan town either.
+  Ward 29 Near Devera (10 MLD) is ruled out — no footprint in the z15
+  wide frame around Devra village (24.0580, 82.6059), ~6 km away. The
+  candidate coordinates are recorded in the `notes` of STP-SON-030 and
+  STP-SON-032; the next pass should verify it once Nirvah Colony is
+  located (if Nirvah is elsewhere, the footprint is Ward 32's).
+- **Shahdol 17 MLD (STP-SON-014, under construction, 85%).** No
+  footprint in the z15 town-centre wide frame or the z15 west wide
+  frame toward the Murna nalla.
+- **Ambikapur 2 + 14 + 16 MLD (STP-SON-027/028/029, under
+  construction, 38%).** No footprint in the z15 centre wide or z15
+  south wide frames.
+- **Dehri 21 MLD (STP-SON-046, under construction, 8%).** No
+  construction footprint near the Shiv Mandir pin (24.9098, 84.1950,
+  site of the 11 MLD plant) or in Dehri town — at 8% nothing is built
+  yet in the imagery.
+- **Daudnagar 10.5 MLD (STP-SON-047, under construction, 0.00%).**
+  LoA issued Dec 2024, agreement done, no physical work started;
+  nothing built to find, no frames spent.
+- **Proposed, >1 MLD (22 rows).** DPR stage only (approved / under
+  preparation / under administrative approval); nothing built, no
+  frames spent.
+- **Proposed, ≤1 MLD (16 rows).** Packaged units with no distinct
+  footprint identifiable on satellite — structurally unverifiable,
+  no frames spent.
+
+Flags (data decisions for the user, not fixed in this pass):
+
+- **Singrauli (NTPC) capacity conflict — 18.73 MLD (MP MPR Jul 2026)
+  vs 1800 KLD (NTPC's own EC compliance report, Jun 2026).** NTPC
+  states a "Sewage Treatment plant having capacity of 1800 KLD/day
+  has already been established in plant and township of existing
+  units", while every MP MPR since 2022 lists the plant at 28.22 MLD
+  (revised to 18.73 in Jul 2026) with utilisation 15.4 MLD. Either the
+  MPR row conflates several NTPC sewage streams or NTPC's EC figure
+  covers only one of its STPs. The 18.73 MLD figure should not be
+  quoted as a single plant's capacity until this is resolved.
+- **Singrauli municipal candidate footprint (24.0829, 82.6680)** — see
+  above; needs Nirvah Colony located before it can be plotted.
+- **Devera progress history is erratic:** 10% for years, contract
+  terminated Sep 2024, then 26% → 35% → 60% → 75% → 85% across
+  successive MPRs. The Jul 2026 "85%" should be treated with caution
+  given no footprint was found at Devra village.
+- **Maner double-count warning stands** (see the per-plant trace):
+  the Bihar MPR labels Maner a "Ganga Town"; check whether the Ganga
+  file already carries it.

@@ -20,8 +20,11 @@
     "latitude": "27.1481993",
     "longitude": "83.9561010",
     "geocode_display_name": "Chhitauni, NH727, Padrauna, Kushinagar, Uttar Pradesh, India",
-    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) \u2014 Annexure-3B (SBM 2.0 proposed STPs) #63 (Chhitauni (NP), 2.50 MLD, DPR under preparation, approval 01.11.22/02.11.22); the Chhitauni embankment of the Gandak runs at the town and the Gandak is the town's river \u2014 see NOTES (a separate Hata-block village of the same name sits on the Chhoti Gandak, 40+ km west; the NP row is the Gandak-side one)",
-    "as_of": "2024-09"
+    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B (SBM 2.0 proposed STPs) #63 (Chhitauni (NP), 2.50 MLD, DPR under preparation, approval 01.11.22/02.11.22); the Chhitauni embankment of the Gandak runs at the town and the Gandak is the town's river — see NOTES (a separate Hata-block village of the same name sits on the Chhoti Gandak, 40+ km west; the NP row is the Gandak-side one)",
+    "as_of": "2024-09",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed (DPR under preparation, SBM 2.0); nothing built — no satellite search made."
    },
    "geometry": {
     "type": "Point",
@@ -50,8 +53,11 @@
     "latitude": "26.9252650",
     "longitude": "83.9469090",
     "geocode_display_name": "Khadda, Kushinagar, Uttar Pradesh, India",
-    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) \u2014 Annexure-3B (SBM 2.0 proposed STPs) #65 (Khadda (NP), 1.60 MLD, DPR under preparation, approval 01.11.22/02.11.22); the Gandaki River passes 4 km from the town (Wikipedia, Khadda) \u2014 see NOTES (Nominatim/Photon place a 'Khadda' node at 27.1784, 83.8715, PIN 273415; the town's own PIN is 274802 at 26.9253, 83.9469 \u2014 the Wikipedia coordinate is used)",
-    "as_of": "2024-09"
+    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B (SBM 2.0 proposed STPs) #65 (Khadda (NP), 1.60 MLD, DPR under preparation, approval 01.11.22/02.11.22); the Gandaki River passes 4 km from the town (Wikipedia, Khadda) — see NOTES (Nominatim/Photon place a 'Khadda' node at 27.1784, 83.8715, PIN 273415; the town's own PIN is 274802 at 26.9253, 83.9469 — the Wikipedia coordinate is used)",
+    "as_of": "2024-09",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed (DPR under preparation, SBM 2.0); nothing built — no satellite search made."
    },
    "geometry": {
     "type": "Point",
@@ -80,8 +86,11 @@
     "latitude": "26.7989136",
     "longitude": "84.1405532",
     "geocode_display_name": "Dudahi, Tamkuhi Raj, Kushinagar, Uttar Pradesh, India",
-    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) \u2014 Annexure-3B (SBM 2.0 proposed STPs) #64 (Dudahi (NP), 2.50 MLD, DPR under preparation, approval 01.11.22/02.11.22); Dudahi sits on the Gandak's west bank in eastern Kushinagar (the Chhoti Gandak runs ~22 km west of the town) \u2014 see NOTES; the coordinate is the village point, used as the town-centroid proxy",
-    "as_of": "2024-09"
+    "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B (SBM 2.0 proposed STPs) #64 (Dudahi (NP), 2.50 MLD, DPR under preparation, approval 01.11.22/02.11.22); Dudahi sits on the Gandak's west bank in eastern Kushinagar (the Chhoti Gandak runs ~22 km west of the town) — see NOTES; the coordinate is the village point, used as the town-centroid proxy",
+    "as_of": "2024-09",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed (DPR under preparation, SBM 2.0); nothing built — no satellite search made."
    },
    "geometry": {
     "type": "Point",
@@ -110,8 +119,11 @@
     "latitude": "25.6905702",
     "longitude": "85.2090351",
     "geocode_display_name": "Hajipur, Vaishali, Bihar, 844101, India",
-    "source": "Bihar MPR in NGT OA 673/2018, Jan 2026 (NMCG) \u2014 under-construction STP table #2 (Hajipur Sewerage Network and STP, 22.0 MLD, physical progress 93.05% May 2025 and 93.05% Jan 2026, no expected completion date) and project table #5 (sanctioned Rs 305.19 crore, revised Rs 385.09 crore, contract Rs 316.28 crore, Toshiba (JV), agreement 03.07.2021, completion per agreement 02.07.2023, financial progress Rs 312.54 crore); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Bihar annexure #14: Hajipur 22 MLD, 'Not yet finalized', Dec-22 target) \u2014 superseded; technology ASP per Toshiba Water Solutions press release (activated sludge process, 15-year O&M, NGT norms 30-Apr-2019); Hajipur town stands on the Gandak at its confluence with the Ganga \u2014 see NOTES",
-    "as_of": "2026-01"
+    "source": "Bihar MPR in NGT OA 673/2018, Jan 2026 (NMCG) — under-construction STP table #2 (Hajipur Sewerage Network and STP, 22.0 MLD, physical progress 93.05% May 2025 and 93.05% Jan 2026, no expected completion date) and project table #5 (sanctioned Rs 305.19 crore, revised Rs 385.09 crore, contract Rs 316.28 crore, Toshiba (JV), agreement 03.07.2021, completion per agreement 02.07.2023, financial progress Rs 312.54 crore); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Bihar annexure #14: Hajipur 22 MLD, 'Not yet finalized', Dec-22 target) — superseded; technology ASP per Toshiba Water Solutions press release (activated sludge process, 15-year O&M, NGT norms 30-Apr-2019); Hajipur town stands on the Gandak at its confluence with the Ganga — see NOTES",
+    "as_of": "2026-01",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction (93.05% physical progress, Jan 2026 MPR); no treatment or construction footprint found in satellite search around Hajipur (z15 town-centroid wide frame + z15 south-west frame toward the Gandak bank)."
    },
    "geometry": {
     "type": "Point",

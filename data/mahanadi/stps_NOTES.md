@@ -204,6 +204,45 @@ utilised capacity as 22 MLD. The 22 MLD is used (it is the table headed
     geocoder after Nominatim returned no usable town hit. All are
     town-centroid (`coord_accuracy` = "town-centroid").
 
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **6 of 40 plants
+are now plotted at their actual sites**
+(`coord_accuracy: "satellite-verified"`, 139.0 of 525.3 MLD
+operational, 26.5% of operational capacity; 172.0 MLD including the
+shut-down Mattagajpur WSP). All 6 are MEDIUM confidence: each campus
+is positively identified on satellite imagery, by a Google Maps
+place pin landing on a treatment footprint and/or a named project
+document.
+
+- **Cuttack CDA-Bidanasi campus (20.4836, 85.8099)** — STP-MAH-001 (36 MLD ASP). Two large dark-green circular clarifiers with rotating bridges + rectangular basins and sludge drying beds west of the road, in CDA Sector 1; WABAG: 36 MLD ASP + anaerobic sludge digestion, dedicated Dec 2018.
+- **Cuttack Mattagajpur campus (20.4432, 85.9366 / 20.4406, 85.9383)** — STP-MAH-002 (33 MLD WSP, not in operation) and STP-MAH-003 (16 MLD ASP). The 33 MLD is a large rectangular waste-stabilisation pond field (Google Maps "MLD Sewage Treatment Plant" pin lands on it); the 16 MLD is a modern compound ~300 m SE with rectangular basins + round clarifiers (WABAG "STP 2 Plant" pin). The 33 MLD plant is SHUT DOWN per Odisha MPR Jul 2026 — footprint verified, status unchanged.
+- **Sambalpur campus, Bhatra/Dhanupali (21.4319, 83.9892)** — STP-MAH-004 (40 MLD ASP). Walled compound by the Mahanadi: rectangular basins, round clarifier, green water; place pin "Sewage Treatment Plant" lands on it; WATCO tender puts the 40 MLD STP Campus at Bhatra, Dhanupali.
+- **Chilhati campus (22.0711, 82.2173)** — STP-MAH-005 (17 MLD ASP). Compact walled compound on the north bank of the Arpa at Chilhati village: dark round clarifier (~30 m) + rectangular basins; "Sewerage Treatment Plant Chilhati" place pin lands on the compound. Footprint is small for 17 MLD but pin, place and structures agree.
+- **Bhilai Steel Plant campus, Sector-5 (21.1796, 81.3582)** — STP-MAH-025 (30 MLD). Treatment compound in the Sector-5 greenbelt: two large dark circular clarifiers + rectangular basins and sludge beds; "30 MLD Sewage Treatment Plant BSP" place pin lands on the clarifiers; SAIL compliance report confirms a 30 MLD sewage recycling plant treating township sewage.
+
+Not verified (34 plants — coords left as town centroids, reason in each row's `notes`):
+- **Raipur (206 MLD, 4 plants):** Bhatagaon 6, Kara 35, Nimora 90, Chandandih 75 — no footprint found in an extensive search (12+ wide/close frames over the city, the Kharun corridor and the named villages). Kara: CECB consent gives Plot No. 233, Village Kara — village frame shows fields + steel-industry buildings, no SBR basins. Nimora: two villages of that name (Abhanpur and Dharsiwa) plus a "Nimora Road, Rawabhata" geocode — none shows an STP. Chandandih: village frame shows only polyhouse/shade-net agriculture. Bhatagaon: 6 MLD biotower cannot be distinguished from the adjacent Bhatagaon water filter plant complex — identity ambiguous, not verified per protocol.
+- **Bilaspur:** Domuhani 54 (no footprint in city + east Arpa + south frames; one riverbank candidate was ponds/scrub), Koni 6 (not distinguishable at z15), Pachrighat 1 (≤1 MLD, structurally unverifiable, no frames spent); Mangla B 10 (under construction, 90%) and Mangla D 6 (trial run, 100%) — no footprint found; Mangla locality not separately identifiable.
+- **Raigarh:** Banjipali 25 and Bade Atarmoda 7 (no footprint in city + south frames; NGT Joint Committee Oct 2024 confirms both operational since May/Jun 2022 — sites unlocated); Kirodimalnagar 5 (no footprint in town frame — see flag).
+- **Rajnandgaon:** Mohad 6.2 (no footprint in town + SE/Mohar frames; "Mohad" site name ambiguous — see flag).
+- **Nawapara 7.6 / Rajim 2.8 / Dhamtari 19.6:** no footprint found (Dhamtari: CECB consent site is Village Mujgahan, Khasra 1348/1372; wide frame + z17 close on the one candidate compound showed shade-net/solar agriculture, not an STP).
+- **Nava Raipur:** Zone 2 10, Zone 3 7, Zone 4 10, Sector 19 1.2 — no footprint identified in two wide frames over the central/southern sectors; Zone 1 10 (under construction, 98%, High Court stay) — no construction footprint found.
+- **Kanker 7.7 / Simga 2.8 / Champa 5.3:** no footprint found in town-wide frames (Kanker and Champa also carry a status discrepancy — see flags).
+- **Kawardha:** Mini Mata Chowk 2.1 — no footprint in town-wide frame (candidate complex crop-zoomed: sheds/fields).
+- **Proposed (9):** Durg Zone 1 47, Durg Zone 2 30, Bhilai 150, Korba Pragati Nagar 33, Rajnandgaon Zone 1 15, Rajnandgaon Zone 2 26, Sakti 4, Shivrinarayan 2.2, Chandrapur 1.7 — nothing built to verify; no frames spent. Note several already have construction underway per CG MPR Jul 2026 (Korba 50%, Rajnandgaon Zone 2 27%, Durg zones 5%, Bhilai 7%) — re-check in a later pass.
+
+Flags (data decisions for the user, not fixed in this pass):
+- **Nawapara town-centroid is wrong:** the row's centroid (20.9729, 81.8647) points at Rajim, ~25 km south of Gobra Nawapara (~21.20, 81.86). Left as-is per protocol §6; re-geocode in a data fix.
+- **Raigarh town-centroid is wrong:** the three Raigarh rows share centroid (22.2362, 83.3530), ~38 km north of Raigarh city (21.897, 83.394). Left as-is per protocol §6.
+- **Kirodimalnagar is a separate town, not a Raigarh locality:** the file's source note calls it "a locality of Raigarh city", but Kirodimal Nagar is a separate nagar panchayat ~15 km west of Raigarh city. Town assignment worth a data check.
+- **Rajnandgaon "Mohad" site name is ambiguous:** two Mohad villages exist in the district (Ambagarh tehsil 20.7530, 80.8002; Dongargaon tehsil 20.9582, 80.8163), both 30–60 km from the city and implausible for a city STP. A nearby village Mohar (21.06, 81.07), ~5 km SE of town on the Shivnath, shows no STP footprint either; the MPR stretch table also names "Mohara near Sindai" as the site of the proposed Rajnandgaon Zone 2 plant. The 6.2 MLD plant's site is unlocated.
+- **Kanker 7.7 MLD status discrepancy:** older CG MPRs list it as under construction (13–35% through 2022–2024); the Jul 2026 MPR lists it operational (utilised 3.18). File follows Jul 2026.
+- **Champa 5.3 MLD status discrepancy:** CG MPR Jul 2024 stretch table lists it as under construction; the Jul 2026 MPR lists it operational (utilised 0.75). File follows Jul 2026.
+- **Raipur's four SBR plants (206 MLD) are documented but unlocated on imagery:** all four are confirmed operational and complying in CG MPR Jul 2026 (utilised 5.77 + 33.85 + 68.57 + 56.78 MLD) and the NGT Joint Committee report places them "near River Kharun", but no treatment footprint was found in 12+ frames. Either the imagery vintage predates them or they sit outside the searched corridors — worth a targeted re-search along the Kharun's full course.
+- **Chilhati scale note:** the verified Chilhati compound is small for a 17 MLD ASP plant (round clarifier ~30 m); the pin, the village name and the structures agree, but a ground check would settle it.
+
 ## Vintage conflicts and superseded figures
 
 | Plant | Used | Alternate (superseded) |

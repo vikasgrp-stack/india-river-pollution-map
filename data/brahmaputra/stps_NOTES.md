@@ -153,6 +153,65 @@ marks rows taken from published tables rather than estimates. It does
 NOT mean a capacity was measured for the 22 blank-capacity group rows
 — those rows document a published project with no published capacity.
 
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **0 of 43 plants
+verified** — all 43 points remain town centroids
+(`coord_accuracy: "town-centroid"`), each row carrying its reason in
+`notes`. This is a finding about the fleet, not a failed search: Assam
+has no large municipal STP at all. The two operational plants are both
+2 MLD compact units with no distinct treatment footprint on satellite,
+and every under-construction plant is 1–4 MLD with no construction
+footprint visible in a town-wide search.
+
+- **Operational (2), both searched to the full budget and not found:**
+  - **Nagaon 2 MLD (STP-BRA-001)** — z15 wide frames ×2 (town centre
+    and south along the Kolong) + z16 town-centre frame; dense town,
+    no rectangular basin compound anywhere. No place pin and no
+    published site description exists.
+  - **Guwahati Borsola Beel 2 MLD (STP-BRA-002)** — z15 wide frame
+    over the beel (PCBA action-plan beel coords 26.1730, 91.7461) +
+    z17 close frames over the beel's north end, where the PCBA plan
+    puts the old defunct 1.5 MLD STP near Assam Paryatan Bhawan. The
+    cleared site at ~26.1806, 91.7432 is a building-construction site
+    (foundations + sheds, no basins or clarifier), not a treatment
+    works. No place pin found; the 2 MLD plant's exact site is
+    unpublished. Do not confuse it with the proposed 62 MLD JICA
+    Borsola plant (STP-BRA-015, "back side of Nepali Mandir") — that
+    one is not built either.
+- **Under construction (11):** 8 plants >1 MLD searched with one z15
+  wide frame each, no construction footprint found — Bongaigaon 2,
+  Tinsukia 4, Jorhat 4, Dhubri 4 (northern half of the frame is
+  hazy/older-vintage imagery), Margherita 1.3 (the cleared
+  quarry-like area east of the Dihing is not a treatment footprint),
+  Nalbari 2.5, Sivasagar 3.5 (the large rectangular tank in frame is
+  the historic Sivasagar tank/Borpukhuri, not a treatment plant),
+  Golaghat 1.5 (frame partly cloud-covered; the town centroid sits on
+  a road junction in tea-garden country, not the town centre). The
+  other 3 are ≤1 MLD packaged units — Mariani 1, Doboka 1, Gohpur 1
+  — structurally unverifiable, no frames spent. A 1–4 MLD STP-cum-FSTP
+  is a compact packaged/MBBR unit; the absence of a visible footprint
+  does not mean the plant is not being built, only that satellite
+  cannot locate it.
+- **Proposed (30):** nothing built, no frames spent — the 3 Guwahati
+  JICA plants (65/62/60 MLD, land taken over, survey/BOQ stage),
+  Dibrugarh 6, Tezpur 7, Mangaldai 2.5, Bongaigaon additional 6.5,
+  Tinsukia additional 8, and the 22 SBM 2.0 Phase-III group rows.
+
+Flags (data decisions for the user, not fixed in this pass):
+- **Borsola has two different plants — do not merge them** (already
+  noted in "Judgement calls" #8): the operational 2 MLD plant and the
+  proposed 62 MLD JICA plant are separate rows; neither site is
+  satellite-verifiable today, and the 62 MLD site ("back side of
+  Nepali Mandir") must not be plotted from the 2 MLD plant's location
+  if the latter is ever found.
+- **Golaghat town centroid is off-town** — it sits on a road junction
+  in tea-garden country south of the real town (frame shows scattered
+  settlement and cloud, no town centre at the point). Per protocol §6
+  it is left as-is; a geocoder re-check is a data task, not a
+  satellite-pass task.
+
 ## Judgement calls and conflicts
 
 1. **Under-construction table beats the MPR's own summary text.** The

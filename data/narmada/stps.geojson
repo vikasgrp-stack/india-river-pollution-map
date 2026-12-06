@@ -27,8 +27,11 @@
     "latitude": "23.2230231",
     "longitude": "79.9825642",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #38 (0.55 MLD, utilised 0.24, AMRUT 1.0, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #15 (utilised 0.36)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #38 (0.55 MLD, utilised 0.24, AMRUT 1.0, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #15 (utilised 0.36)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
   },
   {
@@ -57,8 +60,11 @@
     "latitude": "23.2230231",
     "longitude": "79.9825642",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #39 (5 MLD, utilised 3.49, Smart City, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Nov 2025 (NMCG) Annexure-I #39 (AMRUT 1.0)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #39 (5 MLD, utilised 3.49, Smart City, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Nov 2025 (NMCG) Annexure-I #39 (AMRUT 1.0)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found around Ranital Lake / Ranital Sports Complex (z16 centre + z15 wide + z17 close on candidate) - fields, houses and railway only."
    }
   },
   {
@@ -87,8 +93,11 @@
     "latitude": "23.2230231",
     "longitude": "79.9825642",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #40 (32 MLD, utilised 26.18, AMRUT 1.0, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #53 (operational Nov 2022, utilised 3.3); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2021 (NMCG) Annexure-II #4 (under trial since Jan-22)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #40 (32 MLD, utilised 26.18, AMRUT 1.0, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #53 (operational Nov 2022, utilised 3.3); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2021 (NMCG) Annexure-II #4 (under trial since Jan-22)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: NGT/MPPCB reply OA 625/2024 confirms the 50 MLD WSP is not operational and its inlet is diverted into this 32 MLD plant, \"both in one location\" at Kathonda village; 3 z15 wide frames + z17 close found the landfill/WTE site but no WSP pond system or SBR footprint."
    }
   },
   {
@@ -117,8 +126,11 @@
     "latitude": "23.2230231",
     "longitude": "79.9825642",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #41 (34 MLD, utilised 24.82, AMRUT 1.0, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #5 (65% complete, Sep-23)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #41 (34 MLD, utilised 24.82, AMRUT 1.0, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #5 (65% complete, Sep-23)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: MPPCB lab report places this plant \"At Lalpur Gwarighat\"; 5 z15 wide frames around Gwarighat/Lalpur (incl. the gap strip 79.9475-79.9585 E) found no WTP/STP footprint."
    }
   },
   {
@@ -147,8 +159,11 @@
     "latitude": "23.2230231",
     "longitude": "79.9825642",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #42 (29 MLD, utilised 19.18, AMRUT 1.0, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #1 (100%, under trial, Feb-23)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #42 (29 MLD, utilised 19.18, AMRUT 1.0, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #1 (100%, under trial, Feb-23)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found around Tewar village (2 z15 wide frames + z17 close); one small compound at 23.1432, 79.8555 has 4 dark rectangular basins (2x2, ~1.0 ha, ~2,400 sq m of basins) - too small for 29 MLD, unconfirmed candidate."
    }
   },
   {
@@ -177,8 +192,11 @@
     "latitude": "21.9544729",
     "longitude": "75.7521248",
     "geocode_display_name": "Khargone, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #37 (17.6 MLD, utilised 4.9, AMRUT 1.0, compliant flag \u2014 see NOTES); town on the Kunda, a Narmada tributary; CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (under testing & commissioning, 17.6 MLD, Mar 2021)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #37 (17.6 MLD, utilised 4.9, AMRUT 1.0, compliant flag — see NOTES); town on the Kunda, a Narmada tributary; CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (under testing & commissioning, 17.6 MLD, Mar 2021)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found (2 z15 wide frames over the real town + z17 close on the one candidate, a warehouse/mandi complex). FLAG: file centroid 21.9545, 75.7521 is ~20 km NE of the real town (~21.825, 75.613); coordinates left untouched per protocol."
    }
   },
   {
@@ -207,8 +225,11 @@
     "latitude": "22.1524812",
     "longitude": "75.3497607",
     "geocode_display_name": "Dharampuri, Dharampuri Tahsil, Dhar, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #58 (2 MLD, utilised 2.00, World Bank, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #43 (utilised 1.21)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #58 (2 MLD, utilised 2.00, World Bank, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #43 (utilised 1.21)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in z15 wide frame over the town on the Narmada."
    }
   },
   {
@@ -237,8 +258,11 @@
     "latitude": "23.1317464",
     "longitude": "79.8009868",
     "geocode_display_name": "Bhedaghat, GorakhpurTahsil, Jabalpur, Madhya Pradesh, 483053, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #59 (0.43 MLD, utilised 0.38, World Bank, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #26-30 (66% complete, Mar-23)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #59 (0.43 MLD, utilised 0.38, World Bank, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #26-30 (66% complete, Mar-23)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
   },
   {
@@ -267,8 +291,11 @@
     "latitude": "23.1317464",
     "longitude": "79.8009868",
     "geocode_display_name": "Bhedaghat, GorakhpurTahsil, Jabalpur, Madhya Pradesh, 483053, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #60 (0.12 MLD, utilised 0.084, World Bank, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #26-30 (66% complete, Mar-23)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #60 (0.12 MLD, utilised 0.084, World Bank, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #26-30 (66% complete, Mar-23)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
   },
   {
@@ -297,8 +324,11 @@
     "latitude": "23.1317464",
     "longitude": "79.8009868",
     "geocode_display_name": "Bhedaghat, GorakhpurTahsil, Jabalpur, Madhya Pradesh, 483053, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #61 (0.22 MLD, utilised 0.151, World Bank, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #26-30 (66% complete, Mar-23)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #61 (0.22 MLD, utilised 0.151, World Bank, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #26-30 (66% complete, Mar-23)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
   },
   {
@@ -327,8 +357,11 @@
     "latitude": "23.1317464",
     "longitude": "79.8009868",
     "geocode_display_name": "Bhedaghat, GorakhpurTahsil, Jabalpur, Madhya Pradesh, 483053, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #62 (0.06 MLD, utilised 0.041, World Bank, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #26-30 (66% complete, Mar-23)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #62 (0.06 MLD, utilised 0.041, World Bank, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #26-30 (66% complete, Mar-23)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
   },
   {
@@ -357,8 +390,11 @@
     "latitude": "23.1317464",
     "longitude": "79.8009868",
     "geocode_display_name": "Bhedaghat, GorakhpurTahsil, Jabalpur, Madhya Pradesh, 483053, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #63 (0.06 MLD, utilised 0.043, World Bank, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #26-30 (66% complete, Mar-23)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #63 (0.06 MLD, utilised 0.043, World Bank, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #26-30 (66% complete, Mar-23)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
   },
   {
@@ -387,8 +423,11 @@
     "latitude": "22.2451866",
     "longitude": "76.1635974",
     "geocode_display_name": "Omkareshwar, SH36A, Kothi, Omkareshwar, Punasa Tahsil, Khandwa, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #66 (0.55 MLD, utilised 0.45, Vishesh Nidhi, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #38 (89% complete, Mar-23)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #66 (0.55 MLD, utilised 0.45, Vishesh Nidhi, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #38 (89% complete, Mar-23)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
   },
   {
@@ -417,8 +456,11 @@
     "latitude": "22.2451866",
     "longitude": "76.1635974",
     "geocode_display_name": "Omkareshwar, SH36A, Kothi, Omkareshwar, Punasa Tahsil, Khandwa, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #67 (0.45 MLD, utilised 0.45, Vishesh Nidhi, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #39 (89% complete, Mar-23)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #67 (0.45 MLD, utilised 0.45, Vishesh Nidhi, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #39 (89% complete, Mar-23)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
   },
   {
@@ -447,8 +489,11 @@
     "latitude": "22.670465",
     "longitude": "81.7588417",
     "geocode_display_name": "Amarkantak, Pushparajgarh Tehsil, Anuppur, Madhya Pradesh, 484886, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #68 (1.2 MLD, utilised 0.60, Vishesh Nidhi, compliant flag \u2014 see NOTES); NGT order, OA 71/2023(CZ), 02/12/2024 (India Environment Portal summary) (project completed 100%)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #68 (1.2 MLD, utilised 0.60, Vishesh Nidhi, compliant flag — see NOTES); NGT order, OA 71/2023(CZ), 02/12/2024 (India Environment Portal summary) (project completed 100%)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in z15 wide frame over the hill town."
    }
   },
   {
@@ -456,8 +501,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.6814749,
-     22.786886
+     77.6536,
+     22.7782
     ]
    },
    "properties": {
@@ -473,12 +518,15 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "22.786886",
-    "longitude": "77.6814749",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "22.7782",
+    "longitude": "77.6536",
     "geocode_display_name": "Budhni, NH146B, Budhni, Budni Tahsil, Sehore, Madhya Pradesh, 466445, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #69 (2.2 MLD, utilised 1.48, Vishesh Nidhi, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #48-49 (Budhni 2.2 + 1.08 MLD operational Jul 2022; location labels swapped between vintages \u2014 see NOTES)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #69 (2.2 MLD, utilised 1.48, Vishesh Nidhi, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #48-49 (Budhni 2.2 + 1.08 MLD operational Jul 2022; location labels swapped between vintages — see NOTES)",
+    "as_of": "2026-03",
+    "coord_source": "Esri World Imagery, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Treatment campus at Budhni's SW edge near the Narmada: 2 large round clarifiers (~25 m) + 1 smaller round tank + gridded rectangular aeration basins + rectangular pond, ~2.7 ha; solar-panel array adjacent SE, dark factory NW. Shared campus with STP-NAR-017: the two rows name different sites (\"Near Dindayal Convent School\" vs \"Vill-Mana\") and MPR vintages swapped their location labels, so the units are not separately attributable."
    }
   },
   {
@@ -486,8 +534,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.6814749,
-     22.786886
+     77.6536,
+     22.7782
     ]
    },
    "properties": {
@@ -503,12 +551,15 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "22.786886",
-    "longitude": "77.6814749",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "22.7782",
+    "longitude": "77.6536",
     "geocode_display_name": "Budhni, NH146B, Budhni, Budni Tahsil, Sehore, Madhya Pradesh, 466445, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #70 (1.08 MLD, utilised 0.685, ADB, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #49 (utilised 0.908)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #70 (1.08 MLD, utilised 0.685, ADB, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #49 (utilised 0.908)",
+    "as_of": "2026-03",
+    "coord_source": "Esri World Imagery, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Treatment campus at Budhni's SW edge near the Narmada: 2 large round clarifiers (~25 m) + 1 smaller round tank + gridded rectangular aeration basins + rectangular pond, ~2.7 ha; solar-panel array adjacent SE, dark factory NW. Shared campus with STP-NAR-016: the two rows name different sites (\"Near Dindayal Convent School\" vs \"Vill-Mana\") and MPR vintages swapped their location labels, so the units are not separately attributable."
    }
   },
   {
@@ -537,8 +588,11 @@
     "latitude": "22.9550218",
     "longitude": "78.6753742",
     "geocode_display_name": "Saikheda Tahsil, Narsinghpur, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #71 (2.6 MLD, utilised 1.40, ADB, compliant flag \u2014 see NOTES); NGT order, OA 71/2023(CZ), 02/12/2024 (India Environment Portal summary) (project completed 100%)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #71 (2.6 MLD, utilised 1.40, ADB, compliant flag — see NOTES); NGT order, OA 71/2023(CZ), 02/12/2024 (India Environment Portal summary) (project completed 100%)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in z15 wide frame; village in fields only."
    }
   },
   {
@@ -567,8 +621,11 @@
     "latitude": "22.049061",
     "longitude": "75.0565446",
     "geocode_display_name": "Anjad, Anjad Tahsil, Barwani, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #72 (3.66 MLD, utilised 1.15, ADB, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #48 (67% complete, Mar-23)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #72 (3.66 MLD, utilised 1.15, ADB, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #48 (67% complete, Mar-23)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found (z15 wide + z17 close on the white grid at 22.0590, 75.0452 - polyhouses/greenhouses, not a plant)."
    }
   },
   {
@@ -597,8 +654,11 @@
     "latitude": "22.2561316",
     "longitude": "76.0309936",
     "geocode_display_name": "Barwaha, SH36, Barwah, Barwaha, Barwaha Tahsil, Khargone, Madhya Pradesh, 451115, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #73 (3.75 MLD, utilised 1.00, ADB, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #47 (39% complete, Mar-23)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #73 (3.75 MLD, utilised 1.00, ADB, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #47 (39% complete, Mar-23)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: place pin \"Willmer Sewage Treatment Plant\" (22.2311, 76.0451) lands in village housing with no footprint (z17 close + z15 wide)."
    }
   },
   {
@@ -627,8 +687,11 @@
     "latitude": "21.6926813",
     "longitude": "75.0978792",
     "geocode_display_name": "Sendhwa, Sendhwa Tahsil, Barwani, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #74 (8.5 MLD, utilised 5, KFW, compliant flag \u2014 see NOTES); town on the Goi, a Narmada tributary; Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #46 (38% complete, Dec-24)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #74 (8.5 MLD, utilised 5, KFW, compliant flag — see NOTES); town on the Goi, a Narmada tributary; Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #46 (38% complete, Dec-24)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in z15 wide frame (site given as \"Village Semalia\")."
    }
   },
   {
@@ -657,8 +720,11 @@
     "latitude": "22.934556",
     "longitude": "79.0867849",
     "geocode_display_name": "Narsinghpur, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #75 (6.25 MLD, utilised 1, KFW, compliant flag \u2014 see NOTES); NGT order, OA 71/2023(CZ), 02/12/2024 (India Environment Portal summary) (Narsinghpur work 85.50% complete, Dec 2024); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #43 (7.75 MLD at Dedwara in Dec 2022 \u2014 split changed, total still 9.0 \u2014 see NOTES)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #75 (6.25 MLD, utilised 1, KFW, compliant flag — see NOTES); NGT order, OA 71/2023(CZ), 02/12/2024 (India Environment Portal summary) (Narsinghpur work 85.50% complete, Dec 2024); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #43 (7.75 MLD at Dedwara in Dec 2022 — split changed, total still 9.0 — see NOTES)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found (2 z15 wide frames + z17 close on candidate 22.9323, 79.0464 - fields and a long shed). FLAG: file centroid 22.9346, 79.0868 sits in fields ~3 km east of the real town (~22.938, 79.064); coordinates left untouched per protocol."
    }
   },
   {
@@ -687,8 +753,11 @@
     "latitude": "22.934556",
     "longitude": "79.0867849",
     "geocode_display_name": "Narsinghpur, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #76 (2.75 MLD, utilised 1, KFW, compliant flag \u2014 see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #44 (1.25 MLD at Naktua in Dec 2022 \u2014 split changed, total still 9.0 \u2014 see NOTES)",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #76 (2.75 MLD, utilised 1, KFW, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #44 (1.25 MLD at Naktua in Dec 2022 — split changed, total still 9.0 — see NOTES)",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found (2 z15 wide frames + z17 close on candidate 22.9323, 79.0464 - fields and a long shed). FLAG: file centroid 22.9346, 79.0868 sits in fields ~3 km east of the real town (~22.938, 79.064); coordinates left untouched per protocol."
    }
   },
   {
@@ -717,8 +786,11 @@
     "latitude": "21.878069",
     "longitude": "73.5039695",
     "geocode_display_name": "Rajpipla, SH64, Rajpipla, Nandod Taluka, Narmada, Gujarat, 393145, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Jan 2026 (NMCG) Annexure-I(A) #41 (5.5 MLD, utilised 3.48, Compliance flag \u2014 see NOTES)",
-    "as_of": "2026-01"
+    "source": "Gujarat MPR in NGT OA 673/2018, Jan 2026 (NMCG) Annexure-I(A) #41 (5.5 MLD, utilised 3.48, Compliance flag — see NOTES)",
+    "as_of": "2026-01",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in z15 wide frame over the town."
    }
   },
   {
@@ -726,8 +798,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.9945103,
-     21.6293206
+     73.0039,
+     21.615
     ]
    },
    "properties": {
@@ -743,12 +815,15 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "21.6293206",
-    "longitude": "72.9945103",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "21.6150",
+    "longitude": "73.0039",
     "geocode_display_name": "Ankleshwar, Ankleshwar Taluka, Bharuch, Gujarat, 393001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Jan 2026 (NMCG) Annexure-I(A) #42 (22.5 MLD, utilised 7.0, Compliance flag \u2014 see NOTES)",
-    "as_of": "2026-01"
+    "source": "Gujarat MPR in NGT OA 673/2018, Jan 2026 (NMCG) Annexure-I(A) #42 (22.5 MLD, utilised 7.0, Compliance flag — see NOTES)",
+    "as_of": "2026-01",
+    "coord_source": "Esri World Imagery + Google Maps place data, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Treatment campus on the GIDC southern fringe by a lake/nala: 4 large round clarifiers (~35 m dia) + rectangular aeration basins, ~4.5 ha. Smaller adjacent facility with 2-3 smaller round tanks (~21.6157, 73.0015) not separately attributable. Caveat: a CETP identity cannot be fully excluded from imagery alone, but the known industrial plants are located elsewhere (Narmada Clean Tech FETP ~30 ha at 21.6184, 72.9871; BEIL TSDF far east at 73.046-73.052 E; Enviro Technology CETP Plot 2413/14; Panoli CETP in Panoli) and the NGT record confirms the Notified Area Authority operates a municipal STP in Ankleshwar."
    }
   },
   {
@@ -777,8 +852,11 @@
     "latitude": "21.7080427",
     "longitude": "72.9956936",
     "geocode_display_name": "Bharuch, Bharuch Taluka, Bharuch, Gujarat, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Jan 2026 (NMCG) Annexure-I(A) #45 (29.32 MLD, utilised 15.0, Non-Compliance (AR not within norms, action under process) flag \u2014 see NOTES)",
-    "as_of": "2026-01"
+    "source": "Gujarat MPR in NGT OA 673/2018, Jan 2026 (NMCG) Annexure-I(A) #45 (29.32 MLD, utilised 15.0, Non-Compliance (AR not within norms, action under process) flag — see NOTES)",
+    "as_of": "2026-01",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: place pin \"Sewage treatment plant\" (21.6916, 72.9695) lands on a small compound (~60x50 m) with 2-3 dark rectangular basins beside a lake - far too small for 29.32 MLD, likely a pumping station; no larger footprint in z15 wide / z16 frames. NGT affidavit OA 103/2025 confirms a 29.30 MLD STP (SJMMSVY/AMRUT, Maktampur Outgrowth)."
    }
   },
   {
@@ -807,8 +885,11 @@
     "latitude": "22.0523055",
     "longitude": "73.1216703",
     "geocode_display_name": "Karjan, Karjan Taluka, Vadodara, Gujarat, 391200, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Jan 2026 (NMCG) Annexure-I(A) #206 (5.2 MLD, utilised 5.2, Compliance flag \u2014 see NOTES); town on the Karjan, a Narmada tributary",
-    "as_of": "2026-01"
+    "source": "Gujarat MPR in NGT OA 673/2018, Jan 2026 (NMCG) Annexure-I(A) #206 (5.2 MLD, utilised 5.2, Compliance flag — see NOTES); town on the Karjan, a Narmada tributary",
+    "as_of": "2026-01",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in z15 wide frame over the town."
    }
   },
   {
@@ -837,8 +918,11 @@
     "latitude": "22.1336175",
     "longitude": "73.4201004",
     "geocode_display_name": "Dabhoi, Dabhoi Taluka, Vadodara, Gujarat, 391110, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Jan 2026 (NMCG) Annexure-I(A) #207 (8.96 MLD, utilised 6.9, Non-Compliance (AR not within norms, action under process) flag \u2014 see NOTES)",
-    "as_of": "2026-01"
+    "source": "Gujarat MPR in NGT OA 673/2018, Jan 2026 (NMCG) Annexure-I(A) #207 (8.96 MLD, utilised 6.9, Non-Compliance (AR not within norms, action under process) flag — see NOTES)",
+    "as_of": "2026-01",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found (z15 wide + z17 close on candidate 22.1291, 73.4187 - a pond/WTP with cylindrical tanks, not an STP)."
    }
   },
   {
@@ -867,8 +951,11 @@
     "latitude": "22.0523055",
     "longitude": "73.1216703",
     "geocode_display_name": "Karjan, Karjan Taluka, Vadodara, Gujarat, 391200, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Jan 2026 (NMCG) Annexure-I(A) #208 (0.76 MLD, utilised 0.42, Compliance flag \u2014 see NOTES); town on the Karjan, a Narmada tributary",
-    "as_of": "2026-01"
+    "source": "Gujarat MPR in NGT OA 673/2018, Jan 2026 (NMCG) Annexure-I(A) #208 (0.76 MLD, utilised 0.42, Compliance flag — see NOTES); town on the Karjan, a Narmada tributary",
+    "as_of": "2026-01",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
   },
   {
@@ -897,8 +984,11 @@
     "latitude": "21.5141622",
     "longitude": "74.5405513",
     "geocode_display_name": "Nandurbar, Maharashtra, India",
-    "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021 sec 4.19, Maharashtra annexure #92 (Nandurbar Municipal Council, Nov-2018, 17.5 MLD, utilised 9.3, SBR, Comply flag \u2014 see NOTES); the only Maharashtra STP in the basin found in any source read",
-    "as_of": "2021-03"
+    "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021 sec 4.19, Maharashtra annexure #92 (Nandurbar Municipal Council, Nov-2018, 17.5 MLD, utilised 9.3, SBR, Comply flag — see NOTES); the only Maharashtra STP in the basin found in any source read",
+    "as_of": "2021-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found (2 z15 wide frames over the real town and its northern outskirts). FLAG: file centroid 21.5142, 74.5406 is ~30 km from the real town (~21.37, 74.24); coordinates left untouched per protocol."
    }
   },
   {
@@ -927,8 +1017,11 @@
     "latitude": "23.2230231",
     "longitude": "79.9825642",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #14 (50 MLD, utilised 15.50, compliant flag); ABSENT from Madhya Pradesh MPR in NGT OA 673/2018, Nov 2025 (NMCG) and Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I \u2014 current status unresolved, see NOTES; Madhya Pradesh MPR in NGT OA 673/2018, Dec 2021 (NMCG) Annexure-I #15 (utilised 7.00); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Jabalpur operational 50.55 MLD = Kathonda 50 + Gwarighat 0.55)",
-    "as_of": "2022-12"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #14 (50 MLD, utilised 15.50, compliant flag); ABSENT from Madhya Pradesh MPR in NGT OA 673/2018, Nov 2025 (NMCG) and Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I — current status unresolved, see NOTES; Madhya Pradesh MPR in NGT OA 673/2018, Dec 2021 (NMCG) Annexure-I #15 (utilised 7.00); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Jabalpur operational 50.55 MLD = Kathonda 50 + Gwarighat 0.55)",
+    "as_of": "2022-12",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: NGT/MPPCB reply OA 625/2024 confirms the 50 MLD WSP is NOT operational - inlet diverted into the 32 MLD STP, \"both in one location\" at Kathonda village; same search as STP-NAR-003 found no WSP pond system. Kept as a legacy row (vanishes from Nov 2025 + Mar 2026 MPRs - see NOTES)."
    }
   },
   {
@@ -957,8 +1050,11 @@
     "latitude": "23.2230231",
     "longitude": "79.9825642",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #16 (0.5 MLD, utilised 1.43 \u2014 utilised exceeds capacity, see NOTES, compliant flag); ABSENT from Madhya Pradesh MPR in NGT OA 673/2018, Nov 2025 (NMCG) and Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I \u2014 current status unresolved, see NOTES; a 2026 NGT-hearing report lists Gulao Talab among 4 non-functional Jabalpur STPs \u2014 see NOTES",
-    "as_of": "2022-12"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #16 (0.5 MLD, utilised 1.43 — utilised exceeds capacity, see NOTES, compliant flag); ABSENT from Madhya Pradesh MPR in NGT OA 673/2018, Nov 2025 (NMCG) and Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I — current status unresolved, see NOTES; a 2026 NGT-hearing report lists Gulao Talab among 4 non-functional Jabalpur STPs — see NOTES",
+    "as_of": "2022-12",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
   },
   {
@@ -987,8 +1083,11 @@
     "latitude": "22.6871074",
     "longitude": "80.5816341",
     "geocode_display_name": "Mandla, Madhya Pradesh, India",
-    "source": "NGT order, OA 71/2023(CZ), 01/09/2025 (indiankanoon; town table as reported in the order) (Mandla: '1 STP of 0.5 not working', untreated sewage discharge, court case filed against CMO/Nagar Palika Mandla); capacity from Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #17 (0.5 MLD, utilised 0.37, compliant flag); ABSENT from Madhya Pradesh MPR in NGT OA 673/2018, Nov 2025 (NMCG) and Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I \u2014 see NOTES",
-    "as_of": "2025-09"
+    "source": "NGT order, OA 71/2023(CZ), 01/09/2025 (indiankanoon; town table as reported in the order) (Mandla: '1 STP of 0.5 not working', untreated sewage discharge, court case filed against CMO/Nagar Palika Mandla); capacity from Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #17 (0.5 MLD, utilised 0.37, compliant flag); ABSENT from Madhya Pradesh MPR in NGT OA 673/2018, Nov 2025 (NMCG) and Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I — see NOTES",
+    "as_of": "2025-09",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
   },
   {
@@ -1018,7 +1117,10 @@
     "longitude": "76.9829183",
     "geocode_display_name": "Nemawar, Khategaon Tahsil, Dewas, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II under-trial table (1 MLD, KFW)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
   },
   {
@@ -1048,7 +1150,10 @@
     "longitude": "80.8846924",
     "geocode_display_name": "Dindori, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II under-trial table (3.85 MLD, Vishesh Nidhi); NGT order, OA 71/2023(CZ), 02/12/2024 (India Environment Portal summary) (Dindori 90% complete; Mandla 76.79% complete, Dec 2024)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under trial; no footprint found in z15 wide frame. FLAG: file centroid 22.9071, 80.8847 is ~9 km east of the real town (~22.94, 80.79), which lies outside the frame; coordinates left untouched per protocol."
    }
   },
   {
@@ -1078,7 +1183,10 @@
     "longitude": "80.5816341",
     "geocode_display_name": "Mandla, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II under-trial table (7.75 MLD, KFW); NGT order, OA 71/2023(CZ), 02/12/2024 (India Environment Portal summary) (Dindori 90% complete; Mandla 76.79% complete, Dec 2024)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under trial; town covered in z15 wide frame at the real town (22.60, 80.37) - no STP footprint or construction compound found in town or on its fringes. FLAG: file centroid 22.6871, 80.5816 is ~20 km east of the real town; coordinates left untouched per protocol."
    }
   },
   {
@@ -1108,7 +1216,10 @@
     "longitude": "77.2738024",
     "geocode_display_name": "nasrullaganj bus tand, Nasrullahganj, Nasrullaganj Tahsil, Sehore, Madhya Pradesh, 466331, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II under-trial table (4.2 MLD, World Bank)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under trial; town covered in z15 wide frame - no footprint found."
    }
   },
   {
@@ -1138,7 +1249,10 @@
     "longitude": "79.9825642",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #14 (5 MLD, 2% complete, land issue, AMRUT 1.0); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-III #7 (proposed, under design & drawing approval, Dec 2022)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction, 2% progress with a land issue; nothing built - no frames spent."
    }
   },
   {
@@ -1167,8 +1281,11 @@
     "latitude": "22.177435",
     "longitude": "75.5873514",
     "geocode_display_name": "Maheshwar, Maheshwar Tahsil, Khargone, Madhya Pradesh, 451224, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #15 (4.19 MLD, 48% complete, contract terminated 06.09.2024, bidding for rest of work, Dec-27, World Bank); capacity was 4.91 MLD in Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #24 (47%, Jun-23) \u2014 see NOTES",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #15 (4.19 MLD, 48% complete, contract terminated 06.09.2024, bidding for rest of work, Dec-27, World Bank); capacity was 4.91 MLD in Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #24 (47%, Jun-23) — see NOTES",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction, contract terminated; town covered in z15 wide frame (on the Narmada) - no construction footprint found."
    }
   },
   {
@@ -1198,7 +1315,10 @@
     "longitude": "75.6565001",
     "geocode_display_name": "Mandleshwar, Maheshwar Tahsil, Khargone, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #17 (3 MLD, 74% complete, Mar-26, Vishesh Nidhi); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #34 (66%, Jun-23)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction; town covered in z15 wide frame (on the Narmada) - no construction footprint found."
    }
   },
   {
@@ -1227,8 +1347,11 @@
     "latitude": "22.6002833",
     "longitude": "77.9269848",
     "geocode_display_name": "Narmadapuram, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #19 (21 MLD, 43.58% complete, Jun-26, KFW); NGT order, OA 71/2023(CZ), 02/12/2024 (India Environment Portal summary) (only 25% complete Dec 2024, contractor stopped work 14/07/2022; NGT directed completion + functional by 31/12/2025 \u2014 deadline passed, see NOTES); town renamed Narmadapuram",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #19 (21 MLD, 43.58% complete, Jun-26, KFW); NGT order, OA 71/2023(CZ), 02/12/2024 (India Environment Portal summary) (only 25% complete Dec 2024, contractor stopped work 14/07/2022; NGT directed completion + functional by 31/12/2025 — deadline passed, see NOTES); town renamed Narmadapuram",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction, 43.58%; two z15 wide frames (file centroid, then nominal town coordinates 22.597, 77.727) show fields, villages and the railway only - no construction footprint. FLAG: file centroid 22.6003, 77.9270 is ~20 km east of the real town; NGT deadline 31/12/2025 already missed (see NOTES). Coordinates left untouched per protocol."
    }
   },
   {
@@ -1257,8 +1380,11 @@
     "latitude": "22.6871074",
     "longitude": "80.5816341",
     "geocode_display_name": "Mandla, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #20 (1.75 MLD, 93.11% complete, Apr-26, KFW); NGT order, OA 71/2023(CZ), 01/09/2025 (indiankanoon; town table as reported in the order) also reports a '2 MLD' Mandla plant (Ranrejghat) under construction \u2014 see NOTES",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #20 (1.75 MLD, 93.11% complete, Apr-26, KFW); NGT order, OA 71/2023(CZ), 01/09/2025 (indiankanoon; town table as reported in the order) also reports a '2 MLD' Mandla plant (Ranrejghat) under construction — see NOTES",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction, 93.11% complete; town covered in z15 wide frame at the real town (22.60, 80.37) - no STP footprint found. Probably the same plant as the \"2 MLD Ranrejghat\" in older MPRs (see NOTES). FLAG: file centroid is ~20 km east of the real town; coordinates left untouched per protocol."
    }
   },
   {
@@ -1288,7 +1414,10 @@
     "longitude": "74.8915957",
     "geocode_display_name": "Barwani, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #21 (9 MLD, 87.49% complete, Jun-26, KFW); town also spelled Barwani; Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #45 (38%, Dec-24)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction, 87.49% complete; two z15 wide frames (file centroid, then nominal town coordinates 21.91, 74.90) show the Narmada and small riverside settlements only - no construction footprint. FLAG: file centroid 21.7514, 74.8916 is ~14 km south of the real town; coordinates left untouched per protocol."
    }
   },
   {
@@ -1318,7 +1447,10 @@
     "longitude": "76.0737911",
     "geocode_display_name": "Sanawad, SH36A, Sanawad, Bhogawan, Sanawad Tahsil, Khargone, Madhya Pradesh, 451111, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #22 (5.58 MLD, 42% complete, ADB loan period ended 31.12.2024, contract foreclosed, bidding for balance work); town also spelled Sanawad; Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #50 (3% complete, Aug-23)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction, contract foreclosed; town covered in z15 wide frame - no construction footprint found."
    }
   },
   {
@@ -1347,8 +1479,11 @@
     "latitude": "22.2012828",
     "longitude": "75.4768679",
     "geocode_display_name": "Dhamnod, Dharampuri Tahsil, Dhar, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #27 (6.68 MLD, 69% complete, Aug-26, ADB); capacity was 6.8 MLD in Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-III #5 (proposed, bids under technical evaluation) \u2014 see NOTES",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #27 (6.68 MLD, 69% complete, Aug-26, ADB); capacity was 6.8 MLD in Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-III #5 (proposed, bids under technical evaluation) — see NOTES",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction; town covered in z15 wide frame - no construction footprint found."
    }
   },
   {
@@ -1378,7 +1513,10 @@
     "longitude": "77.1179173",
     "geocode_display_name": "Harda, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #175 (8 MLD, 5% complete, Dec-27, SBM 2.0)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction, 5% progress; z15 wide frame at the file centroid shows fields and villages only - no footprint. FLAG: file centroid 22.2428, 77.1179 is ~12 km south of the real town (~22.35, 77.09); coordinates left untouched per protocol."
    }
   },
   {
@@ -1408,7 +1546,10 @@
     "longitude": "76.5675344",
     "geocode_display_name": "Khandwa, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #225 (24 MLD, 8% complete, Jul-27, AMRUT 2.0)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction, 8% progress; town covered in z15 wide frame at the real town (21.83, 76.36) - no footprint; at 8% only earthworks would exist. FLAG: file centroid 21.9770, 76.5675 is ~20 km NE of the real town; coordinates left untouched per protocol."
    }
   },
   {
@@ -1438,7 +1579,10 @@
     "longitude": "76.5675344",
     "geocode_display_name": "Khandwa, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #226 (12 MLD, 7% complete, Jul-27, AMRUT 2.0)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction, 7% progress; town covered in z15 wide frame at the real town (21.83, 76.36) - no footprint; at 7% only earthworks would exist. FLAG: file centroid 21.9770, 76.5675 is ~20 km NE of the real town; coordinates left untouched per protocol."
    }
   },
   {
@@ -1468,7 +1612,10 @@
     "longitude": "80.093248",
     "geocode_display_name": "Sihora, Sihora Tahsil, Jabalpur, Madhya Pradesh, 483225, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #193 (4 MLD, 0% complete, Dec-27, SBM 2.0); town on the Hiran, a Narmada tributary",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction, 0% progress; nothing built - town covered in z15 wide frame, no footprint."
    }
   },
   {
@@ -1497,8 +1644,11 @@
     "latitude": "22.2012828",
     "longitude": "75.4768679",
     "geocode_display_name": "Dhamnod, Dharampuri Tahsil, Dhar, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #189 (0.55 MLD, 0% complete, Dec-27, SBM 2.0); listed as 'Dhamnod_R' \u2014 a second, small SBM 2.0 plant for Dhamnod, distinct from the 6.68 MLD ADB plant",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #189 (0.55 MLD, 0% complete, Dec-27, SBM 2.0); listed as 'Dhamnod_R' — a second, small SBM 2.0 plant for Dhamnod, distinct from the 6.68 MLD ADB plant",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: <=1 MLD packaged unit, under construction at 0%; no distinct footprint identifiable on satellite."
    }
   },
   {
@@ -1527,8 +1677,11 @@
     "latitude": "21.6293206",
     "longitude": "72.9945103",
     "geocode_display_name": "Ankleshwar, Ankleshwar Taluka, Bharuch, Gujarat, 393001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Jan 2026 (NMCG) action-plan table p.10 (14 MLD STP, Ankleshwar Nagar Palika, Amalakhadi PRS, 78% complete, revised timeline 31/07/2024, Gujarat Urban Development Mission; bank guarantee Rs 8.9 cr submitted \u2014 NOT a sanctioned cost, see stp_budgets_NOTES.md) and RCM table #41 (14.00 MLD, 96%, target 31/03/2026); two tables disagree on progress \u2014 see NOTES",
-    "as_of": "2026-01"
+    "source": "Gujarat MPR in NGT OA 673/2018, Jan 2026 (NMCG) action-plan table p.10 (14 MLD STP, Ankleshwar Nagar Palika, Amalakhadi PRS, 78% complete, revised timeline 31/07/2024, Gujarat Urban Development Mission; bank guarantee Rs 8.9 cr submitted — NOT a sanctioned cost, see stp_budgets_NOTES.md) and RCM table #41 (14.00 MLD, 96%, target 31/03/2026); two tables disagree on progress — see NOTES",
+    "as_of": "2026-01",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction; no construction footprint identified in the Ankleshwar search (z15 wide + z17 close frames over GIDC and the southern fringe). Progress figures disagree across Gujarat tables (78% vs 96% - see NOTES)."
    }
   },
   {
@@ -1557,8 +1710,11 @@
     "latitude": "23.2230231",
     "longitude": "79.9825642",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-III #2 (Jabalpur, 11 STPs, 124 MLD combined, tender in progress, AMRUT 2.0); this one row represents 11 physical plants \u2014 see NOTES",
-    "as_of": "2026-03"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-III #2 (Jabalpur, 11 STPs, 124 MLD combined, tender in progress, AMRUT 2.0); this one row represents 11 physical plants — see NOTES",
+    "as_of": "2026-03",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed (tender in progress; one row = 11 physical plants); nothing built - no frames spent."
    }
   }
  ]

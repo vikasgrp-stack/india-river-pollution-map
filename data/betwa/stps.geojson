@@ -21,7 +21,10 @@
     "longitude": "77.8063184",
     "geocode_display_name": "Vidisha, Vidisha NagarTahsil, Vidisha, Madhya Pradesh, 464001, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-I 'Details of Operational STPs in the State' #68 (Vidisha (M)-Haripur Peria Nalla, 22.25 MLD, utilised 11.2 MLD, reuse 4.48 MLD, Amrut 1.0, Operational, Compliant); MPPCB Action Plan for Rejuvenation of River Betwa (Mandideep to Vidisha) §V (the 22.25 MLD scheme is 3 STPs of 7.75 + 7.75 + 6.75 MLD, work in progress, completion Apr 2019 — see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Madhya Pradesh annexure (Vidisha (M) Work in progress 22.25 MLD, utilised 0 — superseded status and utilisation, see NOTES; a separate Vidisha (M) 7.2 MLD Operational plant in CPCB 2021 does not appear in the Jul 2026 MPR — see NOTES)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no treatment footprint found in satellite search around Vidisha (2 z15 wide frames + z17 close frame on the NE candidate, which proved to be a ploughed field); no place pin and no published site description beyond \"Haripur Peria Nalla\" in the MPR. The row covers 3 plants of 7.75 + 7.75 + 6.75 MLD, so a found campus would still need attribution across 3 sites."
    },
    "geometry": {
     "type": "Point",
@@ -51,7 +54,10 @@
     "longitude": "77.7360676",
     "geocode_display_name": "Sanchi, Vidisha Road, Sanchi, Raisen Tahsil, Raisen, Madhya Pradesh, 464661, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II 'Details of Under Construction STPs in the State' #48 (Sanchi, 2.1 MLD, 1 STP, 5% physical progress in July, Work in progress, completion Jan-28, ADB)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction (5% physical progress, Jul 2026); no construction footprint visible in z15 wide frame over Sanchi town."
    },
    "geometry": {
     "type": "Point",
@@ -81,7 +87,10 @@
     "longitude": "78.3309666",
     "geocode_display_name": "Khurai, SH62, Khurai, Karampur, Khurai Tahsil, Sagar, Madhya Pradesh, 470117, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II 'Details of Under Construction STPs in the State' #50 (Khurai, 10 MLD, 1 STP, 73% physical progress in July, Work in progress, completion Mar-28, ADB)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: under construction (73% physical progress, Jul 2026); no construction footprint found in 2 z15 wide frames over Khurai town and its SW outskirts; the only place lead is a water treatment plant pin (24.0344, 78.3139), a different facility."
    },
    "geometry": {
     "type": "Point",
@@ -111,7 +120,10 @@
     "longitude": "78.1851809",
     "geocode_display_name": "Bina Junction, SH61, Pali, Kirbida, Bina Tahsil, Sagar, Madhya Pradesh, 470113, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III 'Details of Proposed STPs in the State' #107 (BINA ETAWA, 1 STP, 8 MLD, DPR Prepared, SBM 2.0); Bina town is on the Bina River, a Betwa tributary — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (DPR Prepared); nothing built, no footprint to find."
    },
    "geometry": {
     "type": "Point",
@@ -141,7 +153,10 @@
     "longitude": "77.9446199",
     "geocode_display_name": "Ganj Basoda, Nehru Chowk Galla Mandi Road, Betoli, Basoda, Basoda Tahsil, Vidisha, Madhya Pradesh, 464221, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III 'Details of Proposed STPs in the State' #23 (GANJBASODA, 1 STP, 9.5 MLD, DPR Approved By SLTC, SBM 2.0); the Betwa flows at the west end of Ganj Basoda — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (DPR Approved By SLTC); nothing built, no footprint to find."
    },
    "geometry": {
     "type": "Point",
@@ -171,7 +186,10 @@
     "longitude": "78.0408203",
     "geocode_display_name": "Kurwai, Kurwai Tahsil, Vidisha, Madhya Pradesh, 464224, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #103 (Kurwai (NP), 1.25 MLD, 1 STP, 0% physical progress, Work Order Issued, completion Sep-27, SBM 2.0); classified 'proposed' — SBM 2.0 Work Order Issued entry, see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (SBM 2.0, Work Order Issued, 0% progress); nothing built, no footprint to find."
    },
    "geometry": {
     "type": "Point",
@@ -201,7 +219,10 @@
     "longitude": "78.8327338",
     "geocode_display_name": "Kotwali City Tikamgarh, NH539, Tikamgarh, Tikamgarh Tahsil, Tikamgarh, Madhya Pradesh, 472001, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III 'Details of Proposed STPs in the State' #109 (TIKAMGARH, 3 STPs of 2, 4.1 and 4.4 MLD, 10.5 MLD total, DPR Approved By SLTC, SBM 2.0); Tikamgarh town is on the Jamni River, a Betwa tributary — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (DPR Approved By SLTC); nothing built, no footprint to find."
    },
    "geometry": {
     "type": "Point",
@@ -231,7 +252,10 @@
     "longitude": "78.8327338",
     "geocode_display_name": "Kotwali City Tikamgarh, NH539, Tikamgarh, Tikamgarh Tahsil, Tikamgarh, Madhya Pradesh, 472001, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #109 (TIKAMGARH, 3 STPs of 2, 4.1 and 4.4 MLD, 10.5 MLD total, DPR Approved By SLTC, SBM 2.0); Tikamgarh town is on the Jamni River, a Betwa tributary — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (DPR Approved By SLTC); nothing built, no footprint to find."
    },
    "geometry": {
     "type": "Point",
@@ -261,7 +285,10 @@
     "longitude": "78.8327338",
     "geocode_display_name": "Kotwali City Tikamgarh, NH539, Tikamgarh, Tikamgarh Tahsil, Tikamgarh, Madhya Pradesh, 472001, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #109 (TIKAMGARH, 3 STPs of 2, 4.1 and 4.4 MLD, 10.5 MLD total, DPR Approved By SLTC, SBM 2.0); Tikamgarh town is on the Jamni River, a Betwa tributary — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (DPR Approved By SLTC); nothing built, no footprint to find."
    },
    "geometry": {
     "type": "Point",
@@ -291,7 +318,10 @@
     "longitude": "78.6402465",
     "geocode_display_name": "Orchha, Orchha Tahsil, Niwari, Madhya Pradesh, 472246, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III 'Details of Proposed STPs in the State' #131 (Orchha (NP), 1 STP, 1.5 MLD, DPR Prepared, SBM 2.0); Orchha is on the bank of the Betwa — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (DPR Prepared); nothing built, no footprint to find."
    },
    "geometry": {
     "type": "Point",
@@ -321,7 +351,10 @@
     "longitude": "79.0689046",
     "geocode_display_name": "Baldeogarh, Baldeogarh Tahsil, Tikamgarh, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III 'Details of Proposed STPs in the State' #134 (Baldeogarh (NP), 1 STP, 1 MLD, DPR Approved By SLTC, SBM 2.0 — the table's cumulative-capacity column shows 0.9 for this row, an apparent error; the 1 MLD plant capacity is used, see NOTES); Baldeogarh block falls in the Ur River watershed (Ur → Dhasan → Betwa) — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed 1 MLD plant; <=1 MLD packaged unit, no distinct footprint identifiable on satellite even if built."
    },
    "geometry": {
     "type": "Point",
@@ -351,7 +384,10 @@
     "longitude": "77.5114296",
     "geocode_display_name": "Mandideep, NH46, Mandideep, Goharganj Tahsil, Raisen, Madhya Pradesh, 462046, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III 'Details of Proposed STPs in the State' #52 (Mandideep, 5 STPs of 8, 1.4, 0.2, 0.1 and 0.3 MLD, 10 MLD total, DPR Approved By SLTC, SBM 2.0); MPPCB Action Plan for Rejuvenation of River Betwa (Mandideep to Vidisha) §V (2019: no STP at Mandideep; integrated scheme forwarded to MPUDC, ADB-funded, approval awaited — see NOTES)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (DPR Approved By SLTC); nothing built, no footprint to find."
    },
    "geometry": {
     "type": "Point",
@@ -381,7 +417,10 @@
     "longitude": "77.5114296",
     "geocode_display_name": "Mandideep, NH46, Mandideep, Goharganj Tahsil, Raisen, Madhya Pradesh, 462046, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #52 (Mandideep, 5 STPs of 8, 1.4, 0.2, 0.1 and 0.3 MLD, 10 MLD total, DPR Approved By SLTC, SBM 2.0)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (DPR Approved By SLTC); nothing built, no footprint to find."
    },
    "geometry": {
     "type": "Point",
@@ -411,7 +450,10 @@
     "longitude": "77.5114296",
     "geocode_display_name": "Mandideep, NH46, Mandideep, Goharganj Tahsil, Raisen, Madhya Pradesh, 462046, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #52 (Mandideep, 5 STPs of 8, 1.4, 0.2, 0.1 and 0.3 MLD, 10 MLD total, DPR Approved By SLTC, SBM 2.0)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed 0.2 MLD plant; <=1 MLD packaged unit, no distinct footprint identifiable on satellite even if built."
    },
    "geometry": {
     "type": "Point",
@@ -441,7 +483,10 @@
     "longitude": "77.5114296",
     "geocode_display_name": "Mandideep, NH46, Mandideep, Goharganj Tahsil, Raisen, Madhya Pradesh, 462046, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #52 (Mandideep, 5 STPs of 8, 1.4, 0.2, 0.1 and 0.3 MLD, 10 MLD total, DPR Approved By SLTC, SBM 2.0)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed 0.1 MLD plant; <=1 MLD packaged unit, no distinct footprint identifiable on satellite even if built."
    },
    "geometry": {
     "type": "Point",
@@ -471,7 +516,10 @@
     "longitude": "77.5114296",
     "geocode_display_name": "Mandideep, NH46, Mandideep, Goharganj Tahsil, Raisen, Madhya Pradesh, 462046, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-III #52 (Mandideep, 5 STPs of 8, 1.4, 0.2, 0.1 and 0.3 MLD, 10 MLD total, DPR Approved By SLTC, SBM 2.0)",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed 0.3 MLD plant; <=1 MLD packaged unit, no distinct footprint identifiable on satellite even if built."
    },
    "geometry": {
     "type": "Point",
@@ -501,7 +549,10 @@
     "longitude": "78.3500548",
     "geocode_display_name": "Begamganj, Begamganj Tahsil, Raisen, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #208 (BEGUMGANJ, 3.5 MLD, 1 STP, 28% physical progress, Work Started, completion Sep-27, SBM 2.0); classified 'proposed' — SBM 2.0 Work Started entry, see NOTES; Begumganj is a Bina River town (Bina → Betwa) — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (SBM 2.0, Work Started, 28% progress); nothing built at plant site, no footprint to find."
    },
    "geometry": {
     "type": "Point",
@@ -531,7 +582,10 @@
     "longitude": "78.3986974",
     "geocode_display_name": "Rahatgarh, Rahatgarh Tahsil, Sagar, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #195 (RAHATGARH, 3.75 MLD, 1 STP, 0% physical progress, Work Order Issued, completion Sep-27, SBM 2.0); classified 'proposed' — SBM 2.0 Work Order Issued entry, see NOTES; Rahatgarh is a Bina River town (Bina → Betwa) — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (SBM 2.0, Work Order Issued, 0% progress); nothing built, no footprint to find."
    },
    "geometry": {
     "type": "Point",
@@ -561,7 +615,10 @@
     "longitude": "78.2212624",
     "geocode_display_name": "Gairatganj, Gairatganj Tahsil, Raisen, Madhya Pradesh, 464884, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — Annexure-II #288 (Gairatganj (NP), 0.9 MLD, 1 STP, 0% physical progress, Work Order Issued, completion Dec-27, SBM 2.0); classified 'proposed' — SBM 2.0 Work Order Issued entry, see NOTES; Gairatganj is a Bina River town (Bina → Betwa) — see NOTES",
-    "as_of": "2026-07"
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed 0.9 MLD plant (SBM 2.0, Work Order Issued, 0% progress); <=1 MLD packaged unit, no distinct footprint identifiable on satellite even if built."
    },
    "geometry": {
     "type": "Point",
@@ -591,7 +648,10 @@
     "longitude": "78.5788469",
     "geocode_display_name": "Government City Hospital Jhansi, Tikamgarh - Jhansi Road, Azad Ganj, Jhansi, Uttar Pradesh, 284002, India",
     "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-1 'Details of existing STPs' #48 (Jhansi, Laxmi Tal, 2021, SBR, 26 MLD, UPJN (Urban)); performance table #52 (Laxmi Tal, 26 MLD installed, 22 MLD utilised, Not-Achieving — a self-reported flag, not a grade, see NOTES); the same MPR's 'Details of under trial STPs' table lists the Jhansi 26 MLD plant as 'commissioned & is Under Trial' (Nagar Nigam Jhansi) and Annexure-1 #142 dates the same 26 MLD plant to 2024 — both recorded as alternates, see NOTES",
-    "as_of": "2024-09"
+    "as_of": "2024-09",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no SBR footprint found in satellite search around Laxmi Tal (2 z15 wide frames + z16 frame south of the lake + z17 close frames on Dadiyapura and the NE compound); documented site is Mauja Dadiyapura / Narayan Bagh, east of Laxmi Tal (UPPCB CTO Apr 2026; CSE 2023 Map 3), but no treatment compound is visible there in the imagery — the plant (operational since Jan 2022) may post-date the imagery or sit inside dense housing with no distinct footprint."
    },
    "geometry": {
     "type": "Point",
@@ -621,7 +681,10 @@
     "longitude": "80.1511000",
     "geocode_display_name": "Hamirpur, Uttar Pradesh, 210301, India",
     "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B (SBM 2.0 proposed STPs) #186 (Hamirpur (NPP), 5.75 MLD, DPR under preparation, approval 06.03.23); Hamirpur is at the Betwa–Yamuna confluence — see NOTES",
-    "as_of": "2024-09"
+    "as_of": "2024-09",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (DPR under preparation); nothing built, no footprint to find."
    },
    "geometry": {
     "type": "Point",
@@ -651,7 +714,10 @@
     "longitude": "79.1171152",
     "geocode_display_name": "Mauranipur, Jhansi, Uttar Pradesh, India",
     "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B (SBM 2.0 proposed STPs) #198 (Mauranipur (NPP), 6.00 MLD, DPR under preparation, approval 06.03.23); the Sukhnai, a tributary of the Dhasan (→ Betwa), flows around Mauranipur — see NOTES",
-    "as_of": "2024-09"
+    "as_of": "2024-09",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (DPR under preparation); nothing built, no footprint to find."
    },
    "geometry": {
     "type": "Point",
@@ -681,7 +747,10 @@
     "longitude": "78.7260646",
     "geocode_display_name": "Baruasagar, Old Jhansi - Mauranipur Road, Barua Sagar, Jhansi, Uttar Pradesh, 284201, India",
     "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B (SBM 2.0 proposed STPs) #196 (Barna Sagar (NP), 2.50 MLD, DPR under preparation, approval 06.03.23 — the MPR spells the town 'Barna Sagar'); Barua Sagar is situated on the bank of the Betwa River — see NOTES",
-    "as_of": "2024-09"
+    "as_of": "2024-09",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (DPR under preparation); nothing built, no footprint to find."
    },
    "geometry": {
     "type": "Point",
@@ -711,7 +780,10 @@
     "longitude": "78.4800526",
     "geocode_display_name": "Talbehat, Lalitpur, Uttar Pradesh, India",
     "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B (SBM 2.0 proposed STPs) #232 (Talbehat (NP), 1.50 MLD, DPR under preparation, approval 06.03.23); Talbehat is surrounded by ridges descending towards the Betwa River valley (Betwa 16.5 km away) — see NOTES",
-    "as_of": "2024-09"
+    "as_of": "2024-09",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: proposed plant (DPR under preparation); nothing built, no footprint to find."
    },
    "geometry": {
     "type": "Point",

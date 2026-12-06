@@ -108,6 +108,62 @@ the nearest town row and the override is recorded here and in `notes`:
 - **Madikeri 4.5 MLD** (under construction) plotted at the **Kushalnagar**
   centroid.
 
+## Coordinates
+
+Before the satellite pass below, all 68 points were **town centroids**
+(`coord_accuracy: "town-centroid"`), geocoded via Nominatim. No plant-site
+coordinates are published for any Cauvery STP; the verified sites below
+come from satellite imagery (plus place pins where noted), not a published
+coordinate. Plants in the same town share a centroid; the site's
+marker-spread logic separates them on the map.
+
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **15 of 68 plants
+are now plotted at their actual sites**
+(`coord_accuracy: "satellite-verified"`, 849.55 of 1,464.19 MLD total;
+13 of 64 operational, 662.55 of 1,266.19 MLD, 52.3% of operational
+capacity). All 15 are MEDIUM confidence: the campus is positively
+identified on satellite imagery, but co-located units within a campus
+are not separately attributable, so each campus's plants share one
+campus-centroid point.
+
+- **V Valley campus, Nayandahalli, Bengaluru (12.9349, 77.5223)** — STP-KA-001 (150 MLD, operational) and STP-KA-039 (150 MLD, under construction). Large campus on the west bank of the Vrishabhavathi: new ASP block with rectangular basins + 4 large round clarifiers (north), older trickling-filter block with round digesters (south-west). Press reports the old 180 MLD plant being replaced by a new 150 MLD plant on the 32-hectare site, with another 150 MLD plant in the vicinity complete/commissioning; the two blocks are not separately attributable.
+- **Doddabele campus, Bengaluru (12.8975, 77.4775)** — STP-KA-003 (40 MLD) and STP-KA-004 (20 MLD). Dark rectangular SBR basins (2x2) + round clarifiers at Doddabele, south of Kengeri near the river; inaugurated Nov 2019.
+- **Kengeri campus, Bengaluru (12.9150, 77.4893)** — STP-KA-005 (60 MLD ASP). Large walled compound on the west bank of the Vrishabhavathi: rectangular ASP basins + 4 large round clarifiers.
+- **Mailsandra campus, Bengaluru (12.9195, 77.4947)** — STP-KA-006 (75 MLD EA). Large compound on the east bank of the Vrishabhavathi, near Global Village tech park: dark rectangular basins + 5 round clarifiers.
+- **Vidyaranyapuram, Mysuru (12.2719, 76.6533)** — STP-KA-012 (67.5 MLD). Large facultative aerated-lagoon complex at the Sewage Farm, adjacent to the solid-waste landfill at the Chamundi foothills; coordinate is the midpoint of the published plant coordinate range (lat 12.270031–12.273681, lon 76.650737–76.655947).
+- **Kesare, Mysuru (12.3516, 76.6647)** — STP-KA-014 (30 MLD). Four large dark-green aerated-lagoon cells (2x2) with aerator spray arms, between the railway and the ring road north of Mysuru.
+- **Kollegala (12.1630, 77.0953)** — STP-KA-033 (9 MLD). Five-cell waste stabilisation pond complex beside the Kollegala–Mulluru Road west of town.
+- **Ukkadam, Coimbatore (10.9835, 76.9732)** — STP-TN-019 (70 MLD SBR). Walled compound with two large rectangular SBR basins; Google Maps place pin lands on the basins.
+- **Nanjundapuram, Coimbatore (10.9872, 77.0023)** — STP-TN-021 (40 MLD). Compact SBR compound on Nanjundapuram Main Rd opposite Parsn Sesh Nestle gate: two dark rectangular tanks; place pin lands on the compound. Caveat: the visible compound is compact for 40 MLD and the 6.24-acre site may extend east.
+- **Panjappur, Tiruchirappalli (10.7521, 78.6603)** — STP-TN-004 (58 MLD) and STP-TN-005 (37 MLD, under trial run). Four huge green waste stabilisation lagoons (2x2, ~223x338 m each, matching the documented size), 7 km south of Trichy on the Madurai highway behind the Panjappur bus terminus; the two trains are not separately attributable; new 100 MLD plant under construction adjacent north-west.
+- **Thanjavur (10.7866, 79.1574)** — STP-TN-001 (28.05 MLD ASP). Round clarifiers + rectangular basins on the south bank of Samudhram Lake at Sirajudheen Nagar, with the 3 MW solar plant panels adjacent; place pin lands on the basins.
+- **Karur (10.9794, 78.0965)** — STP-TN-002 (15 MLD). Three-cell dark lagoon/pond complex at Arasu Colony, north-east Karur; place pin lands on the ponds. The new 35.25 MLD SBR is a separate future build on the same 9-acre land, not yet visible.
+
+Not verified (53 plants — coords left as town centroids, reason in each row's `notes`):
+
+- **Bengaluru:** Nagasandra 20 + 20 (no footprint found in 3 frames at Nellakedaranahalli), Chikkabanavara 5 (no footprint found).
+- **Mysuru:** Rayanakere 60 (no lagoon footprint found in 2 frames west of Mysuru on H.D. Kote Road), Hebbal 8 (no footprint found near Hebbal Lake).
+- **Small Karnataka towns:** Ramanagara 7.56 (plant at Kumbapura village, outside the town frame), Kanakapura 6.29 (plant at Aralalu village), Hassan 10 (plant at Bittagowdanahalli village; 2 frames), Mandya 9.62 + 8.9, Malavalli 5.65 (plant at Gowdagere village), Maddur 6, Hunsur 8 (plant at Kalkunike village), Periyapatna 4.2 (plant at Keernalli village), KR Nagar 1.44 + 1.45 + 2.5 (plants at Kantenahalli/Madhuvinahalli villages; rows stay at the T Narasipura centroid), Nanjangud 8 (plant at Goluru village; factory ETPs in the industrial area would make identity ambiguous), Bannur 3.8 (plant at Chamanahalli village), T Narasipura 5.5, Srirangapatna 5, Holenarasipura 3 (plant at Tattekere Grama village), Belur 5 (plant at Hole Beedhi, no distinct footprint).
+- **Packaged units ≤1 MLD (8):** Maddur 0.5, Nanjangud 0.3, Bannur 0.65 x2 + 0.23 + 0.15, Belur 0.3, Mettur STP-1 0.82 — no distinct footprint identifiable on satellite.
+- **Salem (4):** Vellakuttai 13, Anaimedu 6, Mankuttai 35 (EIA places it at Bodinaickenpatti village, south of the searched frames), Vandipettai 44 (Suramangalam) — no footprint found in 2 frames.
+- **Erode 50.55** (no footprint found; the one close-frame candidate proved to be a brick kiln).
+- **Tiruppur (4):** 15 + 15 expansion, Sarkarperiyapalayam 36, Chinnandipalayam 20 — no footprint found in 2 frames; Tiruppur hosts many textile CETPs, identity would be ambiguous.
+- **Coimbatore:** Ondiputhur 60 (no footprint found in 2 frames; 11-acre plot near the Noyyal not located), Kuruchi & Kuniyamuthur 30.53 (no footprint found in 2 frames).
+- **Other Tamil Nadu towns:** Namakkal 7, Mettur STP-2 1.92 + STP-3 5.45, Kumbakonam 17 (NRCP plant, no pin or published location), Mayiladuthurai 5.85, Sathyamangalam 4.08, Mettupalayam 8.65, Rasipuram 6.96, Perundurai 3.14 — no footprint found in 1 wide frame each.
+- **Under construction (2):** Kushalnagar 6.5 (94–98% complete per MPR, no construction footprint found; plant at Gummankolli village), Madikeri 4.5 (28% complete with land issues per MPR, no construction footprint found; plant at K.Badaga village; row stays at the Kushalnagar centroid).
+
+Flags (data decisions for the user, not fixed in this pass):
+
+- **KR Nagar / Madikeri plotting overrides** (above) are pre-existing and were left as-is per the protocol; the plants are at villages named in the sources, not at the towns they are plotted on.
+- **Trichy double-row question:** two rows (58 MLD operational + 37 MLD under trial run) share one Panjappur campus, and a 30 MLD older lagoon train is also documented at the same site; the three trains are not separately attributable from imagery.
+- **V Valley double-row question:** two 150 MLD rows (operational + under construction) share one Nayandahalli campus; press reports a 150 MLD rebuild plus a second 150 MLD plant in the vicinity, and the campus visibly has two treatment blocks — the blocks are not separately attributable.
+- **Nanjundapuram scale caveat:** the visible tank compound is compact for 40 MLD; the 6.24-acre site may extend east of the compound. Coordinate is at the tank compound.
+- **Karur double-build:** the new 35.25 MLD SBR (tendered Jul 2026) is a separate future build on the same Arasu Colony land as the existing 15 MLD lagoon plant; the existing row stays at the lagoon complex.
+- **utilityradar.com is AI-generated and is never a verification source** (used once as a weak lead for Salem Vellakuttai; its coordinates land in dense housing with no plant footprint).
+
 ## Sources
 
 - Karnataka Monthly Progress Report, Nov 2025 (NGT OA 673/2018), Annexure-1

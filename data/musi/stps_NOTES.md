@@ -74,6 +74,52 @@ capacity and 53.75 MLD utilised; 1,891.46 + 131.80 = 2,023.26 and
   cross-checked with the map geocoder (17.15349, 79.62006). See "Geocoding
   notes" below. Cache: `work/geocode_towns.json`.
 
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **21 of 108 plants
+are now plotted at their actual sites**
+(`coord_accuracy: "satellite-verified"`, 1,658.50 of 1,879.46 MLD
+operational, 88.2% of operational capacity; 1,735.00 MLD all-status
+including 2 under-construction rows). All 21 are MEDIUM confidence:
+the campus is positively identified on satellite imagery, but
+co-located units within a campus are not separately attributable, so
+each campus's plants share one campus-centroid point.
+
+- **Attapur campus (17.3724, 78.4322)** — STP-MUS-004 (51 MLD SBR), STP-MUS-005 (23 MLD SBR), STP-MUS-037 (64 MLD SBR), STP-MUS-050 (40 MLD, under construction). Rectangular SBR basins in two blocks + green ponds + round clarifier on the south bank of the Musi; place pin "50 MLD Sewage Treatment Plant" lands on the centre basin block.
+- **Amberpet campus (17.3837, 78.5343)** — STP-MUS-001 (339 MLD UASB), STP-MUS-036 (212.5 MLD). Very large campus (~500x400 m) on the north bank of the Musi: huge dark facultative lagoon with aerator arms, long parallel gridded UASB reactor channels, dark SBR basins. Attribution by elimination (only other huge Musi campus in this stretch) + published 2015 coord proximity + unit-signature match (339 MLD UASB: 24 reactors + facultative aerated lagoon + polishing pond).
+- **Nagole campus (17.3855, 78.5755)** — STP-MUS-002 (172 MLD UASB), STP-MUS-024 (320 MLD SBR). South bank of the Musi at Nagole village, Uppal: dark lagoon with aerators + gridded UASB reactor blocks + dark SBR basins + round digester; Ramky Nagole place pin lands on the lower SBR block; TSPCB consent places the 320 MLD STP at Nagole village, Uppal Taluk.
+- **Nallacheruvu campus, Uppal (17.3981, 78.5774)** — STP-MUS-003 (30 MLD), STP-MUS-022 (86.5 MLD SBR), STP-MUS-084 (36.5 MLD, under construction). Two dark lagoons with aerators + gridded blocks + dark 2x2 basin block near Nalla Cheruvu lake, Santhi Nagar; bottom strip shows long parallel channels that look like unfinished beds.
+- **Mir Alam campus (17.3381, 78.4494)** — STP-MUS-007 (10 MLD), STP-MUS-026 (41.5 MLD SBR). SE edge of Mir Alam Tank beside the highway: dark rectangular basins + gridded SBR block + round tank; published 2015 coord ~300 m SW, consistent with the same site.
+- **Fathenagar-I campus (17.4558, 78.4522)** — STP-MUS-030 (133 MLD SBR). Beside the Kukatpally nala: two rows of dark rectangular SBR basins + small round tank at the east end; both place pins ("133 Mld Stp"; "STP Fatehnagar") land on the basins.
+- **Pedda Cheruvu campus, Nacharam (17.4237, 78.5506)** — STP-MUS-006 (10 MLD), STP-MUS-021 (17.5 MLD). NW shore of Pedda Cheruvu lake: gridded basin block + two dark rectangular basins + small round tank; TGPCB consent places the 17.5 MLD plant at HMT Nagar Colony, Nacharam.
+- **Ramacheruvu campus, Mallapur (17.4317, 78.5706)** — STP-MUS-038 (30 MLD). Just north of Ramacheruvu lake: 4 dark rectangular basins (2x2) with building, complete-looking (92% complete Aug 2025; trial run in Feb 2026 MPR).
+- **Rainbow Vista campus, Moosapet (17.4672, 78.4056)** — STP-MUS-039 (43.5 MLD). Compact compound (~90x160 m) at the west edge of the Rainbow Vistas Rock Gardens complex, along the adjoining road: 3-4 dark rectangular basins; attribution rests on the location adjoining the complex + the odour-complaint report, and no larger plant was found in the z15/z17 search.
+- **Mullakathuva Cheruvu campus (17.4697, 78.3868)** — STP-MUS-032 (25 MLD). North shore of Mullakathuva Cheruvu: 3-4 dark rectangular basins; place pin lands ~100 m NE in trees.
+- **Necklace Road campus (17.4160, 78.4645)** — STP-MUS-040 (20 MLD). West shore of Hussainsagar Lake: gridded dark basins + round tank + polishing ponds below; published/academia coords match.
+- **Pattigadda campus (17.4375, 78.4785)** — STP-MUS-041 (30 MLD). On the Picket nala north of Hussainsagar: gridded dark basins + large round clarifier + green circular tank + buildings; place pin labels it a "Water Treatment Plant" but the footprint (SBR grid + clarifier) and the Picket-nala 30 MLD STP literature (A2/O BNR plant, est. 2008) match a sewage plant.
+
+Not verified (87 plants — coords left as town centroids, reason in each row's `notes`):
+
+- **Hyderabad lake-side small plants (no footprint found):** Durgam Cheruvu 5 + 7 (published coord lands in the lake), Saroor Nagar 2.5 (published coord in the lake), Langer House 1.2 (published coord in the lake), Safilguda 5.5 (only a small ambiguous 2-cell structure at the lake NW shore), Khajaguda 7 + Nanakramguda 4.5 (Gachibowli lakes), Patel Cheruvu 2.5, Noor Mohammad Kunta 4, Gopanapally 4.5, Amber Cheruvu 2.5, Rangadhamini Lake 5.
+- **Kukatpally / NW belt (no footprint found in 2 z15 wide frames):** Khajakunta 12 + 20 (Mythrinagar lead for the 20 MLD), Miyapur Patelcheruvu 7, Vennelagadda 10, Shivalaynagar 14, Nallagandla 7 (TSPCB consent: HUDA Colony), Palapitta 7.
+- **Other Hyderabad:** Miralam Tank 2 5 (NGT places it at Shivarampally, a separate site west of the tank), Kokapet 15 (pin lands on a small ambiguous 2-cell structure in a construction zone), Fatehnagar-II 20 (under construction; no separate footprint at the Fathenagar-I campus).
+- **Structurally unverifiable (≤1 MLD, no frames spent):** Safilguda 0.6, JVR Park 0.5.
+- **Downstream towns (no footprint found):** Vikarabad 13 (only candidate compound proved to be poultry sheds), Suryapet Pullareddy Cheruvu 10, Nalgonda WSP 17.16 (no oxidation-pond complex in two frames; Sheshammagudem west frame partly cloud-obscured), Devarakonda 1.5, Miryalaguda Thallagadda 11.5 (not in operation) + Ramnagar Bandam 5.45 (under construction), Suryapet Nalla Cheruvu 10 (under construction, MPR says 100% complete — no footprint at the Suryapet lakes).
+- **Under construction, AMRUT 2.0 HAM (38):** STP-MUS-054–083, 085, 086, 088–092 — no per-plant locality or progress published; no construction footprint identified.
+- **Proposed (17):** Nalgonda Arjalabavi 2.55 + 16 SBM 2.0 plants (STP-MUS-093–108) — nothing built.
+- **Not in operation:** Krishnakanth Park 0.5.
+
+Flags (data decisions for the user, not fixed in this pass):
+
+- **Lingam Kunta 30 MLD (STP-MUS-019) has no visible footprint** — no treatment compound at either end of Lingamkunta Cheruvu or in the wider Chandanagar frame, despite the NGT/SC record placing it within the tank full level at Sy. No. 253, Chandanagar. A 30 MLD plant with no visible footprint is unusual — may be a compact/underground MBBR or the imagery may predate it.
+- **Pattigadda pin label conflict:** the Google Maps pin calls the Pattigadda campus a "Water Treatment Plant"; the footprint and the Picket-nala 30 MLD STP literature say sewage. Kept as the 30 MLD STP; worth a confirm if a better source appears.
+- **Amberpet attribution is by elimination + unit signature**, not a pin: the published 2015 coord (17.3750, 78.5198) is ~1.4 km west of the identified campus, in dense housing with no footprint. The campus's scale and lagoon/reactor signature match the 339 MLD UASB description; if a contradictory source surfaces, re-check.
+- **Rainbow Vista 43.5 MLD compound is compact** (~90x160 m) for its capacity; attribution rests on the adjoining complex + the odour-complaint report. No larger plant was found in the search.
+- **Hyderabad town centroid** (17.388786, 78.4610647) sits in dense housing near the city centre; the verified campuses are up to ~12 km away (Nagole/Nallacheruvu east, Fathenagar north). Unverified Hyderabad rows still plot on that single dot.
+- **Vikarabad town centroid** (17.2702855, 77.745297) is ~2.8 km SW of the actual town centre, in farmland; the plant row stays on it per protocol (unverified).
+- **Miralam Tank 2 (5 MLD) is at Shivarampally**, not the Mir Alam campus — per NGT OA 211/2024. Its Shivarampally site was not framed; one frame west of the tank could be tried in a later pass.
+
 ## Compliance: why ngt_compliant / moefcc_compliant are blank for all 108 rows
 
 No published per-plant NGT-norm vs MoEFCC-norm grading exists for Musi-basin

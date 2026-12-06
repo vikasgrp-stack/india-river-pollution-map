@@ -237,10 +237,51 @@ so there is no double count between this file and the Mahanadi file.
   `work/stps/raw/geocode_brahmani.json` holds the lookups.
 - **Rourkela 22.2309255, 84.8678705** — Nominatim city node; the
   administrative point (22.254, 84.858) is the district centroid, not used.
-  Ruptala/Balughat returned no Nominatim hit, so the town centroid is used.
+  Ruptala/Balughat returned no Nominatim hit, so the town centroid was
+  used before the satellite pass below (STP-BRM-001 is now
+  satellite-verified at 22.2154, 84.8060 — see below).
 - **SAIL Sector-14 22.2554042, 84.8395870** — `locality`, not
   `town-centroid`: the Sector-14 locality node (Pani Tanki, Ring Road,
   Chhend). This is a sector proxy, not the plant gate — do not present it
   as the plant's exact location.
 - **Talcher 20.9458183, 85.2111736** — Nominatim town node. Mandapal
   returned no Nominatim hit, so the town centroid is used.
+
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **1 of 3 plants is
+now plotted at its actual site** (`coord_accuracy`:
+"satellite-verified", 40.00 of 72.00 MLD, 55.6% of capacity), MEDIUM
+confidence: the campus is positively identified on satellite imagery.
+
+- **Ruptala-Balughat campus (22.2154, 84.8060)** — STP-BRM-001 (40 MLD
+  SBR, partly commissioned Feb 2021). Walled compound on the Brahmani's
+  south bank: 4 dark rectangular SBR basins (2x2) + round tank; Google
+  Maps place pin "40 MLD Sewage Treatment Plant" (22.2138, 84.8070)
+  lands ~200 m SE of the basins, on the same site; the OSPCB consent to
+  establish puts the 40 MLD SBR plant at Mauza R.T.U-41, Rourkela, with
+  treated water discharged to the Brahmani.
+
+Not verified (2 plants — coords left as before, reason in each row's
+`notes`):
+- **SAIL Rourkela Steel Plant Township STP 30 MLD (STP-BRM-002)** — no
+  place pin or published site for the MBBR township plant (inaugurated
+  Aug 2025). A walled construction site with one round tank sits
+  immediately north of the Sector-14 oxidation ponds (22.2663, 84.8400,
+  seen in a z17 frame) but no MBBR basin block is visible and the site
+  identity is unconfirmed — a candidate lead for a future check, not a
+  verification. The three rectangular oxidation ponds themselves are the
+  older slum-sewage ponds (augmented per the SAIL EC report), not the
+  new MBBR plant.
+- **Talcher Mandapal WWTP 2 MLD (STP-BRM-003)** — no identifiable pond
+  complex in satellite search around Talcher (z15 town frame); the area
+  has many mining/industrial ponds, so attribution would be ambiguous,
+  and the Mandapal locality has no published location.
+
+Flag (data decision for the user, not fixed in this pass):
+- **SAIL 30 MLD candidate site:** the walled construction site north of
+  the Sector-14 oxidation ponds (22.2663, 84.8400) may be the MBBR plant
+  under construction / recently built, but the imagery shows only
+  earthworks and one round tank — re-check against newer imagery or a
+  published site before attributing the row to it.

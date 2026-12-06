@@ -229,3 +229,25 @@ Ottappalam downstream.
   node in Palakkad city. A locality proxy, not the plant gate.
 - **Palakkad 10.7873692, 76.4742172** — Nominatim town node.
 - **Ottappalam 10.7732226, 76.3772453** — Nominatim town node.
+
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **0 of 3 plants
+verified** — the basin's only operating treatment plant is a 0.1 MLD
+septage unit, and its only sewage STP is still under construction.
+
+- **Ottappalam 1.50 MLD (STP-BHA-003, under construction, 60%)** — no
+  construction footprint found in satellite search (z15 town wide frame
+  + z16 town-centre frame). The Dec 2025 MPR says SBR-1/SBR-2 concrete
+  was completed, so the tanks should exist; either the imagery predates
+  construction or the site lies outside the town-centre frames (the MPR
+  notes the network design was finalised considering the taluk hospital
+  area instead of the railway land — no site is published).
+- **Yakkara FSTP 0.1 MLD (STP-BHA-001, operational)** — packaged
+  septage unit, not a sewage STP; no distinct footprint identifiable on
+  satellite — no frames spent. Operational municipal sewage capacity in
+  this basin remains **0 MLD**; the 0.1 MLD must never be summed into
+  sewage capacity.
+- **Palakkad municipal-buildings STP 0.03 MLD (STP-BHA-002, proposed,
+  DPR stage)** — nothing built; no satellite search made.

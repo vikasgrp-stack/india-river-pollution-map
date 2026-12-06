@@ -355,6 +355,65 @@ rows share the Ranchi centroid; both Jamshedpur rows share the Jamshedpur
 centroid; both Mango rows share the Mango centroid (Narmada/Periyar
 convention).
 
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **1 of 14 plants is now
+plotted at its actual site** (`coord_accuracy: "satellite-verified"`,
+16.00 of 532.02 MLD). MEDIUM confidence: the campus is positively
+identified on satellite imagery (place pin + treatment footprint), but
+co-located units within a campus are not separately attributable.
+
+- **Ranchi Smart City campus (23.2931, 85.3045)** — STP-SUB-003 (16 MLD
+  SBR, under trial run). SBR compound in the Smart City ABD area: two
+  rectangular SBR basins, large round clarifier and second round tank;
+  Google Maps "Ranchi Smart City STP Plant" place pin (23.293129,
+  85.30449) lands on the basins.
+
+Not verified (13 rows — coords left as town centroids, reason in each
+row's `notes`):
+
+- **Operational (3 rows, 89.02 MLD — none verified):** Ranchi 13 MLD (8
+  plants: 7 Phytorid wetland units spread along the Harmu river, no
+  single campus); Ranchi 4.8 MLD (3 small plants, ~1.6 MLD each, no
+  published site); Jamshedpur 71.22 MLD (grouped row of 3 plants at
+  separate sites — see Kharkai finding below).
+- **Under trial run (1):** Ranchi Zone-1 37 MLD (no footprint in z15 wide
+  frames over city centre, north/Morabadi–Bargai and NE/Jumar catchment;
+  no place pin; documented only as "at Bargai").
+- **Under construction (1):** Adityapur 36 MLD (no construction footprint
+  in z15 wide frames over Adityapur town and south toward the
+  Subarnarekha; no published site for the 4 SBR units, which may be at
+  separate sites).
+- **Proposed (8):** Ranchi Zones 2–4 265, Mango 24.8, Mango Phase One 1.2,
+  Jamshedpur 44, Jugsalai 5, Chaibasa 7, Chakradharpur 6, Saraikela 1 —
+  nothing built.
+
+**Kharkai finding (not a verification):** the 10 MLD Kharkai (Southern)
+STP, one of the three plants inside the Jamshedpur 71.22 MLD grouped
+row, WAS located — place pin "Kharkai Sewage Treatment Plant"
+(22.792061, 86.174852) lands on a small riverbank compound (rectangular
+basin + round tank) at approx (22.7920, 86.1750), west bank of the
+Kharkai. The row stays town-centroid because the 30 MLD Bara (Northern)
+STP was not found (z15 wide frames over Sidhgora/Bara; z16 over the CRM
+Bara complex shows industrial sheds + CRM Bara Pond only, no clarifiers)
+and the third plant is unpublished. A future worker that locates Bara
+could split STP-SUB-005 into per-site rows.
+
+**Flags found during the pass (not changed — status/capacity columns
+untouched):**
+
+- The 7 Harmu Phytorid plants (STP-SUB-001) were reported damaged and
+  non-functional at a 21 Jul 2026 inspection (RMC affidavit to NGT,
+  31 Oct 2026; Down To Earth court digest, 2 Nov 2026), contradicting
+  the Jul–Aug 2026 MPR's "operational, 100% utilised" line the row rests
+  on.
+- The Simdega District Environment Plan case study gives the Bara STP a
+  design capacity of 45 MLD (activated sludge, ~34 MLD treated as of
+  2020) — the same 45 MLD figure the NGT OA 144/2023 record attributes
+  to a "not functioning" JNAC STP. The 45 MLD in judgement call #2 may
+  be the JUSCO Bara plant itself, not a separate JNAC plant.
+
 ## Biggest gaps (for the coordinator)
 
 1. No per-plant effluent lab values for ANY Subarnarekha STP — NGT and

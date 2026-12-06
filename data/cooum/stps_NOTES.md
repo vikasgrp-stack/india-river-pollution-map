@@ -170,12 +170,46 @@ not rowed, same flag.)
 ## Coordinates
 
 All 6 plants are in Chennai; no plant-gate coordinates are published.
-Town centroid used for all rows, `coord_accuracy` "town-centroid":
+Town centroid was used for all rows before the satellite pass below,
+`coord_accuracy` "town-centroid":
 **Chennai, Tamil Nadu, India — 13.08404, 80.28274** (map.geocode,
 matched_level CITY, relevance 100, 2026-11-29). All 6 rows therefore
-share one coordinate pair; downstream wiring spreads same-centroid
+shared one coordinate pair; downstream wiring spreads same-centroid
 plants on a tiny spiral (established convention). The plant localities
 (Koyambedu, Chetpet, Nungambakkam, Langs Garden) are in the plant names.
+
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **3 of 6 plants are
+now plotted at their actual site** (`coord_accuracy`:
+"satellite-verified", 214.00 of 226.20 MLD, 94.6% of capacity), all
+MEDIUM confidence: the campus is positively identified on satellite
+imagery, but co-located units within the campus are not separately
+attributable, so the campus's plants share one campus-centroid point.
+
+- **Koyambedu campus (13.0664, 80.2009)** — STP-COO-001 (120 MLD ASP),
+  STP-COO-002 (60 MLD ASP), STP-COO-003 (34 MLD ASP, non-operational).
+  Large walled treatment campus on the Cooum's north bank: round
+  clarifiers, rectangular aeration basins, digesters and green
+  maturation ponds; Google Maps place pin "Koyambedu Sewage Treatment
+  Plant" (13.0674, 80.2008) lands on the northern ponds, and the TNPCB
+  consent puts the 34 MLD STP at S.F.No. 1/1, Kaliamman Koil St,
+  Koyambedu — the same compound. The 34 MLD unit's flow is diverted to
+  the 120 + 60 MLD units in the same compound (MPR remark), so sharing
+  the campus point is consistent with the record.
+
+Not verified (3 plants — coords left as the Chennai town centroid,
+reason in each row's `notes`):
+- **Langs Garden TTUF 10 MLD (STP-COO-004)** — no distinct treatment
+  footprint in satellite search (2 z16 frames over Langs Garden Road,
+  Pudupet and the Cooum bank); a compact tertiary ultrafiltration unit
+  has no clarifier/basin signature identifiable from satellite.
+- **Nungambakkam MSTP 1.2 MLD (STP-COO-005)** — modular packaged unit
+  (near Choolaimedu railway bridge); no distinct footprint identifiable
+  on satellite — no frames spent.
+- **Chetpet MSTP 1.0 MLD (STP-COO-006)** — modular packaged unit; no
+  distinct footprint identifiable on satellite — no frames spent.
 
 ## Biggest gaps
 

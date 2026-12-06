@@ -20,8 +20,11 @@
     "latitude": "22.2973142",
     "longitude": "73.1942567",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #206 (Vadodara Gajarawadi, 66 MLD, utilised 66.000, Operational, Non-Compliance \u2014 AR not within norms); STP Results (August-2026), Dhadhar PRS section (B) \u2014 pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Gajarawadi 66 MLD: BOD 19, COD 99, FC 32 \u2014 fails NGT BOD 10 / COD 50, passes MoEFCC BOD 30 / COD 100); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure \u2014 https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Gajarawadi, ASP, 66 MLD, utilised 66)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #206 (Vadodara Gajarawadi, 66 MLD, utilised 66.000, Operational, Non-Compliance — AR not within norms); STP Results (August-2026), Dhadhar PRS section (B) — pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Gajarawadi 66 MLD: BOD 19, COD 99, FC 32 — fails NGT BOD 10 / COD 50, passes MoEFCC BOD 30 / COD 100); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure — https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Gajarawadi, ASP, 66 MLD, utilised 66)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in dense old city / eastern outskirts across 3 frames (z15 wide, z16 centre, z15 offset east); 66 MLD ASP (2003) should be visible - imagery vintage may predate it or the plant sits under tree cover."
    },
    "geometry": {
     "type": "Point",
@@ -46,18 +49,21 @@
     "moefcc_compliant": "True",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "22.2973142",
-    "longitude": "73.1942567",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "22.2707",
+    "longitude": "73.2614",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #207 (Vadodara Kapurai, 43 MLD, utilised 21.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) \u2014 pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Kapurai 43 MLD: BOD 5, COD 26, FC 24 \u2014 passes NGT and MoEFCC); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure \u2014 https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Kapurai, UASB, 43 MLD, utilised 43 \u2014 superseded utilisation, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #207 (Vadodara Kapurai, 43 MLD, utilised 21.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) — pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Kapurai 43 MLD: BOD 5, COD 26, FC 24 — passes NGT and MoEFCC); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure — https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Kapurai, UASB, 43 MLD, utilised 43 — superseded utilisation, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "Esri World Imagery + Google Maps place data + Water Today Kapurai 60 MLD case study, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Kapurai campus: 2 co-located units (43 MLD UASB + 60 MLD SBR) share one campus point; close frame shows 2 compounds ~300 m apart - upper with 2 large round clarifiers + rectangular grid (43 MLD UASB), lower with 4 rectangular SBR basins (60 MLD, place pin lands on it); units not separately attributable."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     73.1942567,
-     22.2973142
+     73.2614,
+     22.2707
     ]
    }
   },
@@ -76,18 +82,21 @@
     "moefcc_compliant": "True",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "22.2973142",
-    "longitude": "73.1942567",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "22.3262",
+    "longitude": "73.2319",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #208 (Vadodara Rajivnagar, 78 MLD, utilised 54.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) \u2014 pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Rajivnagar 78 MLD: BOD 6, COD 31, FC 11 \u2014 passes NGT and MoEFCC); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure \u2014 https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Rajivnagar, SBR with tertiary treatment, 78 MLD, utilised 26 \u2014 superseded utilisation, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #208 (Vadodara Rajivnagar, 78 MLD, utilised 54.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) — pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Rajivnagar 78 MLD: BOD 6, COD 31, FC 11 — passes NGT and MoEFCC); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure — https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Rajivnagar, SBR with tertiary treatment, 78 MLD, utilised 26 — superseded utilisation, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "Esri World Imagery + Google Maps place data, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Rajivnagar campus: place pin lands on walled compound with 4 large dark rectangular SBR basins (2x2) by the airport; a second pin (\"Government Sewage Treatment Plant\") is the same campus."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     73.1942567,
-     22.2973142
+     73.2319,
+     22.3262
     ]
    }
   },
@@ -110,8 +119,11 @@
     "latitude": "22.2973142",
     "longitude": "73.1942567",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #209 (Vadodara Sayaji garden, 16 MLD, utilised 14.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) \u2014 pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Sayaji Garden 16 MLD: BOD 4, COD 33, FC 31 \u2014 passes NGT and MoEFCC); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure \u2014 https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Sayaji garden, Extended Aeration (MBBR E2o), 8.5 MLD \u2014 superseded capacity, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #209 (Vadodara Sayaji garden, 16 MLD, utilised 14.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) — pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Sayaji Garden 16 MLD: BOD 4, COD 33, FC 31 — passes NGT and MoEFCC); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure — https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Sayaji garden, Extended Aeration (MBBR E2o), 8.5 MLD — superseded capacity, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in Sayaji Baug area (z17 close + z17 offset south); plant is only 2,050 sq m (PVA-gel expansion inside existing infrastructure), too small to identify positively under tree cover."
    },
    "geometry": {
     "type": "Point",
@@ -140,8 +152,11 @@
     "latitude": "22.2973142",
     "longitude": "73.1942567",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #210 (Vadodara Channi, 21 MLD, utilised 21.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) \u2014 pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Chhani 21 MLD: BOD 3, COD 16, FC 84 \u2014 passes NGT and MoEFCC; Jul 2026 values were BOD 19 / COD 76 \u2014 see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure \u2014 https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Channi, Extended Aeration, 21 MLD, utilised 21)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #210 (Vadodara Channi, 21 MLD, utilised 21.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) — pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Chhani 21 MLD: BOD 3, COD 16, FC 84 — passes NGT and MoEFCC; Jul 2026 values were BOD 19 / COD 76 — see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure — https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Channi, Extended Aeration, 21 MLD, utilised 21)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no 4-basin SBR compound found in 4 frames around Chhani village / GSFC area; the GSFC industrial ponds at ~(22.37, 73.15) are industrial, not the municipal STP."
    },
    "geometry": {
     "type": "Point",
@@ -170,8 +185,11 @@
     "latitude": "22.2973142",
     "longitude": "73.1942567",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #211 (Vadodara Atladara (old), 43 MLD, utilised 38.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) \u2014 pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Atladara-I old 43 MLD: BOD 9, COD 224, FC 120 \u2014 fails NGT COD 50 and MoEFCC COD 100); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure \u2014 https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Atladara (old), UASB with gas-based power generation, 43 MLD, utilised 43 \u2014 superseded utilisation, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #211 (Vadodara Atladara (old), 43 MLD, utilised 38.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) — pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Atladara-I old 43 MLD: BOD 9, COD 224, FC 120 — fails NGT COD 50 and MoEFCC COD 100); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure — https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Atladara (old), UASB with gas-based power generation, 43 MLD, utilised 43 — superseded utilisation, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found west of the Vishwamitri around Atladara village across 4 frames (2 wides, z15 wide, z16 riverbank centre)."
    },
    "geometry": {
     "type": "Point",
@@ -200,8 +218,11 @@
     "latitude": "22.2973142",
     "longitude": "73.1942567",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #212 (Vadodara Atladara (new), 43 MLD, utilised 40.000, Operational, Non-Compliance \u2014 AR not within norms); STP Results (August-2026), Dhadhar PRS section (B) \u2014 pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Atladara-II new 43 MLD: BOD 35, COD 75, FC 140 \u2014 fails NGT BOD 10 / COD 50 and MoEFCC BOD 30); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure \u2014 https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Atladara (new), UASB with gas-based power generation, 43 MLD, utilised 43 \u2014 superseded utilisation, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #212 (Vadodara Atladara (new), 43 MLD, utilised 40.000, Operational, Non-Compliance — AR not within norms); STP Results (August-2026), Dhadhar PRS section (B) — pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Atladara-II new 43 MLD: BOD 35, COD 75, FC 140 — fails NGT BOD 10 / COD 50 and MoEFCC BOD 30); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure — https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Atladara (new), UASB with gas-based power generation, 43 MLD, utilised 43 — superseded utilisation, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found west of the Vishwamitri around Atladara village across 4 frames (2 wides, z15 wide, z16 riverbank centre)."
    },
    "geometry": {
     "type": "Point",
@@ -226,18 +247,21 @@
     "moefcc_compliant": "True",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "22.2973142",
-    "longitude": "73.1942567",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "22.2707",
+    "longitude": "73.2614",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #213 (Vadodara Kapurai (New), 60 MLD, utilised 40.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) \u2014 pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Kapurai-New 60 MLD: BOD 1, COD 9, FC 21 \u2014 passes NGT and MoEFCC)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #213 (Vadodara Kapurai (New), 60 MLD, utilised 40.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) — pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Kapurai-New 60 MLD: BOD 1, COD 9, FC 21 — passes NGT and MoEFCC)",
+    "as_of": "2026-08",
+    "coord_source": "Esri World Imagery + Google Maps place data + Water Today Kapurai 60 MLD case study, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Kapurai campus: 2 co-located units (43 MLD UASB + 60 MLD SBR) share one campus point; close frame shows 2 compounds ~300 m apart - upper with 2 large round clarifiers + rectangular grid (43 MLD UASB), lower with 4 rectangular SBR basins (60 MLD, place pin lands on it); units not separately attributable."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     73.1942567,
-     22.2973142
+     73.2614,
+     22.2707
     ]
    }
   },
@@ -256,18 +280,21 @@
     "moefcc_compliant": "True",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "22.2973142",
-    "longitude": "73.1942567",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "22.2755",
+    "longitude": "73.1228",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #214 (Vadodara Bhayli, 45 MLD, utilised 31.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) \u2014 pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Bhayli 45 MLD: BOD 14, COD 86, FC 11 \u2014 fails NGT BOD 10 / COD 50, passes MoEFCC BOD 30 / COD 100; the Vishwamitri-section re-sample for the same month gives BOD 1 / COD 9 \u2014 see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #214 (Vadodara Bhayli, 45 MLD, utilised 31.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) — pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Bhayli 45 MLD: BOD 14, COD 86, FC 11 — fails NGT BOD 10 / COD 50, passes MoEFCC BOD 30 / COD 100; the Vishwamitri-section re-sample for the same month gives BOD 1 / COD 9 — see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "Esri World Imagery + Zenodo SBR performance study (Pandey 2026), verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Bhayli campus: walled compound SW of Bhayli village with 4 dark rectangular SBR basins (2x2) + round clarifier + small buildings, in farmland at a road junction; matches Zenodo SBR paper (Bhayali 45 MLD, 4 basins, commissioned 2022)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     73.1942567,
-     22.2973142
+     73.1228,
+     22.2755
     ]
    }
   },
@@ -290,8 +317,11 @@
     "latitude": "22.2973142",
     "longitude": "73.1942567",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #215 (Vadodara Chhani, 50 MLD, utilised 38.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) \u2014 pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Chhani New 50 MLD, GPCB ID 77826: BOD 5, COD 34, FC 11 \u2014 passes NGT and MoEFCC; the same GPCB ID is listed as 60 MLD in the Dhadhar-section results table \u2014 capacity alternate, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #215 (Vadodara Chhani, 50 MLD, utilised 38.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) — pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Chhani New 50 MLD, GPCB ID 77826: BOD 5, COD 34, FC 11 — passes NGT and MoEFCC; the same GPCB ID is listed as 60 MLD in the Dhadhar-section results table — capacity alternate, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no 4-basin SBR compound found in 4 frames around Chhani village / GSFC area; the GSFC industrial ponds at ~(22.37, 73.15) are industrial, not the municipal STP."
    },
    "geometry": {
     "type": "Point",
@@ -316,18 +346,21 @@
     "moefcc_compliant": "True",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "22.2973142",
-    "longitude": "73.1942567",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "22.3543",
+    "longitude": "73.1788",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #216 (Vadodara Vemali new, 13 MLD, utilised 6.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) \u2014 pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Vemali 13 MLD: BOD 1, COD 9, FC 46 \u2014 passes NGT and MoEFCC; the Vishwamitri-section re-sample for the same month gives BOD 12 / COD 71 \u2014 see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #216 (Vadodara Vemali new, 13 MLD, utilised 6.000, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) — pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (Vemali 13 MLD: BOD 1, COD 9, FC 46 — passes NGT and MoEFCC; the Vishwamitri-section re-sample for the same month gives BOD 12 / COD 71 — see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "Esri World Imagery + Zenodo SBR performance study (Pandey 2026), verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Vemali campus: walled compound with exactly 2 large dark rectangular SBR basins, matching Zenodo SBR paper (Vemali 13 MLD, 2 basins, commissioned 2021); a second, larger compound ~200 m north with rectangular tanks + 2 round clarifiers beside a lake is judged a water-treatment plant, not the STP."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     73.1942567,
-     22.2973142
+     73.1788,
+     22.3543
     ]
    }
   },
@@ -350,8 +383,11 @@
     "latitude": "22.2973142",
     "longitude": "73.1942567",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #222 (Vadodara Atladra new, 84 MLD, utilised 60, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) \u2014 pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (84 MLD New STP Atladara: BOD 4, COD 41, FC 79 \u2014 passes NGT and MoEFCC; the Vishwamitri-section re-sample for the same month gives BOD 9 / COD 63 \u2014 see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #222 (Vadodara Atladra new, 84 MLD, utilised 60, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) — pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (84 MLD New STP Atladara: BOD 4, COD 41, FC 79 — passes NGT and MoEFCC; the Vishwamitri-section re-sample for the same month gives BOD 9 / COD 63 — see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found west of the Vishwamitri around Atladara village across 4 frames (2 wides, z15 wide, z16 riverbank centre)."
    },
    "geometry": {
     "type": "Point",
@@ -380,8 +416,11 @@
     "latitude": "22.2973142",
     "longitude": "73.1942567",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #223 (Vadodara Tarsali new, 100 MLD, utilised 54, Operational, Non-Compliance \u2014 AR not within norms); STP Results (August-2026), Dhadhar PRS section (B) \u2014 pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (100 MLD STP Tarsali (New): BOD 17, COD 74, FC 13 \u2014 fails NGT BOD 10 / COD 50, passes MoEFCC BOD 30 / COD 100)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #223 (Vadodara Tarsali new, 100 MLD, utilised 54, Operational, Non-Compliance — AR not within norms); STP Results (August-2026), Dhadhar PRS section (B) — pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (100 MLD STP Tarsali (New): BOD 17, COD 74, FC 13 — fails NGT BOD 10 / COD 50, passes MoEFCC BOD 30 / COD 100)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in 3 frames (south wide, east wide, z16 GIDC-edge centre); AMRUT lists a 60 MLD Tarsali STP as contract awarded - capacity naming differs across sources (see NOTES)."
    },
    "geometry": {
     "type": "Point",
@@ -410,8 +449,11 @@
     "latitude": "22.2973142",
     "longitude": "73.1942567",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #224 (Vadodara Undera, 21 MLD, utilised 6, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) \u2014 pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (21 MLD Undera STP: BOD 1, COD 12, FC 70 \u2014 passes NGT and MoEFCC)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #224 (Vadodara Undera, 21 MLD, utilised 6, Operational, Compliance); STP Results (August-2026), Dhadhar PRS section (B) — pH/COD/BOD/TC/FC; see NOTES for the second (Vishwamitri PRS) result set for the same month (21 MLD Undera STP: BOD 1, COD 12, FC 70 — passes NGT and MoEFCC)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found around Undera village / Vishwamitri corridor in 2 frames."
    },
    "geometry": {
     "type": "Point",
@@ -436,18 +478,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "22.4739858",
-    "longitude": "72.7361779",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "22.5807",
+    "longitude": "72.9441",
     "geocode_display_name": "Anand, Gujarat, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #32 (Anand-1, 33 MLD, utilised 33.000, Operational, Compliance \u2014 self-reported flag, not a grade, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #32 (Anand-1, 33 MLD, utilised 33.000, Operational, Compliance — self-reported flag, not a grade, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "Esri World Imagery + Google Maps place data + Anand O&M tender (33 MLD Lambhvel STP), verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Lambhvel campus: walled compound with 4 dark rectangular SBR basins beside Anand's landfill/dumping ground, ~600 m SW of Lambhvel village; the \"ANSS Sewage Treatment Plant\" place pin sits ~150 m east on the landfill itself; the 33 MLD plant is the Lambhvel STP per the Nov 2026 O&M tender - this resolves the NOTES gap item on the Lambhvel STP name."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.7361779,
-     22.4739858
+     72.9441,
+     22.5807
     ]
    }
   },
@@ -470,8 +515,11 @@
     "latitude": "22.4739858",
     "longitude": "72.7361779",
     "geocode_display_name": "Anand, Gujarat, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #33 (Anand-2, 13.5 MLD, utilised 9.000, Operational, Compliance \u2014 self-reported flag, not a grade, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #33 (Anand-2, 13.5 MLD, utilised 9.000, Operational, Compliance — self-reported flag, not a grade, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in Anand town wide frame (real Anand is at 22.56, 72.93 - the file's Anand town centroid 22.474, 72.736 is ~25 km SW of the real town, see NOTES); TP-8 STP location unknown."
    },
    "geometry": {
     "type": "Point",
@@ -496,18 +544,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "22.4739858",
-    "longitude": "72.7361779",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "22.5351",
+    "longitude": "72.8958",
     "geocode_display_name": "Anand, Gujarat, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #38 (Anand- (Karamsad), 7 MLD, utilised 6.000, Operational, Compliance \u2014 self-reported flag, not a grade, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #38 (Anand- (Karamsad), 7 MLD, utilised 6.000, Operational, Compliance — self-reported flag, not a grade, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "Esri World Imagery + Google Maps place data, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Karamsad campus: small compound with rectangular tanks on Petlad-Karamsad Rd at the \"Karamsad STP Plant\" place pin; footprint compact, basins less distinct than larger SBR plants."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.7361779,
-     22.4739858
+     72.8958,
+     22.5351
     ]
    }
   },
@@ -530,8 +581,11 @@
     "latitude": "22.4739858",
     "longitude": "72.7361779",
     "geocode_display_name": "Anand, Gujarat, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #41 (Anand-3, 6.5 MLD, utilised 2.000, Operational, Compliance \u2014 self-reported flag, not a grade, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #41 (Anand-3, 6.5 MLD, utilised 2.000, Operational, Compliance — self-reported flag, not a grade, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in Anand town wide frame (real Anand is at 22.56, 72.93 - the file's Anand town centroid 22.474, 72.736 is ~25 km SW of the real town, see NOTES)."
    },
    "geometry": {
     "type": "Point",
@@ -560,8 +614,11 @@
     "latitude": "22.3166806",
     "longitude": "72.6243126",
     "geocode_display_name": "Khambhat, Khambhat Taluka, Anand, Gujarat, 388620, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #39 (Khambhat-1, 6.8 MLD, utilised 5.250, Operational, Compliance \u2014 self-reported flag, not a grade, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #39 (Khambhat-1, 6.8 MLD, utilised 5.250, Operational, Compliance — self-reported flag, not a grade, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in Khambhat town wide frame; the one pond candidate (22.3308, 72.6200) is a historic town tank with a central island/temple, not an STP."
    },
    "geometry": {
     "type": "Point",
@@ -590,8 +647,11 @@
     "latitude": "22.3166806",
     "longitude": "72.6243126",
     "geocode_display_name": "Khambhat, Khambhat Taluka, Anand, Gujarat, 388620, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #40 (Khambhat-2, 4.5 MLD, utilised 3.250, Operational, Compliance \u2014 self-reported flag, not a grade, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #40 (Khambhat-2, 4.5 MLD, utilised 3.250, Operational, Compliance — self-reported flag, not a grade, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in Khambhat town wide frame; the one pond candidate (22.3308, 72.6200) is a historic town tank with a central island/temple, not an STP."
    },
    "geometry": {
     "type": "Point",
@@ -620,8 +680,11 @@
     "latitude": "22.7785001",
     "longitude": "73.6245157",
     "geocode_display_name": "Godhra, Godhra Taluka, Panchmahal, Gujarat, 389001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #76 (Godhra, 27.6 MLD, utilised 7.570, Operational, Compliance \u2014 self-reported flag, not a grade, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure \u2014 https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Godhra, SBR, 27.60 MLD, utilised 4 \u2014 superseded utilisation, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #76 (Godhra, 27.6 MLD, utilised 7.570, Operational, Compliance — self-reported flag, not a grade, see NOTES); CPCB National Inventory of Sewage Treatment Plants, Mar 2021, Gujarat annexure — https://cpcb.nic.in/openpdffile.php?id=UmVwb3J0RmlsZXMvMTIyOF8xNjE1MTk2MzIyX21lZGlhcGhvdG85NTY0LnBkZg== (Godhra, SBR, 27.60 MLD, utilised 4 — superseded utilisation, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in 2 wide frames (town centre + east); 27.6 MLD SBR confirmed operational in NMCG MPRs but its site was not located."
    },
    "geometry": {
     "type": "Point",
@@ -650,8 +713,11 @@
     "latitude": "22.9194099",
     "longitude": "74.1342725",
     "geocode_display_name": "Dahod, Gujarat, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #77 (Dahod, 13.7 MLD, utilised 9.870, Operational, Compliance \u2014 self-reported flag, not a grade, see NOTES); Anas PRS section, 'STPs Results' (sample dated 12/07/2024 \u2014 the only lab values published for this plant): BOD 7.0, SS 24, FC 540, TC >1600 \u2014 fails NGT (SS 24 > 20, FC 540 > 230), passes MoEFCC (BOD 7 <= 30, SS 24 <= 100, FC 540 <= 1000); see NOTES on vintage",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #77 (Dahod, 13.7 MLD, utilised 9.870, Operational, Compliance — self-reported flag, not a grade, see NOTES); Anas PRS section, 'STPs Results' (sample dated 12/07/2024 — the only lab values published for this plant): BOD 7.0, SS 24, FC 540, TC >1600 — fails NGT (SS 24 > 20, FC 540 > 230), passes MoEFCC (BOD 7 <= 30, SS 24 <= 100, FC 540 <= 1000); see NOTES on vintage",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: \"Dahod STP\" place pin at 22.8360, 74.2472 lands on a small lakeside compound with no recognisable basin footprint (may be a pumping station); no 13.7 MLD plant located in 3 frames; the file's Dahod town centroid (22.9194, 74.1343) is ~13 km NW of the real town (22.83, 74.25), see NOTES."
    },
    "geometry": {
     "type": "Point",
@@ -680,8 +746,11 @@
     "latitude": "23.1006273",
     "longitude": "74.1560018",
     "geocode_display_name": "Jhalod, Jhalod Taluka, Dahod, Gujarat, 389170, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #78 (Jhalod, 4.6 MLD, utilised 3.500, Operational, Non-Compliance \u2014 'STP was not in operation during visit', SCN); Anas PRS section, 'STPs Results' (sample dated 28/04/2024 \u2014 the only lab values published for this plant): BOD <5, SS 20, FC 1600, TC >1600 \u2014 fails NGT (FC 1600 > 230) and MoEFCC (FC 1600 > 1000); see NOTES on vintage and on the status tension",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #78 (Jhalod, 4.6 MLD, utilised 3.500, Operational, Non-Compliance — 'STP was not in operation during visit', SCN); Anas PRS section, 'STPs Results' (sample dated 28/04/2024 — the only lab values published for this plant): BOD <5, SS 20, FC 1600, TC >1600 — fails NGT (FC 1600 > 230) and MoEFCC (FC 1600 > 1000); see NOTES on vintage and on the status tension",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in Jhalod town wide frame."
    },
    "geometry": {
     "type": "Point",
@@ -710,8 +779,11 @@
     "latitude": "22.6838365",
     "longitude": "73.9011556",
     "geocode_display_name": "Devgadh Baria, Dahod, Gujarat, 389380, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #79 (Devgadhbariya, 3.8 MLD, utilised 2.500, Operational, Compliance \u2014 self-reported flag, not a grade, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #79 (Devgadhbariya, 3.8 MLD, utilised 2.500, Operational, Compliance — self-reported flag, not a grade, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in Devgadh Baria town wide frame."
    },
    "geometry": {
     "type": "Point",
@@ -740,8 +812,11 @@
     "latitude": "23.1927742",
     "longitude": "73.8959255",
     "geocode_display_name": "Santrampur, Santrampur Taluka, Mahisagar, Gujarat, 389260, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #80 (Santrampur, 2.91 MLD, utilised 2.910, Operational, Non-Compliance \u2014 AR not within norms, SCN; self-reported flag, not a grade, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #80 (Santrampur, 2.91 MLD, utilised 2.910, Operational, Non-Compliance — AR not within norms, SCN; self-reported flag, not a grade, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in Santrampur town wide frame."
    },
    "geometry": {
     "type": "Point",
@@ -770,8 +845,11 @@
     "latitude": "23.1290668",
     "longitude": "73.6111140",
     "geocode_display_name": "Lunavada, Lunavada Taluka, Mahisagar, Gujarat, 389230, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #83 (Lunavada, 5.6 MLD, utilised 4.570, Operational, Compliance \u2014 self-reported flag, not a grade, see NOTES; MPR spelling 'Lunavada', also spelled Lunawada)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #83 (Lunavada, 5.6 MLD, utilised 4.570, Operational, Compliance — self-reported flag, not a grade, see NOTES; MPR spelling 'Lunavada', also spelled Lunawada)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin (search returned only a mineral-water plant); no footprint found in Lunavada town wide frame."
    },
    "geometry": {
     "type": "Point",
@@ -800,8 +878,11 @@
     "latitude": "22.9561711",
     "longitude": "73.3370129",
     "geocode_display_name": "Balasinor, Balasinor Taluka, Mahisagar, Gujarat, 388255, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #84 (Balasinor, 6.5 MLD, utilised 6.000, Operational, Non-Compliance \u2014 AR not within norms, SCN; self-reported flag, not a grade, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #84 (Balasinor, 6.5 MLD, utilised 6.000, Operational, Non-Compliance — AR not within norms, SCN; self-reported flag, not a grade, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in Balasinor town wide frame."
    },
    "geometry": {
     "type": "Point",
@@ -830,8 +911,11 @@
     "latitude": "22.6103179",
     "longitude": "73.4617061",
     "geocode_display_name": "Kalol, Kalol Taluka, Panchmahal, Gujarat, 389330, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #81 (Kaalol, 4.77 MLD, utilised 1.500, Operational, Compliance \u2014 self-reported flag, not a grade, see NOTES; MPR spelling 'Kaalol')",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #81 (Kaalol, 4.77 MLD, utilised 1.500, Operational, Compliance — self-reported flag, not a grade, see NOTES; MPR spelling 'Kaalol')",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in Kaalol town wide frame."
    },
    "geometry": {
     "type": "Point",
@@ -860,8 +944,11 @@
     "latitude": "22.9505383",
     "longitude": "73.6311429",
     "geocode_display_name": "Shahera, Shehera Taluka, Panchmahal, Gujarat, 389210, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #82 (Shahera, 2.8 MLD, utilised 2.000, Operational, Compliance \u2014 self-reported flag, not a grade, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #82 (Shahera, 2.8 MLD, utilised 2.000, Operational, Compliance — self-reported flag, not a grade, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in Shahera town wide frame."
    },
    "geometry": {
     "type": "Point",
@@ -890,8 +977,11 @@
     "latitude": "22.3148736",
     "longitude": "74.0141067",
     "geocode_display_name": "Chhota Udepur, SH62, Chhota Udepur, Chhota Udaipur Taluka, Chhota Udaipur, Gujarat, 391165, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(A) 'Details of existing STPs in the State' #217 (ChhotaUdepur, 5 MLD, utilised 2.070, Operational, Non-Compliance \u2014 O & M issue, under process; self-reported flag, not a grade, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #217 (ChhotaUdepur, 5 MLD, utilised 2.070, Operational, Non-Compliance — O & M issue, under process; self-reported flag, not a grade, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no place pin; no footprint found in Chhota Udepur town wide frame."
    },
    "geometry": {
     "type": "Point",
@@ -920,8 +1010,11 @@
     "latitude": "22.2973142",
     "longitude": "73.1942567",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(B) 'Details of under construction STPs in the State' #11 (MC Vadodara, Vadodara Sherkhi, 100 MLD, 95% physical progress, Work ongoing, completion 31/12/2026)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(B) 'Details of under construction STPs in the State' #11 (MC Vadodara, Vadodara Sherkhi, 100 MLD, 95% physical progress, Work ongoing, completion 31/12/2026)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (under construction): no construction footprint found around Sherkhi village in 2 frames; MPR claims 95% progress, completion 31/12/2026 - imagery may predate construction."
    },
    "geometry": {
     "type": "Point",
@@ -950,8 +1043,11 @@
     "latitude": "22.2973142",
     "longitude": "73.1942567",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(B) 'Details of under construction STPs in the State' #12 (VUDA, Vadodara-Khalipur, 60 MLD, 56% physical progress, completion 11/12/2028)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(B) 'Details of under construction STPs in the State' #12 (VUDA, Vadodara-Khalipur, 60 MLD, 56% physical progress, completion 11/12/2028)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (under construction): no STP construction footprint found; the one candidate at (22.2116, 73.1534) is a highway precast/construction yard, not a treatment plant; MPR says 56% progress, completion 11/12/2028."
    },
    "geometry": {
     "type": "Point",
@@ -980,8 +1076,11 @@
     "latitude": "22.2973142",
     "longitude": "73.1942567",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(B) 'Details of under construction STPs in the State' #13 (MC Vadodara, Vadodara Tarsali, 50 MLD, 89% physical progress, Work ongoing, completion 31/12/2026; a second Tarsali plant \u2014 see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(B) 'Details of under construction STPs in the State' #13 (MC Vadodara, Vadodara Tarsali, 50 MLD, 89% physical progress, Work ongoing, completion 31/12/2026; a second Tarsali plant — see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (under construction): augments the operational Tarsali campus, which itself could not be found; no footprint found."
    },
    "geometry": {
     "type": "Point",
@@ -1010,8 +1109,11 @@
     "latitude": "22.2973142",
     "longitude": "73.1942567",
     "geocode_display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(B) 'Details of under construction STPs in the State' #14 (MC Vadodara, Vadodara Gajarawadi, 130 MLD, 32% physical progress, Work ongoing, completion 31/12/2027; augments the operational 66 MLD Gajarawadi plant \u2014 see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(B) 'Details of under construction STPs in the State' #14 (MC Vadodara, Vadodara Gajarawadi, 130 MLD, 32% physical progress, Work ongoing, completion 31/12/2027; augments the operational 66 MLD Gajarawadi plant — see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (under construction): augments the operational Gajarawadi campus, which itself could not be found; no footprint found."
    },
    "geometry": {
     "type": "Point",
@@ -1040,8 +1142,11 @@
     "latitude": "22.5516264",
     "longitude": "72.9300516",
     "geocode_display_name": "Vallabh Vidyanagar, Bakrol, Anand Rural Taluka, Anand, Gujarat, 388120, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(B) 'Details of under construction STPs in the State' #34 (New MC Anand, Anand (VallabhVidhya nagar), 21 MLD, 90% physical progress, In Progress, completion 31/12/2026; CPCB 2021 lists a 15 MLD operational oxidation-pond plant at Vallabh Vidhyanagar \u2014 superseded / replaced, see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(B) 'Details of under construction STPs in the State' #34 (New MC Anand, Anand (VallabhVidhya nagar), 21 MLD, 90% physical progress, In Progress, completion 31/12/2026; CPCB 2021 lists a 15 MLD operational oxidation-pond plant at Vallabh Vidhyanagar — superseded / replaced, see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (under construction): no construction footprint found in Vallabh Vidyanagar wide frame; MPR claims 90% progress, completion 31/12/2026 - imagery may predate construction; do not confuse with the old 15 MLD oxidation-pond plant (CPCB 2021, superseded)."
    },
    "geometry": {
     "type": "Point",
@@ -1070,8 +1175,11 @@
     "latitude": "22.5391166",
     "longitude": "72.7192782",
     "geocode_display_name": "Sojitra, Sojitra Taluka, Anand, Gujarat, 387240, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(B) 'Details of under construction STPs in the State' #35 (RCM Vadodara, Anand, Sojitra, 2.5 MLD, 90% physical progress, In Progress, completion 30/09/2026)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(B) 'Details of under construction STPs in the State' #35 (RCM Vadodara, Anand, Sojitra, 2.5 MLD, 90% physical progress, In Progress, completion 30/09/2026)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (under construction): no construction footprint found in Sojitra wide frame; several town ponds present but none identifiable as the new 2.5 MLD plant site (old 2.3 MLD oxidation-pond plant also in town); MPR claims 90% progress, completion 30/09/2026."
    },
    "geometry": {
     "type": "Point",
@@ -1100,8 +1208,11 @@
     "latitude": "22.5625110",
     "longitude": "73.2230996",
     "geocode_display_name": "Savli, Savli Taluka, Vadodara, Gujarat, 391770, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(B) 'Details of under construction STPs in the State' #37 (RCM Vadodara, Vadodara, Savli, 2.5 MLD, 20% physical progress, completion 19/05/2027; drainage to Mahi vs Vishwamitri unverified \u2014 see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(B) 'Details of under construction STPs in the State' #37 (RCM Vadodara, Vadodara, Savli, 2.5 MLD, 20% physical progress, completion 19/05/2027; drainage to Mahi vs Vishwamitri unverified — see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (under construction): no construction footprint found in Savli wide frame; MPR says 20% progress, completion 19/05/2027."
    },
    "geometry": {
     "type": "Point",
@@ -1130,8 +1241,11 @@
     "latitude": "22.3043328",
     "longitude": "73.4016768",
     "geocode_display_name": "Waghodia, Vagodhia Taluka, Vadodara, Gujarat, 391760, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(B) 'Details of under construction STPs in the State' #42 (RCM Vadodara, Vadodara, Waghodiya, 10 MLD, 2% physical progress, completion 29/04/2028; drainage to Mahi vs Vishwamitri unverified \u2014 see NOTES)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(B) 'Details of under construction STPs in the State' #42 (RCM Vadodara, Vadodara, Waghodiya, 10 MLD, 2% physical progress, completion 29/04/2028; drainage to Mahi vs Vishwamitri unverified — see NOTES)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (under construction): no construction footprint found in Waghodiya wide frame; MPR says 2% progress, completion 29/04/2028 - likely nothing visible yet."
    },
    "geometry": {
     "type": "Point",
@@ -1160,8 +1274,11 @@
     "latitude": "22.4882996",
     "longitude": "72.6576842",
     "geocode_display_name": "Tarapur, Tarapur Taluka, Anand, Gujarat, 388180, India",
-    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf \u2014 Annexure-I(C) 'Details of proposed STPs in the State' #17 (RCM Vadodara, Anand, Tarapur, 7 MLD, DPR under preparation, no likely completion date)",
-    "as_of": "2026-08"
+    "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(C) 'Details of proposed STPs in the State' #17 (RCM Vadodara, Anand, Tarapur, 7 MLD, DPR under preparation, no likely completion date)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (proposed): nothing built - DPR under preparation; no frames spent."
    },
    "geometry": {
     "type": "Point",
@@ -1190,8 +1307,11 @@
     "latitude": "22.9076618",
     "longitude": "74.5398577",
     "geocode_display_name": "Meghnagar, MD4406, Meghnagar, Meghnagar Tahsil, Jhabua, Madhya Pradesh, 457779, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf \u2014 Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #59 (Meghnagar, 0.45 MLD, 1 STP, 80% physical progress in July, Work Started, completion Jun-27, SBM 2.0); classified 'proposed' \u2014 SBM 2.0 Work Started entry, see NOTES",
-    "as_of": "2026-07"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf — Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #59 (Meghnagar, 0.45 MLD, 1 STP, 80% physical progress in July, Work Started, completion Jun-27, SBM 2.0); classified 'proposed' — SBM 2.0 Work Started entry, see NOTES",
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (proposed): SBM 2.0 Work Started entry, nothing built; no frames spent; also <=1 MLD, structurally unverifiable."
    },
    "geometry": {
     "type": "Point",
@@ -1220,8 +1340,11 @@
     "latitude": "22.9076618",
     "longitude": "74.5398577",
     "geocode_display_name": "Meghnagar, MD4406, Meghnagar, Meghnagar Tahsil, Jhabua, Madhya Pradesh, 457779, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf \u2014 Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #60 (Meghnagar, 0.55 MLD, 1 STP, 10% physical progress in July, Work Started, no completion date given, SBM 2.0); classified 'proposed' \u2014 SBM 2.0 Work Started entry, see NOTES",
-    "as_of": "2026-07"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf — Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #60 (Meghnagar, 0.55 MLD, 1 STP, 10% physical progress in July, Work Started, no completion date given, SBM 2.0); classified 'proposed' — SBM 2.0 Work Started entry, see NOTES",
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (proposed): SBM 2.0 Work Started entry, nothing built; no frames spent; also <=1 MLD, structurally unverifiable."
    },
    "geometry": {
     "type": "Point",
@@ -1250,8 +1373,11 @@
     "latitude": "22.2859525",
     "longitude": "74.3545628",
     "geocode_display_name": "Alirajpur, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf \u2014 Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #62 (Alirajpur (M), 3 MLD, 1 STP, 22% physical progress in July, Work Started, completion Jun-27, SBM 2.0); classified 'proposed' \u2014 SBM 2.0 Work Started entry, see NOTES",
-    "as_of": "2026-07"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf — Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #62 (Alirajpur (M), 3 MLD, 1 STP, 22% physical progress in July, Work Started, completion Jun-27, SBM 2.0); classified 'proposed' — SBM 2.0 Work Started entry, see NOTES",
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (proposed): SBM 2.0 Work Started entry; no frames spent."
    },
    "geometry": {
     "type": "Point",
@@ -1280,8 +1406,11 @@
     "latitude": "22.8869652",
     "longitude": "74.7243249",
     "geocode_display_name": "Jhabua, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf \u2014 Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #73 (JHABUA, 5 MLD, 1 STP, 0% physical progress, Work Order Issued, completion Sep-27, SBM 2.0); classified 'proposed' \u2014 SBM 2.0 Work Order Issued entry, see NOTES",
-    "as_of": "2026-07"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf — Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #73 (JHABUA, 5 MLD, 1 STP, 0% physical progress, Work Order Issued, completion Sep-27, SBM 2.0); classified 'proposed' — SBM 2.0 Work Order Issued entry, see NOTES",
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (proposed): SBM 2.0 Work Order Issued entry, 0% progress; no frames spent."
    },
    "geometry": {
     "type": "Point",
@@ -1310,8 +1439,11 @@
     "latitude": "23.0209586",
     "longitude": "74.8071354",
     "geocode_display_name": "Petlawad, Petlawad Tahsil, Jhabua, Madhya Pradesh, 457773, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf \u2014 Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #111 (Petlawad (NP), 1 MLD, 1 STP, 0% physical progress, Work Order Issued, completion Sep-27, SBM 2.0); classified 'proposed' \u2014 SBM 2.0 Work Order Issued entry, see NOTES",
-    "as_of": "2026-07"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf — Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #111 (Petlawad (NP), 1 MLD, 1 STP, 0% physical progress, Work Order Issued, completion Sep-27, SBM 2.0); classified 'proposed' — SBM 2.0 Work Order Issued entry, see NOTES",
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (proposed): SBM 2.0 Work Order Issued entry, 0% progress; no frames spent; also <=1 MLD, structurally unverifiable."
    },
    "geometry": {
     "type": "Point",
@@ -1340,8 +1472,11 @@
     "latitude": "22.4133257",
     "longitude": "74.5648578",
     "geocode_display_name": "Jobat, Jobat Tehsil, Alirajpur, Madhya Pradesh, 457990, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf \u2014 Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #124 (Jobat (NP), 0.75 MLD, 1 STP, 0% physical progress, Work Order Issued, completion Sep-27, SBM 2.0); classified 'proposed' \u2014 SBM 2.0 Work Order Issued entry, see NOTES",
-    "as_of": "2026-07"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf — Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #124 (Jobat (NP), 0.75 MLD, 1 STP, 0% physical progress, Work Order Issued, completion Sep-27, SBM 2.0); classified 'proposed' — SBM 2.0 Work Order Issued entry, see NOTES",
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (proposed): SBM 2.0 Work Order Issued entry, 0% progress; no frames spent; also <=1 MLD, structurally unverifiable."
    },
    "geometry": {
     "type": "Point",
@@ -1370,8 +1505,11 @@
     "latitude": "22.4942574",
     "longitude": "74.5503812",
     "geocode_display_name": "Thandla, Jobat Tehsil, Alirajpur, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf \u2014 Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #262 (Thandla (NP), 1 MLD, 1 STP, 0% physical progress, Work Order Issued, completion Dec-27, SBM 2.0); classified 'proposed' \u2014 SBM 2.0 Work Order Issued entry, see NOTES",
-    "as_of": "2026-07"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf — Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #262 (Thandla (NP), 1 MLD, 1 STP, 0% physical progress, Work Order Issued, completion Dec-27, SBM 2.0); classified 'proposed' — SBM 2.0 Work Order Issued entry, see NOTES",
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (proposed): SBM 2.0 Work Order Issued entry, 0% progress; no frames spent; also <=1 MLD, structurally unverifiable."
    },
    "geometry": {
     "type": "Point",
@@ -1400,8 +1538,11 @@
     "latitude": "22.6468771",
     "longitude": "74.5203298",
     "geocode_display_name": "Ranapur, Ranapur Tahsil, Jhabua, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf \u2014 Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #150 (Ranapur (NP), 0.6 MLD, 1 STP, 15% physical progress in July, Work Started, completion Sep-27, SBM 2.0); classified 'proposed' \u2014 SBM 2.0 Work Started entry, see NOTES",
-    "as_of": "2026-07"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf — Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #150 (Ranapur (NP), 0.6 MLD, 1 STP, 15% physical progress in July, Work Started, completion Sep-27, SBM 2.0); classified 'proposed' — SBM 2.0 Work Started entry, see NOTES",
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (proposed): SBM 2.0 Work Started entry; no frames spent; also <=1 MLD, structurally unverifiable."
    },
    "geometry": {
     "type": "Point",
@@ -1430,8 +1571,11 @@
     "latitude": "22.6612619",
     "longitude": "74.9846592",
     "geocode_display_name": "Sardarpur, Sardarpur Tahsil, Dhar, Madhya Pradesh, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf \u2014 Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #186 (Sardarpur (NP), 0.5 MLD, 1 STP, 5% physical progress in July, Work Started, completion Dec-27, SBM 2.0); classified 'proposed' \u2014 SBM 2.0 Work Started entry, see NOTES; the Mahi rises just south of Sardarpur (Sardarpur tehsil, Dhar district) \u2014 see NOTES",
-    "as_of": "2026-07"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf — Annexure-II 'Details of Under Construction STPs in the State' (SBM 2.0 section) #186 (Sardarpur (NP), 0.5 MLD, 1 STP, 5% physical progress in July, Work Started, completion Dec-27, SBM 2.0); classified 'proposed' — SBM 2.0 Work Started entry, see NOTES; the Mahi rises just south of Sardarpur (Sardarpur tehsil, Dhar district) — see NOTES",
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (proposed): SBM 2.0 Work Started entry; no frames spent; also <=1 MLD, structurally unverifiable."
    },
    "geometry": {
     "type": "Point",
@@ -1460,8 +1604,11 @@
     "latitude": "22.5643200",
     "longitude": "74.3225569",
     "geocode_display_name": "Bhavra Tehsil, Alirajpur, Madhya Pradesh, 457882, India",
-    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) \u2014 https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf \u2014 Annexure-III 'Details of Proposed STPs in the State' #75 (Bhavra (NP), 1 STP, 1.5 MLD, DPR Under Preparation, SBM 2.0); Bhavra is in Alirajpur district, Mahi basin \u2014 see NOTES",
-    "as_of": "2026-07"
+    "source": "Madhya Pradesh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/22_Madhya%20Pradesh%20-%20MPR%20July%202026.pdf — Annexure-III 'Details of Proposed STPs in the State' #75 (Bhavra (NP), 1 STP, 1.5 MLD, DPR Under Preparation, SBM 2.0); Bhavra is in Alirajpur district, Mahi basin — see NOTES",
+    "as_of": "2026-07",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (proposed): DPR under preparation; no frames spent."
    },
    "geometry": {
     "type": "Point",
@@ -1486,18 +1633,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "23.4915047",
-    "longitude": "74.3502172",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "23.5711",
+    "longitude": "74.4173",
     "geocode_display_name": "Banswara, Rajasthan, India",
-    "source": "Rajasthan MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-1 'Detail of Operational STPs in State as on 31.08.2026' #6 (Banswara, Ghamaniya, 6.34 MLD, utilised 5.60, treated 2.90, HSSCW); a Rajasthan NGT compliance report (OA 606/2018, Jan 2025) gives the same plant as 6.43 MLD \u2014 capacity alternate, see NOTES",
-    "as_of": "2026-08"
+    "source": "Rajasthan MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-1 'Detail of Operational STPs in State as on 31.08.2026' #6 (Banswara, Ghamaniya, 6.34 MLD, utilised 5.60, treated 2.90, HSSCW); a Rajasthan NGT compliance report (OA 606/2018, Jan 2025) gives the same plant as 6.43 MLD — capacity alternate, see NOTES",
+    "as_of": "2026-08",
+    "coord_source": "Esri World Imagery + Google Maps place data, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Banswara Ghamaniya campus: 2 co-located units (6.34 MLD HSSCW + 9.6 MLD SBR) share one campus point; close frame shows 2 large constructed-wetland cells + a grid of dark SBR basins + admin compound; place pin \"Sewage Treatment Plant\" lands on the site; units not separately attributable."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     74.3502172,
-     23.4915047
+     74.4173,
+     23.5711
     ]
    }
   },
@@ -1516,18 +1666,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "23.4915047",
-    "longitude": "74.3502172",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "23.5711",
+    "longitude": "74.4173",
     "geocode_display_name": "Banswara, Rajasthan, India",
-    "source": "Rajasthan MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-1 'Detail of Operational STPs in State as on 31.08.2026' #133 (Banswara, Ghamaniya, Udaipur Road, 9.6 MLD, utilised 6.9, treated 2.30, SBR); the same plant was listed as under construction in the Rajasthan NGT compliance report (OA 606/2018, Jan 2025) \u2014 status change, see NOTES",
-    "as_of": "2026-08"
+    "source": "Rajasthan MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-1 'Detail of Operational STPs in State as on 31.08.2026' #133 (Banswara, Ghamaniya, Udaipur Road, 9.6 MLD, utilised 6.9, treated 2.30, SBR); the same plant was listed as under construction in the Rajasthan NGT compliance report (OA 606/2018, Jan 2025) — status change, see NOTES",
+    "as_of": "2026-08",
+    "coord_source": "Esri World Imagery + Google Maps place data, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Banswara Ghamaniya campus: 2 co-located units (6.34 MLD HSSCW + 9.6 MLD SBR) share one campus point; close frame shows 2 large constructed-wetland cells + a grid of dark SBR basins + admin compound; place pin \"Sewage Treatment Plant\" lands on the site; units not separately attributable."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     74.3502172,
-     23.4915047
+     74.4173,
+     23.5711
     ]
    }
   },
@@ -1550,8 +1703,11 @@
     "latitude": "23.1990144",
     "longitude": "74.4520656",
     "geocode_display_name": "Kushalgarh, Kushalgarh Tehsil, Banswara, Rajasthan, 327801, India",
-    "source": "Rajasthan MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-1 'Detail of Operational STPs in State as on 31.08.2026' #81 (Kushalgarh, Near Panchayat Samiti (Kushalgarh), 1.00 MLD, utilised 1.00, treated 0.70, SBR)",
-    "as_of": "2026-08"
+    "source": "Rajasthan MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-1 'Detail of Operational STPs in State as on 31.08.2026' #81 (Kushalgarh, Near Panchayat Samiti (Kushalgarh), 1.00 MLD, utilised 1.00, treated 0.70, SBR)",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: <=1 MLD, structurally unverifiable - no frames spent."
    },
    "geometry": {
     "type": "Point",
@@ -1580,8 +1736,11 @@
     "latitude": "23.6733339",
     "longitude": "74.0249551",
     "geocode_display_name": "Sagwara, Sagwara Tehsil, Dungarpur, Rajasthan, 314025, India",
-    "source": "Rajasthan MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-2 'Detail of STPs under construction in State as on 31.08.2026' #5 (Sagwara, Near Banswara Highway, 3.6 MLD, 75.00% physical progress, completion March'2027); Sagwara is on the bank of the Mahi \u2014 see NOTES",
-    "as_of": "2026-08"
+    "source": "Rajasthan MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-2 'Detail of STPs under construction in State as on 31.08.2026' #5 (Sagwara, Near Banswara Highway, 3.6 MLD, 75.00% physical progress, completion March'2027); Sagwara is on the bank of the Mahi — see NOTES",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (under construction): no construction footprint found in Sagwara wide frame; MPR claims 75% progress, completion March 2027 - imagery may predate construction."
    },
    "geometry": {
     "type": "Point",
@@ -1610,8 +1769,11 @@
     "latitude": "23.8538893",
     "longitude": "73.7087177",
     "geocode_display_name": "Dungarpur, Dungarpur Tehsil, Dungarpur, Rajasthan, 314001, India",
-    "source": "Rajasthan MPR in NGT OA 673/2018, Aug 2026 (NMCG) \u2014 Annexure-2 'Detail of STPs under construction in State as on 31.08.2026' #17 (Dungarpur, Near Do River Udaipur Road, 4 MLD, 73.50% physical progress, completion Dec'2026); Dungarpur drains to the Mahi via the Som, a Mahi tributary \u2014 see NOTES",
-    "as_of": "2026-08"
+    "source": "Rajasthan MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-2 'Detail of STPs under construction in State as on 31.08.2026' #17 (Dungarpur, Near Do River Udaipur Road, 4 MLD, 73.50% physical progress, completion Dec'2026); Dungarpur drains to the Mahi via the Som, a Mahi tributary — see NOTES",
+    "as_of": "2026-08",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified (under construction): no construction footprint found in Dungarpur wide frame; MPR claims 73.5% progress, completion Dec 2026 - imagery may predate construction."
    },
    "geometry": {
     "type": "Point",

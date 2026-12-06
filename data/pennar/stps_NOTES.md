@@ -106,3 +106,56 @@ consulted. That absence is itself a finding, stated in analysis.json.
 All plants are plotted at their town centroid (Nominatim town points;
 coord_accuracy "town-centroid"). No plant-mouth or plant-site coordinate
 is published for any Pennar STP.
+
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **0 of 21 plants
+verified** — no treatment footprint was found for any Pennar plant, so
+all 21 points stay town centroids and every row carries its reason in
+`notes`. This is the first river in the pass with a zero result; the
+gap is in the imagery search, not in the plant records — the plants are
+documented as operating (Feb 2026 MPR), but their sites could not be
+picked out on Esri World Imagery.
+
+- **Nellore (STP-PEN-001/002/003, 5 + 55 + 11 MLD):** five frames —
+  z15 town-wide, z15 wide on each of two Google Maps place pins, z15
+  east/river-offset wide, z17 close on pin A. Both pins are duds: pin A
+  "Sewage Treatment Plant" (14.4221, 80.0116) lands on paddy fields,
+  pin B "MLD Sewage Treatment Plant" (14.4626, 80.0257) lands in dense
+  housing. The large dark rectangular ponds east of town are
+  aquaculture, not treatment. No campus large enough for a 55 MLD ASP
+  plant was seen anywhere in the searched area (town centre, both pins,
+  and the river/east outskirts).
+- **Tadipatri (STP-PEN-004/005, 8 + 3.5 MLD WSP):** z15 town-wide frame
+  plus crops over the Gannevaripalle panchayat area (panchayat-office
+  pin 14.9034, 78.0152; village is 2 km from Tadipatri on Kadapa Road).
+  No waste-stabilisation-pond complex found. The one walled
+  rectangular plot north of the Pennar (~14.9237, 78.0122) is dry bare
+  ground with no water cells in a z17 close frame — not a WSP.
+- **Pulivendula (STP-PEN-006, 10 MLD):** z15 town-wide frame plus NE/SW
+  crops. No oxidation-pond complex found; the dark water body east of
+  town is a natural tank on the stream, not a treatment pond.
+- **Nellore APTIDCO (STP-PEN-007/008/009, 1.6 + 1.1 + 1.2 MLD) and
+  Tadipatri APTIDCO (STP-PEN-010, 2.75 MLD, not in operation):** small
+  housing-colony units with no distinct footprint identifiable on
+  satellite; no frames spent.
+- **Kadapa Nanepally (STP-PEN-011, 20 MLD, under construction /
+  rehabilitation, 99% per Feb 2026 MPR):** z15 town-wide plus a north
+  offset wide frame over Nanepally village (~5 km north of Kadapa town,
+  searched around the Nanapalli kunta pin 14.5030, 78.8522). Neither
+  the old oxidation ponds nor new SBR basins are visible — the MPR
+  says 99% complete, so either the imagery predates the build or the
+  site lies outside the searched area.
+- **Under construction, 0% progress (STP-PEN-012 Anantapur Thadakaleru
+  10 MLD, STP-PEN-013 Dharmavaram 4 MLD):** "retenders to be invited"
+  per Feb 2026 MPR — nothing built to find; no frames spent.
+- **Under construction, small APTIDCO units (STP-PEN-014/015 Kadapa 1
+  MLD ×2, STP-PEN-016 Hindupur 0.7 MLD, STP-PEN-017 Anantapur 1.25
+  MLD, STP-PEN-018 Dharmavaram 0.75 MLD):** no distinct footprint
+  identifiable on satellite; no frames spent.
+- **Proposed (STP-PEN-019 Anantapur Tadakaleru 25 MLD, STP-PEN-020
+  Hindupur RTC Colony 28 MLD, STP-PEN-021 Kadapa 15 MLD):** nothing
+  built; no frames spent. STP-PEN-019 may double-count STP-PEN-012
+  (same site, 10 MLD under construction vs 25 MLD proposed) — see the
+  flag in the plant rows.

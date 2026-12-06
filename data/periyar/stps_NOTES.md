@@ -322,3 +322,54 @@ gives plant-site coordinates. All seven Kochi rows share the Kochi
 centroid (9.93602, 76.26143), following the Narmada convention.
 Kalamassery (10.0578, 76.32617), Aluva (10.10714, 76.36417),
 Kattappana (9.75436, 77.11578).
+
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **1 of 11 plants
+is now plotted at its actual site**
+(`coord_accuracy: "satellite-verified"`, 5.00 of 6.65 MLD
+operational capacity, 75.2%). It is MEDIUM confidence: the campus
+is positively identified on satellite imagery, but the old ASP
+plant and the new MBBR plant co-located on the campus are not
+separately attributable, so the row carries the campus-centroid
+point.
+
+- **Elamkulam campus (9.9693, 76.2964)** — STP-PER-002 (5 MLD
+  MBBR). Walled KWA compound on STP Road, Elamkulam (the road
+  north from Elamkulam junction is named STP Road after the
+  plant): 4 round clarifier tanks + green ponds + MBBR block.
+  The site matches the documented KWA plot (7.7 acres at the STP
+  site + 5.8 acres nearby, ~13 acres total) and the KWA DER's
+  photo of the existing plant ("Primary Settling Tank and
+  Aerators"). No Google Maps place pin exists for the plant.
+
+Not verified (10 plants — coords left as town centroids, reason in
+each row's `notes`):
+- **Operational, ≤1 MLD (2):** Marine Drive GCDA 0.9 (STP-PER-001)
+  and Kaloor International Stadium GCDA 0.75 (STP-PER-003) —
+  packaged units; no distinct footprint identifiable on satellite.
+- **Under construction (2):** Edakochi Ambedkar Colony 1.1
+  (STP-PER-004) — no construction footprint found in satellite
+  search around Edakochi (z15 wide frames north + south, z16
+  centre frame); Fort Kochi RAY Flats 0.105 (STP-PER-005) —
+  packaged unit, no distinct footprint.
+- **Proposed (6):** Elamkulam IURWTS 55 (STP-PER-006), Muttar
+  IURWTS 50 (STP-PER-007), Elamkulam AMRUT 2.0 5 (STP-PER-008),
+  Kalamassery 2.6 (STP-PER-009), Aluva Zone 1 1.72 (STP-PER-010),
+  Kattappana 1.76 (STP-PER-011) — nothing built. The 55 MLD
+  plant's consent was refused by KSPCB at the Elamkulam site in
+  Jan 2026, so its eventual site is undecided; the AMRUT 2.0
+  5 MLD plant is planned at/near the same Elamkulam KWA campus
+  but has no footprint yet and was NOT moved to the verified
+  campus point.
+
+Flags (data decisions for the user, not fixed in this pass):
+- **Kochi town centroid is ~3 km off the Elamkulam campus**
+  (9.93602, 76.26143 vs 9.9693, 76.2964) and sits in the
+  backwaters west of the city; per protocol §6 it is left as-is
+  for the unverified Kochi rows.
+- **No competing candidate at Elamkulam:** the only other
+  treatment-like footprint in the Elamkulam frames is the KWA
+  campus itself; the Eloor–Edayar industrial CETPs/ETPs are a
+  separate belt ~8 km north and were not mistaken for this plant.

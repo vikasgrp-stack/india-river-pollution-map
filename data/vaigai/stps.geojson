@@ -16,18 +16,21 @@
     "moefcc_compliant": "",
     "inspection_date": "",
     "data_status": "measured",
-    "coord_accuracy": "locality",
-    "latitude": "9.8804970",
-    "longitude": "78.1134411",
+    "coord_accuracy": "satellite-verified",
+    "latitude": "9.8715",
+    "longitude": "78.1034",
     "geocode_display_name": "Avaniyapuram, Madurai, Tamil Nadu, India",
-    "source": "CPCB National Inventory of Sewage Treatment Plants 2021 (Tamil Nadu annexure) \u2014 Madurai Sakkimangalam (row 27) and Avaniyapuram (row 28); Theni Allinagaram (row 46), Chinnamanur (row 47), Bodinayakkanur (row 48), Periyakulam (row 49); Ramanathapuram (row 37). Transcription in work/raw/cpcb_inventory_2021_vaigai_rows.txt",
-    "as_of": "2021"
+    "source": "CPCB National Inventory of Sewage Treatment Plants 2021 (Tamil Nadu annexure) — Madurai Sakkimangalam (row 27) and Avaniyapuram (row 28); Theni Allinagaram (row 46), Chinnamanur (row 47), Bodinayakkanur (row 48), Periyakulam (row 49); Ramanathapuram (row 37). Transcription in work/raw/cpcb_inventory_2021_vaigai_rows.txt",
+    "as_of": "2021",
+    "coord_source": "Esri World Imagery + Madurai City Development Plan / IJCIET (125 MLD SBR at Vellakkal sewage farm) + IRJET Vellakkal dump-site GPS, verified 2026-12-05",
+    "coord_confidence": "MEDIUM",
+    "notes": "Walled compound at the Vellakkal sewage farm beside the irrigation tank: 6 large dark rectangular SBR (C-Tech) basins + round tank; scale and place fit the documented 125 MLD SBR plant at Vellakkal."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     78.1134411,
-     9.880497
+     78.1034,
+     9.8715
     ]
    }
   },
@@ -50,8 +53,11 @@
     "latitude": "9.9252",
     "longitude": "78.1198",
     "geocode_display_name": "Madurai, Tamil Nadu, India",
-    "source": "CPCB National Inventory of Sewage Treatment Plants 2021 (Tamil Nadu annexure) \u2014 Madurai Sakkimangalam (row 27) and Avaniyapuram (row 28); Theni Allinagaram (row 46), Chinnamanur (row 47), Bodinayakkanur (row 48), Periyakulam (row 49); Ramanathapuram (row 37). Transcription in work/raw/cpcb_inventory_2021_vaigai_rows.txt",
-    "as_of": "2021"
+    "source": "CPCB National Inventory of Sewage Treatment Plants 2021 (Tamil Nadu annexure) — Madurai Sakkimangalam (row 27) and Avaniyapuram (row 28); Theni Allinagaram (row 46), Chinnamanur (row 47), Bodinayakkanur (row 48), Periyakulam (row 49); Ramanathapuram (row 37). Transcription in work/raw/cpcb_inventory_2021_vaigai_rows.txt",
+    "as_of": "2021",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in satellite search around Sakkimangalam (z15 wide frames over east Madurai + z17 close frame over the sewage-farm fields); no place pin found."
    },
    "geometry": {
     "type": "Point",
@@ -80,8 +86,11 @@
     "latitude": "10.01194444",
     "longitude": "77.47861111",
     "geocode_display_name": "Theni Allinagaram, Theni, Tamil Nadu, India",
-    "source": "CPCB National Inventory of Sewage Treatment Plants 2021 (Tamil Nadu annexure) \u2014 Madurai Sakkimangalam (row 27) and Avaniyapuram (row 28); Theni Allinagaram (row 46), Chinnamanur (row 47), Bodinayakkanur (row 48), Periyakulam (row 49); Ramanathapuram (row 37). Transcription in work/raw/cpcb_inventory_2021_vaigai_rows.txt",
-    "as_of": "2021"
+    "source": "CPCB National Inventory of Sewage Treatment Plants 2021 (Tamil Nadu annexure) — Madurai Sakkimangalam (row 27) and Avaniyapuram (row 28); Theni Allinagaram (row 46), Chinnamanur (row 47), Bodinayakkanur (row 48), Periyakulam (row 49); Ramanathapuram (row 37). Transcription in work/raw/cpcb_inventory_2021_vaigai_rows.txt",
+    "as_of": "2021",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in satellite search around Theni town (z15 wide frames) or at Koduvilarpatti (Theni corporate plan 2008 STP site, 9.9489, 77.4443); south frames partly cloud-obscured over the Koduvilarpatti/Unjampatti area."
    },
    "geometry": {
     "type": "Point",
@@ -110,8 +119,11 @@
     "latitude": "9.8415861",
     "longitude": "77.3849422",
     "geocode_display_name": "Chinnamanur, Uthamapalayam, Theni, Tamil Nadu, India",
-    "source": "CPCB National Inventory of Sewage Treatment Plants 2021 (Tamil Nadu annexure) \u2014 Madurai Sakkimangalam (row 27) and Avaniyapuram (row 28); Theni Allinagaram (row 46), Chinnamanur (row 47), Bodinayakkanur (row 48), Periyakulam (row 49); Ramanathapuram (row 37). Transcription in work/raw/cpcb_inventory_2021_vaigai_rows.txt",
-    "as_of": "2021"
+    "source": "CPCB National Inventory of Sewage Treatment Plants 2021 (Tamil Nadu annexure) — Madurai Sakkimangalam (row 27) and Avaniyapuram (row 28); Theni Allinagaram (row 46), Chinnamanur (row 47), Bodinayakkanur (row 48), Periyakulam (row 49); Ramanathapuram (row 37). Transcription in work/raw/cpcb_inventory_2021_vaigai_rows.txt",
+    "as_of": "2021",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in satellite search around Chinnamanur (z15 wide frames over town and west toward the Suruliyar); 3.99 MLD ASP plant has no distinct footprint identifiable at this scale."
    },
    "geometry": {
     "type": "Point",
@@ -140,8 +152,11 @@
     "latitude": "10.0190463",
     "longitude": "77.3460527",
     "geocode_display_name": "Bodinayakkanur, Theni, Tamil Nadu, India",
-    "source": "CPCB National Inventory of Sewage Treatment Plants 2021 (Tamil Nadu annexure) \u2014 Madurai Sakkimangalam (row 27) and Avaniyapuram (row 28); Theni Allinagaram (row 46), Chinnamanur (row 47), Bodinayakkanur (row 48), Periyakulam (row 49); Ramanathapuram (row 37). Transcription in work/raw/cpcb_inventory_2021_vaigai_rows.txt",
-    "as_of": "2021"
+    "source": "CPCB National Inventory of Sewage Treatment Plants 2021 (Tamil Nadu annexure) — Madurai Sakkimangalam (row 27) and Avaniyapuram (row 28); Theni Allinagaram (row 46), Chinnamanur (row 47), Bodinayakkanur (row 48), Periyakulam (row 49); Ramanathapuram (row 37). Transcription in work/raw/cpcb_inventory_2021_vaigai_rows.txt",
+    "as_of": "2021",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in satellite search around Bodinayakkanur (z15 wide frames over town and south-east toward the tank)."
    },
    "geometry": {
     "type": "Point",
@@ -170,8 +185,11 @@
     "latitude": "10.1198663",
     "longitude": "77.5467069",
     "geocode_display_name": "Periyakulam, Theni, Tamil Nadu, India",
-    "source": "CPCB National Inventory of Sewage Treatment Plants 2021 (Tamil Nadu annexure) \u2014 Madurai Sakkimangalam (row 27) and Avaniyapuram (row 28); Theni Allinagaram (row 46), Chinnamanur (row 47), Bodinayakkanur (row 48), Periyakulam (row 49); Ramanathapuram (row 37). Transcription in work/raw/cpcb_inventory_2021_vaigai_rows.txt",
-    "as_of": "2021"
+    "source": "CPCB National Inventory of Sewage Treatment Plants 2021 (Tamil Nadu annexure) — Madurai Sakkimangalam (row 27) and Avaniyapuram (row 28); Theni Allinagaram (row 46), Chinnamanur (row 47), Bodinayakkanur (row 48), Periyakulam (row 49); Ramanathapuram (row 37). Transcription in work/raw/cpcb_inventory_2021_vaigai_rows.txt",
+    "as_of": "2021",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: no footprint found in satellite search around Periyakulam (z15 wide frames over town and west toward the tank)."
    },
    "geometry": {
     "type": "Point",
@@ -200,8 +218,11 @@
     "latitude": "9.3639",
     "longitude": "78.8395",
     "geocode_display_name": "Ramanathapuram, Tamil Nadu, India",
-    "source": "CPCB National Inventory of Sewage Treatment Plants 2021 (Tamil Nadu annexure) \u2014 Madurai Sakkimangalam (row 27) and Avaniyapuram (row 28); Theni Allinagaram (row 46), Chinnamanur (row 47), Bodinayakkanur (row 48), Periyakulam (row 49); Ramanathapuram (row 37). Transcription in work/raw/cpcb_inventory_2021_vaigai_rows.txt",
-    "as_of": "2021"
+    "source": "CPCB National Inventory of Sewage Treatment Plants 2021 (Tamil Nadu annexure) — Madurai Sakkimangalam (row 27) and Avaniyapuram (row 28); Theni Allinagaram (row 46), Chinnamanur (row 47), Bodinayakkanur (row 48), Periyakulam (row 49); Ramanathapuram (row 37). Transcription in work/raw/cpcb_inventory_2021_vaigai_rows.txt",
+    "as_of": "2021",
+    "coord_source": "",
+    "coord_confidence": "",
+    "notes": "Not verified: Google Maps place pin \"Sewage Treatment Plant\" (9.3641, 78.8550) lands on an institutional campus (white-roofed blocks, no basins or ponds) — no treatment footprint at the pin; no other footprint found in the z15 wide frame over the town."
    },
    "geometry": {
     "type": "Point",

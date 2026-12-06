@@ -1,1909 +1,2249 @@
 {
- "type": "FeatureCollection",
- "features": [
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-001",
-    "plant_name": "V Valley 150 MLD",
-    "town": "Bengaluru",
-    "state": "Karnataka",
-    "technology": "ASP",
-    "capacity_mld": 150,
-    "operational_status": "operational",
-    "utilised_mld": 150.36,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.5916667,
-     12.9788889
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-002",
-    "plant_name": "Chikkabanavara 5 MLD",
-    "town": "Bengaluru",
-    "state": "Karnataka",
-    "technology": "SBR",
-    "capacity_mld": 5,
-    "operational_status": "operational",
-    "utilised_mld": 4.88,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.5916667,
-     12.9788889
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-003",
-    "plant_name": "Doddabele 40 MLD",
-    "town": "Bengaluru",
-    "state": "Karnataka",
-    "technology": "SBR",
-    "capacity_mld": 40,
-    "operational_status": "operational",
-    "utilised_mld": 39.95,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.5916667,
-     12.9788889
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-004",
-    "plant_name": "Doddabele 20 MLD",
-    "town": "Bengaluru",
-    "state": "Karnataka",
-    "technology": "SBR",
-    "capacity_mld": 20,
-    "operational_status": "operational",
-    "utilised_mld": 25.66,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.5916667,
-     12.9788889
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-005",
-    "plant_name": "Kengeri 60 MLD",
-    "town": "Bengaluru",
-    "state": "Karnataka",
-    "technology": "ASP",
-    "capacity_mld": 60,
-    "operational_status": "operational",
-    "utilised_mld": 59.94,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.5916667,
-     12.9788889
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-006",
-    "plant_name": "Mailsandra 75 MLD",
-    "town": "Bengaluru",
-    "state": "Karnataka",
-    "technology": "EA",
-    "capacity_mld": 75,
-    "operational_status": "operational",
-    "utilised_mld": 67.85,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.5916667,
-     12.9788889
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-007",
-    "plant_name": "Nagasandra 20 MLD (SBR)",
-    "town": "Bengaluru",
-    "state": "Karnataka",
-    "technology": "SBR",
-    "capacity_mld": 20,
-    "operational_status": "operational",
-    "utilised_mld": 18.81,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.5916667,
-     12.9788889
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-008",
-    "plant_name": "Nagasandra 20 MLD (Extended Aeration)",
-    "town": "Bengaluru",
-    "state": "Karnataka",
-    "technology": "Extended Aeration",
-    "capacity_mld": 20,
-    "operational_status": "operational",
-    "utilised_mld": 14.57,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.5916667,
-     12.9788889
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-009",
-    "plant_name": "Ramanagara 7.56 MLD (Kumbapura)",
-    "town": "Ramanagara",
-    "state": "Karnataka",
-    "technology": "Aerated Lagoon",
-    "capacity_mld": 7.56,
-    "operational_status": "operational",
-    "utilised_mld": 6.5,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Ramanagara' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.2790994,
-     12.7208575
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-010",
-    "plant_name": "Kanakapura 6.29 MLD (Aralalu Village)",
-    "town": "Kanakapura",
-    "state": "Karnataka",
-    "technology": "WSP",
-    "capacity_mld": 6.29,
-    "operational_status": "operational",
-    "utilised_mld": 6.29,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Kanakapura' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.417,
-     12.55
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-011",
-    "plant_name": "Rayanakere 60 MLD",
-    "town": "Mysuru",
-    "state": "Karnataka",
-    "technology": "Surface aerator",
-    "capacity_mld": 60,
-    "operational_status": "operational",
-    "utilised_mld": 51,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Mysore' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.6530556,
-     12.3086111
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-012",
-    "plant_name": "Vidyaranyapuram 67.5 MLD",
-    "town": "Mysuru",
-    "state": "Karnataka",
-    "technology": "Surface aerator",
-    "capacity_mld": 67.5,
-    "operational_status": "operational",
-    "utilised_mld": 54,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Mysore' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.6530556,
-     12.3086111
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-013",
-    "plant_name": "Hebbal 8 MLD",
-    "town": "Mysuru",
-    "state": "Karnataka",
-    "technology": "SBR",
-    "capacity_mld": 8,
-    "operational_status": "operational",
-    "utilised_mld": 7.8,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Mysore' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.6530556,
-     12.3086111
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-014",
-    "plant_name": "Kesare 30 MLD",
-    "town": "Mysuru",
-    "state": "Karnataka",
-    "technology": "Surface aerator",
-    "capacity_mld": 30,
-    "operational_status": "operational",
-    "utilised_mld": 27,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Mysore' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.6530556,
-     12.3086111
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-015",
-    "plant_name": "Mandya 9.62 MLD",
-    "town": "Mandya",
-    "state": "Karnataka",
-    "technology": "OP",
-    "capacity_mld": 9.62,
-    "operational_status": "operational",
-    "utilised_mld": 9.62,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Mandya' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.9,
-     12.52
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-016",
-    "plant_name": "Mandya 8.9 MLD",
-    "town": "Mandya",
-    "state": "Karnataka",
-    "technology": "WSP",
-    "capacity_mld": 8.9,
-    "operational_status": "operational",
-    "utilised_mld": 8.9,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Mandya' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.9,
-     12.52
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-017",
-    "plant_name": "Malavalli 5.65 MLD (Gowdagere village)",
-    "town": "Malavalli",
-    "state": "Karnataka",
-    "technology": "WSP",
-    "capacity_mld": 5.65,
-    "operational_status": "operational",
-    "utilised_mld": 4.5,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Nominatim geocode of Malavalli, Mandya district, Karnataka",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.0589464,
-     12.3864073
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-018",
-    "plant_name": "Maddur 6 MLD (Hole Anjananeya Temple)",
-    "town": "Maddur",
-    "state": "Karnataka",
-    "technology": "WSP",
-    "capacity_mld": 6,
-    "operational_status": "operational",
-    "utilised_mld": 1.5,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Maddur, Mandya' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.05,
-     12.5849
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-019",
-    "plant_name": "Maddur 0.5 MLD (Channegowdanadoddi)",
-    "town": "Maddur",
-    "state": "Karnataka",
-    "technology": "MBBR",
-    "capacity_mld": 0.5,
-    "operational_status": "operational",
-    "utilised_mld": 0.165,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Maddur, Mandya' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.05,
-     12.5849
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-020",
-    "plant_name": "Hunsur 8 MLD (Kalkunike)",
-    "town": "Hunsur",
-    "state": "Karnataka",
-    "technology": "SBR",
-    "capacity_mld": 8,
-    "operational_status": "operational",
-    "utilised_mld": 7,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Hunsur' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.2802055,
-     12.3105671
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-021",
-    "plant_name": "KR Nagar 1.44 MLD (Kantenahalli)",
-    "town": "KR Nagar",
-    "state": "Karnataka",
-    "technology": "WSP",
-    "capacity_mld": 1.44,
-    "operational_status": "operational",
-    "utilised_mld": 1.44,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Thirumakudalu Narasipura' article coordinates; plotted at the T Narasipura town centroid",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.9036111,
-     12.2125
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-022",
-    "plant_name": "KR Nagar 1.45 MLD (Madhuvinahalli)",
-    "town": "KR Nagar",
-    "state": "Karnataka",
-    "technology": "",
-    "capacity_mld": 1.45,
-    "operational_status": "operational",
-    "utilised_mld": 1.45,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Thirumakudalu Narasipura' article coordinates; plotted at the T Narasipura town centroid",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.9036111,
-     12.2125
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-023",
-    "plant_name": "KR Nagar 2.5 MLD",
-    "town": "KR Nagar",
-    "state": "Karnataka",
-    "technology": "",
-    "capacity_mld": 2.5,
-    "operational_status": "operational",
-    "utilised_mld": 0.9,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Thirumakudalu Narasipura' article coordinates; plotted at the T Narasipura town centroid",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.9036111,
-     12.2125
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-024",
-    "plant_name": "Periyapatna 4.2 MLD (Keernalli village)",
-    "town": "Periyapatna",
-    "state": "Karnataka",
-    "technology": "SBR",
-    "capacity_mld": 4.2,
-    "operational_status": "operational",
-    "utilised_mld": 2.7,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Periyapatna' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.07918,
-     12.33649
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-025",
-    "plant_name": "Nanjangud 8 MLD (Goluru)",
-    "town": "Nanjangud",
-    "state": "Karnataka",
-    "technology": "SBT",
-    "capacity_mld": 8,
-    "operational_status": "operational",
-    "utilised_mld": 3.5,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Nanjangud' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.68,
-     12.12
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-026",
-    "plant_name": "Nanjangud 0.3 MLD (Near Military campus)",
-    "town": "Nanjangud",
-    "state": "Karnataka",
-    "technology": "SBT",
-    "capacity_mld": 0.3,
-    "operational_status": "operational",
-    "utilised_mld": 0.3,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Nanjangud' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.68,
-     12.12
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-027",
-    "plant_name": "Bannur 3.8 MLD (Chamanahalli)",
-    "town": "Bannur",
-    "state": "Karnataka",
-    "technology": "WSP",
-    "capacity_mld": 3.8,
-    "operational_status": "operational",
-    "utilised_mld": 2,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Bannur' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.907,
-     12.2548
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-028",
-    "plant_name": "Bannur 0.65 MLD (Chamnahalli Gudda)",
-    "town": "Bannur",
-    "state": "Karnataka",
-    "technology": "SBT",
-    "capacity_mld": 0.65,
-    "operational_status": "operational",
-    "utilised_mld": 0.2,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Bannur' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.907,
-     12.2548
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-029",
-    "plant_name": "Bannur 0.65 MLD (Bismilla Nagar)",
-    "town": "Bannur",
-    "state": "Karnataka",
-    "technology": "SBT",
-    "capacity_mld": 0.65,
-    "operational_status": "operational",
-    "utilised_mld": 0.4,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Bannur' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.907,
-     12.2548
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-030",
-    "plant_name": "Bannur 0.23 MLD (Ashraya Badavane)",
-    "town": "Bannur",
-    "state": "Karnataka",
-    "technology": "SBT",
-    "capacity_mld": 0.23,
-    "operational_status": "operational",
-    "utilised_mld": 0.23,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Bannur' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.907,
-     12.2548
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-031",
-    "plant_name": "Bannur 0.15 MLD (Near Kaveri Circle)",
-    "town": "Bannur",
-    "state": "Karnataka",
-    "technology": "SBT",
-    "capacity_mld": 0.15,
-    "operational_status": "operational",
-    "utilised_mld": 0.1,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Bannur' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.907,
-     12.2548
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-032",
-    "plant_name": "T Narasipura 5.5 MLD",
-    "town": "T Narasipura",
-    "state": "Karnataka",
-    "technology": "SBR",
-    "capacity_mld": 5.5,
-    "operational_status": "operational",
-    "utilised_mld": 3.67,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Thirumakudalu Narasipura' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.9036111,
-     12.2125
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-033",
-    "plant_name": "Kollegala 9 MLD (Kollegala-Mulluru Road)",
-    "town": "Kollegala",
-    "state": "Karnataka",
-    "technology": "Extended Aeration",
-    "capacity_mld": 9,
-    "operational_status": "operational",
-    "utilised_mld": 6,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Nominatim geocode of Kollegal, Chamarajanagar district, Karnataka",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.1071726,
-     12.1560966
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-034",
-    "plant_name": "Srirangapatna 5 MLD (Chandagalu road, Ganjam)",
-    "town": "Srirangapatna",
-    "state": "Karnataka",
-    "technology": "SBR",
-    "capacity_mld": 5,
-    "operational_status": "operational",
-    "utilised_mld": 1.44,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Srirangapatna' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.704,
-     12.414
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-035",
-    "plant_name": "Hassan 10 MLD (Bittagowdanahalli)",
-    "town": "Hassan",
-    "state": "Karnataka",
-    "technology": "WSP",
-    "capacity_mld": 10,
-    "operational_status": "operational",
-    "utilised_mld": 10,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Hassan, Karnataka' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.100339,
-     13.003512
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-036",
-    "plant_name": "Holenarasipura 3 MLD (Tattekere Grama)",
-    "town": "Holenarasipura",
-    "state": "Karnataka",
-    "technology": "WSP",
-    "capacity_mld": 3,
-    "operational_status": "operational",
-    "utilised_mld": 3,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Holenarasipura' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.243,
-     12.783
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-037",
-    "plant_name": "Belur 5 MLD (Hole Beedhi)",
-    "town": "Belur",
-    "state": "Karnataka",
-    "technology": "SBR",
-    "capacity_mld": 5,
-    "operational_status": "operational",
-    "utilised_mld": 2,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Nominatim geocode of Belur, Hassan district, Karnataka",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     75.8634851,
-     13.1645671
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-038",
-    "plant_name": "Belur 0.3 MLD (Behind Ayyappa Swamy Temple)",
-    "town": "Belur",
-    "state": "Karnataka",
-    "technology": "WSP",
-    "capacity_mld": 0.3,
-    "operational_status": "operational",
-    "utilised_mld": 0.3,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Nominatim geocode of Belur, Hassan district, Karnataka",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     75.8634851,
-     13.1645671
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-039",
-    "plant_name": "V Valley new 150 MLD",
-    "town": "Bengaluru",
-    "state": "Karnataka",
-    "technology": "SBR with ASP",
-    "capacity_mld": 150,
-    "operational_status": "under construction",
-    "utilised_mld": "",
-    "ngt_compliant": "",
-    "moefcc_compliant": "",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.5916667,
-     12.9788889
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-040",
-    "plant_name": "Kushalnagar 6.5 MLD (Gummankolli village)",
-    "town": "Kushalnagar",
-    "state": "Karnataka",
-    "technology": "SBT",
-    "capacity_mld": 6.5,
-    "operational_status": "under construction",
-    "utilised_mld": "",
-    "ngt_compliant": "",
-    "moefcc_compliant": "",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Kushalanagar' article coordinates",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     75.960332,
-     12.457434
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-KA-041",
-    "plant_name": "Madikeri 4.5 MLD (K.Badaga village)",
-    "town": "Madikeri",
-    "state": "Karnataka",
-    "technology": "SBT",
-    "capacity_mld": 4.5,
-    "operational_status": "under construction",
-    "utilised_mld": "",
-    "ngt_compliant": "",
-    "moefcc_compliant": "",
-    "inspection_date": "2025-11",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Kushalanagar' article coordinates; plotted at the Kushalnagar town centroid",
-    "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
-    "as_of": "2025-11"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     75.960332,
-     12.457434
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-001",
-    "plant_name": "Thanjavur 28.05 MLD",
-    "town": "Thanjavur",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 28.05,
-    "operational_status": "operational",
-    "utilised_mld": 19.5,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Thanjavur' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     79.1377778,
-     10.7869444
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-002",
-    "plant_name": "Karur 15 MLD",
-    "town": "Karur",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 15,
-    "operational_status": "operational",
-    "utilised_mld": 7.5,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Karur' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     78.075,
-     10.96
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-003",
-    "plant_name": "Namakkal 7 MLD",
-    "town": "Namakkal",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 7,
-    "operational_status": "operational",
-    "utilised_mld": 5.7,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Namakkal' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     78.1666667,
-     11.2166667
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-004",
-    "plant_name": "Tiruchirappalli 58 MLD (PRS)",
-    "town": "Tiruchirappalli",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 58,
-    "operational_status": "operational",
-    "utilised_mld": 58,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Tiruchirappalli' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     78.6891725,
-     10.80644
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-005",
-    "plant_name": "Tiruchirappalli STP2 37 MLD (PRS)",
-    "town": "Tiruchirappalli",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 37,
-    "operational_status": "under trial run",
-    "utilised_mld": 3.5,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Tiruchirappalli' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     78.6891725,
-     10.80644
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-006",
-    "plant_name": "Salem Vellakuttai 13 MLD (PRS)",
-    "town": "Salem",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 13,
-    "operational_status": "operational",
-    "utilised_mld": 4,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Nominatim geocode of Salem, Tamil Nadu",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     78.2106958,
-     11.6469616
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-007",
-    "plant_name": "Salem Anaimedu 6 MLD (PRS)",
-    "town": "Salem",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 6,
-    "operational_status": "operational",
-    "utilised_mld": 2,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Nominatim geocode of Salem, Tamil Nadu",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     78.2106958,
-     11.6469616
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-008",
-    "plant_name": "Salem Mankuttai 35 MLD (PRS)",
-    "town": "Salem",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 35,
-    "operational_status": "operational",
-    "utilised_mld": 4,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Nominatim geocode of Salem, Tamil Nadu",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     78.2106958,
-     11.6469616
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-009",
-    "plant_name": "Salem Vandipettai 44 MLD (PRS)",
-    "town": "Salem",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 44,
-    "operational_status": "operational",
-    "utilised_mld": 1.5,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Nominatim geocode of Salem, Tamil Nadu",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     78.2106958,
-     11.6469616
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-010",
-    "plant_name": "Erode 50.55 MLD (PRS)",
-    "town": "Erode",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 50.55,
-    "operational_status": "operational",
-    "utilised_mld": 30,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Erode' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.7171111,
-     11.3408889
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-011",
-    "plant_name": "Mettur STP-1 0.82 MLD (PRS)",
-    "town": "Mettur",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 0.82,
-    "operational_status": "operational",
-    "utilised_mld": 0.42,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Mettur' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.8,
-     11.8
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-012",
-    "plant_name": "Mettur STP-2 1.92 MLD (PRS)",
-    "town": "Mettur",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 1.92,
-    "operational_status": "operational",
-    "utilised_mld": 0.9,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Mettur' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.8,
-     11.8
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-013",
-    "plant_name": "Mettur STP-3 5.45 MLD (PRS)",
-    "town": "Mettur",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 5.45,
-    "operational_status": "operational",
-    "utilised_mld": 3,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Mettur' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.8,
-     11.8
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-014",
-    "plant_name": "Kumbakonam 17 MLD (PRS)",
-    "town": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 17,
-    "operational_status": "operational",
-    "utilised_mld": 13,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Kumbakonam' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     79.3845,
-     10.9602
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-015",
-    "plant_name": "Mayiladuthurai 5.85 MLD (PRS)",
-    "town": "Mayiladuthurai",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 5.85,
-    "operational_status": "operational",
-    "utilised_mld": 4,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Mayiladuthurai' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     79.65,
-     11.1019
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-016",
-    "plant_name": "Sathyamangalam 4.08 MLD (PRS)",
-    "town": "Sathyamangalam",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 4.08,
-    "operational_status": "operational",
-    "utilised_mld": 2,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Sathyamangalam' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.25,
-     11.5167
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-017",
-    "plant_name": "Mettupalayam 8.65 MLD (PRS)",
-    "town": "Mettupalayam",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 8.65,
-    "operational_status": "operational",
-    "utilised_mld": 4.2,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Mettupalayam, Coimbatore' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.935,
-     11.3055556
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-018",
-    "plant_name": "Rasipuram 6.96 MLD (PRS)",
-    "town": "Rasipuram",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 6.96,
-    "operational_status": "operational",
-    "utilised_mld": 4.6,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Rasipuram' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     78.1909,
-     11.4618
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-019",
-    "plant_name": "Coimbatore Ukkadam 70 MLD",
-    "town": "Coimbatore",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 70,
-    "operational_status": "operational",
-    "utilised_mld": 33.32,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Coimbatore' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.9633333,
-     11.0008333
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-020",
-    "plant_name": "Coimbatore Ondiputhur 60 MLD",
-    "town": "Coimbatore",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 60,
-    "operational_status": "operational",
-    "utilised_mld": 27.5,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Coimbatore' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.9633333,
-     11.0008333
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-021",
-    "plant_name": "Coimbatore Nanjundapuram 40 MLD",
-    "town": "Coimbatore",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 40,
-    "operational_status": "operational",
-    "utilised_mld": 23,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Coimbatore' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.9633333,
-     11.0008333
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-022",
-    "plant_name": "Coimbatore Kuruchi & Kuniyamuthur 30.53 MLD",
-    "town": "Coimbatore",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 30.53,
-    "operational_status": "operational",
-    "utilised_mld": 11,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Coimbatore' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     76.9633333,
-     11.0008333
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-023",
-    "plant_name": "Tiruppur 15 MLD",
-    "town": "Tiruppur",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 15,
-    "operational_status": "operational",
-    "utilised_mld": 8.2,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Tiruppur' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.3411,
-     11.1085
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-024",
-    "plant_name": "Tiruppur 15 MLD (Expansion of existing)",
-    "town": "Tiruppur",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 15,
-    "operational_status": "operational",
-    "utilised_mld": 5.6,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Tiruppur' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.3411,
-     11.1085
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-025",
-    "plant_name": "Tiruppur 36 MLD (Sarkarperiyapalayam)",
-    "town": "Tiruppur",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 36,
-    "operational_status": "operational",
-    "utilised_mld": 17.5,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Tiruppur' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.3411,
-     11.1085
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-026",
-    "plant_name": "Tiruppur 20 MLD (Chinnandipalayam)",
-    "town": "Tiruppur",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 20,
-    "operational_status": "operational",
-    "utilised_mld": 6.5,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Tiruppur' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.3411,
-     11.1085
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "STP-TN-027",
-    "plant_name": "Perundurai 3.14 MLD",
-    "town": "Perundurai",
-    "state": "Tamil Nadu",
-    "technology": "",
-    "capacity_mld": 3.14,
-    "operational_status": "operational",
-    "utilised_mld": 1.5,
-    "ngt_compliant": "",
-    "moefcc_compliant": "True",
-    "inspection_date": "2026-08",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "geocode_display_name": "Wikipedia 'Perundurai' article coordinates",
-    "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
-    "as_of": "2026-08"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     77.5827,
-     11.2746
-    ]
-   }
-  }
- ]
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-001",
+        "plant_name": "V Valley 150 MLD",
+        "town": "Bengaluru",
+        "state": "Karnataka",
+        "technology": "ASP",
+        "capacity_mld": 150,
+        "operational_status": "operational",
+        "utilised_mld": 150.36,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "Esri World Imagery + The Water Digest (V Valley 150 MLD rebuild at Nayandahalli, Mysore Road), verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Large Nayandahalli campus on the west bank of the Vrishabhavathi: new ASP block with rectangular basins + 4 large round clarifiers north, older trickling-filter block with round digesters south-west; operational 150 MLD and new 150 MLD blocks not separately attributable.",
+        "latitude": 12.9349,
+        "longitude": 77.5223
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5223,
+          12.9349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-002",
+        "plant_name": "Chikkabanavara 5 MLD",
+        "town": "Bengaluru",
+        "state": "Karnataka",
+        "technology": "SBR",
+        "capacity_mld": 5,
+        "operational_status": "operational",
+        "utilised_mld": 4.88,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Nagasandra/Chikkabanavara (z15 wide frames east + west of Tumkur Road, z16 centre frame); 5 MLD SBR, no place pin found.",
+        "latitude": 12.9789,
+        "longitude": 77.5917
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5916667,
+          12.9788889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-003",
+        "plant_name": "Doddabele 40 MLD",
+        "town": "Bengaluru",
+        "state": "Karnataka",
+        "technology": "SBR",
+        "capacity_mld": 40,
+        "operational_status": "operational",
+        "utilised_mld": 39.95,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "Esri World Imagery, verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Treatment compound at Doddabele, east of the road and north of the Vrishabhavathi: dark rectangular SBR basins (2x2) + round clarifiers; 2 co-located units not separately attributable.",
+        "latitude": 12.8975,
+        "longitude": 77.4775
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4775,
+          12.8975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-004",
+        "plant_name": "Doddabele 20 MLD",
+        "town": "Bengaluru",
+        "state": "Karnataka",
+        "technology": "SBR",
+        "capacity_mld": 20,
+        "operational_status": "operational",
+        "utilised_mld": 25.66,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "Esri World Imagery, verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Treatment compound at Doddabele, east of the road and north of the Vrishabhavathi: dark rectangular SBR basins (2x2) + round clarifiers; 2 co-located units not separately attributable.",
+        "latitude": 12.8975,
+        "longitude": 77.4775
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4775,
+          12.8975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-005",
+        "plant_name": "Kengeri 60 MLD",
+        "town": "Bengaluru",
+        "state": "Karnataka",
+        "technology": "ASP",
+        "capacity_mld": 60,
+        "operational_status": "operational",
+        "utilised_mld": 59.94,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "Esri World Imagery, verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Large walled compound on the west bank of the Vrishabhavathi at Kengeri: rectangular ASP basins + 4 large round clarifiers + admin buildings.",
+        "latitude": 12.915,
+        "longitude": 77.4893
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4893,
+          12.915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-006",
+        "plant_name": "Mailsandra 75 MLD",
+        "town": "Bengaluru",
+        "state": "Karnataka",
+        "technology": "EA",
+        "capacity_mld": 75,
+        "operational_status": "operational",
+        "utilised_mld": 67.85,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "Esri World Imagery, verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Large compound on the east bank of the Vrishabhavathi at Mailsandra, south of Mysore Road near Global Village: dark rectangular EA basins + 5 large round clarifiers.",
+        "latitude": 12.9195,
+        "longitude": 77.4947
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4947,
+          12.9195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-007",
+        "plant_name": "Nagasandra 20 MLD (SBR)",
+        "town": "Bengaluru",
+        "state": "Karnataka",
+        "technology": "SBR",
+        "capacity_mld": 20,
+        "operational_status": "operational",
+        "utilised_mld": 18.81,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Nagasandra/Nellakedaranahalli (z15 wide frames east + west of Tumkur Road, z16 centre frame); no place pin found.",
+        "latitude": 12.9789,
+        "longitude": 77.5917
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5916667,
+          12.9788889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-008",
+        "plant_name": "Nagasandra 20 MLD (Extended Aeration)",
+        "town": "Bengaluru",
+        "state": "Karnataka",
+        "technology": "Extended Aeration",
+        "capacity_mld": 20,
+        "operational_status": "operational",
+        "utilised_mld": 14.57,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Nagasandra/Nellakedaranahalli (z15 wide frames east + west of Tumkur Road, z16 centre frame); no place pin found.",
+        "latitude": 12.9789,
+        "longitude": 77.5917
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5916667,
+          12.9788889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-009",
+        "plant_name": "Ramanagara 7.56 MLD (Kumbapura)",
+        "town": "Ramanagara",
+        "state": "Karnataka",
+        "technology": "Aerated Lagoon",
+        "capacity_mld": 7.56,
+        "operational_status": "operational",
+        "utilised_mld": 6.5,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Ramanagara' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Ramanagara town (z15 wide frame); plant is at Kumbapura village, outside the town frame, no published location found.",
+        "latitude": 12.7209,
+        "longitude": 77.2791
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2790994,
+          12.7208575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-010",
+        "plant_name": "Kanakapura 6.29 MLD (Aralalu Village)",
+        "town": "Kanakapura",
+        "state": "Karnataka",
+        "technology": "WSP",
+        "capacity_mld": 6.29,
+        "operational_status": "operational",
+        "utilised_mld": 6.29,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Kanakapura' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Kanakapura town (z15 wide frame, partly cloudy NW); plant is at Aralalu village, outside the town frame, no published location found.",
+        "latitude": 12.55,
+        "longitude": 77.417
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.417,
+          12.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-011",
+        "plant_name": "Rayanakere 60 MLD",
+        "town": "Mysuru",
+        "state": "Karnataka",
+        "technology": "Surface aerator",
+        "capacity_mld": 60,
+        "operational_status": "operational",
+        "utilised_mld": 51,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Mysore' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no lagoon footprint found in satellite search around Rayanakere/H.D. Kote Road west Mysuru (z15 wide frames x2, east + west offsets); 60 MLD aerated lagoon plant not located.",
+        "latitude": 12.3086,
+        "longitude": 76.6531
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6530556,
+          12.3086111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-012",
+        "plant_name": "Vidyaranyapuram 67.5 MLD",
+        "town": "Mysuru",
+        "state": "Karnataka",
+        "technology": "Surface aerator",
+        "capacity_mld": 67.5,
+        "operational_status": "operational",
+        "utilised_mld": 54,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Wikipedia 'Mysore' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "Esri World Imagery + published plant coordinates (Vidyaranyapuram STP lat 12.270031-12.273681 N, lon 76.650737-76.655947 E, IJST/WGBIS studies), verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Large facultative aerated lagoon complex at the Sewage Farm, Vidyaranyapuram: dark lagoon ponds with aerator spray patterns, adjacent to the solid-waste landfill at the Chamundi foothills; coordinate is the midpoint of the published range, on the lagoon complex.",
+        "latitude": 12.2719,
+        "longitude": 76.6533
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6533,
+          12.2719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-013",
+        "plant_name": "Hebbal 8 MLD",
+        "town": "Mysuru",
+        "state": "Karnataka",
+        "technology": "SBR",
+        "capacity_mld": 8,
+        "operational_status": "operational",
+        "utilised_mld": 7.8,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Mysore' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Hebbal Lake / north Mysuru (z15 wide frame centred 12.335, 76.655); 8 MLD SBR, no place pin found.",
+        "latitude": 12.3086,
+        "longitude": 76.6531
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6530556,
+          12.3086111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-014",
+        "plant_name": "Kesare 30 MLD",
+        "town": "Mysuru",
+        "state": "Karnataka",
+        "technology": "Surface aerator",
+        "capacity_mld": 30,
+        "operational_status": "operational",
+        "utilised_mld": 27,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Wikipedia 'Mysore' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "Esri World Imagery, verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Four large dark-green aerated lagoon cells (2x2) with aerator spray arms at Kesare village, between the railway and the ring road north of Mysuru.",
+        "latitude": 12.3516,
+        "longitude": 76.6647
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6647,
+          12.3516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-015",
+        "plant_name": "Mandya 9.62 MLD",
+        "town": "Mandya",
+        "state": "Karnataka",
+        "technology": "OP",
+        "capacity_mld": 9.62,
+        "operational_status": "operational",
+        "utilised_mld": 9.62,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Mandya' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no pond footprint found in satellite search around Mandya town (z15 wide frames x2, town centre + west offset toward the Cauvery); no place pin found.",
+        "latitude": 12.52,
+        "longitude": 76.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9,
+          12.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-016",
+        "plant_name": "Mandya 8.9 MLD",
+        "town": "Mandya",
+        "state": "Karnataka",
+        "technology": "WSP",
+        "capacity_mld": 8.9,
+        "operational_status": "operational",
+        "utilised_mld": 8.9,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Mandya' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no pond footprint found in satellite search around Mandya town (z15 wide frames x2, town centre + west offset toward the Cauvery); no place pin found.",
+        "latitude": 12.52,
+        "longitude": 76.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9,
+          12.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-017",
+        "plant_name": "Malavalli 5.65 MLD (Gowdagere village)",
+        "town": "Malavalli",
+        "state": "Karnataka",
+        "technology": "WSP",
+        "capacity_mld": 5.65,
+        "operational_status": "operational",
+        "utilised_mld": 4.5,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Nominatim geocode of Malavalli, Mandya district, Karnataka",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no pond footprint found in satellite search around Malavalli town (z15 wide frames x2, town centre + east offset); plant is at Gowdagere village, no published location found.",
+        "latitude": 12.3864,
+        "longitude": 77.0589
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0589464,
+          12.3864073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-018",
+        "plant_name": "Maddur 6 MLD (Hole Anjananeya Temple)",
+        "town": "Maddur",
+        "state": "Karnataka",
+        "technology": "WSP",
+        "capacity_mld": 6,
+        "operational_status": "operational",
+        "utilised_mld": 1.5,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Maddur, Mandya' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no pond footprint found in satellite search around Maddur town (z15 wide frames x2, town centre + east offset toward the Shimsha); plant is at Hole Anjananeya Temple, no published location found.",
+        "latitude": 12.5849,
+        "longitude": 77.05
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.05,
+          12.5849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-019",
+        "plant_name": "Maddur 0.5 MLD (Channegowdanadoddi)",
+        "town": "Maddur",
+        "state": "Karnataka",
+        "technology": "MBBR",
+        "capacity_mld": 0.5,
+        "operational_status": "operational",
+        "utilised_mld": 0.165,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Maddur, Mandya' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: 0.5 MLD packaged MBBR unit; no distinct footprint identifiable on satellite.",
+        "latitude": 12.5849,
+        "longitude": 77.05
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.05,
+          12.5849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-020",
+        "plant_name": "Hunsur 8 MLD (Kalkunike)",
+        "town": "Hunsur",
+        "state": "Karnataka",
+        "technology": "SBR",
+        "capacity_mld": 8,
+        "operational_status": "operational",
+        "utilised_mld": 7,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Hunsur' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Hunsur town (z15 wide frame); plant is at Kalkunike village, outside the town frame, no published location found.",
+        "latitude": 12.3106,
+        "longitude": 76.2802
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2802055,
+          12.3105671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-021",
+        "plant_name": "KR Nagar 1.44 MLD (Kantenahalli)",
+        "town": "KR Nagar",
+        "state": "Karnataka",
+        "technology": "WSP",
+        "capacity_mld": 1.44,
+        "operational_status": "operational",
+        "utilised_mld": 1.44,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Thirumakudalu Narasipura' article coordinates; plotted at the T Narasipura town centroid",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around KR Nagar (z15 wide frame at the Cauvery/Kabini confluence); 1.44 MLD WSP at Kantenahalli village, no distinct footprint identifiable; row stays plotted at the T Narasipura centroid (pre-existing override).",
+        "latitude": 12.2125,
+        "longitude": 76.9036
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9036111,
+          12.2125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-022",
+        "plant_name": "KR Nagar 1.45 MLD (Madhuvinahalli)",
+        "town": "KR Nagar",
+        "state": "Karnataka",
+        "technology": "",
+        "capacity_mld": 1.45,
+        "operational_status": "operational",
+        "utilised_mld": 1.45,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Thirumakudalu Narasipura' article coordinates; plotted at the T Narasipura town centroid",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around KR Nagar (z15 wide frame at the Cauvery/Kabini confluence); 1.45 MLD plant at Madhuvinahalli village, no distinct footprint identifiable; row stays plotted at the T Narasipura centroid (pre-existing override).",
+        "latitude": 12.2125,
+        "longitude": 76.9036
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9036111,
+          12.2125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-023",
+        "plant_name": "KR Nagar 2.5 MLD",
+        "town": "KR Nagar",
+        "state": "Karnataka",
+        "technology": "",
+        "capacity_mld": 2.5,
+        "operational_status": "operational",
+        "utilised_mld": 0.9,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Thirumakudalu Narasipura' article coordinates; plotted at the T Narasipura town centroid",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around KR Nagar (z15 wide frame at the Cauvery/Kabini confluence); 2.5 MLD plant, no distinct footprint identifiable; row stays plotted at the T Narasipura centroid (pre-existing override).",
+        "latitude": 12.2125,
+        "longitude": 76.9036
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9036111,
+          12.2125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-024",
+        "plant_name": "Periyapatna 4.2 MLD (Keernalli village)",
+        "town": "Periyapatna",
+        "state": "Karnataka",
+        "technology": "SBR",
+        "capacity_mld": 4.2,
+        "operational_status": "operational",
+        "utilised_mld": 2.7,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Periyapatna' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Periyapatna town (z15 wide frame); plant is at Keernalli village, outside the town frame, no published location found.",
+        "latitude": 12.3365,
+        "longitude": 76.0792
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.07918,
+          12.33649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-025",
+        "plant_name": "Nanjangud 8 MLD (Goluru)",
+        "town": "Nanjangud",
+        "state": "Karnataka",
+        "technology": "SBT",
+        "capacity_mld": 8,
+        "operational_status": "operational",
+        "utilised_mld": 3.5,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Nanjangud' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Nanjangud town (z15 wide frame); plant is at Goluru village, no published location found; Nanjangud industrial area hosts many factory ETPs, identity would be ambiguous.",
+        "latitude": 12.12,
+        "longitude": 76.68
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.68,
+          12.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-026",
+        "plant_name": "Nanjangud 0.3 MLD (Near Military campus)",
+        "town": "Nanjangud",
+        "state": "Karnataka",
+        "technology": "SBT",
+        "capacity_mld": 0.3,
+        "operational_status": "operational",
+        "utilised_mld": 0.3,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Nanjangud' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: 0.3 MLD packaged SBT unit; no distinct footprint identifiable on satellite.",
+        "latitude": 12.12,
+        "longitude": 76.68
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.68,
+          12.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-027",
+        "plant_name": "Bannur 3.8 MLD (Chamanahalli)",
+        "town": "Bannur",
+        "state": "Karnataka",
+        "technology": "WSP",
+        "capacity_mld": 3.8,
+        "operational_status": "operational",
+        "utilised_mld": 2,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Bannur' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no pond footprint found in satellite search around Bannur/T Narasipura (z15 wide frames x2); plant is at Chamanahalli village, no published location found.",
+        "latitude": 12.2548,
+        "longitude": 76.907
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.907,
+          12.2548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-028",
+        "plant_name": "Bannur 0.65 MLD (Chamnahalli Gudda)",
+        "town": "Bannur",
+        "state": "Karnataka",
+        "technology": "SBT",
+        "capacity_mld": 0.65,
+        "operational_status": "operational",
+        "utilised_mld": 0.2,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Bannur' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: 0.65 MLD packaged SBT unit; no distinct footprint identifiable on satellite.",
+        "latitude": 12.2548,
+        "longitude": 76.907
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.907,
+          12.2548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-029",
+        "plant_name": "Bannur 0.65 MLD (Bismilla Nagar)",
+        "town": "Bannur",
+        "state": "Karnataka",
+        "technology": "SBT",
+        "capacity_mld": 0.65,
+        "operational_status": "operational",
+        "utilised_mld": 0.4,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Bannur' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: 0.65 MLD packaged SBT unit; no distinct footprint identifiable on satellite.",
+        "latitude": 12.2548,
+        "longitude": 76.907
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.907,
+          12.2548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-030",
+        "plant_name": "Bannur 0.23 MLD (Ashraya Badavane)",
+        "town": "Bannur",
+        "state": "Karnataka",
+        "technology": "SBT",
+        "capacity_mld": 0.23,
+        "operational_status": "operational",
+        "utilised_mld": 0.23,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Bannur' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: 0.23 MLD packaged SBT unit; no distinct footprint identifiable on satellite.",
+        "latitude": 12.2548,
+        "longitude": 76.907
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.907,
+          12.2548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-031",
+        "plant_name": "Bannur 0.15 MLD (Near Kaveri Circle)",
+        "town": "Bannur",
+        "state": "Karnataka",
+        "technology": "SBT",
+        "capacity_mld": 0.15,
+        "operational_status": "operational",
+        "utilised_mld": 0.1,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Bannur' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: 0.15 MLD packaged SBT unit; no distinct footprint identifiable on satellite.",
+        "latitude": 12.2548,
+        "longitude": 76.907
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.907,
+          12.2548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-032",
+        "plant_name": "T Narasipura 5.5 MLD",
+        "town": "T Narasipura",
+        "state": "Karnataka",
+        "technology": "SBR",
+        "capacity_mld": 5.5,
+        "operational_status": "operational",
+        "utilised_mld": 3.67,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Thirumakudalu Narasipura' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Bannur/T Narasipura (z15 wide frames x2); 5.5 MLD SBR, no place pin found.",
+        "latitude": 12.2125,
+        "longitude": 76.9036
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9036111,
+          12.2125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-033",
+        "plant_name": "Kollegala 9 MLD (Kollegala-Mulluru Road)",
+        "town": "Kollegala",
+        "state": "Karnataka",
+        "technology": "Extended Aeration",
+        "capacity_mld": 9,
+        "operational_status": "operational",
+        "utilised_mld": 6,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Nominatim geocode of Kollegal, Chamarajanagar district, Karnataka",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "Esri World Imagery, verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Five-cell waste stabilisation pond complex (dark cells, aerator dots in two cells) on the Kollegala-Mulluru Road west of Kollegala town.",
+        "latitude": 12.163,
+        "longitude": 77.0953
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0953,
+          12.163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-034",
+        "plant_name": "Srirangapatna 5 MLD (Chandagalu road, Ganjam)",
+        "town": "Srirangapatna",
+        "state": "Karnataka",
+        "technology": "SBR",
+        "capacity_mld": 5,
+        "operational_status": "operational",
+        "utilised_mld": 1.44,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Srirangapatna' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Srirangapatna/Ganjam (z15 wide frames x2, town centre + east offset toward Chandagalu road); 5 MLD SBR, no distinct footprint identifiable.",
+        "latitude": 12.414,
+        "longitude": 76.704
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.704,
+          12.414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-035",
+        "plant_name": "Hassan 10 MLD (Bittagowdanahalli)",
+        "town": "Hassan",
+        "state": "Karnataka",
+        "technology": "WSP",
+        "capacity_mld": 10,
+        "operational_status": "operational",
+        "utilised_mld": 10,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Hassan, Karnataka' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no pond footprint found in satellite search around Hassan town (z15 wide frames x2, town centre + south offset); plant is at Bittagowdanahalli village, no published location found.",
+        "latitude": 13.0035,
+        "longitude": 76.1003
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.100339,
+          13.003512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-036",
+        "plant_name": "Holenarasipura 3 MLD (Tattekere Grama)",
+        "town": "Holenarasipura",
+        "state": "Karnataka",
+        "technology": "WSP",
+        "capacity_mld": 3,
+        "operational_status": "operational",
+        "utilised_mld": 3,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Holenarasipura' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no pond footprint found in satellite search around Holenarasipura town (z15 wide frame); plant is at Tattekere Grama village, no published location found.",
+        "latitude": 12.783,
+        "longitude": 76.243
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.243,
+          12.783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-037",
+        "plant_name": "Belur 5 MLD (Hole Beedhi)",
+        "town": "Belur",
+        "state": "Karnataka",
+        "technology": "SBR",
+        "capacity_mld": 5,
+        "operational_status": "operational",
+        "utilised_mld": 2,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Nominatim geocode of Belur, Hassan district, Karnataka",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Belur town (z15 wide frame); 5 MLD SBR at Hole Beedhi, no distinct footprint identifiable.",
+        "latitude": 13.1646,
+        "longitude": 75.8635
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8634851,
+          13.1645671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-038",
+        "plant_name": "Belur 0.3 MLD (Behind Ayyappa Swamy Temple)",
+        "town": "Belur",
+        "state": "Karnataka",
+        "technology": "WSP",
+        "capacity_mld": 0.3,
+        "operational_status": "operational",
+        "utilised_mld": 0.3,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Nominatim geocode of Belur, Hassan district, Karnataka",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: 0.3 MLD packaged WSP unit; no distinct footprint identifiable on satellite.",
+        "latitude": 13.1646,
+        "longitude": 75.8635
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8634851,
+          13.1645671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-039",
+        "plant_name": "V Valley new 150 MLD",
+        "town": "Bengaluru",
+        "state": "Karnataka",
+        "technology": "SBR with ASP",
+        "capacity_mld": 150,
+        "operational_status": "under construction",
+        "utilised_mld": "",
+        "ngt_compliant": "",
+        "moefcc_compliant": "",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Wikipedia 'Bengaluru' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "Esri World Imagery + The Water Digest (V Valley 150 MLD rebuild at Nayandahalli, Mysore Road), verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Under construction; new 150 MLD ASP block visible within the Nayandahalli campus (rectangular basins + 4 large round clarifiers, north block); not separately attributable from the operational 150 MLD plant on the same campus.",
+        "latitude": 12.9349,
+        "longitude": 77.5223
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5223,
+          12.9349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-040",
+        "plant_name": "Kushalnagar 6.5 MLD (Gummankolli village)",
+        "town": "Kushalnagar",
+        "state": "Karnataka",
+        "technology": "SBT",
+        "capacity_mld": 6.5,
+        "operational_status": "under construction",
+        "utilised_mld": "",
+        "ngt_compliant": "",
+        "moefcc_compliant": "",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Kushalanagar' article coordinates",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: under construction (94-98% complete per MPR); no construction footprint found in satellite search around Kushalnagar town (z15 wide frame, partly cloudy); plant is at Gummankolli village, no published location found.",
+        "latitude": 12.4574,
+        "longitude": 75.9603
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.960332,
+          12.457434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-KA-041",
+        "plant_name": "Madikeri 4.5 MLD (K.Badaga village)",
+        "town": "Madikeri",
+        "state": "Karnataka",
+        "technology": "SBT",
+        "capacity_mld": 4.5,
+        "operational_status": "under construction",
+        "utilised_mld": "",
+        "ngt_compliant": "",
+        "moefcc_compliant": "",
+        "inspection_date": "2025-11",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Kushalanagar' article coordinates; plotted at the Kushalnagar town centroid",
+        "source": "Karnataka Monthly Progress Report, Nov 2025, Annexure-1 (existing STPs)",
+        "as_of": "2025-11",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: under construction (28% complete, land issues per MPR); no construction footprint found in satellite search around Madikeri town (z15 wide frame); plant is at K.Badaga village, no published location found; row stays plotted at the Kushalnagar centroid (pre-existing override).",
+        "latitude": 12.4574,
+        "longitude": 75.9603
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.960332,
+          12.457434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-001",
+        "plant_name": "Thanjavur 28.05 MLD",
+        "town": "Thanjavur",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 28.05,
+        "operational_status": "operational",
+        "utilised_mld": 19.5,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Wikipedia 'Thanjavur' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "Esri World Imagery + Google Maps place data (Sirajudeen Nagar Sewage Treatment Plant, 10.786597, 79.157411) + Thanjavur Corporation (STP at Samuthiram Eri, 42 acres, ASP), verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Treatment plant on the south bank of Samudhram Lake at Sirajudheen Nagar: round clarifiers + rectangular ASP basins, with the 3 MW solar plant panels immediately south-west; place pin lands on the basins.",
+        "latitude": 10.7866,
+        "longitude": 79.1574
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.1574,
+          10.7866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-002",
+        "plant_name": "Karur 15 MLD",
+        "town": "Karur",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 15,
+        "operational_status": "operational",
+        "utilised_mld": 7.5,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Wikipedia 'Karur' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "Esri World Imagery + Google Maps place data (Karur Sewage Treatment Plant, 10.979277, 78.096922) + Karur bid documents (existing STP land at Arasu Colony), verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Three-cell dark lagoon/pond complex at Arasu Colony, north-east Karur; place pin lands on the ponds. The new 35.25 MLD SBR is a separate future build on the same 9-acre land, not yet visible.",
+        "latitude": 10.9794,
+        "longitude": 78.0965
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0965,
+          10.9794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-003",
+        "plant_name": "Namakkal 7 MLD",
+        "town": "Namakkal",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 7,
+        "operational_status": "operational",
+        "utilised_mld": 5.7,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Namakkal' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Namakkal town (z15 wide frame); 7 MLD plant, no place pin found.",
+        "latitude": 11.2167,
+        "longitude": 78.1667
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.1666667,
+          11.2166667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-004",
+        "plant_name": "Tiruchirappalli 58 MLD (PRS)",
+        "town": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 58,
+        "operational_status": "operational",
+        "utilised_mld": 58,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Wikipedia 'Tiruchirappalli' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "Esri World Imagery + Panjappur STP case study (232.28 ha site, four 223x338 m lagoons, 7 km from Trichy), verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Four huge green waste stabilisation lagoons (2x2) at Panjappur, south of Trichy on the Madurai highway; 2 treatment trains (58 + 30 MLD) not separately attributable; new 100 MLD plant under construction adjacent north-west.",
+        "latitude": 10.7521,
+        "longitude": 78.6603
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6603,
+          10.7521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-005",
+        "plant_name": "Tiruchirappalli STP2 37 MLD (PRS)",
+        "town": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 37,
+        "operational_status": "under trial run",
+        "utilised_mld": 3.5,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Wikipedia 'Tiruchirappalli' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "Esri World Imagery + Panjappur STP case study (232.28 ha site, four 223x338 m lagoons, 7 km from Trichy), verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Under trial run; plotted at the Panjappur lagoon campus with the 58 MLD plant — the 37 MLD train is not separately attributable within the site.",
+        "latitude": 10.7521,
+        "longitude": 78.6603
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6603,
+          10.7521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-006",
+        "plant_name": "Salem Vellakuttai 13 MLD (PRS)",
+        "town": "Salem",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 13,
+        "operational_status": "operational",
+        "utilised_mld": 4,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Nominatim geocode of Salem, Tamil Nadu",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Salem (z15 wide frames x2, town centre + east offset; AI-directory coordinates 11.653, 78.171 land in dense housing with no plant footprint); no place pin found.",
+        "latitude": 11.647,
+        "longitude": 78.2107
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2106958,
+          11.6469616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-007",
+        "plant_name": "Salem Anaimedu 6 MLD (PRS)",
+        "town": "Salem",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 6,
+        "operational_status": "operational",
+        "utilised_mld": 2,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Nominatim geocode of Salem, Tamil Nadu",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Salem (z15 wide frames x2, town centre + east offset); 6 MLD plant near the Thirumanimutharu market reach, no distinct footprint identifiable.",
+        "latitude": 11.647,
+        "longitude": 78.2107
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2106958,
+          11.6469616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-008",
+        "plant_name": "Salem Mankuttai 35 MLD (PRS)",
+        "town": "Salem",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 35,
+        "operational_status": "operational",
+        "utilised_mld": 4,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Nominatim geocode of Salem, Tamil Nadu",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Salem (z15 wide frames x2, town centre + east offset); 35 MLD plant at Mankuttai/Bodinaickenpatti village, south of the searched frames, no published location found.",
+        "latitude": 11.647,
+        "longitude": 78.2107
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2106958,
+          11.6469616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-009",
+        "plant_name": "Salem Vandipettai 44 MLD (PRS)",
+        "town": "Salem",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 44,
+        "operational_status": "operational",
+        "utilised_mld": 1.5,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Nominatim geocode of Salem, Tamil Nadu",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Salem (z15 wide frames x2, town centre + east offset toward Suramangalam); 44 MLD plant at Vandipettai, no distinct footprint identifiable.",
+        "latitude": 11.647,
+        "longitude": 78.2107
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2106958,
+          11.6469616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-010",
+        "plant_name": "Erode 50.55 MLD (PRS)",
+        "town": "Erode",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 50.55,
+        "operational_status": "operational",
+        "utilised_mld": 30,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Erode' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Erode/Vendipalayam (z15 wide frame + z17 close frame of the one candidate, which proved to be a brick kiln); 50.55 MLD MBBR plant not located.",
+        "latitude": 11.3409,
+        "longitude": 77.7171
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7171111,
+          11.3408889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-011",
+        "plant_name": "Mettur STP-1 0.82 MLD (PRS)",
+        "town": "Mettur",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 0.82,
+        "operational_status": "operational",
+        "utilised_mld": 0.42,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Mettur' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: 0.82 MLD packaged unit; no distinct footprint identifiable on satellite.",
+        "latitude": 11.8,
+        "longitude": 77.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.8,
+          11.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-012",
+        "plant_name": "Mettur STP-2 1.92 MLD (PRS)",
+        "town": "Mettur",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 1.92,
+        "operational_status": "operational",
+        "utilised_mld": 0.9,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Mettur' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Mettur town (z15 wide frame at the dam); 1.92 MLD plant, no distinct footprint identifiable.",
+        "latitude": 11.8,
+        "longitude": 77.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.8,
+          11.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-013",
+        "plant_name": "Mettur STP-3 5.45 MLD (PRS)",
+        "town": "Mettur",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 5.45,
+        "operational_status": "operational",
+        "utilised_mld": 3,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Mettur' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Mettur town (z15 wide frame at the dam); 5.45 MLD plant, no distinct footprint identifiable.",
+        "latitude": 11.8,
+        "longitude": 77.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.8,
+          11.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-014",
+        "plant_name": "Kumbakonam 17 MLD (PRS)",
+        "town": "Kumbakonam",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 17,
+        "operational_status": "operational",
+        "utilised_mld": 13,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Kumbakonam' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Kumbakonam town (z15 wide frame); 17 MLD NRCP plant, no place pin or published location found.",
+        "latitude": 10.9602,
+        "longitude": 79.3845
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.3845,
+          10.9602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-015",
+        "plant_name": "Mayiladuthurai 5.85 MLD (PRS)",
+        "town": "Mayiladuthurai",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 5.85,
+        "operational_status": "operational",
+        "utilised_mld": 4,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Mayiladuthurai' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Mayiladuthurai town (z15 wide frame); 5.85 MLD plant, no place pin found.",
+        "latitude": 11.1019,
+        "longitude": 79.65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.65,
+          11.1019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-016",
+        "plant_name": "Sathyamangalam 4.08 MLD (PRS)",
+        "town": "Sathyamangalam",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 4.08,
+        "operational_status": "operational",
+        "utilised_mld": 2,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Sathyamangalam' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Sathyamangalam town (z15 wide frame, partly cloudy SE); 4.08 MLD plant, no place pin found.",
+        "latitude": 11.5167,
+        "longitude": 77.25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.25,
+          11.5167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-017",
+        "plant_name": "Mettupalayam 8.65 MLD (PRS)",
+        "town": "Mettupalayam",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 8.65,
+        "operational_status": "operational",
+        "utilised_mld": 4.2,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Mettupalayam, Coimbatore' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Mettupalayam town (z15 wide frame, partly cloudy S); 8.65 MLD plant, no place pin found.",
+        "latitude": 11.3056,
+        "longitude": 76.935
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.935,
+          11.3055556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-018",
+        "plant_name": "Rasipuram 6.96 MLD (PRS)",
+        "town": "Rasipuram",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 6.96,
+        "operational_status": "operational",
+        "utilised_mld": 4.6,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Rasipuram' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Rasipuram town (z15 wide frame); 6.96 MLD plant, no place pin found.",
+        "latitude": 11.4618,
+        "longitude": 78.1909
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.1909,
+          11.4618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-019",
+        "plant_name": "Coimbatore Ukkadam 70 MLD",
+        "town": "Coimbatore",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 70,
+        "operational_status": "operational",
+        "utilised_mld": 33.32,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Wikipedia 'Coimbatore' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "Esri World Imagery + Google Maps place data (Sewage Treatment Plant Ukkadam, 10.983534, 76.973221), verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Walled SBR compound at Ukkadam: two large rectangular SBR basins; place pin lands on the basins.",
+        "latitude": 10.9835,
+        "longitude": 76.9732
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9732,
+          10.9835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-020",
+        "plant_name": "Coimbatore Ondiputhur 60 MLD",
+        "town": "Coimbatore",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 60,
+        "operational_status": "operational",
+        "utilised_mld": 27.5,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Coimbatore' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Ondipudur, Coimbatore (z15 wide frames x2, NE town + east offset toward the Noyyal); 60 MLD SBR on an 11-acre plot not located.",
+        "latitude": 11.0008,
+        "longitude": 76.9633
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9633333,
+          11.0008333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-021",
+        "plant_name": "Coimbatore Nanjundapuram 40 MLD",
+        "town": "Coimbatore",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 40,
+        "operational_status": "operational",
+        "utilised_mld": 23,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "satellite-verified",
+        "geocode_display_name": "Wikipedia 'Coimbatore' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "Esri World Imagery + Google Maps place data (Coimbatore Sewage Treatment Plant, Nanjundapuram Main Rd, 10.986754, 77.001272), verified 2026-12-05",
+        "coord_confidence": "MEDIUM",
+        "notes": "Compact SBR compound on Nanjundapuram Main Rd opposite Parsn Sesh Nestle gate: two dark rectangular tanks + plant buildings; place pin lands on the compound. Visible compound is compact for 40 MLD and the 6.24-acre site may extend east; coordinate is at the tank compound.",
+        "latitude": 10.9872,
+        "longitude": 77.0023
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0023,
+          10.9872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-022",
+        "plant_name": "Coimbatore Kuruchi & Kuniyamuthur 30.53 MLD",
+        "town": "Coimbatore",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 30.53,
+        "operational_status": "operational",
+        "utilised_mld": 11,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Coimbatore' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Kurichi/Kuniyamuthur, Coimbatore (z15 wide frames x2, Coimbatore south + Kurichi offset); 30.53 MLD plant, no place pin found.",
+        "latitude": 11.0008,
+        "longitude": 76.9633
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9633333,
+          11.0008333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-023",
+        "plant_name": "Tiruppur 15 MLD",
+        "town": "Tiruppur",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 15,
+        "operational_status": "operational",
+        "utilised_mld": 8.2,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Tiruppur' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Tiruppur (z15 wide frames x2, town centre + east offset); 15 MLD plant, no place pin found; Tiruppur hosts many textile CETPs, identity would be ambiguous.",
+        "latitude": 11.1085,
+        "longitude": 77.3411
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.3411,
+          11.1085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-024",
+        "plant_name": "Tiruppur 15 MLD (Expansion of existing)",
+        "town": "Tiruppur",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 15,
+        "operational_status": "operational",
+        "utilised_mld": 5.6,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Tiruppur' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Tiruppur (z15 wide frames x2, town centre + east offset); 15 MLD expansion of the existing plant, no place pin found; Tiruppur hosts many textile CETPs, identity would be ambiguous.",
+        "latitude": 11.1085,
+        "longitude": 77.3411
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.3411,
+          11.1085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-025",
+        "plant_name": "Tiruppur 36 MLD (Sarkarperiyapalayam)",
+        "town": "Tiruppur",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 36,
+        "operational_status": "operational",
+        "utilised_mld": 17.5,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Tiruppur' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Tiruppur/Sarkarperiyapalayam (z15 wide frames x2, town centre + east offset); 36 MLD plant, no place pin found; Tiruppur hosts many textile CETPs, identity would be ambiguous.",
+        "latitude": 11.1085,
+        "longitude": 77.3411
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.3411,
+          11.1085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-026",
+        "plant_name": "Tiruppur 20 MLD (Chinnandipalayam)",
+        "town": "Tiruppur",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 20,
+        "operational_status": "operational",
+        "utilised_mld": 6.5,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Tiruppur' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Tiruppur/Chinnandipalayam (z15 wide frames x2, town centre + east offset); 20 MLD plant, no place pin found; Tiruppur hosts many textile CETPs, identity would be ambiguous.",
+        "latitude": 11.1085,
+        "longitude": 77.3411
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.3411,
+          11.1085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "STP-TN-027",
+        "plant_name": "Perundurai 3.14 MLD",
+        "town": "Perundurai",
+        "state": "Tamil Nadu",
+        "technology": "",
+        "capacity_mld": 3.14,
+        "operational_status": "operational",
+        "utilised_mld": 1.5,
+        "ngt_compliant": "",
+        "moefcc_compliant": "True",
+        "inspection_date": "2026-08",
+        "data_status": "measured",
+        "coord_accuracy": "town-centroid",
+        "geocode_display_name": "Wikipedia 'Perundurai' article coordinates",
+        "source": "Tamil Nadu Monthly Progress Report, Aug 2026 (NGT OA 673/2018)",
+        "as_of": "2026-08",
+        "coord_source": "",
+        "coord_confidence": "",
+        "notes": "Not verified: no footprint found in satellite search around Perundurai town (z15 wide frame); 3.14 MLD plant, no place pin found.",
+        "latitude": 11.2746,
+        "longitude": 77.5827
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5827,
+          11.2746
+        ]
+      }
+    }
+  ]
 }

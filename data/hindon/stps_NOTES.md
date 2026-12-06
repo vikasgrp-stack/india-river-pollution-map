@@ -384,10 +384,11 @@ plant-level sums:
 
 ## Coordinates
 
-All 35 points are **town centroids**
+Before the satellite pass below, all 35 points were **town centroids**
 (`coord_accuracy: "town-centroid"`), geocoded via Nominatim
 27 Nov 2026 (`work/geocode_results.json`). No plant-site coordinates
-are published for any Hindon STP. Plants in the same town share a
+are published for any Hindon STP; the verified sites below come from
+satellite imagery, not a published coordinate. Plants in the same town share a
 centroid; the site's marker-spread logic separates them on the map.
 Exceptions: **Bantikhera** has no Nominatim entry, so the
 Bantikhera-and-Babri plant is plotted at **Babri** (29.4925426,
@@ -395,6 +396,43 @@ Bantikhera-and-Babri plant is plotted at **Babri** (29.4925426,
 Name variants seen in sources: Dundahera/Dundahaida/Dudahaida
 (same Vijay Nagar plants); Shahwali/Sahawali; Mahilpur/Malahipur
 (Saharanpur 38 MLD); Sadullabad/Sadulabad (Loni 30 MLD).
+
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **14 of 35 plants
+are now plotted at their actual sites**
+(`coord_accuracy: "satellite-verified"`, 889.50 of 1,475.00 MLD,
+60.3% of capacity). All 14 are MEDIUM confidence: the campus is
+positively identified on satellite imagery, but co-located units
+within a campus are not separately attributable, so each campus's
+plants share one campus-centroid point.
+
+- **Indirapuram campus (28.6500, 77.3761)** — STP-HIN-012 (74 MLD SBR), STP-HIN-013 (56 MLD UASB), STP-HIN-014 (56 MLD SBR). Large walled compound east of the Hindon: dark rectangular SBR basins, two large green maturation ponds, round clarifier; CSE India page gives the Indirapuram 56 MLD SBR plant at 28°39'2"N 77°22'34"E, landing inside the compound.
+- **Dudahaida / Vijay Nagar campus (28.6284, 77.4294)** — STP-HIN-015 (56 MLD SBR), STP-HIN-016 (70 MLD UASB). Large tree-screened compound south of Crossings Republik: two gridded rectangular basin blocks + two large dark-green ponds.
+- **Morti campus, Noor Nagar (28.7045, 77.4000)** — STP-HIN-018 (56 MLD SBR). Compact walled compound in farmland by the Hindon: 4 dark rectangular SBR basins (2x2) + small round tank; place pin "Noor Nagar Morti Sewage Treatment Plant" lands on the basins.
+- **Noida Sector 54 campus (28.5967, 77.3594)** — STP-HIN-029 (33 MLD SBR), STP-HIN-030 (54 MLD SBR). Wooded compound off Maharaja Agrasen Marg: two sub-clusters, 4 dark rectangular SBR basins + lagoon + round clarifier above, 4 basins below; two-phase (2009 + 2013) build.
+- **Noida Sector 123 campus (28.5944, 77.4084)** — STP-HIN-025 (35 MLD SBR), STP-HIN-026 (80 MLD SBR). Two adjacent treatment compounds ~250 m apart: upper 6 dark rectangular SBR basins + round clarifier (28.5953, 77.4077), lower 4 basins (28.5934, 77.4091); shared campus midpoint used.
+- **Noida Sector 168 campus (28.4877, 77.4083)** — STP-HIN-027 (50 MLD SBR), STP-HIN-028 (100 MLD SBR). Large walled campus beside Chhaprauli Bangar village: two basin groups (4-5 long dark rectangular SBR basins NW + 4 SE) + admin buildings.
+- **Kasna campus (28.4426, 77.5409)** — STP-HIN-031 (137 MLD SBR). 4 dark SBR basins (~180x150 m) in Kasna industrial area; Google Maps "Stp 137 Mld" place pin lands on the footprint.
+- **Kidwai Nagar WSP (29.4541, 77.6876)** — STP-HIN-004 (32.5 MLD OP). Large rectangular oxidation-pond complex (3 dark-water cells + 1 dry cell) at Muzaffarnagar's western edge by the Kali West.
+
+Not verified (21 plants — coords left as town centroids, reason in each row's `notes`):
+- **Ghaziabad:** Govindpuram 56 (no footprint found; place pin lands on park/sports ground), Bapudham 56 (no footprint in 3 wide frames; only 1.50 MLD utilised of 56 MLD, may be dormant).
+- **Noida:** Sector 50 25 + 34 (no footprint found; sector fully built-up residential).
+- **Greater Noida:** Ecotech-2 15 + Ecotech-3 20 (no footprint found in Ecotech-II/III searches); Badalpur 2 (packaged unit, no distinct footprint); YEIDA 5 (constructed wetland at Jewar, no visible footprint — see flag below).
+- **Northern towns:** Saharanpur Mahilpur Road 38 (no footprint found; ESDDR puts it at Praduman Nagar, no footprint there either); Kidwai Nagar New 32.5 (no second footprint adjacent to the WSP campus); Shahwali 22 (no footprint at Sahawali village); Budhana 10, Loni Sadullabad 30, Modinagar 20 (no footprint found); Tronica City Loni 5 (packaged MBR unit, no distinct footprint; textile CETP nearby would make identity ambiguous).
+- **Under construction (6):** Saharanpur New 135, Deoband 20, Shamli 40, Banat 5, Bantikhera and Babri 5, Thanabhawan 10 — no construction footprint found for any; Banat/Bantikhera/Thanabhawan per JJM-UP Sep 2026 have no basins built yet.
+
+Flags (data decisions for the user, not fixed in this pass):
+- **YEIDA 5 MLD (STP-HIN-035) is at Jewar, not Greater Noida** — IIETA papers cite it as "5 MLD STP JEWAR"; Jewar is ~30 km south on the Yamuna Expressway. Its Greater Noida town-centroid is wrong; re-attribution to Jewar is a data decision.
+- **Shahwali 22 MLD (STP-HIN-006) is at village Sahawali**, ~3 km south of Muzaffarnagar city (RERA coords 29.436059, 77.715567); town attribution wrong.
+- **Kidwai Nagar double-row question:** two 32.5 MLD rows (WSP + new) but only one visible footprint; docs confirm the second plant was built and completed ~2024, but it is not confirmed co-located with the WSP.
+- **Town centroids badly wrong** (confirmed on imagery, per protocol §6 left as-is): Saharanpur ~5 km north of the city; Shamli ~3.8 km NW of real Shamli; Deoband ~3.4 km north of real Deoband; Budhana ~1.6 km SE of the town; Muzaffarnagar ~2.5 km SE of the city; Ghaziabad centroid ~14–16 km north of the Indirapuram/Dudahaida campuses.
+- **Govindpuram technology mismatch:** Hindon file lists 56 MLD SBR; a Govt. of UP / NGT table lists "Govindpuram 2012 UASB 56". Worth a data check.
+- **Indirapuram / Vasundhara confusion:** utilityradar claims the Trans-Hindon 56 UASB plant is in Vasundhara, west of the Hindon; no treatment footprint exists west of the river. Treat any future "Vasundhara STP" as the same Indirapuram campus, not a separate plant.
+- **Ecotech-2 naming conflict:** NGT filing lists the 15 MLD plant at "Knowledge Park-III", Water Digest/NCRPB say "Ecotech-II" — same plant under two names or a location discrepancy.
+- **Sector 168 capacity wording:** a news article says the plant was "raised from 50 to 100 MLD"; NMCG MPR Sep 2024 and JJM list 50 MLD (2009) and 100 MLD (2022) as separate operational entries, and the campus visibly has two basin groups — both rows stand.
 
 ## Gaps — what is genuinely unpublished
 

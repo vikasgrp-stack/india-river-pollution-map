@@ -434,13 +434,12 @@ Notes on the trace:
 
 ## Coordinates
 
-All 73 points are **town centroids**
-(`coord_accuracy: "town-centroid"`), geocoded via Nominatim 27 Nov 2026
-(`work/geocode_krishna.py`, `work/geocode_results.json`). No plant-site
-coordinates are published for any Krishna STP. Plants in the same town
-share a centroid; the site's marker-spread logic separates them on the
-map. Exceptions and corrections (all in `work/build_stps_krishna.py`,
-OVERRIDES):
+All 73 points were **town centroids** (`coord_accuracy: "town-centroid"`),
+geocoded via Nominatim 27 Nov 2026 (`work/geocode_krishna.py`,
+`work/geocode_results.json`). No plant-site coordinates are published for
+any Krishna STP. Plants in the same town share a centroid; the site's
+marker-spread logic separates them on the map. Exceptions and corrections
+(all in `work/build_stps_krishna.py`, OVERRIDES):
 
 - **Satara** — the first Nominatim hit was a district centroid ~30 km
   east of the city; corrected to the city (17.6883210, 74.0041726).
@@ -462,6 +461,96 @@ OVERRIDES):
   "Achampet"/"Atchampet" elsewhere; filed as Achampet.
 - **Malkapur** — the Karad Malkapur (Satara district); other Malkapurs
   exist and were not used.
+
+### Satellite verification — 5 Dec 2026
+
+Satellite pass (Esri World Imagery + place-pin search, method in
+`data/SATELLITE_PASS_PROTOCOL.md`). **2 of 73 verified — 60.00 of 220.95
+MLD operational capacity (27.2%) — one campus, MEDIUM confidence.**
+Krishna's plants are mostly compact MMBR/MBR/SBR units in dense urban
+areas or small towns, unlike Sabarmati's large open campuses — hence the
+low yield.
+
+**Verified campus (1):**
+
+- **Ajith Singh Nagar campus, Vijayawada — (16.5357, 80.6464), MEDIUM**:
+  `STP-KRI-065` Ajith Singh Nagar-1, 40 MLD UASB, and `STP-KRI-066`
+  Ajith Singh Nagar-2, 20 MLD UASB. Two large dark round clarifiers,
+  three gridded rectangular UASB reactor blocks, dark rectangular basin
+  and gas-holder dome, just north of the northern bypass; layout matches
+  the UN-Habitat Vijayawada city-profile drone photo of the 40 MLD
+  plant (Image 4.17, p.64). Lead was the Google Maps place pin "Sewage
+  Treatment Plant, Vambay Colony, Vijayawada" (16.537291, 80.648326),
+  ~260 m north-east of the campus. The two co-located units are not
+  separately attributable, so they share one campus point.
+
+**Not verified — 71 rows:**
+
+- **≤1 MLD packaged units (10):** 002, 003, 004 Mahabaleshwar/Panchgani
+  (1 / 0.65 / 0.35); 041, 042, 043 Kurnool (0.8 each); 060 Mangalagiri
+  (0.8); 061, 062 Tadepalli (0.2 each); 063 Kondapalli (0.8). No distinct
+  footprint identifiable on satellite.
+- **Proposed — nothing built (23):** 008 Satara 17.5; 014 Ashta 6.7; 019
+  Kurundwad 4; 021 Lingasugur 6.82; 022 Deodurga 5; 023 Alampur 1.7; 024
+  Gadwal 8; 025 Ieeja 3.3; 026 Atmakur 2.9; 027 Amarchinta 2; 028
+  Bhoothpur 1.7; 029 Kollapur 3; 030 Waddepalle 2; 031 Jadcherla 7.3; 032
+  Achampet 4; 033 Kalwakurthy 4; 034 Kosgi 3.3; 035 Makthal 3.6; 036
+  Narayanpet 5; 037 Kothakota 3.2; 038 Pebbair 3; 039 Wanaparthy 8; 046
+  Kurnool (3 STPs) 35.6.
+- **Under construction — no construction footprint found (18):** 006
+  Panchgani 0.6 (ground levelling), 007 Wai 6 (ground levelling), 009
+  Rahimatpur 3 (ground levelling, no frame spent), 013 Islampur 17.5
+  (DPR stage), 018 Miraj SMKC Bedag Road 22.5 (civil completed, trial
+  stage), 044 Kurnool 2 (99%, Hundri River) and 045 Kurnool 10 (39%),
+  047 Nandyal 10 (71%), 049/050 Piduguralla 5.9/5.2 (42%),
+  051/052 Vinukonda 5.7/5.5 (59%/41%), 055 Guntur 10 (70%, Gorantla),
+  056 Guntur 20 (60%, Reddypalem), 057 Guntur 42 (60%, no locality
+  published), 058 Guntur 28 (51%, Etukuru Road — outside the searched
+  frames), 059 Guntur 23 (0% — no footprint expected), 073 Vijayawada
+  20 (95%, CPCB/AMRUT place it at Jakkampudi).
+- **Operational — no footprint found (14):** 001 Mahabaleshwar 4
+  (MMBR); 005 Panchgani 1.5 (MBR); 010 Karad 12.5 (MMBR); 011/012
+  Malkapur 5/3 (MBR); 016 Miraj 9 (1970 oxidation pond); 017 Sangli
+  Hanumannagar 23.5 (C-Tech SBR — IOSR aerial photo shows a compact
+  white-walled 4-basin compound, not located in the searched frames);
+  020 Hutti 2.5 (gold-mine township); 040 Srisailam 6 (soil
+  bio-technology); 053 Narasaraopet 15.55 (A2O — college report says
+  Bypass Road, no basin found along the searched bypass stretches);
+  064 Kondapalli 2; 067/068 Ramalingeswara Nagar 20/10 (Putta Road,
+  Eenadu Colony); 069/070 Autonagar 10/10; 071 Jakkampudi 20 (two 20
+  MLD UASB plants, 2017).
+- **Not in operation (4):** 015 Sangli Dhulgaon 27 (oxidation pond,
+  1976); 048 Macherla 0.5; 054 Guntur Vengalayapalem 1.5; 072
+  Vijayawada Jakkampudi APTIDCO I–IV 3.3 (four small housing-colony
+  units).
+
+**Flags from the pass:**
+
+- **Kummaripalem pin is a drinking-water plant, NOT a sewage STP.**
+  "Sewage Treatment Plant, Kummaripalem, VD Puram" (16.517519,
+  80.601078) shows round green clarifiers on the Krishna bank just east
+  of Prakasam Barrage — judged to be the Head Water Works (UN-Habitat
+  Image 4.16). Not attributable to any row.
+- **Dhulgaon coordinate is wrong.** MPCB MPR Aug 2023 Annexure-II
+  publishes 16.9528618, 74.6870644 for a 9.2 MLD oxidation pond; a z17
+  close frame there shows only village/farmland, no pond complex. (The
+  file's 27 MLD "Sangli 100 Ft road" plant is a different record; neither
+  was found.)
+- **Kurnool Sankal Bagh pin unpursued.** "Sewerage Treatment Plant,
+  Sankal Bagh Rd, Kurnool" (15.840248, 78.045056) lands on an empty dirt
+  plot by the riverbank road (z17 close frame). The matching row (042)
+  is 0.8 MLD, so per protocol it stays unverified; do not use the pin.
+- **Vijayawada RL Nagar / Jakkampudi / Autonagar:** no place pins exist
+  for any of them, and no footprints were found despite wide + centre
+  frames of each locality. UN-Habitat Map 4.13 (p.63) shows the four STP
+  sites but the embedded map is only 469×397 px — too low-resolution to
+  georeference (scale-bar vs graticule calibrations contradict each
+  other).
+- **Guntur 42 MLD (057):** no locality published anywhere read; the
+  largest un-locatable plant in the file.
+- **Jakkampudi has two 20 MLD plants** (071 operational + 073 under
+  construction) per VMC chief-engineer statements; neither was found on
+  imagery around the village or the Budameru canal.
 
 ## Gaps — what is genuinely unpublished
 

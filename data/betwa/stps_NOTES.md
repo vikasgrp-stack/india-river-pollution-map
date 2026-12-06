@@ -325,6 +325,62 @@ the MPR spelling "Begumganj". Jhansi's first result is a hospital in
 the city centre (25.4585, 78.5788) — kept as the town centroid. Bina's
 coordinate (24.1712328, 78.1851809) is Bina Junction, in the town.
 
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **0 of 24 plants are
+plotted at their actual sites** (`coord_accuracy: "satellite-verified"`,
+0 of 48.25 MLD operational). Every row stays at its town centroid with
+the reason in its `notes` field. This is the first pass to verify
+nothing — the basin's two working plants could not be found on the
+imagery, and the other 22 rows are under construction or proposed, i.e.
+nothing built to find.
+
+- **Vidisha 22.25 MLD (STP-BET-001, operational):** no treatment
+  footprint found in 2 z15 wide frames over the town plus a z17 close
+  frame on the one NE candidate (a dark patch that proved to be a
+  ploughed field at 23.5378, 77.8155). No place pin exists and no
+  published site description beyond the MPR's "Haripur Peria Nalla".
+  The row covers 3 physical plants (7.75 + 7.75 + 6.75 MLD), so even a
+  found campus would need attribution across 3 sites.
+- **Jhansi 26 MLD, Laxmi Tal (STP-BET-020, operational):** no SBR
+  footprint found in 2 z15 wide frames, a z16 frame south of Laxmi Tal,
+  and z17 close frames on Dadiyapura (25.4568, 78.5991) and the NE
+  compound. The documented site is solid — UPPCB CTO Apr 2026 puts the
+  plant at Mauja Dadiyapura, and CSE 2023 (Map 3) labels the I&D STP
+  26 MLD at Narayan Bagh, east of Laxmi Tal — but no treatment compound
+  is visible there in the imagery. The plant has been operational since
+  Jan 2022 (CSE 2023), so it may post-date the imagery, or sit inside
+  dense housing with no distinct footprint. Worth one re-check when
+  newer imagery is available; do not guess a point.
+- **Under construction (2):** Sanchi 2.1 (5% progress) — no
+  construction footprint in the z15 wide frame; Khurai 10 (73%
+  progress) — no construction footprint in 2 z15 wide frames (town +
+  SW outskirts). The only Khurai place lead is a water treatment plant
+  pin (24.0344, 78.3139), a different facility. Khurai at 73% with
+  nothing visible is the second imagery-vintage suspect after Jhansi.
+- **Proposed (20):** nothing built, no frames spent — Bina Etawa 8,
+  Ganj Basoda 9.5, Kurwai 1.25, Tikamgarh 2 / 4.1 / 4.4, Orchha 1.5,
+  Mandideep 8 / 1.4, Begumganj 3.5, Rahatgarh 3.75, Hamirpur 5.75,
+  Mauranipur 6, Baruasagar 2.5, Talbehat 1.5. Of these, 5 are also
+  structurally unverifiable at ≤1 MLD even if built (Baldeogarh 1,
+  Mandideep 0.2 / 0.1 / 0.3, Gairatganj 0.9 — packaged units with no
+  distinct footprint).
+
+Flags from the pass (data decisions, not moves):
+
+- **Jhansi has a second 26 MLD STP.** CSE 2023 reports a second
+  interception-and-diversion 26 MLD STP under construction near the
+  Pahuj river (Smart City, Rs 75 crore capital) — the likely source of
+  the UP MPR's 2024-dated 26 MLD entry (Annexure-1 #142) and the
+  "under trial" listing that conflict with the Laxmi Tal plant's 2021
+  date. The file's row is the Laxmi Tal / Narayan Bagh plant
+  (operational since Jan 2022); the Pahuj plant is not a row and should
+  not be added until the MPR confirms it operational.
+- **Vidisha's 3-plant split is unlocated.** If a future pass finds a
+  Vidisha campus, the single 22.25 MLD row still cannot be split
+  without a per-plant capacity-to-site source.
+
 ## Per-plant trace
 
 | id | Plant | Town | Cap (MLD) | Util (MLD) | Status | Source table |

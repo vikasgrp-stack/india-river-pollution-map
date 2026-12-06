@@ -135,7 +135,36 @@ Godhra runs at 27% and Kaalol at 31% of design capacity — the two worst-utilis
 - **Two Tarsalis, two Atladaras, two Gajarawadis.** Vadodara has an operational 100 MLD Tarsali plant (I(A) #223) **and** a 50 MLD Tarsali plant under construction (I(B) #13); an operational 66 MLD Gajarawadi plant (I(A) #206) **and** a 130 MLD Gajarawadi plant under construction (I(B) #14); and three Atladara plants (43 old, 43 new, 84 new). All are carried as separate rows because the MPR publishes them separately. The 130 MLD Gajarawadi build would nearly triple that site's capacity.
 - **Channi vs Chhani.** Annexure-I(A) lists "Vadodara Channi 21 MLD" (#210) and "Vadodara Chhani 50 MLD" (#215); the lab tables write "Chhani 21 MLD" and "Chhani New 50/60 MLD". They are treated as the same two localities (Chhani, a Vadodara suburb) with MPR spelling preserved per row.
 - **Tarapur 7 MLD is the only Gujarat proposed row.** Annexure-I(C) #17: Tarapur, Anand district, 7 MLD, DPR under preparation, no likely completion date. Tarapur sits near the Mahi estuary; its drainage to the estuary is assumed, not published.
-- **Coordinates are town centroids** (Nominatim, Nov 2026) for all 54 rows — no plant-site coordinate is published for any Mahi STP in any source consulted. `coord_accuracy` is "town-centroid" throughout. Kaalol's geocode resolves to "Kalol, Kalol Taluka, Panchmahal" (Nominatim spelling); the town field keeps the MPR spelling "Kaalol". Waghodiya's geocode resolves to "Waghodia" (Nominatim spelling); the town field keeps the MPR spelling "Waghodiya".
+- **Coordinates are town centroids** (Nominatim, Nov 2026) for all 54 rows before the satellite pass below — no plant-site coordinate is published for any Mahi STP in any source consulted. `coord_accuracy` was "town-centroid" throughout. Kaalol's geocode resolves to "Kalol, Kalol Taluka, Panchmahal" (Nominatim spelling); the town field keeps the MPR spelling "Kaalol". Waghodiya's geocode resolves to "Waghodia" (Nominatim spelling); the town field keeps the MPR spelling "Waghodiya".
+
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see `../SATELLITE_PASS_PROTOCOL.md` for the method): **9 of 54 plants are now plotted at their actual sites** (`coord_accuracy: "satellite-verified"`, 294.94 of 848.52 MLD operational, 34.8% of operational capacity). All 9 are MEDIUM confidence: the campus is positively identified on satellite imagery, but co-located units within a campus are not separately attributable, so each campus's plants share one campus-centroid point.
+
+- **Kapurai campus (22.2707, 73.2614)** — STP-MHI-002 (43 MLD UASB), STP-MHI-008 (60 MLD SBR). Two compounds ~300 m apart: upper with 2 large round clarifiers + rectangular grid (43 MLD UASB), lower with 4 rectangular SBR basins (60 MLD, place pin lands on it); Water Today case study gives the 60 MLD plant at 22°16'11"N 73°15'37"E.
+- **Rajivnagar campus (22.3262, 73.2319)** — STP-MHI-003 (78 MLD SBR). Walled compound with 4 large dark rectangular SBR basins (2x2) by the airport; place pin "Rajivnagar Sewage Treatment Plant" lands on it.
+- **Bhayli campus (22.2755, 73.1228)** — STP-MHI-009 (45 MLD SBR). Walled compound SW of Bhayli village with 4 dark rectangular SBR basins (2x2) + round clarifier in farmland; matches Zenodo SBR paper (Bhayali 45 MLD, 4 basins, 2022).
+- **Vemali campus (22.3543, 73.1788)** — STP-MHI-011 (13 MLD SBR). Walled compound with exactly 2 large dark rectangular SBR basins, matching Zenodo SBR paper (Vemali 13 MLD, 2 basins, 2021); a second, larger compound ~200 m north with round clarifiers beside a lake is judged a water-treatment plant.
+- **Lambhvel campus (22.5807, 72.9441)** — STP-MHI-015 (Anand-1, 33 MLD). Walled compound with 4 dark rectangular SBR basins beside Anand's landfill, ~600 m SW of Lambhvel village; the Nov 2026 O&M tender names the 33 MLD plant as the Lambhvel STP — this resolves gap item 8 (the Lambhvel STP name).
+- **Karamsad campus (22.5351, 72.8958)** — STP-MHI-017 (7 MLD). Small compound with rectangular tanks on Petlad-Karamsad Rd at the "Karamsad STP Plant" place pin; footprint compact.
+- **Banswara Ghamaniya campus (23.5711, 74.4173)** — STP-MHI-050 (6.34 MLD HSSCW), STP-MHI-051 (9.6 MLD SBR). Two large constructed-wetland cells + grid of dark SBR basins + admin compound; place pin "Sewage Treatment Plant" lands on the site.
+
+Not verified (45 plants — coords left as town centroids, reason in each row's `notes`):
+- **Vadodara operational (9, 444 MLD):** Gajarawadi 66, Sayaji Garden 16, Chhani 21 + 50, Atladara 43 old + 43 new + 84 new, Tarsali 100, Undera 21 — no footprint found despite full search budgets; the three biggest campuses (Gajarawadi 66, Tarsali 100, Atladara 170 MLD) could not be found on Esri imagery at all.
+- **Anand (2, 20 MLD):** Anand-2 13.5, Anand-3 6.5 — no pin, no footprint in Anand town wide frame.
+- **Khambhat (2, 11.3 MLD):** no pin, no footprint; the one pond candidate is a historic town tank.
+- **Godhra 27.6:** no pin, no footprint in 2 wide frames.
+- **Small towns (9, 49.68 MLD):** Dahod 13.7 (pin lands on a small lakeside compound with no basin footprint, may be a pumping station), Jhalod 4.6, Devgadh Baria 3.8, Santrampur 2.91, Lunavada 5.6, Balasinor 6.5, Kaalol 4.77, Shahera 2.8, Chhota Udepur 5 — no pin, no footprint in town wide frames.
+- **Kushalgarh 1:** ≤1 MLD, structurally unverifiable, no frames spent.
+- **Under construction (10, 383.6 MLD):** Sherkhi 100, Khalipur 60, Tarsali 50, Gajarawadi 130, Vallabh Vidyanagar 21, Sojitra 2.5, Savli 2.5, Waghodiya 10, Sagwara 3.6, Dungarpur 4 — no construction footprint found for any; several MPRs claim 73–95% progress, so the imagery likely predates construction.
+- **Proposed (11, 21.35 MLD):** Tarapur 7 + ten MP SBM 2.0 plants — nothing built, no frames spent.
+
+Flags (data decisions for the user, not fixed in this pass):
+- **Three town centroids are wrong.** Anand's centroid (22.474, 72.736) is ~25 km SW of the real town (22.56, 72.93); Dahod's (22.9194, 74.1343) is ~13 km NW of the real town (22.83, 74.25); Banswara's (23.4915, 74.3502) is ~11 km SW of the real town/site (23.55, 74.44). Unverified rows still sit on the wrong centroids per protocol (centroids are not corrected for unverified plants); the verified Lambhvel, Karamsad and Banswara plants are at their real sites. Re-geocoding the three town centroids is a data decision.
+- **Vadodara's three biggest campuses not found.** Gajarawadi 66 (2003), Tarsali 100 and Atladara 170 MLD could not be located on Esri imagery despite full search budgets; the old plants should predate the imagery. Possible imagery-vintage or siting puzzle, not a data error — flag for a re-check against newer imagery.
+- **AMRUT vs MPR capacity naming differs** for Tarsali (60 vs 100 MLD) and Sherkhi (60 vs 100 MLD); the Dhadhar results table also lists Chhani New as 60 MLD vs 50 MLD in Annexure-I(A). Not resolved in this pass.
+- **Khalipur candidate is a precast yard**, not an STP; **Vemali's northern compound is likely a WTP**; **GSFC ponds at Chhani are industrial** — recorded in row notes so they are not mistaken for plants later.
+- **Anand "Lambhvel STP" resolved.** Gap item 8 is closed: the Nov 2026 O&M tender names the 33 MLD plant as the Lambhvel STP, and the site is verified at (22.5807, 72.9441).
 
 ## MP: nothing operating
 

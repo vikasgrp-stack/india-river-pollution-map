@@ -357,15 +357,150 @@ trend, and do not cite the Feb 2025 improvement as real.
 
 ## Geocoding caveats
 
-- All coordinates are `town-centroid` (no plant-gate coordinate is
-  published for any Ghaggar STP). `raw/geocode_ghaggar.json` holds
-  the Nominatim responses for all 67 town keys.
+- **Coordinates:** 138 of 146 rows are `town-centroid` (no
+  plant-gate coordinate is published for any Ghaggar STP; see the
+  satellite-verification pass below for the 8 exceptions).
+  `raw/geocode_ghaggar.json` holds the Nominatim responses for
+  all 67 town keys.
 - Same-town plants share one centroid (e.g. all 13 Ambala plants,
   all 12 Panchkula plants, all 5 Patiala-I…IV plants).
 - Town spellings in the CSV follow the MPRs (Shahbad, Jhakal Mandi,
   Ghanour, Laungowal/Longowal) except where noted; geocode keys
   use the standard spelling (Shahabad Markanda, Jakhal Mandi,
   Ghanaur).
+
+## Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **8 of 146 plants
+are now plotted at their actual sites**
+(`coord_accuracy: "satellite-verified"`, 136.25 of 950.25 MLD,
+14.3% of operational capacity). All 8 are MEDIUM confidence: the
+campus is positively identified on satellite imagery, but
+co-located units within a campus are not separately attributable,
+so each campus's plants share one campus-centroid point. All 67
+towns were searched (z15 wide frames; z17 close frames on place
+pins / candidates). Small-town STPs on the Ghaggar are mostly
+small MBBR/SBR units with no distinct footprint on the imagery —
+hence the low hit rate, which is a finding, not a failure to look.
+
+- **Panchkula main campus (30.6663, 76.8492)** — STP-GHA-006 (39
+  MLD), STP-GHA-007 (19 MLD). Large campus SE of Panchkula on the
+  Zirakpur road: ~8 round clarifiers + rectangular basins, ~250 m
+  across; Google Maps "Sewage Treatment Plant" place pin
+  (30.666451, 76.849306) lands on the campus. NOT the Sector-28
+  15 MLD plant (no footprint in a z16 frame over Sector 28) and
+  NOT Chandimandir 9 MLD.
+- **Ambala Baldev Nagar campus (30.3799, 76.7519)** — STP-GHA-051
+  (5 MLD Unit-I), STP-GHA-055 (3.25 MLD Unit-II). Campus in the
+  Baldev Nagar area, west Ambala City (Naraingarh Road side):
+  round clarifiers + rectangular basins; "Government Sewage
+  Treatment Plant" place pin (30.379893, 76.751849) lands on the
+  campus.
+- **Ambala Moti Nagar campus (30.3799, 76.7593)** — STP-GHA-053
+  (5 MLD Unit-I), STP-GHA-054 (5 MLD Unit-II). Campus in Moti
+  Nagar, west Ambala City, ~700 m east of the Baldev Nagar
+  campus: 2 round clarifiers + rectangular basins;
+  "Motinagar Sewage Treatment Plant" place pin (30.380054,
+  76.759125) lands on the campus.
+- **Hisar Tosham Road campus (29.0918, 75.6743)** — STP-GHA-139
+  (15 MLD, Dabara Tosham Road). Campus SW of Hisar on the Tosham
+  Road line, by a canal: 2 large round clarifiers + rectangular
+  basins; "Sewerage Treatment Plant" place pin (29.091578,
+  75.674392) lands on the campus. Attributed to the Dabara Tosham
+  Road plant on road alignment and ~15 MLD scale — not the 40
+  MLD Rishi Nagar plant.
+- **Mohali GMADA campus (30.6536, 76.7217)** — STP-GHA-018 (45
+  MLD UASB). Large campus in Sector 83: 3 large dark rectangular
+  basins + on-site solar arrays, matching the July 2025
+  inauguration report of the upgraded 10→15 MGD GMADA plant
+  with 1 MW solar (SEAC proceeding ties the GMADA STP to Sector
+  83).
+
+Not verified (138 plants — coords left as town centroids, reason
+in each row's `notes`):
+
+- **Patiala (Shermajra 46 + 15, Ablowal 10, PUDA 13, MES 6):** the
+  largest unfound cluster — 61 MLD at Shermajra alone. No
+  footprint in 5 frames (city, south, east, centroid, Sular-area
+  z16), although the 46 MLD plant is documented as adjacent to
+  village Sher Majra, near Sular, visible from the Patiala bypass
+  road, functional since May 2015.
+- **Sirsa (Kelnia 20 + 15, Nattar 12.5, HSVP 7.5):** DNIT
+  evidence puts the Kelnia Road STPs (15 + 20 MLD at MPS Kelnia)
+  on Kelnia Road SW of the city and the Nattar plant at MPS
+  Nattar Road, but no footprint was found in 3 wide frames, 2
+  place-pin close frames (Kelnia village pin lands in fields;
+  Delhi Bypass Rd pin lands on roadside trees) or a z16 Kelnia
+  Rd frame.
+- **Hisar (Rishi Nagar 40, Azad Nagar 15, HSVP 15, Dabra 8,
+  Kaimri 4, PHED 5):** no footprint in 3 wide frames; only the
+  Tosham Road campus was found.
+- **Ambala (Babyal 10, Model Town 6, HSVP 5, Nasirpur 3.25,
+  Naya Gaon 3.25 + 3, Devi Nagar 3, Sector-7 2, Sadopur 0.25):**
+  no separate footprint; only the Baldev Nagar and Moti Nagar
+  campuses west of the city were identified.
+- **Kaithal (10 + 10 + 10 + 7.5 + Keorak 3), Jind (15 + 10 + 7 +
+  5), Thanesar (25 SBR Narkatari Road + 15 HSVP), Narwana (7 + 5
+  + 2), Fatehabad (10 + 10 + 5), Mandi Gobindgarh (25 + 12 + 3),
+  Rajpura (7 + 10), Zirakpur 17, Cheeka 10, Tohana 10, Kalanwali
+  9.5, Safidon 9, Sunam 8, Pehowa 8, Bhuna 8, Ellenabad 7.5,
+  Budhlada 7, Pundri 7, Ratia 6.5, Dera Bassi 6, Rania 6,
+  Pinjore 5, Banur 5, Dhuri 5, Longowal 5, Kalayat 5, Kalka 4.75,
+  Uchana 4.5, Chaura 4, Sanour 4, Bahadurgarh 4, Sangrur 4,
+  Patran 4, Lehragaga 4, Sardulgarh 4, Narnaund 4, Bassi Pathana
+  3, Amloh 3, Naraingarh 3, Bhikhi 3, Bareta 3, Khanauri 3,
+  Moonak 3, Jhakhal Mandi 3, Bhadson 2, Ghanour 2, Boha 2,
+  Hanumangarh 7.5 + 5:** no footprint found in each town's
+  z15 wide frame (Rajpura place pin lands on a village pond in
+  fields ~9 km NNE of Rajpura; Zirakpur frame had cloud over the
+  town centre).
+- **Panchkula remainder:** Sector-28 15 (no footprint in a z16
+  frame over Sector 28), Chandimandir 9 (military plant, no
+  separate footprint), 8 small ULBD plants 0.5–1.5 MLD (no
+  distinct footprint).
+- **≤1 MLD operational (11 plants):** structurally unverifiable
+  — packaged units with no distinct footprint (Kalka 0.25,
+  Panchkula 0.75 × 4 + 0.5 × 2, Banur 1, Lalru 1, Sadopur 0.25).
+- **Under construction (11):** no construction footprint found
+  for any — Ambala 12 Cross Road + Khuda Khurd 12, Shahpur
+  Machhonda 7.5 (96% progress Feb 2025, imagery may predate
+  completion), Sangrur 11 (89% Aug 2026), Patiala 26 (no
+  published site), Cheema 2.5 (40%), Siwan 4 (40%), Adampur 5
+  (40%), Lalru 3.5 + 3 (recently allotted, design under process —
+  no basins built yet).
+- **Proposed (14):** nothing built yet, no satellite search
+  spent. **Non-operational (1):** Lalru 2 MLD GMADA — no
+  footprint found.
+
+Flags (data decisions for the user, not fixed in this pass):
+
+- **Town centroids badly wrong** (confirmed on imagery, per
+  protocol §6 left as-is): Patiala centroid (30.2092778,
+  76.3397231) is ~14 km south of Patiala city (~30.34, 76.38)
+  in farmland; Hisar centroid (29.2396596, 75.8174505) is ~14 km
+  NE of Hisar city (~29.15, 75.72); Fatehabad centroid
+  (29.5359209, 75.5752901) is ~11 km east of the town
+  (~29.52, 75.46); Hanumangarh centroid (29.3659533, 74.2984290)
+  is ~25 km south of Hanumangarh town (~29.58, 74.32), at the
+  Ghaggar river-bridge area — which matches the 5 MLD plant's
+  "near railway bridge over Ghaggar river" description.
+- **Ambala Baldev Nagar attribution** is a judgment call: the
+  place pin + locality match, but the two units are not
+  separately attributable, and the Baldev Nagar Unit-I/II rows
+  are the best fit among the unmatched Ambala plants.
+- **Hisar Tosham Road attribution** is road-based: the campus
+  sits on the Tosham Road line at ~15 MLD scale, but no document
+  ties this exact site to the Dabara Tosham Road plant.
+- **Panchkula main-campus attribution** is scale-based: the
+  campus is ~250 m across with ~8 clarifiers, consistent with
+  the generic 39 + 19 MLD plants, not with the 15 MLD Sector-28
+  plant; the generic rows carry no locality in the MPR.
+- **Patiala Shermajra 61 MLD unfound** is the biggest gap in
+  this pass: a documented, operational, bypass-visible campus
+  that did not appear in 5 frames — the site may sit outside
+  the frames searched (east of the bypass, toward Sular, or
+  north of the city).
 
 ## Cross-checks
 

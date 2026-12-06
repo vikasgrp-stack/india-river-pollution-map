@@ -188,10 +188,13 @@ Gujarat STP in the MPRs**. The single exception is **Nandurbar
 
 ## Coordinates
 
-Town centroids from Nominatim (`work/geocode_narmada.json`),
-`coord_accuracy` = "town-centroid" on every row. **No public source
-gives plant-site coordinates for any Narmada STP**, and none is
-invented here. Geocoder overrides (first hit wrong, retried):
+Before the satellite pass below, all 52 points were **town centroids**
+(`coord_accuracy: "town-centroid"`) from Nominatim
+(`work/geocode_narmada.json`). No plant-site coordinates are
+published for any Narmada STP; the verified sites below come from
+satellite imagery, not a published coordinate. Plants in the same
+town share a centroid; the site's marker-spread logic separates them
+on the map. Geocoder overrides (first hit wrong, retried):
 
 - **Dharampuri** — first hit was Dharampuri, Jhabua district
   (22.737, 74.611); retried as "Dharampuri, Dhar district"
@@ -212,6 +215,101 @@ invented here. Geocoder overrides (first hit wrong, retried):
   the row uses the MPR spelling Hoshangabad. **Badwani** — geocoded
   as Barwani (same town). **Sanavad** — geocoded as Sanawad (same
   town). **Narsinghpur** — the older MPRs spell it Narsingpur.
+
+### Satellite-verification pass, 5 December 2026
+
+Satellite-verification pass, 5 December 2026 (see
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **3 of 52 plants
+are now plotted at their actual sites**
+(`coord_accuracy: "satellite-verified"`, 25.78 of 294.30 MLD
+operational, 8.8% of operational capacity). All 3 are MEDIUM
+confidence: the campus is positively identified on satellite
+imagery, but co-located units within a campus are not separately
+attributable, so each campus's plants share one campus-centroid
+point.
+
+- **Ankleshwar campus (21.6150, 73.0039)** — STP-NAR-025 (22.5 MLD).
+  Treatment campus on the GIDC southern fringe by a lake/nala: 4
+  large round clarifiers (~35 m dia) + rectangular aeration basins,
+  ~4.5 ha. Smaller adjacent facility with 2–3 smaller round tanks
+  (~21.6157, 73.0015) not separately attributable. Caveat: a CETP
+  identity cannot be fully excluded from imagery alone, but the known
+  industrial plants are located elsewhere — Narmada Clean Tech FETP
+  (~30 ha, 40 MLD permitted) at 21.6184, 72.9871; BEIL hazardous-waste
+  TSDF far east (Plot 9701–9716, 73.046–73.052 E); Enviro Technology
+  CETP Plot 2413/14; Panoli CETP in Panoli — and the NGT record
+  confirms the Notified Area Authority operates a municipal STP in
+  Ankleshwar. The Ankleshwar chemical belt does NOT discharge to the
+  Narmada; the industrial FETP/CETP footprints must not be mistaken
+  for this municipal plant.
+- **Budhni campus (22.7782, 77.6536)** — STP-NAR-016 (2.2 MLD),
+  STP-NAR-017 (1.08 MLD). Treatment campus at Budhni's SW edge near
+  the Narmada: 2 large round clarifiers (~25 m) + 1 smaller round tank
+  + gridded rectangular aeration basins + rectangular pond, ~2.7 ha;
+  solar-panel array adjacent SE, dark factory NW. The two rows name
+  different sites ("Near Dindayal Convent School" vs "Vill-Mana") and
+  MPR vintages swapped their location labels, so only one footprint
+  was found and the units are not separately attributable.
+
+Not verified (49 plants — coords left as town centroids, reason in
+each row's `notes`):
+- **Jabalpur:** Kathonda 32 + Kathonda 50 (no WSP pond system or SBR
+  footprint in 3 wide frames + close; NGT/MPPCB OA 625/2024: the 50
+  MLD WSP is NOT operational, its inlet diverted into the 32 MLD
+  plant, "both in one location"); Lalpur 34 (no footprint in 5 wide
+  frames around Gwarighat; MPPCB places it "At Lalpur Gwarighat");
+  Tewar 29 (no footprint; one small 4-basin compound at 23.1432,
+  79.8555 is too small for 29 MLD); Ranital 5 (no footprint around
+  Ranital Lake); Civil Lines 5 UC (2% progress, land issue, nothing
+  built); AMRUT 2.0 programme 124 proposed (tender in progress,
+  nothing built); Gwarighat 0.55 + Gulauatal 0.5 packaged units.
+- **Bharuch 29.32:** place pin lands on a ~60×50 m compound too small
+  for 29 MLD (likely a pumping station); no larger footprint in wide
+  frames. NGT affidavit OA 103/2025 confirms a 29.30 MLD STP
+  (SJMMSVY/AMRUT, Maktampur Outgrowth) — the site is still unlocated.
+- **Other operational, no footprint found:** Khargone 17.6, Nandurbar
+  17.5, Dabhoi 8.96, Sendhwa 8.5, Narsinghpur 6.25 + 2.75, Rajpipla
+  5.5, Karjan 5.2, Barwaha 3.75 (place pin lands in village housing),
+  Anjad 3.66 (z17 candidate was polyhouses), Saikheda 2.6, Dharampuri
+  2, Amarkantak 1.2.
+- **≤1 MLD packaged units, no distinct footprint:** 10 operational
+  (Gwarighat 0.55, Bhedaghat Panchwati 0.43, Lametaghat 0.12,
+  Gopalpur 0.22, Bhadpura 0.06, Lameta village 0.06, Omkareshwar
+  Vridhashram 0.55, Omkareshwar Trenching Ground 0.45, Karjan-2 0.76,
+  Gulauatal 0.5) + Mandla old 0.5 (not in operation) + Nemawar 1
+  (under trial) + Dhamnod_R 0.55 (UC, 0%).
+- **Under construction / under trial, no construction footprint found
+  for any:** Hoshangabad 21 (43.58%), Khandwa 24 + Trenching Ground 12
+  (7–8%), Badwani 9 (87.49%), Mandla 7.75 under trial + Gaunjhi 1.75
+  (93.11%), Harda 8 (5%), Dhamnod 6.68 (69%), Sanavad 5.58 (42%,
+  contract foreclosed), Maheshwar 4.19 (48%, contract terminated),
+  Mandleshwar 3 (74%), Nasrullaganj 4.2 under trial, Dindori 3.85
+  under trial, Sihora 4 (0%), Ankleshwar Amalakhadi 14 (progress
+  figures disagree across Gujarat tables, 78% vs 96%).
+
+Flags (data decisions for the user, not fixed in this pass):
+- **Town centroids badly wrong** (confirmed on imagery, per protocol
+  §6 left as-is) — a systematic geocoding problem in this file:
+  Khargone ~20 km NE of the real town; Nandurbar ~30 km from the real
+  town; Hoshangabad ~20 km east; Khandwa ~20 km NE; Badwani ~14 km
+  south; Mandla ~20 km east; Harda ~12 km south; Dindori ~9 km east;
+  Narsinghpur ~3 km east. Nine towns' centroids are wrong; the
+  geocoding pass deserves a re-run before any marker-spread or
+  "near me" work leans on these points.
+- **Kathonda 50 MLD WSP is NOT operational** (NGT/MPPCB OA 625/2024)
+  — the file's 50 MLD row overstates operating capacity; the 32 MLD
+  plant carries the diverted inlet. The 50 MLD row is a legacy row
+  (vanishes from Nov 2025 + Mar 2026 MPRs).
+- **Tewar unconfirmed small compound** at 23.1432, 79.8555 (4 dark
+  rectangular basins 2×2, ~1.0 ha) — too small for 29 MLD; could be a
+  pumping station or an older small plant.
+- **Ankleshwar CETP ambiguity** — see the campus note above; if a
+  later source places the municipal STP elsewhere in the estate, this
+  is the row to revisit.
+- **Budhni co-location / swapped labels** — see the campus note above.
+- **Bharuch site unlocated** — the 29.32 MLD plant is confirmed to
+  exist (NGT OA 103/2025, Maktampur Outgrowth) but no footprint was
+  found; the place-pin compound is too small.
 
 `data_status` is "measured" on all rows, following the family
 convention: it marks rows taken from published tables rather than
