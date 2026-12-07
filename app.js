@@ -1268,7 +1268,7 @@ const WALKTHROUGH_STEPS = [
   { title: 'Search a town', body: 'Tap the magnifier at the top right and type a town name \u2014 Kanpur, Varanasi, Prayagraj \u2014 to jump straight to it.', target: '#searchBtn', place: 'below', align: 'right' },
   { title: 'Layers', body: 'Layers chooses what the map shows: drains, treatment plants, water-quality stations, towns and industries. Find it in the bar at the bottom on phones, and the sidebar on desktop.', target: '#navLayers', place: 'right' },
   { title: 'Tap any marker', body: 'Every drain, plant and town on this map opens a panel with the details: how much pollution, and what needs to happen about it. Try this one.', target: 'marker', cardAnchor: '#map', place: 'center' },
-  { title: 'Worst first', body: 'The Action list shows the 30 worst problems first. The Data view shows every number with its source. That is the whole map \u2014 start exploring.', target: '#navAction', place: 'right' },
+  { title: 'Worst first', body: 'The Action list shows the worst problems first. The Data view shows every number with its source. That is the whole map \u2014 start exploring.', target: '#navAction', place: 'right' },
 ];
 let walkthroughStep = 0;
 function walkthroughSeen() {
@@ -2028,8 +2028,8 @@ function buildActionList() {
   state.actionItems = ordered;
   const scope = state.riverFilter === 'all' ? 'all twenty-nine rivers' : 'the ' + RIVERS[state.riverFilter].label;
   $('#actionIntro').innerHTML = state.riverFilter === 'all'
-    ? 'The <b>30</b> worst problems across all twenty-nine rivers, worst first — drawn from <b>1,417</b> drains carrying <b>1,226.68 tonnes</b> of BOD a day, while only <b>41 of 1,386</b> treatment plants meet NGT norms. Each one says what must happen and who is responsible. Tap any row to fly the map to it.'
-    : 'The <b>30</b> worst problems on ' + scope + ', worst first — the biggest untapped drains, the biggest failing treatment plants, and the towns with the largest untreated gap. Each one says what must happen and who is responsible. Tap any row to fly the map to it.';
+    ? 'The worst problems across all twenty-nine rivers, worst first — drawn from <b>1,417</b> drains carrying <b>1,226.68 tonnes</b> of BOD a day, while only <b>41 of 1,386</b> treatment plants meet NGT norms. Each one says what must happen and who is responsible. Tap any row to fly the map to it.'
+    : 'The worst problems on ' + scope + ', worst first — the biggest untapped drains, the biggest failing treatment plants, and the towns with the largest untreated gap. Each one says what must happen and who is responsible. Tap any row to fly the map to it.';
   $('#actionList').innerHTML = ordered.map((it, i) => {
     const bw = it.barMax > 0 ? Math.max(2, Math.min(100, (it.barValue / it.barMax) * 100)) : 0;
     return '<li data-act="' + i + '" tabindex="0"><h3>' + esc(it.title) + '</h3>' +
