@@ -189,6 +189,30 @@ with river = "Sone" / "Sone canal" (group = "tributary")**, all from
 in `data/ganga/water_quality.csv` (0 matches). The build script
 asserts that no Son row shares a name with any Ganga-file Sone drain.
 
+**UPDATE 2026-12-06 — the 16 rows were re-valued to the Bihar MPR
+August 2026 (NGT OA 673/2018), Annexure-10** (branch
+`vikas.singh.76/ganga-sone-drains-update`). The Aug 2026 annexure
+carries the same 15 rows with values identical to the July 2025 table,
+so the July-2025 alternates below became the live Ganga-file values:
+**16 Sone rows 25.68 MLD / 0.75 TPD → 59.45 MLD / 5.44 TPD**
+(all 18 updated rows, incl. the two Indrapuri barrage right canal
+drains, 61.05 MLD / 5.59 TPD). Decisions recorded in the build: (1)
+Burhwa Mahadev UPDATED — the Aug 2026 annexure DOES have a counterpart
+(row 239: 0.57 MLD, BOD 62), so the "no counterpart" line below is
+superseded; (2) Baidrabad English (row 240: 0.81 MLD, BOD 75) and
+Dr. Hiralal Galli (row 241: 0.79 MLD, BOD 115) were UPDATED in place —
+both already existed in the Ganga file (CPCB 2023 values), so no new
+rows were added; (3) the stale CPCB 2023 COD values were BLANKED on all
+18 rows — the MPR publishes no COD; (4) `flow_raw` = `flow_mld` (MPR
+publishes 2 dp); (5) the Aug 2026 PDF is registered in
+`data/source_documents.json` (`br-mpr-aug-2026`), so the cards link to
+it. Caveat stands: MPR flows are systematically larger and could
+reflect a different survey basis — the 2023 values were superseded by
+a newer published inventory, not proven wrong. Coordinates unchanged
+on all 18 rows. The Arwal count question below is also resolved: the
+MPR table has 10 Arwal rows (232–241) and the Ganga file now matches
+all 10 (8 Sone + 2 canal).
+
 DECISION (Hindon/Sahibabad precedent, coordinator instruction):
 **do NOT duplicate these 16 drains into the Son drains file** — they
 already live in the Ganga file and duplicating them would
@@ -206,7 +230,7 @@ the same drain.
 | 6 | Pali Gaon Drain (Rohtas) | 2.16 MLD, BOD 22 → 0.05 TPD | row 275 (as "Dehri"): Flowing, 8.50 MLD, BOD 28; recipient "Sone river" |
 | 7 | Nasriganj Drain (Rohtas) | 2.35 MLD, BOD 30 → 0.07 TPD | row 480 (as "Nasriganj"): Flowing, 4.19 MLD, BOD 30; source type blank in the MPR |
 | 8 | Nasriganj urdu vidyalaya (Rohtas) | 1.01 MLD, BOD 30 → 0.03 TPD | row 481: Flowing, 1.92 MLD, BOD 44; source type blank in the MPR |
-| 9 | Burhwa Mahadev Drain (Arwal) | 0.53 MLD, BOD 20 → 0.01 TPD | NO counterpart row in the MPR annexure |
+| 9 | Burhwa Mahadev Drain (Arwal) | 0.53 MLD, BOD 20 → 0.01 TPD | row 239 (Aug 2026 annexure): Flowing, 0.57 MLD, BOD 62 — UPDATED 2026-12-06; the Jul 2025 table had no counterpart |
 | 10 | Brahmsthani Drain (Arwal) | 0.27 MLD, BOD 28 → 0.01 TPD | row 238: Flowing, 2.57 MLD, BOD 75 |
 | 11 | Muradpur Hujra Chowki Drain (Arwal) | 2.2 MLD, BOD 32 → 0.07 TPD | row 237 (as "Muradpur Chowki Drain"): Flowing, 1.19 MLD, BOD 80 |
 | 12 | Kagzi Mohalla Drain (Arwal) | 0.0 MLD, dry, no BOD → 0.0 TPD | row 236: Flowing, 1.12 MLD, BOD 72 |
@@ -238,7 +262,10 @@ Notes on the overlap:
   the Ganga file's 16 Sone drains may be stale; the Ganga worker
   should re-check them against the MPR Annexure-10 values before
   the Son wiring, or the map will show the 2023 picture while the
-  2025 state inventory says something very different.**
+  2025 state inventory says something very different.** — RESOLVED
+  2026-12-06: the Ganga file was updated to the Aug 2026 MPR
+  Annexure-10 values (see the UPDATE note at the top of this section);
+  the alternates in the table above are now the live values.
 - Cross-check rule applied in this build: any additional Son drain
   found in another source was checked by name against the 16 above
   before rowing. The 5 new Bihar rows (Koilwar 3, Bihta 2) match
@@ -249,6 +276,12 @@ Notes on the overlap:
   the 2019 Bihar action plan says Arwal has "mainly 7 major drains"
   — matching the MPR count, not the Ganga count. The eighth drain
   is not resolved here.
+  **UPDATE 2026-12-06:** resolved — the Aug 2026 annexure DOES list
+  Burhwa Mahadev (row 239) plus two further Arwal rows (240–241),
+  so the MPR Arwal count is 10, and the Ganga file matches all 10
+  (8 Sone + Baidrabad English and Dr. Hirala Galli on the Indrapuri
+  barrage right canal). The 2019 action plan's "mainly 7" predates
+  both inventories.
 
 ## Estimation method (in full)
 
@@ -344,6 +377,15 @@ total must say so.
   one row and halve the Chopan total to 1.70 MLD / 0.43 TPD. Do not
   add any other Chopan flow on top: the JJM inventory is the closed
   set for Sonbhadra's Sone drains.
+  **Verdict 2026-12-06 — LEAVE BOTH ROWS.** The live UP JJM drains
+  table was re-checked 2026-12-06 (crawled 2026-11-30) and is
+  unchanged since July 2024: still exactly two rows ("Mallahi Tola
+  Drain Near Bajarang Ghat", updated 18-Jul-2024, and "Mallahi
+  Tola-1", updated 26-Jul-2024), both 1.70 MLD, Untapped, "As per
+  Information provided by NP-Chopan". No source line proves they are
+  one drain; the distinct names + distinct update dates (8 days
+  apart) are the only, weak, evidence they are two entries. Both rows
+  stay, and the double-count warning stays.
 - **Khad's 0.86 MLD is split, not doubled.** Gaibuda + Baigha =
   0.43 + 0.43 = 0.86 MLD, the published Khad generation. Do not add
   the 0.86 MLD town total on top of the two rows.
@@ -352,7 +394,8 @@ total must say so.
   nalla. Do not add a second Dhanpuri drain or a Dhanpuri town
   total on top.
 - **The Ganga file's 16 drains are not in this file.** Do not add
-  their 25.68 MLD / 0.75 TPD to this file's totals — they are
+  their 59.45 MLD / 5.44 TPD (Aug 2026 MPR values; 25.68 / 0.75 TPD
+  before the 2026-12-06 update) to this file's totals — they are
   counted once, in the Ganga file.
 - **The MPR Annexure-10 canal drains are not in this file either**
   (see "Excluded"). Do not add Arah's 26.48 MLD or Bikram's
