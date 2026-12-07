@@ -1277,7 +1277,8 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Latur, Maharashtra, India",
     "source": "Maharashtra Monthly Progress Report (NGT OA 673/2018), March 2026, STP summary table and detailed annexure (Sr. 94-243)",
-    "as_of": "2026-03"
+    "as_of": "2026-03",
+    "notes": "DISCREPANCY FLAG (Dec 2026) — possible re-scoping, needs a check: Manjara plan / MPR proposed table lists Latur 40 MLD proposed, but Latur DPR Jul 2024 records 32 MLD under construction and 53 + 11.5 MLD proposed. Capacity and status (40 MLD, proposed) left unchanged pending reconciliation."
    },
    "geometry": {
     "type": "Point",
@@ -2319,7 +2320,8 @@
     "coord_accuracy": "town-centroid",
     "geocode_display_name": "Warangal, Warangal mandal, Warangal, Telangana, 506002, India",
     "source": "Telangana Monthly Progress Report (NGT OA 673/2018), June-August 2022, Annexure-II/III",
-    "as_of": "2022-08"
+    "as_of": "2022-08",
+    "notes": "CONFLICT — status unverified: India Investment Grid (updated 27-Oct-2023) claims the Warangal package (Reddypuram 100 + Pragathinagar 15 + Ursugutta 5 MLD) has 'Completion Certificate/COD', completion 30-Jun-2023 — but Telangana MPR Oct–Dec 2021 records Reddypuram 100 at 0% with 'site alienation not completed', and the satellite pass found no label and no STP footprint within ~1 km. Left at the town centroid flagged; do NOT move or delete — needs a newer MPR or ground check to resolve."
    },
    "geometry": {
     "type": "Point",

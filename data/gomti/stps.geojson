@@ -487,7 +487,7 @@
     "as_of": "2026-11",
     "coord_source": "",
     "coord_confidence": "",
-    "notes": "Not verified: proposed plant — nothing built."
+    "notes": "Not verified: proposed plant — nothing built. DISCREPANCY FLAG (Dec 2026) — capacity needs a check: Hindustan Times, Oct 2025, reports Basantkunj as 120 MLD vs 160 MLD in this file (JJM drains Jun 2026 + revised DPR Sep 2026). Capacity 160 MLD left unchanged pending reconciliation."
    },
    "geometry": {
     "type": "Point",

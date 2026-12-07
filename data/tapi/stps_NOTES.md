@@ -216,6 +216,7 @@ operational capacity = 65.7%. Surat's 11 sites run at 68.6%
   completed and 90% construction work of 17 MLD STP completed, completion
   Apr 2026"); they are split into two rows because the gap-analysis table
   gives the split as the 57 MLD proposed total (17 + 40).
+- **Dhule 40 MLD — DISCREPANCY FLAG (Dec 2026):** the Jun 2024 MPR listed this plant proposed; the Jul 2025 MPR lists it under construction (UC table #12, 92% complete, completion Apr 2026). Status follows the newer MPR; re-check against the next MPR.
 - **Burhanpur's vanished 6 MLD plant.** CPCB 2021 lists a second Burhanpur
   plant of 6 MLD, Non-Operational, which does not appear in the MP MPR Jul
   2026 at all. No row is carried; the disappearance is unexplained and
@@ -336,7 +337,7 @@ Flags (data decisions for the user, not fixed in this pass):
 | STP-TAP-008 | Nandurbar STP 17.5 MLD | Nandurbar | 17.5 | 9.3 | operational | MH MPR Annexure-II #81 |
 | STP-TAP-009 | Shirpur STP 12.5 MLD | Shirpur | 12.5 | 6 | operational | MH MPR Annexure-II #80 |
 | STP-TAP-010 | Dhule STP 17 MLD | Dhule | 17 | — | under construction | MH MPR UC table #11 |
-| STP-TAP-011 | Dhule STP 40 MLD | Dhule | 40 | — | under construction | MH MPR UC table #12 |
+| STP-TAP-011 | Dhule STP 40 MLD | Dhule | 40 | — | under construction | MH MPR UC table #12 (FLAG Dec 2026: Jun 2024 MPR said proposed — see Judgement calls) |
 | STP-TAP-012 | Amalner STP 12.6 MLD | Amalner | 12.6 | — | under construction | MH MPR UC table #10 |
 | STP-TAP-013 | Pachora STP 9 MLD | Pachora | 9 | — | under construction | MH MPR UC table #3 |
 | STP-TAP-014 | Bhusawal STP 11 MLD | Bhusawal | 11 | — | proposed | MH MPR gap-analysis (Tapi) |

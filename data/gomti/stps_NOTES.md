@@ -178,7 +178,7 @@ Sultanpur 10's BOD 26 vs the MoEFCC 30 limit).
 | STP-GOM-013 | Barikala 3.5, Lucknow | Weekly table (42.50 project); JJM drains Jun 2026; NGT OA 403/2024 body text | — (UC) | — (UC) | JJM drains Jun 2026 (SBR basins) |
 | STP-GOM-014 | Loniapurwa 50, Lucknow | Weekly table (50 MLD, Phase-II Part-I) | — (UC) | — (UC) | Weekly table + JJM drains (SBR basins) |
 | STP-GOM-015 | Bijnor 100, Lucknow | Weekly table (100 MLD, Phase-II Part-II, HAM) | — (UC) | — (UC) | not published |
-| STP-GOM-016 | Basantkunj 160, Lucknow | JJM drains Jun 2026; weekly alt table (DPR 145 → 160) | — (proposed) | — (proposed) | not published |
+| STP-GOM-016 | Basantkunj 160, Lucknow | JJM drains Jun 2026; weekly alt table (DPR 145 → 160); FLAG Dec 2026: HT Oct 2025 says 120 MLD — see 'Other vintage conflicts' | — (proposed) | — (proposed) | not published |
 | STP-GOM-017 | Wazirganj 65, Lucknow | JJM drains Jun 2026 | — (proposed) | — (proposed) | not published |
 | STP-GOM-018 | Nilmatha 65, Lucknow | JJM drains Jun 2026 | — (proposed) | — (proposed) | not published |
 | STP-GOM-019 | GH Canal 42, Lucknow | NGT OA 403/2024 Annexure R-1 (under tendering) | — (proposed) | — (proposed) | not published |
@@ -271,6 +271,7 @@ applied in the Hindon file to Noida's "50 MLD Sector-50"
   **160 MLD** (fresher), with 145 recorded as the alternate.
   A Jan 2026 press summary also put Wazirganj at 60 MLD vs
   the JJM drains figure of 65 MLD — 65 is used.
+  Hindustan Times (Oct 2025) reports Basantkunj as 120 MLD — a third figure against the DPR's 145 → 160. DISCREPANCY FLAG (Dec 2026): 160 vs 120 MLD needs a check; 160 MLD is kept (fresher DPR).
 - **UPPCB Action Plan total: 443 MLD.** The plan states
   installed capacity 443 MLD, 100% utilised. The plant-level
   sum for the same period is 445 MLD (Bharwara 345 +

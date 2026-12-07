@@ -174,7 +174,7 @@ No MP town in the Mahi basin has an operational STP in the Jul 2026 MPR Annexure
 
 Every row's `source` field cites the exact MPR annexure and serial number (Gujarat I(A)/I(B)/I(C), MP Annexure-II/III, Rajasthan Annexure-1/2), plus the CPCB 2021 cross-check where it adds technology or a superseded figure, plus the lab table for the 16 graded plants. Two rows deserve a second look:
 
-- **STP-MHI-010 (Vadodara Chhani 50 MLD):** capacity 50 MLD per Annexure-I(A) #215 and the Vishwamitri results table; the Dhadhar results table says 60 MLD for the same GPCB ID 77826. See "Grading".
+- **STP-MHI-010 (Vadodara Chhani 50 MLD):** capacity 50 MLD per Annexure-I(A) #215 and the Vishwamitri results table; the Dhadhar results table says 60 MLD for the same GPCB ID 77826. See "Grading". DISCREPANCY FLAG (Dec 2026): the 50 vs 60 MLD alternate is unresolved — needs a check against a newer MPR; capacity stays 50 MLD.
 - **STP-MHI-023 (Jhalod 4.6 MLD):** operational per Annexure-I(A) but "not in operation during visit" per the same table's reason column. See "Judgement calls".
 
 ## Gaps — what is missing

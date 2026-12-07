@@ -4,9 +4,15 @@
 
 100 sewage treatment plants in the Yamuna basin (Delhi, Haryana,
 Uttar Pradesh, Himachal Pradesh), 49 towns. Total designed capacity
-**4,610.56 MLD**; operational capacity **4,202.64 MLD** (96 plants);
-non-operational **407.92 MLD** (4 plants: Rithala Phase I 90.92,
-Firozabad 67, Rithala New 159, Sen Nursing Home Drain Outfall 91).
+**4,610.56 MLD**; operational capacity **4,269.64 MLD** (97 plants);
+non-operational **90.92 MLD** (1 plant: Rithala Phase I 90.92);
+proposed **250 MLD** (2 plants: Rithala New 159, Sen Nursing Home Drain Outfall 91).
+
+## Status corrections, December 2026
+
+- **STP-DL-NEW-001 Rithala New 159 MLD and STP-DL-NEW-002 Sen Nursing Home Drain Outfall 91 MLD: non-operational → proposed.** Both were approved 12 Nov 2026 by the NMCG empowered committee (Namami Gange Mission-III, hybrid-annuity PPP; ₹874.49 crore for the two plants together) and are not built — 'non-operational' was wrong. Geometry stays null.
+- **STP-UP-039 Firozabad 67 MLD: non-operational → operational (utilised 52 MLD).** JJM-UP's STP-Operational December-2023 list records 67 MLD Mohammadpur, Biharipur, commissioned 2020, utilised 52, ASP + extended aeration, 'Achieving' (monitored 05-Dec-2023); JJM-UP's live STP table, 24-Nov-2026, still lists the 67 MLD ASP STP Firozabad as Compliant (utilised 40.30 MLD). The CPCB Mar 2021 'non-operational' was stale. Location still unverified — no footprint found; row stays at the town centroid.
+- Counts after the corrections: operational 97 plants / 4,269.64 MLD, non-operational 1 plant / 90.92 MLD (Rithala Phase I), proposed 2 plants / 250 MLD. Total capacity unchanged at 4,610.56 MLD.
 
 ## Deduplication, 6 December 2026
 
@@ -50,7 +56,7 @@ Before the satellite pass below, all 100 points were **town
 centroids** (`coord_accuracy: "town-centroid"`), geocoded via
 Nominatim. Plants in the same town share a centroid; the site's
 marker-spread logic separates them on the map. Exceptions: the two
-non-operational rows added later (STP-DL-NEW-001 Rithala New STP,
+proposed rows added later (STP-DL-NEW-001 Rithala New STP,
 STP-DL-NEW-002 Sen Nursing Home Drain Outfall STP) have **no
 coordinates at all** (`geometry: null` in the GeoJSON) — they were
 never geocoded.
@@ -60,8 +66,8 @@ never geocoded.
 Satellite-verification pass, 5 December 2026 (see
 `../SATELLITE_PASS_PROTOCOL.md` for the method): **31 of 100 plants
 are now plotted at their actual sites**
-(`coord_accuracy: "satellite-verified"`, 2,636.62 of 4,202.64 MLD
-operational, 62.7% of operational capacity; 2,727.54 MLD including
+(`coord_accuracy: "satellite-verified"`, 2,636.62 of 4,269.64 MLD
+operational, 61.8% of operational capacity; 2,727.54 MLD including
 the one non-operational verified plant, Rithala Phase I 90.92).
 All 31 are MEDIUM confidence: the campus is positively identified
 on satellite imagery, but co-located units within a campus are not
@@ -86,7 +92,7 @@ campus-centroid point.
 
 Not verified (69 plants — coords left as town centroids, reason in
 each row's `notes`; the two NEW rows stay unlocated):
-- **Delhi (18):** Akshardham 4.54 (small MBR at CWG Village, no footprint in Chilla/Akshardham frames); Chilla 40.86 (no footprint in 2 wide frames); Delhi Gate Ph I 10 + Ph II 68.1 (SUEZ 68 MLD compact plant, IP Estate/ITO area — candidate compound near Rajghat power house cannot be told apart from power-house infrastructure, ambiguous); Ghitorni 22.7 (no footprint; YAP report says "Not in operation"); Kapashera 23 (no footprint; SBR plant on 4–5 acres in Kapashera village revenue estate per court record); Mehrauli 22.73 (no footprint, no precise location found); Molarband 3 ("mini STP" 0.66 MGD per DPCC, no footprint); Najafgarh 22.7 (no footprint); Narela 45.4 (no footprint; Narela CETP 22.5 MLD is a confusion risk); Nilothi Ph I 181.6 + Ph II 90.8 (no footprint in town wide + SW offset wide + close frame of a gridded compound that turned out to be housing blocks); Pappankalan Ph I 91 + Ph II 91 (no footprint in 2 wide frames + close frames of a sports field and a sports complex; documented as "20 MGD STP Sec-16D, Pappankalan (Dwarka)" next to Pappankalan Lake — not located); Rohini 68.1 (no footprint; DPCC says "Rohini Sector 25"); Sen Nursing Home 10 (old 2.2 MGD plant at mouth of Sen Nursing Home drain, IP Estate-ITO area; new 20 MGD approved, old to be demolished — not pinpointed, same ambiguous zone as Delhi Gate); Rithala New 159 + Sen Nursing Home Drain Outfall 91 (both non-operational, no coordinates in dataset; nothing built to verify — Rithala New's exact site within/near Rithala campus unconfirmed).
+- **Delhi (18):** Akshardham 4.54 (small MBR at CWG Village, no footprint in Chilla/Akshardham frames); Chilla 40.86 (no footprint in 2 wide frames); Delhi Gate Ph I 10 + Ph II 68.1 (SUEZ 68 MLD compact plant, IP Estate/ITO area — candidate compound near Rajghat power house cannot be told apart from power-house infrastructure, ambiguous); Ghitorni 22.7 (no footprint; YAP report says "Not in operation"); Kapashera 23 (no footprint; SBR plant on 4–5 acres in Kapashera village revenue estate per court record); Mehrauli 22.73 (no footprint, no precise location found); Molarband 3 ("mini STP" 0.66 MGD per DPCC, no footprint); Najafgarh 22.7 (no footprint); Narela 45.4 (no footprint; Narela CETP 22.5 MLD is a confusion risk); Nilothi Ph I 181.6 + Ph II 90.8 (no footprint in town wide + SW offset wide + close frame of a gridded compound that turned out to be housing blocks); Pappankalan Ph I 91 + Ph II 91 (no footprint in 2 wide frames + close frames of a sports field and a sports complex; documented as "20 MGD STP Sec-16D, Pappankalan (Dwarka)" next to Pappankalan Lake — not located); Rohini 68.1 (no footprint; DPCC says "Rohini Sector 25"); Sen Nursing Home 10 (old 2.2 MGD plant at mouth of Sen Nursing Home drain, IP Estate-ITO area; new 20 MGD approved, old to be demolished — not pinpointed, same ambiguous zone as Delhi Gate); Rithala New 159 + Sen Nursing Home Drain Outfall 91 (both proposed — approved 12 Nov 2026, not built; no coordinates in dataset; nothing built to verify — Rithala New's exact site within/near Rithala campus unconfirmed).
 - **Ghaziabad (1):** Ankur Vihar 30 (no footprint in wide frame; no municipal STP location found).
 - **Agra (5):** Bury ka Nangla 2.25 (published lat 27.2258, small WSP, no footprint in north wide frame); Pilakhar Shahadara, Nunhai 10 (no footprint in SE wide frame; new 35 MLD Pilakhar plant is proposed, not existing); Jaganpura, Dayalbagh 14 (published coords minute-rounded ±~900 m; close frame shows dense housing); Devri 12 (no footprint in south wide frame); Kalindi Vihar 4.5 (no footprint; JJM-UP Nov 2026 lists it Non-Operational due to maintenance, maintained by ADA — dataset says operational).
 - **Mathura (2):** Mant Road 8 (no footprint; Salimpur Rd place pin checked and rejected — lands on temple/ashram ground); Goverdhan 2.76 (wide-frame candidate at 27.5181, 77.4785 turned out to be field plots).
@@ -99,7 +105,7 @@ each row's `notes`; the two NEW rows stay unlocated):
 - **Palwal (2):** Palwal 15, Hassanpur 3 (no footprint in town wide frames).
 - **Paonta Sahib (2):** Zone I 0.44, Zone II 1.0 (≤1 MLD, structurally unverifiable — recorded without frames).
 - **Etawah (1):** Etawah 10.445 (no footprint in 2 wide frames — first missed the city, second covers it).
-- **Firozabad (2):** Firozabad 67 (non-operational) + 3 (no footprint in 2 wide frames — first missed the city, second covers it).
+- **Firozabad (2):** Firozabad 67 (operational — status corrected Dec 2026, see 'Status corrections' below; still no footprint found) + 3 (no footprint in 2 wide frames — first missed the city, second covers it).
 
 Flags (data decisions for the user, not fixed in this pass):
 - **Yamuna/Hindon double-count — RESOLVED 2026-12-06:** the 17 plants listed in "Deduplication, 6 December 2026" above were removed from this file; they live only in `data/hindon/stps.csv` now (STP-HIN- ids). The one remaining possible overlap is Ankur Vihar 30 MLD (STP-UP-036) vs Hindon's Loni Sadullabad 30 MLD (STP-HIN-019) — identity unconfirmed, both rows kept and flagged (see next flag).

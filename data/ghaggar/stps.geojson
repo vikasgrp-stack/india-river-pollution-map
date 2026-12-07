@@ -2334,7 +2334,7 @@
     "as_of": "2026-08",
     "coord_source": "",
     "coord_confidence": "",
-    "notes": "Not verified: no footprint found in satellite search around Patiala (5 frames: city, south, east, centroid, Sular-area z16); the 46 MLD Shermajra campus on the bypass was not found."
+    "notes": "Not verified: no footprint found in satellite search around Patiala (5 frames: city, south, east, centroid, Sular-area z16); the 46 MLD Shermajra campus on the bypass was not found. DISCREPANCY FLAG (Dec 2026) — compliance conflict, needs a check: NGT reply, Oct 2026, lists this plant Complying, while Punjab MPR Aug 2026 Annexure-I #101 lists it Non-Compliant*. The Aug 2026 Non-Compliant* flag is recorded in the source field; no grade is set here."
    },
    "geometry": {
     "type": "Point",

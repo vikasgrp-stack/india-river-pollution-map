@@ -1099,7 +1099,7 @@
     "state": "Chhattisgarh",
     "technology": "",
     "capacity_mld": "150",
-    "operational_status": "proposed",
+    "operational_status": "under construction",
     "utilised_mld": "",
     "ngt_compliant": "",
     "moefcc_compliant": "",
@@ -1109,11 +1109,11 @@
     "latitude": "21.2120677",
     "longitude": "81.3732849",
     "geocode_display_name": "Bhilai, Durg Tahsil, Durg, Chhattisgarh, 490001, India",
-    "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of under construction STP in the State' table #6 (Bhilai, 150 MLD, work order issued 10/07/2025, work progress 7%, ETC 27 months from date of contract award); section II narrative (Bhilai 150 MLD proposed under AMRUT budget); polluted-stretch table (River Seonath: Bhilai 150 MLD, work order 10/07/2025, ETC 27 months); classified 'proposed' per the MPR section III summary — see NOTES",
+    "source": "Chhattisgarh MPR in NGT OA 673/2018, Jul 2026 (NMCG) — 'Details of under construction STP in the State' table #6 (Bhilai, 150 MLD, work order issued 10/07/2025, work progress 7%, ETC 27 months from date of contract award); section II narrative (Bhilai 150 MLD proposed under AMRUT budget); polluted-stretch table (River Seonath: Bhilai 150 MLD, work order 10/07/2025, ETC 27 months). Status corrected Dec 2026 from 'proposed' to 'under construction': the MPR's own under-construction table lists it with a work order + 7% progress, and press reports (30 Nov 2025) confirm construction begun near Kachandur village (₹145 crore + ₹44.55 crore O&M for 15 yr, 24-month completion); the MPR section III summary's 'proposed' label was stale.",
     "as_of": "2026-07",
     "coord_source": "",
     "coord_confidence": "",
-    "notes": "Not verified: proposed - nothing built to verify; no frames spent. (Work order 10/07/2025, 7% progress; new STP near Kachandur village per press reports - re-check in a later pass.)"
+    "notes": "Under construction — status corrected Dec 2026 from 'proposed': CG MPR Jul 2026 under-construction table #6 lists work order 10/07/2025, 7% progress, ETC 27 months; construction begun near Kachandur village per press reports (30 Nov 2025; ₹145 crore + ₹44.55 crore O&M for 15 yr, 24-month completion). Not verified on satellite: no frames spent; row stays at the town centroid."
    },
    "geometry": {
     "type": "Point",
