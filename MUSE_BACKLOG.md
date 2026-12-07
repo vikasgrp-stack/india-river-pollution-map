@@ -1474,6 +1474,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   updated to match (tri()/sq() helpers replace dot()). Display only,
   app.js + styles.css; no data files. Branch
   `vikas.singh.76/marker-shapes`.
+- 2026-12-01 — vikas.singh.76: Nizamabad (Godavari) STP locations — clean move: moved Dubba 31.5 MLD (STP-TS-002) from the town centroid to its satellite-verified site 18.701731, 78.096577 (HIGH), and moved the 15 MLD Yellammagutta plant from Siddipet (STP-TS-003) to Nizamabad as STP-TS-080 at 18.678226, 78.116415 (HIGH; capacity from Telangana MPRs + tender, not imagery). Net Godavari plants stay 150, capacity stays 2,650.0 MLD; Siddipet installed 35.25 → 20.25 MLD, Nizamabad 31.5 → 46.5 MLD; Godavari verified 29 → 31. Also carried the Nizamabad section into research_notes/stp-location-corrections.md. Branch vikas.singh.76/nizamabad-stp-batch.
 - 2026-11-29 — vikas.singh.76: Hinganghat (Godavari) STP locations —
   eighth town of the Godavari remainder batch. MPCB publishes the
   same official coordinate for both plants, identical in the Aug
