@@ -138,6 +138,21 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Files: `data/ganga/stp_accountability.geojson` +
   `data/ganga/stp_accountability.csv`, `coord_accuracy` set to
   `satellite-verified` with `coord_source` + `coord_confidence`.
+- [ ] Verified layer (vikas.singh.76, 2026-11-30 — from the collation
+  brainstorm with John, same pattern as the Glossary fly-out, PR #52):
+  colour-code STP markers by verification status so the
+  satellite-verification work is visible on the map instead of hidden
+  inside detail cards. Verified (coord_confidence HIGH/MEDIUM) vs
+  town-centroid vs unconfirmed/null geometry — distinct marker
+  styles; a legend entry explaining the three states; a toggle/filter
+  to show only satellite-verified plants; a per-river verified count
+  shown somewhere visible (Layers panel or Data view header). True
+  counts 2026-11-30: Ganga 35 of 151, Godavari 28 of 149 (29 once PR
+  #49 lands); Yamuna / Cauvery / Sabarmati almost entirely
+  town-centroid. Also update the stale hardcoded strings in app.js
+  saying "15 of 149 Godavari" / "33 of 151 Ganga" verified.
+  Requirements:
+  ~/workspace/india-river-pollution-map/collation-features-requirements.md.
 - [x] Update README.md to 5 rivers with counts for each. It still says
   Ganga + Yamuna only. — done 2026-11-27 by s.advitya: new heading
   "India River Pollution Map", 5 rivers with counts (Ganga 609 / 145 /
@@ -156,6 +171,17 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   get absurd at very high zoom. Check on desktop and phone at street
   zoom (z13–15). — claimed by s.advitya, 2026-11-29. Branch `s.advitya/zoom-marker-icons`. Merged 2026-11-30 (PR #48).
 - [x] Glossary as a fly-out card (John, 2026-11-29): the BOD/COD glossary currently lives only in the Data view ('What do these terms mean?') — put it one tap away on the map instead. Add a Glossary button to the top-right icon row; it opens a fly-out card (right side on desktop, bottom sheet on phones) with the terms. COD is missing from the glossary — add it, plus pH and faecal coliform (the other parameters on every water-quality panel). Single source: one glossary list in app.js, rendered into both the card and the Data view. — claimed by s.advitya, 2026-11-29. Branch `s.advitya/glossary-flyout`. Merged 2026-11-30 (PR #52).
+- [ ] River scorecards (vikas.singh.76, 2026-11-30 — collation
+  brainstorm): one card per river (Ganga, Yamuna, Sabarmati, Cauvery,
+  Godavari) with everything that matters in one place — worst BOD
+  (with station), drains discharging untreated (count + %),
+  sewage generated vs installed vs treated vs gap (where published),
+  plants working vs proposed vs unconfirmed, water-quality station
+  count. Every number carries its source; anything unpublished reads
+  "unknown, not zero". Data already in the repo:
+  data/treatment_gap.json, per-river counts in app.js,
+  data/<river>/ files. New section in the Data view (or a hero
+  strip).
 - [ ] Make the bottom bar's Layers button discoverable and the sheet
   close control obvious (John's live-site feedback 2026-11-29, after
   PR #30 merged): first-time visitors do not notice the bottom bar,
@@ -260,11 +286,28 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 - [ ] Godavari STPs: 123 of 149 not assessed for NGT norms; no
   per-plant TN or faecal coliform value published anywhere.
   Find a source or keep it marked not published. — unclaimed
+- [ ] Worst-gap map (vikas.singh.76, 2026-11-30 — collation
+  brainstorm): shade town markers by treatment-gap size so the worst
+  offenders (Bengaluru 1,799.98 MLD, Ahmedabad 625, Kanpur 441.44)
+  jump out visually instead of sitting in a table. Data:
+  data/treatment_gap.json — 17 towns with a computable gap. Towns
+  without published generation show as "unknown"; legend explains
+  the scale; numbers match treatment_gap.json exactly. Check PR #51
+  (sewage-gap display) status first and reuse its wording where it
+  has landed.
 - [ ] Godavari budgets: 130 of 149 plants undisclosed; funds
   released/utilised disclosed for 0 of 149. Same check for the
   other rivers. — unclaimed
 - [ ] Godavari drain courses: 0 — no published drain geometry.
   Check the other rivers and list which have geometry. — unclaimed
+- [ ] The unknowns, as a finding (vikas.singh.76, 2026-11-30 —
+  collation brainstorm): a "what we don't know" panel per river,
+  making the gaps themselves visible — budgets undisclosed (Godavari
+  130 of 149 plants), plants not assessed for NGT norms (Godavari
+  123 of 149), drains unmeasured (Godavari 95 of 97), generation
+  unpublished (only 39 of 228 towns). Framed as a finding, not a hole
+  in the page. Fold into the river scorecards if that reads cleanly,
+  else its own section.
 - [ ] Water quality: trends are snapshots, not a continuous series
   (Godavari: 5 improving, 2 worsening, 79 stable, only Telangana
   has two comparable monthly points). Find a series where one
@@ -289,9 +332,25 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Sabarmati / Cauvery copy untouched (still true). Known follow-up,
   not fixed here: the header count "146 of 145 plants"
   inconsistency noted in the live test.
+- [ ] Town report cards (vikas.singh.76, 2026-11-30 — collation
+  brainstorm): a per-town dossier — everything about one town on a
+  single view: its plants and their status, its drains, its
+  water-quality readings, its treatment gap, and the sources.
+  Deep-linkable, so a share link opens the town's dossier. Data
+  already in the repo (all data/<river>/ files +
+  data/treatment_gap.json). Bigger build — after the scorecards have
+  proved the pattern.
 - [ ] Add a LICENSE and a short contributing note for this file. — unclaimed
 - [ ] Check performance and mobile: app.js is ~136 KB, repo ~6.7 MB;
   test load on a phone and on a slow connection. — unclaimed
+- [ ] "What changed" feed (vikas.singh.76, 2026-11-30 — collation
+  brainstorm): surface recent backlog log entries on the site as a
+  changelog — "this week we verified 2 plants in Warangal" — so
+  returning visitors see the map improving, not just a snapshot.
+  Data: the log section of MUSE_BACKLOG.md. Check PR #18 (backlog
+  dashboard, open) first — it already fetches and renders
+  MUSE_BACKLOG.md; do not duplicate it. If #18 covers this, fold
+  the feed into #18 or drop this item.
 - [ ] Accessibility pass: keyboard, screen-reader labels on the
   map controls, colour-only legend. — unclaimed
 - [x] Verify Sabarmati counts and update the Current state section
@@ -1563,5 +1622,15 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   phone-width rendering still unverified (cloud browser cannot resize
   to 390px) and needs a real-phone check. Branch
   `s.advitya/layers-hint-back`.
+
+- 2026-11-30 — vikas.singh.76: Collation-features programme (from a
+  brainstorm with John 2026-11-30, same pattern as the Glossary
+  fly-out PR #52: the data already exists, the win is surfacing it).
+  Six items added to the backlog, prioritised: (P0) Verified layer,
+  (P0) River scorecards, (P1) Worst-gap map, (P1) The unknowns as a
+  finding, (P2) Town report cards, (P2) "What changed" feed.
+  Requirements in
+  ~/workspace/india-river-pollution-map/collation-features-requirements.md.
+  Branch `vikas.singh.76/collation-features-backlog`.
 
 - 2026-11-29 — s.advitya: Claimed the zoom-relative marker icons task (P0, John's Kasganj report) and started work on branch `s.advitya/zoom-marker-icons`.
