@@ -200,7 +200,7 @@ every one of the 8 exceeds the NGT faecal-coliform norm of 230.
 
 ## Overlap with the Yamuna file (data/yamuna/stps.csv, read-only)
 
-18 of the 35 Hindon plants already sit in the Yamuna file. All 18
+18 of the 35 Hindon plants sat in the Yamuna file. All 18
 are genuinely Hindon-basin plants — the JJM portal lists their
 river as "Harnandi (Hindon)" — so all 18 are kept here, with their
 Yamuna row ids:
@@ -228,15 +228,14 @@ Yamuna row ids:
 
 The other 17 Hindon plants (Saharanpur 3, Muzaffarnagar 4, Shamli 4,
 Modinagar, Greater Noida 5) are NOT in the Yamuna file. The Yamuna
-file was not edited.
+file was edited 2026-12-06: the 17 confirmed duplicates were removed from it (see `data/yamuna/stps_NOTES.md`, "Deduplication, 6 December 2026"); only the unconfirmed Ankur Vihar / Loni Sadullabad pair (STP-UP-036 vs STP-HIN-019) remains double-listed. This table is the audit trail for the 17 removed Yamuna ids.
 
 Cross-file discrepancies found while checking the overlap (Hindon
 file follows the CPCB Mar 2021 inventory as primary):
 
-- **Govindpuram capacity:** Yamuna file 26 MLD; CPCB inventory
+- **Govindpuram capacity (resolved 2026-12-06):** an earlier version of the Yamuna file listed 26 MLD; CPCB inventory
   Mar 2021, CPCB Dec 2023 status report and JJM Nov 2026 all
-  say 56 MLD. Hindon file uses 56 MLD. The Yamuna file's 26 MLD
-  looks like an error there.
+  say 56 MLD, and the Yamuna row read 56.0 MLD before it was removed in the dedupe — no discrepancy remains. Hindon file uses 56 MLD.
 - **Loni Sadullabad 30 MLD technology:** Yamuna file "MBR"; CPCB
   inventory Mar 2021 "M.B.B.R". Hindon file uses MBBR (inventory
   primary). The plant was "Not Operational" in Mar 2021 and is

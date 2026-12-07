@@ -30,7 +30,7 @@ guessing.
 - `data/ganga/` — 588 drains, 151 treatment plants (145 + 6 commissioned
   2024–2026), 116 water-quality stations, 495 towns, 66 drain courses,
   25 industries, 10 km corridor
-- `data/yamuna/` — 56 drains, 117 treatment plants, 35 water-quality
+- `data/yamuna/` — 56 drains, 100 treatment plants, 35 water-quality
   stations, 120 towns, 3 drain courses, corridor population
 - `data/sabarmati/` — 11 drains, 24 treatment plants, 10 water-quality
   stations, 12 towns, 10 km corridor (counts from

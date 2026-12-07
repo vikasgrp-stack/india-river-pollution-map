@@ -44,7 +44,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-RIVERS = ["ganga", "yamuna", "sabarmati", "cauvery", "godavari"]
+RIVERS = ["ganga", "yamuna", "sabarmati", "cauvery", "godavari",
+          "hindon"]
 
 # Metro aggregates: the generation figure is metro-wide; the town lists
 # are the repo towns whose plants belong to the metro.
