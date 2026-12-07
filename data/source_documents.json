@@ -299,6 +299,17 @@
           "report stp jh 2 2023"
         ]
       ]
+    },
+    {
+      "id": "br-mpr-aug-2026",
+      "label": "Bihar Monthly Progress Report, August 2026",
+      "url": "https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/17_Bihar%20-%20MPR%20August%202026.pdf",
+      "match": [
+        [
+          "bihar",
+          "aug 2026"
+        ]
+      ]
     }
   ]
 }

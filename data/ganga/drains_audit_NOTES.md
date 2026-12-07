@@ -608,3 +608,27 @@ Kiul (5).
   pin and the drain's own channel from the town is not identified. Shipping
   a neighbouring stream's course would misrepresent the drain. Open for a
   future look (monsoon imagery / field check).
+
+### Sone drains update (2026-12-06)
+
+The 16 Ganga-file Sone / Sone-canal drains (river counts above: Sone 14 +
+Sone canal 2) were re-valued from CPCB Pre-Monsoon 2023 to the Bihar MPR
+August 2026 (NGT OA 673/2018), Annexure-10, "Details of Drains (Flowing
+and Standing under ULBs in Bihar)" — branch
+`vikas.singh.76/ganga-sone-drains-update`. The Aug 2026 annexure matches
+the Jul 2025 table exactly for all 15 rows it shares with it. **16 Sone
+rows: 25.68 MLD / 0.75 TPD → 59.45 MLD / 5.44 TPD.** Two further Arwal
+drains on the Indrapuri barrage right canal were updated in place at the
+same time (Baidrabad English 0.81 MLD / BOD 75; Dr. Hirala Galli 0.79 /
+BOD 115) — all 18 updated rows 61.05 MLD / 5.59 TPD. Decisions: Burhwa
+Mahadev updated to MPR row 239 (0.57 / BOD 62 — the Aug 2026 annexure
+does have a counterpart, unlike Jul 2025); stale CPCB 2023 COD blanked
+on all 18 rows (the MPR publishes no COD); `flow_raw` = `flow_mld`
+(MPR publishes 2 dp); the Aug 2026 PDF is registered in
+`data/source_documents.json` (`br-mpr-aug-2026`). Coordinates unchanged;
+loads = flow × BOD / 1000, half-up to 2 dp. Caveat: MPR flows are
+systematically larger and could reflect a different survey basis —
+superseded by a newer published inventory, not proven wrong. Full
+conflict table and the Chopan verdict (both Mallahi Tola rows kept —
+UP JJM table re-checked Dec 2026, unchanged) are in
+`data/son/drains_NOTES.md` and `data/son/COVERAGE_AND_GAPS.md` §2–§4.
