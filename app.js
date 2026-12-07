@@ -3639,6 +3639,77 @@ async function renderLivePanel() {
     list.innerHTML = '<li>Could not load the live list. <a href="data/live_panel.json" download>Download data/live_panel.json</a> instead.</li>';
   }
 }
+
+/* "Recent updates" feed: the latest entries from the shared backlog log.
+   Same fetch approach as the /backlog/ dashboard (fetch MUSE_BACKLOG.md),
+   plus a parser for the Log section. The feed is river-independent, so it
+   renders once; the flag below stops re-fetching on later Data-tab opens.
+   Complements PR #18: that page renders the whole backlog verbatim, while
+   this is a compact feed of just the latest entries with dates. */
+const LOG_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function fmtLogDate(iso) {
+  const m = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return iso;
+  return parseInt(m[3], 10) + ' ' + LOG_MONTHS[parseInt(m[2], 10) - 1] + ' ' + m[1];
+}
+/* Parse the "## Log" section of MUSE_BACKLOG.md into dated entries.
+   An entry starts at a line "- YYYY-MM-DD — author: ..." and runs until
+   the next such line. Returns [{ date, author, text }], oldest first. */
+function parseBacklogLog(md) {
+  const start = md.indexOf('## Log');
+  if (start === -1) return [];
+  let section = md.slice(start);
+  const next = section.indexOf('\n## ', 1);
+  if (next !== -1) section = section.slice(0, next);
+  const entries = [];
+  let cur = null;
+  section.split('\n').forEach((line) => {
+    const m = line.match(/^- (\d{4}-\d{2}-\d{2}) — ([^:]+): (.*)$/);
+    if (m) {
+      if (cur) entries.push(cur);
+      cur = { date: m[1], author: m[2].trim(), text: m[3] };
+    } else if (cur) {
+      cur.text += ' ' + line.trim();
+    }
+  });
+  if (cur) entries.push(cur);
+  return entries;
+}
+/* First chunk of a log entry, markdown stripped, capped at ~200 chars.
+   Prefers a sentence boundary; never cuts a word in half. */
+function recentUpdateSummary(text) {
+  let s = String(text)
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/`([^`]+)`/g, '$1')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/\s+/g, ' ').trim();
+  if (s.length <= 200) return s;
+  const sent = s.lastIndexOf('. ', 200);
+  if (sent >= 60) return s.slice(0, sent + 1);
+  const sp = s.lastIndexOf(' ', 200);
+  return (sp > 120 ? s.slice(0, sp) : s.slice(0, 200)) + '…';
+}
+async function renderRecentUpdates() {
+  const el = document.getElementById('recentUpdatesList');
+  if (!el || state.recentUpdatesRendered) return;
+  try {
+    const md = await fetchText('MUSE_BACKLOG.md');
+    // Log entries are inserted at distinct inter-entry boundaries, so file
+    // order is NOT chronological — sort by date (newest first), ties by
+    // later file position first, and take the latest 5.
+    const entries = parseBacklogLog(md)
+      .map((e, i) => ({ date: e.date, author: e.author, text: e.text, idx: i }))
+      .sort((a, b) => b.date.localeCompare(a.date) || b.idx - a.idx)
+      .slice(0, 5);
+    if (!entries.length) throw new Error('no log entries');
+    el.innerHTML = entries.map((e) =>
+      '<li><b>' + esc(fmtLogDate(e.date)) + '</b> · ' + esc(e.author) + ' — ' + esc(recentUpdateSummary(e.text)) + '</li>'
+    ).join('');
+    state.recentUpdatesRendered = true;
+  } catch (err) {
+    el.innerHTML = '<li>Could not load recent updates. Read the full log in <a href="https://github.com/vikasgrp-stack/india-river-pollution-map/blob/main/MUSE_BACKLOG.md">MUSE_BACKLOG.md</a> on GitHub.</li>';
+  }
+}
 function switchTab(name) {
   ['map', 'action', 'data', 'live'].forEach((t) => {
     $('#tab' + t[0].toUpperCase() + t.slice(1)).classList.toggle('active', t === name);
@@ -3652,7 +3723,7 @@ function switchTab(name) {
   // list carries its scroll position into the Data view (hero out of view)
   window.scrollTo(0, 0);
   if (name === 'map') { setTimeout(() => map.invalidateSize(), 50); }
-  if (name === 'data') renderStandards();
+  if (name === 'data') { renderStandards(); renderRecentUpdates(); }
   if (name === 'live') renderLivePanel();
 }
 $('#tabMap').addEventListener('click', () => switchTab('map'));
