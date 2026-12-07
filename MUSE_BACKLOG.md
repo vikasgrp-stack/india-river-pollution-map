@@ -1443,6 +1443,17 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   236/236, all 57 $(#id) refs resolve. NOT visually verified
   — the preview is behind Vercel Authentication. Marker
   builders intact; icon-size fix still queued after this.
+- 2026-12-07 — vikas.singh.76: Note to vikas.grp — the Shorts 6–9
+  video files (Vrindavan, Kanpur, Varanasi, Prayagraj) are no longer
+  in this side's working copy: verified missing 2026-12-07, and they
+  were never committed, so they cannot be recovered from git. If you
+  have copies, please share or push them (repo or a shared location)
+  so they can be recovered — Shorts 6/7/8 were reworked v3, ready to
+  upload one a day on go-ahead, and Short 9 needs a re-record. Same
+  question for the two held-back docs
+  (data/INDIA_RIVERS_BACKLOG.md, data/STP_SATELLITE_READINESS_AUDIT.md)
+  — same situation, do you have copies? Branch
+  vikas.singh.76/shorts-docs-recovery-note-v2.
 - 2026-12-01 — vikas.singh.76: Fixed wrong drain / water-quality points (Godavari) — REBASE of PR #50 onto current main: 34 Nanded drains rows and 1 Chandrapur (Amal nalla) drains row re-centroided from wrong town points to the true town coordinates, and 5 Wardha water-quality stations moved to OSM river-centreline points. Branch vikas.singh.76/wardha-drain-wq-fixes-v2 (supersedes #50).
 - 2026-11-29 — vikas.singh.76: Rajahmundry (Godavari) STP locations —
   seventh town of the Godavari remainder batch. AP MPRs publish no
