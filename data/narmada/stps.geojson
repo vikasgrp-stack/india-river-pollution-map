@@ -963,39 +963,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     74.5405513,
-     21.5141622
-    ]
-   },
-   "properties": {
-    "id": "STP-NAR-030",
-    "plant_name": "Nandurbar 17.5 MLD",
-    "town": "Nandurbar",
-    "state": "Maharashtra",
-    "technology": "SBR",
-    "capacity_mld": "17.5",
-    "operational_status": "operational",
-    "utilised_mld": "9.3",
-    "ngt_compliant": "",
-    "moefcc_compliant": "",
-    "inspection_date": "",
-    "data_status": "measured",
-    "coord_accuracy": "town-centroid",
-    "latitude": "21.5141622",
-    "longitude": "74.5405513",
-    "geocode_display_name": "Nandurbar, Maharashtra, India",
-    "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021 sec 4.19, Maharashtra annexure #92 (Nandurbar Municipal Council, Nov-2018, 17.5 MLD, utilised 9.3, SBR, Comply flag — see NOTES); the only Maharashtra STP in the basin found in any source read",
-    "as_of": "2021-03",
-    "coord_source": "",
-    "coord_confidence": "",
-    "notes": "Not verified: no footprint found (2 z15 wide frames over the real town and its northern outskirts). FLAG: file centroid 21.5142, 74.5406 is ~30 km from the real town (~21.37, 74.24); coordinates left untouched per protocol."
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      79.9825642,
      23.2230231
     ]

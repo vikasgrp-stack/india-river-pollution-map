@@ -2,15 +2,51 @@
 
 ## What this file is
 
-117 sewage treatment plants in the Yamuna basin (Delhi, Haryana,
-Uttar Pradesh, Himachal Pradesh), 51 towns. Total designed capacity
-**5,506.56 MLD**; operational capacity **5,098.64 MLD** (113 plants);
+100 sewage treatment plants in the Yamuna basin (Delhi, Haryana,
+Uttar Pradesh, Himachal Pradesh), 49 towns. Total designed capacity
+**4,610.56 MLD**; operational capacity **4,202.64 MLD** (96 plants);
 non-operational **407.92 MLD** (4 plants: Rithala Phase I 90.92,
 Firozabad 67, Rithala New 159, Sen Nursing Home Drain Outfall 91).
 
+## Deduplication, 6 December 2026
+
+17 plants in this file duplicated plants in `data/hindon/stps.csv`
+— same physical plants (identical satellite-verified coordinates
+for 12, identical town-centroid coordinates for the other 5; same
+name, capacity and town). The Hindon file is basin-correct and
+carries fresher utilisation (JJM Nov 2026 vs Dec 2023) and fresher
+compliance (affidavit Oct 2026), so the Yamuna rows were removed
+and the Hindon rows (STP-HIN- ids) are canonical. Removed:
+STP-UP-028, STP-UP-029, STP-UP-030 (Indirapuram 74/56/56),
+STP-UP-031, STP-UP-032 (Dudahaida 70/56), STP-UP-033 (Morti 56),
+STP-UP-034 (Govindpuram 56), STP-UP-035 (Bapudham 56), STP-UP-037
+(Trans Delhi Signature City 5), STP-UP-015, STP-UP-016 (Sector 50
+34/25), STP-UP-017, STP-UP-018 (Sector 54 33/54), STP-UP-019,
+STP-UP-020 (Sector 123 80/35), STP-UP-021, STP-UP-022 (Sector 168
+50/100) — 896 MLD in total. The matching budget rows were removed
+from `stp_budgets.csv` too (the Hindon budgets file carries the
+STP-HIN- ids). New totals: **100 plants, 4,610.56 MLD** (was 117
+plants, 5,506.56 MLD); 31 satellite-verified (was 43). The 18-row
+overlap table in `data/hindon/stps_NOTES.md` is the audit trail for
+the removed ids.
+
+Not removed: STP-UP-036 Ankur Vihar (Ghaziabad, 30 MLD) vs
+STP-HIN-019 Loni Sadullabad 30 MLD — same capacity but different
+names, towns and centroids; identity unconfirmed, so both rows stay
+(flagged in each row's `notes`).
+
+Knock-on: `data/treatment_gap.json` was rebuilt — the Yamuna
+Ghaziabad row now carries only Ankur Vihar (30 MLD installed,
+22.0 treated) against the city-wide 446 MLD generation figure, so
+its gap reads 424.0 MLD; the other Ghaziabad capacity now sits on
+the Hindon Ghaziabad row (480 MLD installed, 335.49 treated, no
+published generation figure). The generation figure is city-wide
+and cannot be split between the two rows — the 424 MLD gap is an
+artefact of the river split, not a new finding.
+
 ## Coordinates
 
-Before the satellite pass below, all 117 points were **town
+Before the satellite pass below, all 100 points were **town
 centroids** (`coord_accuracy: "town-centroid"`), geocoded via
 Nominatim. Plants in the same town share a centroid; the site's
 marker-spread logic separates them on the map. Exceptions: the two
@@ -22,12 +58,12 @@ never geocoded.
 ### Satellite-verification pass, 5 December 2026
 
 Satellite-verification pass, 5 December 2026 (see
-`../SATELLITE_PASS_PROTOCOL.md` for the method): **43 of 117 plants
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **31 of 100 plants
 are now plotted at their actual sites**
-(`coord_accuracy: "satellite-verified"`, 3,356.62 of 5,098.64 MLD
-operational, 65.8% of operational capacity; 3,447.54 MLD including
+(`coord_accuracy: "satellite-verified"`, 2,636.62 of 4,202.64 MLD
+operational, 62.7% of operational capacity; 2,727.54 MLD including
 the one non-operational verified plant, Rithala Phase I 90.92).
-All 43 are MEDIUM confidence: the campus is positively identified
+All 31 are MEDIUM confidence: the campus is positively identified
 on satellite imagery, but co-located units within a campus are not
 separately attributable, so each campus's plants share one
 campus-centroid point.
@@ -40,12 +76,6 @@ campus-centroid point.
 - **Keshopur campus (28.6570, 77.0510)** — STP-DL-009 (Ph I, 54.48), STP-DL-010 (Ph II, 90.8), STP-DL-011 (Ph III, 181.6). Green maturation ponds + basins + digesters by Najafgarh drain. A separate rectangular compound ~1.8 km north at ~28.673, 77.052 is unidentified, not assigned.
 - **Yamuna Vihar campus (28.6988, 77.2890)** — STP-DL-034 (Ph I, 45.4), STP-DL-035 (Ph II, 45.4), STP-DL-036 (Ph III, 113.5). On Wazirabad Road near Kardampuri; round clarifiers + aeration basins + digesters.
 - **Vasant Kunj campus (28.5250, 77.1673)** — STP-DL-032 (13.64), STP-DL-033 (10.0). Small campus; published coords in a scientific paper (28°31′29.3″N 77°10′03.5″E = 28.5248, 77.1676) confirmed by visible rectangular basin blocks.
-- **Indirapuram campus (28.6500, 77.3761)** — STP-UP-028 (74), STP-UP-029 (56, Trans-Hindon), STP-UP-030 (56). Same physical site as the Hindon pass (STP-HIN-012/013/014): large walled compound east of the Hindon, dark rectangular SBR basins, two large green maturation ponds, round clarifier; Hindon close frame spot-checked and confirmed.
-- **Dudahaida / Vijay Nagar campus (28.6284, 77.4294)** — STP-UP-031 (70), STP-UP-032 (56). Same physical site as the Hindon pass (STP-HIN-015/016): large tree-screened compound south of Crossings Republik, two gridded rectangular basin blocks + two large dark-green ponds.
-- **Morti campus, Noor Nagar (28.7045, 77.4000)** — STP-UP-033 (56). Same physical site as the Hindon pass (STP-HIN-018): compact walled compound in farmland by the Hindon, 4 dark rectangular SBR basins (2x2) + small round tank; place pin "Noor Nagar Morti Sewage Treatment Plant" lands on the basins.
-- **Noida Sector 54 campus (28.5967, 77.3594)** — STP-UP-017 (33), STP-UP-018 (54). Same physical site as the Hindon pass (STP-HIN-029/030): wooded compound off Maharaja Agrasen Marg, two sub-clusters, 4 dark rectangular SBR basins + lagoon + round clarifier above, 4 basins below; two-phase (2009 + 2013) build.
-- **Noida Sector 123 campus (28.5944, 77.4084)** — STP-UP-019 (80), STP-UP-020 (35). Same physical site as the Hindon pass (STP-HIN-025/026): two adjacent treatment compounds ~250 m apart, upper 6 dark rectangular SBR basins + round clarifier, lower 4 basins; shared campus midpoint used.
-- **Noida Sector 168 campus (28.4877, 77.4083)** — STP-UP-021 (50), STP-UP-022 (100). Same physical site as the Hindon pass (STP-HIN-027/028): large walled campus beside Chhaprauli Bangar village, two basin groups (4-5 long dark rectangular SBR basins NW + 4 SE) + admin buildings; Hindon close frame spot-checked and confirmed.
 - **Dhandhupura 78 MLD (27.1620, 78.0714)** — STP-UP-003 (78). Published coords in NGT Joint Committee Report OA 840/2022 (27.1623, 78.0719), "east side of Taj Mahal"; 3 large dark UASB ponds + basin blocks.
 - **Dhandhupura 24 MLD (27.1647, 78.0760)** — STP-UP-007 (24). Published coords in NGT Joint Committee Report OA 840/2022 (27.1659, 78.0757), "toward north-east side of 78 MLD plant"; round tanks + rectangular basins.
 - **Sadarvan, Bichpuri (27.1798, 77.9018)** — STP-UP-006 (40), STP-UP-008 (36). 6 large dark oxidation ponds + rectangular basin block + drying beds, west of Agra near Jaipur highway NH-11.
@@ -54,10 +84,10 @@ campus-centroid point.
 - **Pagal Baba (27.5604, 77.6838)** — STP-UP-012 (4). Oxidation-pond complex (8 dark rectangular ponds) in Vrindavan.
 - **Dhanwapur campus (28.4753, 76.9941)** — STP-HR-001 (50), STP-HR-002 (68), STP-HR-003 (100). Large treatment campus by the Najafgarh drain: round clarifiers + rectangular aeration basins in two sub-clusters, extending south beyond frame; Google Maps place pins "Dhanwapur Sewage Plant" (28.474286, 76.996707) and "HUDA Sewage Treatment Plant" (28.475122, 76.995263) land on the campus.
 
-Not verified (74 plants — coords left as town centroids, reason in
+Not verified (69 plants — coords left as town centroids, reason in
 each row's `notes`; the two NEW rows stay unlocated):
 - **Delhi (18):** Akshardham 4.54 (small MBR at CWG Village, no footprint in Chilla/Akshardham frames); Chilla 40.86 (no footprint in 2 wide frames); Delhi Gate Ph I 10 + Ph II 68.1 (SUEZ 68 MLD compact plant, IP Estate/ITO area — candidate compound near Rajghat power house cannot be told apart from power-house infrastructure, ambiguous); Ghitorni 22.7 (no footprint; YAP report says "Not in operation"); Kapashera 23 (no footprint; SBR plant on 4–5 acres in Kapashera village revenue estate per court record); Mehrauli 22.73 (no footprint, no precise location found); Molarband 3 ("mini STP" 0.66 MGD per DPCC, no footprint); Najafgarh 22.7 (no footprint); Narela 45.4 (no footprint; Narela CETP 22.5 MLD is a confusion risk); Nilothi Ph I 181.6 + Ph II 90.8 (no footprint in town wide + SW offset wide + close frame of a gridded compound that turned out to be housing blocks); Pappankalan Ph I 91 + Ph II 91 (no footprint in 2 wide frames + close frames of a sports field and a sports complex; documented as "20 MGD STP Sec-16D, Pappankalan (Dwarka)" next to Pappankalan Lake — not located); Rohini 68.1 (no footprint; DPCC says "Rohini Sector 25"); Sen Nursing Home 10 (old 2.2 MGD plant at mouth of Sen Nursing Home drain, IP Estate-ITO area; new 20 MGD approved, old to be demolished — not pinpointed, same ambiguous zone as Delhi Gate); Rithala New 159 + Sen Nursing Home Drain Outfall 91 (both non-operational, no coordinates in dataset; nothing built to verify — Rithala New's exact site within/near Rithala campus unconfirmed).
-- **Ghaziabad / Noida (6):** Sector 50 34 + 25 (no footprint; sector fully built-up residential — Hindon pass); Govindpuram 56 (no footprint; place pin lands on park/sports ground — Hindon pass); Bapudham Madhuban 56 (no footprint in 3 wide frames — Hindon pass); Ankur Vihar 30 (no footprint in wide frame; no municipal STP location found); Trans Delhi Signature City, Loni 5 (small; no footprint around Loni — Hindon pass).
+- **Ghaziabad (1):** Ankur Vihar 30 (no footprint in wide frame; no municipal STP location found).
 - **Agra (5):** Bury ka Nangla 2.25 (published lat 27.2258, small WSP, no footprint in north wide frame); Pilakhar Shahadara, Nunhai 10 (no footprint in SE wide frame; new 35 MLD Pilakhar plant is proposed, not existing); Jaganpura, Dayalbagh 14 (published coords minute-rounded ±~900 m; close frame shows dense housing); Devri 12 (no footprint in south wide frame); Kalindi Vihar 4.5 (no footprint; JJM-UP Nov 2026 lists it Non-Operational due to maintenance, maintained by ADA — dataset says operational).
 - **Mathura (2):** Mant Road 8 (no footprint; Salimpur Rd place pin checked and rejected — lands on temple/ashram ground); Goverdhan 2.76 (wide-frame candidate at 27.5181, 77.4785 turned out to be field plots).
 - **Gurugram (5):** Farrukhnagar 3, Hailly Mandi 5.5, Pataudi 4.5 (small plants, no footprint in town wide frames); Behrampur I 50 + II 120 (no footprint in 2 wide frames — Behrampur village + NW Sector 48; 120 MLD ASP/SBR plant documented at Village Behrampur, Sector 48 per HSPCB consent 2024, but not located; a new 100 MLD plant is under construction at the same site per GMDA 2025 — do not confuse).
@@ -72,16 +102,7 @@ each row's `notes`; the two NEW rows stay unlocated):
 - **Firozabad (2):** Firozabad 67 (non-operational) + 3 (no footprint in 2 wide frames — first missed the city, second covers it).
 
 Flags (data decisions for the user, not fixed in this pass):
-- **Yamuna/Hindon double-count:** at least 17 plants appear in both
-  files with the same names and capacities (Indirapuram 74/56/56,
-  Dudahaida 70/56, Morty 56, Sector 50 25/34, Sector 54 33/54,
-  Sector 123 80/35, Sector 168 50/100, Govindpuram 56, Bapudham 56,
-  Loni Sadullabad 30, Tronica City 5). The 12 verified Ghaziabad/
-  Noida rows above reuse the Hindon pass coordinates for the same
-  physical plants. The two files' combined capacity therefore
-  double-counts these plants; the app must namespace STP ids by
-  river (see Hindon `stps_NOTES.md`, "ID collision" section — the
-  Hindon ids were remapped to `STP-HIN-` for that reason).
+- **Yamuna/Hindon double-count — RESOLVED 2026-12-06:** the 17 plants listed in "Deduplication, 6 December 2026" above were removed from this file; they live only in `data/hindon/stps.csv` now (STP-HIN- ids). The one remaining possible overlap is Ankur Vihar 30 MLD (STP-UP-036) vs Hindon's Loni Sadullabad 30 MLD (STP-HIN-019) — identity unconfirmed, both rows kept and flagged (see next flag).
 - **Pagal Baba 4 MLD (STP-UP-012) is in Vrindavan, not Mathura** —
   the Pagal Baba ashram is in Vrindavan; the row's town field says
   Mathura. Row not moved, per protocol §6.

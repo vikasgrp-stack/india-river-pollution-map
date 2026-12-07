@@ -466,6 +466,75 @@ def check_csv_only(root, river, report):
                 report.error(str(path), f"missing required columns: {missing}")
 
 
+# A plant listed under two rivers double-counts its capacity in every
+# total. Two different plants can share a town and a capacity by
+# coincidence (Chennai has two 10 MLD plants, one in the Adyar file
+# and one in the Cooum file), so those known-distinct pairs are
+# allowlisted with the rivers allowed to share them; anything else
+# is an error.
+KNOWN_DISTINCT_TOWN_CAPACITY = {
+    # Adyar STP-ADY-004 Nesapakkam TTUF (13.0346, 80.1932) vs Cooum
+    # STP-COO-004 CRRT Langs Garden TTUF (13.08404, 80.28274):
+    # different plants, different sites, same town + capacity.
+    ("chennai", 10.0): {"adyar", "cooum"},
+}
+
+
+def check_cross_river_stp_dupes(root, report):
+    """Fail on a plant appearing in two rivers' STP files.
+
+    Catches (a) the same (town, capacity_mld) in two rivers and
+    (b) the same satellite-verified coordinates in two rivers.
+    Scans every data/*/stps.csv plus Ganga's stp_accountability.csv,
+    not just the five rivers the per-layer checks cover.
+    """
+    by_town_cap = {}
+    by_verified_coord = {}
+    stp_paths = sorted((root / "data").glob("*/stps.csv"))
+    ganga = root / "data" / "ganga" / "stp_accountability.csv"
+    if ganga.exists():
+        stp_paths.append(ganga)
+    for path in stp_paths:
+        river = path.parent.name
+        _header, rows = read_csv(path, report)
+        for row in rows:
+            rid = str(row.get("id") or row.get("stp_id") or "").strip()
+            town = str(row.get("town") or "").strip().lower()
+            cap = parse_float(row.get("capacity_mld"))
+            if town and cap is not None:
+                by_town_cap.setdefault((town, cap), []).append(
+                    (river, rid, str(row.get("plant_name") or "")))
+            lat = parse_float(row.get("latitude"))
+            lon = parse_float(row.get("longitude"))
+            verified = (str(row.get("coord_accuracy") or "").strip()
+                        == "satellite-verified")
+            if verified and lat is not None and lon is not None:
+                by_verified_coord.setdefault(
+                    (round(lat, 6), round(lon, 6)), []).append(
+                        (river, rid, str(row.get("plant_name") or "")))
+    for (town, cap), hits in sorted(by_town_cap.items()):
+        rivers = {h[0] for h in hits}
+        if len(rivers) < 2:
+            continue
+        allowed = KNOWN_DISTINCT_TOWN_CAPACITY.get((town, cap), set())
+        if rivers <= allowed:
+            continue
+        detail = "; ".join(f"{r}:{i} ({n})" for r, i, n in hits)
+        report.error(
+            "cross-river STP duplicate",
+            f"town {town!r} capacity {cap} MLD in rivers "
+            f"{sorted(rivers)}: {detail}")
+    for coord, hits in sorted(by_verified_coord.items()):
+        rivers = {h[0] for h in hits}
+        if len(rivers) < 2:
+            continue
+        detail = "; ".join(f"{r}:{i} ({n})" for r, i, n in hits)
+        report.error(
+            "cross-river STP duplicate",
+            f"satellite-verified coordinates {coord} in rivers "
+            f"{sorted(rivers)}: {detail}")
+
+
 def main(argv):
     root = Path(argv[1]).resolve() if len(argv) > 1 else \
         Path(__file__).resolve().parent.parent
@@ -484,6 +553,7 @@ def main(argv):
                 people_towns = {key.split(" | ")[0] for key in gj_ids}
         check_town_references(root, river, report, people_towns)
         check_csv_only(root, river, report)
+    check_cross_river_stp_dupes(root, report)
     check_app_files(root, report)
 
     print("== counts (csv rows / geojson features) ==")

@@ -2,21 +2,23 @@
 
 ## What this file is
 
-**52 rows, 62 physical plants** — 44 rows in Madhya Pradesh, 7 in
-Gujarat, 1 in Maharashtra. Total designed capacity on rows with a
-published capacity: **554.32 MLD** (every row carries a capacity; no
+**51 rows, 61 physical plants** — 44 rows in Madhya Pradesh, 7 in
+Gujarat, 0 in Maharashtra. Total designed capacity on rows with a
+published capacity: **536.82 MLD** (every row carries a capacity; no
 blank-capacity rows). The row count and the plant count differ by 10
 because one row — the Jabalpur AMRUT 2.0 programme, 124 MLD — stands
 for 11 physical plants (see judgement call #5).
 
 | Status | Rows | Physical plants | Capacity (MLD) |
 |---|---:|---:|---:|
-| operational | 32 | 32 | 294.27 |
+| operational | 31 | 31 | 276.77 |
 | not in operation | 1 | 1 | 0.50 |
 | under trial run | 4 | 4 | 16.80 |
 | under construction | 14 | 14 | 118.75 |
 | proposed | 1 | 11 | 124.00 |
-| **Total** | **52** | **62** | **554.32** |
+| **Total** | **51** | **61** | **536.82** |
+
+**Deduplication, 6 December 2026:** STP-NAR-030 (Nandurbar 17.5 MLD) removed — the same physical plant as Tapi STP-TAP-008 (Nandurbar STP 17.5 MLD, satellite-verified). Nandurbar is a Tapi-basin town, so the Narmada attribution was wrong; the Tapi row is canonical. The matching row was removed from `stp_budgets.csv` too. New totals: 51 rows, 61 physical plants, 536.82 MLD.
 
 Town totals (plant-level sums):
 
@@ -28,7 +30,6 @@ Town totals (plant-level sums):
 | Bharuch (GJ) | 1 | 29.32 | operational |
 | Hoshangabad / Narmadapuram (MP) | 1 | 21.00 | under construction |
 | Khargone (MP) | 1 | 17.60 | operational |
-| Nandurbar (MH) | 1 | 17.50 | operational |
 | Mandla (MP) | 3 | 10.00 | 1 under trial (7.75); 1 under construction (Gaunjhi 1.75); 1 not in operation (old 0.5) |
 | Narsinghpur (MP) | 2 | 9.00 | operational (6.25 + 2.75) |
 | Badwani / Barwani (MP) | 1 | 9.00 | under construction |
@@ -100,8 +101,8 @@ is real; its exact size depends on which state return you believe.
   #207, Karjan-2 #208); action-plan table p. 10 and RCM table #41
   (Ankleshwar 14 MLD). File: `raw/guj_mpr_jan2026.pdf` (+ `.txt`).
 - **CPCB National Inventory of Sewage Treatment Plants, Mar 2021**
-  — source for the only Maharashtra row (Nandurbar 17.5 MLD, SBR,
-  operational Nov 2018, utilised 9.3) and the 2021 baseline
+  — was the source for the former Maharashtra row (Nandurbar 17.5 MLD, SBR,
+  operational Nov 2018, utilised 9.3), removed 2026-12-06 as a duplicate of Tapi STP-TAP-008 (see "Deduplication" above) and the 2021 baseline
   (Jabalpur operational 50.55 MLD; Mandla 7.75 + 1.75 MLD proposed;
   Khargone 17.6 under testing). File:
   `raw/cpcb_inventory_2021.pdf` (+ `.txt`, copied from the
@@ -124,7 +125,7 @@ is real; its exact size depends on which state return you believe.
 ## How compliance was graded — read this before using the flags
 
 **No plant is graded on either norm: `ngt_compliant` and
-`moefcc_compliant` are blank on all 52 rows.** The MP MPRs claim
+`moefcc_compliant` are blank on all 51 rows.** The MP MPRs claim
 every listed plant "compliant" — 44/44 in Dec 2021, 52/54 in Dec
 2022 (the 2 non-complying were both Indore plants, not in this
 basin), 76/76 in Nov 2025 and Mar 2026 — with **no per-plant lab
@@ -154,11 +155,10 @@ and not "failing".
 ## Utilisation
 
 `utilised_mld` is the MPR's "Capacity Being Utilized" figure, present
-on all 32 operational plants: **159.95 MLD utilised of 294.27 MLD
+on all 31 operational plants: **150.65 MLD utilised of 276.77 MLD
 operational capacity (54.4%)**. By state: Madhya Pradesh 112.65 /
 204.53 MLD (55.1%, including the legacy Kathonda/Gulauatal rows);
-Gujarat 38.00 / 72.24 MLD (52.6%); Maharashtra 9.30 / 17.50 MLD
-(53.1%, Mar 2021 vintage). No utilisation figure is published for
+Gujarat 38.00 / 72.24 MLD (52.6%). (Maharashtra's 9.30 / 17.50 MLD, 53.1%, Mar 2021 vintage, was Nandurbar — removed 2026-12-06, Tapi-basin plant.) No utilisation figure is published for
 any under-trial, under-construction or proposed plant, so
 `utilised_mld` is blank on those 20 rows.
 
@@ -182,13 +182,14 @@ Two artefacts:
 
 ## Technology
 
-Blank on 51 rows: **no technology is published for any MP or
-Gujarat STP in the MPRs**. The single exception is **Nandurbar
-(SBR)**, from the CPCB 2021 inventory.
+Blank on all 51 rows: **no technology is published for any MP or
+Gujarat STP in the MPRs**. (The former single exception, Nandurbar
+(SBR) from the CPCB 2021 inventory, was removed 2026-12-06 — the
+same plant as Tapi STP-TAP-008.)
 
 ## Coordinates
 
-Before the satellite pass below, all 52 points were **town centroids**
+Before the satellite pass below, all 51 points were **town centroids**
 (`coord_accuracy: "town-centroid"`) from Nominatim
 (`work/geocode_narmada.json`). No plant-site coordinates are
 published for any Narmada STP; the verified sites below come from
@@ -219,10 +220,10 @@ on the map. Geocoder overrides (first hit wrong, retried):
 ### Satellite-verification pass, 5 December 2026
 
 Satellite-verification pass, 5 December 2026 (see
-`../SATELLITE_PASS_PROTOCOL.md` for the method): **3 of 52 plants
+`../SATELLITE_PASS_PROTOCOL.md` for the method): **3 of 51 plants
 are now plotted at their actual sites**
-(`coord_accuracy: "satellite-verified"`, 25.78 of 294.30 MLD
-operational, 8.8% of operational capacity). All 3 are MEDIUM
+(`coord_accuracy: "satellite-verified"`, 25.78 of 276.77 MLD
+operational, 9.3% of operational capacity). All 3 are MEDIUM
 confidence: the campus is positively identified on satellite
 imagery, but co-located units within a campus are not separately
 attributable, so each campus's plants share one campus-centroid
@@ -267,8 +268,7 @@ each row's `notes`):
   for 29 MLD (likely a pumping station); no larger footprint in wide
   frames. NGT affidavit OA 103/2025 confirms a 29.30 MLD STP
   (SJMMSVY/AMRUT, Maktampur Outgrowth) — the site is still unlocated.
-- **Other operational, no footprint found:** Khargone 17.6, Nandurbar
-  17.5, Dabhoi 8.96, Sendhwa 8.5, Narsinghpur 6.25 + 2.75, Rajpipla
+- **Other operational, no footprint found:** Khargone 17.6, Dabhoi 8.96, Sendhwa 8.5, Narsinghpur 6.25 + 2.75, Rajpipla
   5.5, Karjan 5.2, Barwaha 3.75 (place pin lands in village housing),
   Anjad 3.66 (z17 candidate was polyhouses), Saikheda 2.6, Dharampuri
   2, Amarkantak 1.2.
@@ -290,8 +290,8 @@ each row's `notes`):
 Flags (data decisions for the user, not fixed in this pass):
 - **Town centroids badly wrong** (confirmed on imagery, per protocol
   §6 left as-is) — a systematic geocoding problem in this file:
-  Khargone ~20 km NE of the real town; Nandurbar ~30 km from the real
-  town; Hoshangabad ~20 km east; Khandwa ~20 km NE; Badwani ~14 km
+  Khargone ~20 km NE of the real town;
+  Hoshangabad ~20 km east; Khandwa ~20 km NE; Badwani ~14 km
   south; Mandla ~20 km east; Harda ~12 km south; Dindori ~9 km east;
   Narsinghpur ~3 km east. Nine towns' centroids are wrong; the
   geocoding pass deserves a re-run before any marker-spread or
@@ -457,8 +457,8 @@ under-construction/proposed rows — those document published projects.
   Sihora on the Hiran).
 - **Shahada (Maharashtra)** — the Narmada flows through Nandurbar
   district, but no STP for Shahada appears in the CPCB 2021
-  inventory or in any source read. Only Nandurbar (17.5 MLD) is
-  rowed for Maharashtra.
+  inventory or in any source read. Only Nandurbar (17.5 MLD) was
+  rowed for Maharashtra — removed 2026-12-06 (Tapi-basin plant, kept as Tapi STP-TAP-008), so no Maharashtra row remains.
 - **Khandwa Annexure-II row #227 (capacity "NA")** — see #6.
 - **Jabalpur Cantt proposed 0 MLD** — see #5.
 
@@ -474,12 +474,12 @@ under-construction/proposed rows — those document published projects.
   grading section). The two reported non-compliances (Bharuch,
   Dabhoi) have no published lab report behind them in the sources
   read.
-- Technology: unknown for 51 of 52 plants.
+- Technology: unknown for all 51 plants.
 - Plant-site coordinates: none published; all points are town
   centroids, so the five Bhedaghat plants and the eight Jabalpur
   plants share single points.
 - Per-plant costs, contractors, award dates: none published (see
-  `stp_budgets_NOTES.md` — 0 of 52 disclosed).
+  `stp_budgets_NOTES.md` — 0 of 51 disclosed).
 - Three plants (Kathonda 50, Gulauatal 0.5, Mandla old 0.5) have no
   current status at all — they exist in 2021-22 returns and vanish
   from 2025-26 returns without explanation.

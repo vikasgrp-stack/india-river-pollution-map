@@ -76,7 +76,7 @@ The gap is real and mostly reflects the public record, not the build:
    publishes aggregate counts (189 inspected in 2024, 49 uncompliant)
    but **no per-unit list with locations or effluent figures** — the
    189-GPI aggregate row therefore stays unplotted.
-6. **Budgets — 77 of 117 undisclosed.** The only per-project source is
+6. **Budgets — 60 of 100 undisclosed.** The only per-project source is
    NMCG "at a Glance" (Jul 2020): 20 Yamuna projects, ₹4,205.08 crore
    sanctioned, 1,839.07 MLD. It publishes no funds released/utilised,
    contractor, award date or completion dates — for any plant. A
@@ -84,7 +84,7 @@ The gap is real and mostly reflects the public record, not the build:
 7. **No party attribution for Yamuna plants.** The Ganga file's
    built-under / managed-now party lines come from a dedicated research
    pass (build years + state governments) that was never done for the
-   Yamuna's 117 plants. The lines are omitted, never guessed.
+   Yamuna's 100 plants. The lines are omitted, never guessed.
 8. **Towns: no religion shares, no 20-year ruling history.**
    Livelihoods now carry the district 4-category worker shares
    (cultivators / agricultural labourers / household industry / other
