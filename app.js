@@ -577,14 +577,33 @@ function stpIcon(p, maxCap) {
     '<circle cx="12" cy="12" r="1.7" fill="#fff"/></svg>';
   return L.divIcon({ html: svg, className: 'mk-icon', iconSize: [s, s], iconAnchor: [s / 2, s / 2] });
 }
+// CPCB priority classes (Polluted River Stretches for Restoration of Water
+// Quality, 2022, §1.4): a stretch is classed by its maximum BOD — I over
+// 30 mg/l, II 20–30, III 10–20, IV 6–10, V 3–6. At or below the 3 mg/l
+// bathing standard it is not a polluted stretch at all ('clean'). One
+// helper for the icon, the card and the legend, so the three can never
+// disagree. Size grows with the class: I is the biggest tube on the map.
+function wqPriorityClass(bod) {
+  const b = +bod;
+  if (b == null || isNaN(b)) return null;
+  if (b <= 3) return 'clean';
+  if (b <= 6) return 'V';
+  if (b <= 10) return 'IV';
+  if (b <= 20) return 'III';
+  if (b <= 30) return 'II';
+  return 'I';
+}
+function wqPrioritySize(cls) {
+  return { I: 38, II: 33, III: 29, IV: 25, V: 21 }[cls] || 17;
+}
 function wqIcon(p) {
   const bod = +p.bod_latest;
   const color = (bod == null || isNaN(bod)) ? '#9ca3af' : (bod <= 3 ? '#16a34a' : '#cf4444');
-  const s = 17;
+  const s = wqPrioritySize(wqPriorityClass(bod));
   // a test tube — the tool used to check water quality — reads as a
   // water station at a glance, unlike the old plain circle, which was
   // indistinguishable from a town. Colour still means BOD vs the
-  // 3 mg/l limit.
+  // 3 mg/l limit; size now means CPCB priority class — bigger is worse.
   const svg = '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24">' +
     '<path d="M9 3.2 L15 3.2 L15 15 A3 3 0 0 1 9 15 Z" fill="' + color + '" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/>' +
     '<rect x="7.6" y="2" width="8.8" height="2.4" rx="1.2" fill="#fff" opacity="0.95"/></svg>';
@@ -950,7 +969,7 @@ const LAYER_DEFS = [
 const LAYER_LEGENDS = {
   drains: '<b>Drains</b> · size = BOD load · amber → red = worse · faded = estimated · green = tapped',
   stps: '<b>Plants</b> · size = capacity (MLD) · green meets NGT norms · red fails · grey not assessed',
-  wq: '<b>Water quality</b> · colour = latest BOD vs the 3 mg/l bathing limit · green within · red over · grey no reading',
+  wq: '<b>Water quality</b> · colour = latest BOD vs the 3 mg/l bathing limit · green within · red over · grey no reading · size = CPCB priority class',
   towns: '<b>Towns</b> · size = population (2011) · tap for people &amp; MLA',
   courses: '<b>Drain courses</b> · the drain&rsquo;s full stretch to the river · dashed = approximate',
   industries: '<b>Industries</b> · diamond · letters = type · position approximate',
@@ -1048,7 +1067,7 @@ function updateLayerNote() {
 const LEGEND_INFO = {
   drains: 'Drains carry sewage and wastewater to the river. Size = BOD load.',
   stps: 'Treatment plants clean sewage before release. Size = capacity (MLD).',
-  wq: 'Water-quality stations sample the river. Colour = latest BOD vs the 3 mg/l bathing limit.',
+  wq: 'Water-quality stations sample the river. Colour = latest BOD vs the 3 mg/l bathing limit. Size = CPCB priority class — bigger means worse.',
   towns: 'Towns on the river corridor. Size = population (2011).',
   industries: 'Industries near the river. Position approximate.',
 };
@@ -1084,7 +1103,14 @@ function renderLegend() {
     '<span class="lg-mini">' + tube('#16a34a', 16) + '<i>within 3 mg/l</i></span>' +
     '<span class="lg-mini">' + tube('#cf4444', 16) + '<i>over limit</i></span>' +
     '<span class="lg-mini">' + tube('#9ca3af', 16) + '<i>no reading</i></span></span>' +
-    '<span class="lg-cap">Latest BOD vs the 3 mg/l bathing limit</span></span></div></div>' +
+    '<span class="lg-cap">Colour = BOD vs the 3 mg/l bathing limit</span></span></div>' +
+    '<div class="lg-row"><span class="swatch">' + tube('#cf4444', 21) + '</span><span><span class="lg-minis">' +
+    '<span class="lg-mini">' + tube('#cf4444', 38) + '<i>I · over 30 mg/l · over 10×</i></span>' +
+    '<span class="lg-mini">' + tube('#cf4444', 33) + '<i>II · 20–30 · 7–10×</i></span>' +
+    '<span class="lg-mini">' + tube('#cf4444', 29) + '<i>III · 10–20 · 3–7×</i></span>' +
+    '<span class="lg-mini">' + tube('#cf4444', 25) + '<i>IV · 6–10 · 2–3×</i></span>' +
+    '<span class="lg-mini">' + tube('#cf4444', 21) + '<i>V · 3–6 · 1–2×</i></span></span>' +
+    '<span class="lg-cap">Size = CPCB priority class (Polluted River Stretches 2022) — bigger = worse</span></span></div></div>' +
     '<div class="lg-section' + secOff('towns') + '"><div class="lg-head"><span class="lg-name">Towns</span>' + legendTools('towns') + '</div>' +
     '<div class="lg-row"><span class="swatch">' + skyline('#2563eb', 18) + '</span><span><span class="lg-minis">' +
     '<span class="lg-mini">' + skyline('#2563eb', 10) + '<i>small</i></span>' +
@@ -1677,6 +1703,17 @@ function showWq(p) {
     '<div class="cell"><div class="k">DO — latest (' + esc(p.do_latest_year || '') + ')</div><div class="v">' + num(doV) + ' <small>mg/l</small></div></div>' +
     '<div class="cell"><div class="k">pH — latest</div><div class="v">' + num(p.ph_latest) + '</div></div>' +
     '<div class="cell"><div class="k">Faecal coliform — latest</div><div class="v" style="font-size:14px">' + num(p.fc_latest, 0) + ' <small>MPN/100 ml</small></div></div></div>';
+  {
+    const cls = wqPriorityClass(bod);
+    const clsRange = { I: 'over 30 mg/l', II: '20–30 mg/l', III: '10–20 mg/l', IV: '6–10 mg/l', V: '3–6 mg/l' }[cls];
+    const clsText = isNaN(bod) ? '—'
+      : cls === 'clean' ? 'Not a polluted stretch — BOD within the 3 mg/l standard'
+      : 'Priority ' + cls + ' — BOD ' + clsRange + ' (CPCB, Polluted River Stretches 2022)';
+    const timesText = isNaN(bod) ? '—' : over ? (Math.round(bod / 3 * 10) / 10 + '×') : 'within the limit';
+    html += '<div class="kv">' +
+      '<div class="cell"><div class="k">CPCB priority class</div><div class="v" style="font-size:14px">' + esc(clsText) + '</div></div>' +
+      '<div class="cell"><div class="k">Times over the 3 mg/l limit</div><div class="v">' + esc(timesText) + '</div></div></div>';
+  }
   if (!isNaN(bod)) html += '<div class="chart-title">BOD vs the 3 mg/l bathing standard</div>' + hbarRow('BOD', Math.min(bod, 12), 12, over ? '#cf4444' : '#16a34a', num(bod) + ' mg/l',
     'BOD ' + num(bod) + ' mg/l vs the 3 mg/l bathing standard — ' + (over ? Math.round(bod / 3 * 10) / 10 + '× the limit' : 'within the limit'));
   if (!isNaN(doV)) html += hbarRow('DO (fish need ≥ 5)', Math.min(doV, 10), 10, doV < 5 ? '#cf4444' : '#16a34a', num(doV) + ' mg/l',

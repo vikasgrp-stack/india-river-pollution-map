@@ -1302,6 +1302,7 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   is shared by 34 Nanded drains rows, not fixed in this batch.
   Godavari satellite-verified 18 -> 21. Branch
   `vikas.singh.76/nanded-stp-locations`.
+- 2026-12-01 — vikas.singh.76: CPCB priority class on water-quality stations — test-tube markers now size by CPCB priority class (Polluted River Stretches for Restoration of Water Quality, 2022: I over 30 mg/l, II 20–30, III 10–20, IV 6–10, V 3–6), colour unchanged (green/red/grey vs the 3 mg/l limit); station cards show the class and a 'Times over the 3 mg/l limit' cell, and the legend shows the five-class size scale with BOD and ×-the-limit ranges. Verified: harness verify_wq_priority.js 80/80 against all 269 real stations (I 8, II 4, III 19, IV 25, V 55, clean 158). Branch vikas.singh.76/wq-priority-size.
 - 2026-11-29 — s.advitya: Queued (John's request): zoom-relative
   marker icons as the next P0 item. Evidence: live-site screenshot
   at Kasganj — after clicking a cluster bubble, the zoomed-in icons
