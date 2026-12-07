@@ -54,6 +54,8 @@ work/stps/stps_NOTES.md if wiring wants them later).
   operational vs non-operational; Miryalaguda commissioned vs
   yet-to-commission; Gangakhed proposed vs under construction; Amravati
   50.5 vs 28 MLD proposed.
+- **Warangal Reddypuram 100 MLD (STP-TS-014) — completion conflict (Dec 2026 flag, row unchanged):** India Investment Grid (updated 27-Oct-2023) claims the Warangal package (Reddypuram 100 + Pragathinagar 15 + Ursugutta 5 MLD) has 'Completion Certificate/COD', completion 30-Jun-2023 — but Telangana MPR Oct–Dec 2021 records Reddypuram 100 at 0% with 'site alienation not completed', and the satellite pass found no label and no STP footprint within ~1 km. Left at the town centroid flagged; do NOT move or delete — needs a newer MPR or ground check to resolve.
+- **Latur 40 MLD (STP-MH-054) — possible re-scoping (Dec 2026 flag, row unchanged):** the Manjara plan / MPR proposed table lists Latur 40 MLD proposed, but Latur DPR Jul 2024 records 32 MLD under construction and 53 + 11.5 MLD proposed. Capacity and status (40 MLD, proposed) left unchanged pending reconciliation.
 - **Telangana post-2022 status unknown** — newest MPR obtained is
   Jun–Aug 2022; its due dates (Dec 2022, Mar 2023) have passed with no
   newer source checked. MPR PDFs could not be downloaded via curl

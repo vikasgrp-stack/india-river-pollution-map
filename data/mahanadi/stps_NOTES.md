@@ -13,10 +13,10 @@ Raw sources in `raw/` with a `stps_` prefix.
   - Operational: 27 rows / 525.30 MLD
   - Not in operation: 1 row / 33.00 MLD (Cuttack Mattagajpur 33 MLD, shut down)
   - Under trial run: 1 row / 6.00 MLD (Bilaspur Mangla D)
-  - Under construction: 2 rows / 20.00 MLD (Nava Raipur Zone 1, Bilaspur Mangla B)
-  - Proposed: 9 rows / 308.90 MLD
+  - Under construction: 3 rows / 170.00 MLD (Nava Raipur Zone 1, Bilaspur Mangla B, Bhilai 150)
+  - Proposed: 8 rows / 158.90 MLD
 - By state: **Odisha 4 rows / 125.00 MLD; Chhattisgarh 36 rows / 768.20 MLD.**
-- By town (largest): Bhilai 2 rows / 180 MLD (30 operational + 150 proposed);
+- By town (largest): Bhilai 2 rows / 180 MLD (30 operational + 150 under construction);
   Raipur 4 rows / 206 MLD; Bilaspur 6 rows / 94 MLD; Durg 2 rows / 77 MLD;
   Cuttack 3 rows / 85 MLD; Rajnandgaon 3 rows / 47.2 MLD; Nava Raipur 5 rows /
   48.2 MLD; Sambalpur 1 row / 40 MLD; Korba 1 row / 33 MLD; Raigarh 3 rows /
@@ -35,15 +35,15 @@ Raw sources in `raw/` with a `stps_` prefix.
   `stp_budgets_NOTES.md`). No funds-released, funds-utilised or contractor
   figure is published for any plant.
 
-## The finding: the basin's treatment is real but thin, and a third of it is still paper
+## The finding: the basin's treatment is real but thin, and a sixth of it is still paper
 
 Unlike the Subarnarekha file, the Mahanadi basin does have working plants:
 27 of 40 rows are operational and they treat 355.71 MLD. But the shape is
-lopsided. **308.90 MLD of the 893.20 MLD (34.6%) is proposed**, and it is
-concentrated in exactly the cities that have no working plant at all: Bhilai
-(150 MLD), Durg (77 MLD) and Rajnandgaon (41 MLD) together account for
-268 MLD of the proposed total, while Bhilai's only working plant is the
-steel plant's 30 MLD township STP. The four Raipur plants (206 MLD, SBR)
+lopsided. **158.90 MLD of the 893.20 MLD (17.8%) is proposed**, and it is
+concentrated in exactly the cities that have no working plant at all: Durg
+(77 MLD) and Rajnandgaon (41 MLD) together account for 118 MLD of the
+proposed total, while Bhilai's only working plant is the steel plant's 30 MLD
+township STP (its 150 MLD municipal plant is under construction — see the Dec 2026 correction below). The four Raipur plants (206 MLD, SBR)
 are the basin's biggest working asset, and they sit on the Kharun, a
 tributary — as do Nava Raipur's five plants (38.2 MLD). On the main stem
 itself the working plants are small: Nawapara 7.6, Rajim 2.8, Dhamtari 19.6,
@@ -142,7 +142,7 @@ utilised capacity as 22 MLD. The 22 MLD is used (it is the table headed
    Korba is 50% complete and Rajnandgaon Zone 2 is 27% complete. That is the
    MPR's classification, and the progress figures are carried in each row's
    source string so the tension is visible. A later MPR that moves them into
-   the UC count should flip the status.
+   the UC count should flip the status. Exception, Dec 2026: Bhilai 150 was flipped to 'under construction' on press evidence that construction has begun near Kachandur village (30 Nov 2025) — the MPR's own UC table already listed it with a work order and 7% progress. Durg, Korba and Rajnandgaon stay 'proposed' under this rule until a later MPR or equivalent evidence moves them.
 4. **Mangla D (Bilaspur) 6 MLD is "under trial run".** The UC table says
    "100% Under Trail Run" (sic) with ECT 31/12/2025 — the same asterisk
    convention the Subarnarekha file used for Ranchi Zone-1 (trial run, not
@@ -231,7 +231,8 @@ Not verified (34 plants — coords left as town centroids, reason in each row's 
 - **Nava Raipur:** Zone 2 10, Zone 3 7, Zone 4 10, Sector 19 1.2 — no footprint identified in two wide frames over the central/southern sectors; Zone 1 10 (under construction, 98%, High Court stay) — no construction footprint found.
 - **Kanker 7.7 / Simga 2.8 / Champa 5.3:** no footprint found in town-wide frames (Kanker and Champa also carry a status discrepancy — see flags).
 - **Kawardha:** Mini Mata Chowk 2.1 — no footprint in town-wide frame (candidate complex crop-zoomed: sheds/fields).
-- **Proposed (9):** Durg Zone 1 47, Durg Zone 2 30, Bhilai 150, Korba Pragati Nagar 33, Rajnandgaon Zone 1 15, Rajnandgaon Zone 2 26, Sakti 4, Shivrinarayan 2.2, Chandrapur 1.7 — nothing built to verify; no frames spent. Note several already have construction underway per CG MPR Jul 2026 (Korba 50%, Rajnandgaon Zone 2 27%, Durg zones 5%, Bhilai 7%) — re-check in a later pass.
+- **Proposed (8):** Durg Zone 1 47, Durg Zone 2 30, Korba Pragati Nagar 33, Rajnandgaon Zone 1 15, Rajnandgaon Zone 2 26, Sakti 4, Shivrinarayan 2.2, Chandrapur 1.7 — nothing built to verify; no frames spent. Note several already have construction underway per CG MPR Jul 2026 (Korba 50%, Rajnandgaon Zone 2 27%, Durg zones 5%) — re-check in a later pass.
+- **Under construction (3):** Nava Raipur Zone 1 10, Bilaspur Mangla B 10, Bhilai 150 — Bhilai moved here Dec 2026 (was proposed; CG MPR Jul 2026 UC table #6, work order 10/07/2025, 7% progress, construction begun near Kachandur village per press, 30 Nov 2025).
 
 Flags (data decisions for the user, not fixed in this pass):
 - **Nawapara town-centroid is wrong:** the row's centroid (20.9729, 81.8647) points at Rajim, ~25 km south of Gobra Nawapara (~21.20, 81.86). Left as-is per protocol §6; re-geocode in a data fix.
@@ -300,7 +301,7 @@ Flags (data decisions for the user, not fixed in this pass):
 | STP-MAH-031 | Bilaspur Mangla D | 6 | under trial run | CG MPR Jul 2026 UC #3 (100%, under trial run, ECT 31/12/2025) |
 | STP-MAH-032 | Durg Zone 1 | 47 | proposed | CG MPR Jul 2026 UC #4 (WO 04/12/2025, 5%, ETC 27 mo) |
 | STP-MAH-033 | Durg Zone 2 | 30 | proposed | CG MPR Jul 2026 UC #5 (WO 04/12/2025, 5%, ETC 27 mo) |
-| STP-MAH-034 | Bhilai | 150 | proposed | CG MPR Jul 2026 UC #6 (WO 10/07/2025, 7%, ETC 27 mo) |
+| STP-MAH-034 | Bhilai | 150 | under construction | CG MPR Jul 2026 UC #6 (WO 10/07/2025, 7%, ETC 27 mo) — status corrected Dec 2026 from proposed; construction begun near Kachandur village (press, 30 Nov 2025) |
 | STP-MAH-035 | Korba Pragati Nagar | 33 | proposed | CG MPR Jul 2026 UC #7 (WO 05/08/2025, 50%, ETC 27 mo) |
 | STP-MAH-036 | Rajnandgaon Zone 1 | 15 | proposed | CG MPR Jul 2026 UC #11 (WO 11/07/2025, ETC 27 mo) |
 | STP-MAH-037 | Rajnandgaon Zone 2 | 26 | proposed | CG MPR Jul 2026 UC #12 (WO 11/07/2025, 27%, ETC 27 mo) |

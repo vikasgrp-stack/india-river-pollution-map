@@ -276,6 +276,7 @@ trend, and do not cite the Feb 2025 improvement as real.
   Non-Compliant\* (Aug).** It is the largest Ghaggar STP in Punjab
   and the only Ghaggar row non-compliant in Aug 2026. The flag is
   recorded in the source text only, not as a grade.
+- **Patiala-I (Shermajra) 46 MLD — DISCREPANCY FLAG (Dec 2026):** the NGT reply, Oct 2026, lists this plant Complying, against Non-Compliant* in Punjab MPR Aug 2026 Annexure-I #101. Needs a check; the Aug 2026 flag stays recorded in the source text, no grade set.
 - Punjab state totals for context (Aug 2026 MPR §III): 194 STPs /
   2,425.45 MLD statewide (summary also prints 2,436.40 MLD for
   operational — the MPR's own two figures disagree by 10.95 MLD);

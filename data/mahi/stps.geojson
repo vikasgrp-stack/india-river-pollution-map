@@ -321,7 +321,7 @@
     "as_of": "2026-08",
     "coord_source": "",
     "coord_confidence": "",
-    "notes": "Not verified: no place pin; no 4-basin SBR compound found in 4 frames around Chhani village / GSFC area; the GSFC industrial ponds at ~(22.37, 73.15) are industrial, not the municipal STP."
+    "notes": "Not verified: no place pin; no 4-basin SBR compound found in 4 frames around Chhani village / GSFC area; the GSFC industrial ponds at ~(22.37, 73.15) are industrial, not the municipal STP. DISCREPANCY FLAG (Dec 2026) — alternate capacity to flag: the same GPCB ID 77826 is listed as 60 MLD in the Dhadhar-section results table vs 50 MLD in Annexure-I(A) #215 and the Vishwamitri table. Capacity 50 MLD left unchanged pending reconciliation."
    },
    "geometry": {
     "type": "Point",

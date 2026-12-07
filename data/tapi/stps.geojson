@@ -354,7 +354,7 @@
     "as_of": "2025-07",
     "coord_source": "",
     "coord_confidence": "",
-    "notes": "Not verified: under construction; no construction footprint in the town wide frame."
+    "notes": "Not verified: under construction; no construction footprint in the town wide frame. DISCREPANCY FLAG (Dec 2026) — vintage conflict: Jun 2024 MPR lists this plant proposed, Jul 2025 MPR lists it under construction (UC table #12, 92% complete, completion Apr 2026). Status follows the newer MPR (under construction); re-check against the next MPR."
    },
    "geometry": {
     "type": "Point",

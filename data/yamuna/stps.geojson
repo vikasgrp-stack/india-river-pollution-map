@@ -3185,8 +3185,8 @@
     "state": "Uttar Pradesh",
     "technology": "ASP + Extended Aeration",
     "capacity_mld": "67.0",
-    "operational_status": "non-operational",
-    "utilised_mld": "",
+    "operational_status": "operational",
+    "utilised_mld": "52",
     "ngt_compliant": "",
     "moefcc_compliant": "",
     "inspection_date": "",
@@ -3195,11 +3195,11 @@
     "latitude": "27.1941954",
     "longitude": "78.4604956",
     "geocode_display_name": "Firozabad, Uttar Pradesh, India",
-    "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021",
-    "as_of": "2021-03",
+    "source": "JJM-UP, STP-Operational December-2023 list (jjm.up.gov.in): 67 MLD Mohammadpur, Biharipur, commissioned 2020, utilised 52 MLD, ASP + extended aeration, 'Achieving' (MoEFCC 13-Oct-2017 norms), monitored 05-Dec-2023; JJM-UP live STP table, 24-Nov-2026: 67 MLD ASP STP Firozabad, Compliant, utilised 40.30 MLD, O&M UPJN (Urban). Supersedes CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (which listed it non-operational).",
+    "as_of": "2026-11",
     "coord_source": "",
     "coord_confidence": "",
-    "notes": "Not verified: non-operational 67 MLD plant; no footprint found in 2 wide frames (first missed the city; second covers Firozabad city)."
+    "notes": "Operational — status corrected Dec 2026 from 'non-operational' (CPCB 2021 was stale): JJM-UP Dec 2023 operational list records 67 MLD Mohammadpur, Biharipur, 2020, utilised 52, ASP + extended aeration, 'Achieving'; JJM-UP live table 24-Nov-2026 still lists it Compliant (utilised 40.30). UPPCB inspection of the 67 MLD STP at Sofipur reported on Instagram 7 Jan 2026 (not independently re-verified here). Location NOT verified: no footprint found in 2 wide frames; row stays at the town centroid."
    }
   },
   {
@@ -3245,7 +3245,7 @@
     "state": "Delhi",
     "technology": "",
     "capacity_mld": "159",
-    "operational_status": "non-operational",
+    "operational_status": "proposed",
     "utilised_mld": "",
     "ngt_compliant": "",
     "moefcc_compliant": "",
@@ -3255,11 +3255,11 @@
     "latitude": "",
     "longitude": "",
     "geocode_display_name": "",
-    "source": "NMCG empowered committee, 12 Nov 2026, Namami Gange Mission-III (HAM); reported by The Tribune, 20 Nov 2026, via ITDC India",
+    "source": "NMCG empowered committee, 12 Nov 2026, Namami Gange Mission-III (HAM; ₹874.49 crore approved for the two Delhi plants together); reported by The Tribune, 20 Nov 2026, via ITDC India",
     "as_of": "2026-11",
     "coord_source": "",
     "coord_confidence": "",
-    "notes": "Not verified: non-operational, no coordinates in dataset; exact site within/near Rithala campus unconfirmed (large dry rectangular area at campus north edge could be new construction; not guessed)."
+    "notes": "Proposed — approved 12 Nov 2026 by the NMCG empowered committee (Namami Gange Mission-III, hybrid-annuity PPP; ₹874.49 crore for the two Delhi plants together); NOT built — status corrected Dec 2026 from 'non-operational'. No coordinates in dataset; exact site within/near Rithala campus unconfirmed (large dry rectangular area at campus north edge could be new construction; not guessed)."
    }
   },
   {
@@ -3272,7 +3272,7 @@
     "state": "Delhi",
     "technology": "",
     "capacity_mld": "91",
-    "operational_status": "non-operational",
+    "operational_status": "proposed",
     "utilised_mld": "",
     "ngt_compliant": "",
     "moefcc_compliant": "",
@@ -3282,11 +3282,11 @@
     "latitude": "",
     "longitude": "",
     "geocode_display_name": "",
-    "source": "NMCG empowered committee, 12 Nov 2026, Namami Gange Mission-III (HAM); reported by The Tribune, 20 Nov 2026, via ITDC India",
+    "source": "NMCG empowered committee, 12 Nov 2026, Namami Gange Mission-III (HAM; ₹874.49 crore approved for the two Delhi plants together); reported by The Tribune, 20 Nov 2026, via ITDC India",
     "as_of": "2026-11",
     "coord_source": "",
     "coord_confidence": "",
-    "notes": "Not verified: non-operational, no coordinates in dataset; approved NMCG project at ITO/IP Estate; nothing built to verify."
+    "notes": "Proposed — approved 12 Nov 2026 by the NMCG empowered committee (Namami Gange Mission-III, hybrid-annuity PPP; ₹874.49 crore for the two Delhi plants together); NOT built — status corrected Dec 2026 from 'non-operational'. Approved NMCG project at ITO/IP Estate; nothing built to verify."
    }
   }
  ]
