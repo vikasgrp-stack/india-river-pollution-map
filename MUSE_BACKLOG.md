@@ -1330,6 +1330,20 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   shared by 1 drains row and 5 Wardha water-quality stations, not
   fixed in this batch. Godavari satellite-verified 21 -> 23. Branch
   `vikas.singh.76/chandrapur-stp-locations`.
+- 2026-11-30 — vikas.singh.76: The unknowns, as a finding (collation
+  brainstorm item 4, P1): a "what we don't know" panel per river in
+  the Data view — budgets undisclosed, plants not assessed for NGT
+  norms, drains unmeasured, generation unpublished, funds
+  released/utilised undisclosed — every count recomputed from the
+  data files with its source next to it. All-river totals: budgets
+  338 of 510 undisclosed; NGT 250 of 510 not assessed; drains 274
+  of 766 unmeasured; generation 191 of 228 towns unpublished;
+  funds 0 of 510 disclosed. Shipped as its own section, NOT folded
+  into the river scorecards (feature 2, built in parallel on
+  branch vikas.singh.76/river-scorecards); folding remains a
+  review-time option. Display only: index.html, app.js. No data
+  files touched. Branch `vikas.singh.76/unknowns-finding-v2`
+  (rebuilt from main 6e4eeaf; supersedes PR #54).
 - 2026-11-29 — s.advitya: GNW-style restyle started (John chose
   Global Nature Watch as the design direction 2026-11-29 and
   approved building it on a separate branch, iterating to that
