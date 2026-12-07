@@ -1127,6 +1127,21 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Nominatim nor labelled on OpenStreetMap, so no coordinate can be
   placed responsibly; no row added. Branch
   `vikas.singh.76/jalangi-station-2514`.
+- 2026-12-06 — vikas.singh.76: Jalangi river line added to
+  `data/ganga/ganga_river.geojson` (first tributary line in the repo).
+  Third feature, branch "tributary", full trace from the Padma offtake
+  at Char Madhubona (88.39522, 24.37728) to the Bhagirathi confluence
+  at Swarupganj (88.38149, 23.41228): 1,763 vertices, ~273 km along
+  the channel. Source: OpenStreetMap relation 1383232 (Jalangi), way
+  95894946 (main_stream), fetched via the OSM API and rounded to 5
+  decimals per file convention. Station 2514 sits 23 m from the line
+  and the line ends 67 m from the repo confluence figure (23.412005,
+  88.380906); the mouth figure is the article-text/repo one, NOT the
+  Wikipedia infobox coordinate, which is north of Krishnanagar and
+  contradicts its own text. No app.js change: the whole
+  FeatureCollection is already drawn as one river layer. Notes in
+  `data/ganga/ganga_river_NOTES.md`. Branch
+  `vikas.singh.76/jalangi-river-line`.
 - 2026-11-30 — vikas.singh.76: Skyline + tree town icon and bigger drain
   pipes (user feedback): towns were a blue rounded square — now a
   skyline of three buildings of different heights with white windows
