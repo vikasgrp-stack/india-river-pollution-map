@@ -1,20 +1,21 @@
 {
   "corridor": {
     "buffer_km": 10,
-    "total": 81221324,
-    "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 83E/26N) around the Ganga centreline: OSM relation 1236345 (Ganga) ways west of 88.80E (Indian main stem Haridwar to Farakka, incl. braids) + OSM relation 1243337 (Hooghly) Farakka to Bay of Bengal. GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
+    "total": 76853147,
+    "method": "10 km buffer (Lambert Azimuthal Equal-Area, centred 83E/26N) around the corrected Ganga centreline in data/ganga/ganga_river.geojson (main stem + Hooghly, single centreline; buffer rebuilt 2026-11-28, commit 5733832). GHSL GHS-POP R2023A 2020 epoch, 30 arc-second grid, clipped by cell centre inside the buffer; cell values summed.",
     "raster": "GHSL GHS-POP R2023A, epoch 2020, 30 arc-second (4326_30ss), tiles R6_C26/R6_C27/R7_C26/R7_C27/R7_C28, JRC open-data server",
     "vintage": "2020",
     "status": "computed",
-    "buffer_area_km2": 46308,
-    "centreline_length_km": 3131,
-    "cells_in_buffer": 60035,
+    "buffer_area_km2": 46392,
+    "centreline_length_km": 2605,
+    "cells_in_buffer": 60391,
     "secondary_raw_relation_1236345_total": 62008423,
     "secondary_note": "Buffer of OSM relation 1236345 as-is: includes the Padma stretch in Bangladesh and misses the lower Hooghly (Kolkata/Howrah). Given for transparency; the primary total is the app corridor.",
     "cross_check_worldpop_2020_100m_unadj": {
       "total": 74230320,
-      "status": "computed",
-      "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0"
+      "status": "stale — summed over the old (pre-5733832) buffer; re-check pending",
+      "raster": "WorldPop India 2020, 100 m, UN-adjusted (ind_ppp_2020_UNadj.tif), CC-BY-4.0",
+      "note": "WorldPop India 2020 100 m UN-adjusted file (ind_ppp_2020_UNadj.tif) could not be re-summed when the GHSL recompute was done (Dec 2026): ftp.worldpop.org returns empty replies from the build machine, and the data.worldpop.org copy is 1.65 GB, ignores HTTP Range requests (so the 35.9 MB partial download cannot be resumed), and serves at ~130 KB/s (~3.5 h for the full file). The 74,230,320 figure above is the OLD-buffer total — do not use it as the new-buffer cross-check."
     }
   },
   "towns": [
