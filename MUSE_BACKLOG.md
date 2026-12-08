@@ -1184,6 +1184,9 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   field unchanged. Full record:
   `data/ganga/drains_audit_NOTES.md`. Branch
   `s.advitya/drains-nehru-allenganj`.
+
+- 2026-12-07 — vikas.singh.76: Reset filters button + river names A–Z (branch vikas.singh.76/reset-filters-alpha-rivers, NOT pushed): single "Reset filters" button next to the river filter (class `btn`, same as "Fit map") restores all filters in one click — river filter to "All rivers", town search cleared + suggestion box hidden, all 7 layer toggles back on, shortcomings filter off, detail + glossary cards closed, map fitted to whole-river scope via `fitScope()`; no page reload, no data refetch (cached rivers stay cached). River dropdown now populated by JS from RIVERS sorted A–Z by `riverLabel()` ("All rivers" pinned first) instead of 29 hardcoded options in index.html; Data-view river sections compose A–Z too (`sortedRivers()` + `riverBlocks()` helpers); action-list worst-first ranking, KPI strings and data-file order untouched. Harness verify_reset_filters.js 29/29 (boots the real app.js in Node with DOM/Leaflet/fetch stubs; checks dropdown order, reset state transitions, fitBounds, Data-view order). Validator 1 error (pre-existing Yamuna industries GPI) / 1,041 warnings, same as main cf0104b. Built from main 8089b85, rebased onto cf0104b (PR #74 STP status corrections) — app.js +61, index.html +1/−30; test-merge clean.
+
 - 2026-11-28 — vikas.singh.76: Ballaldighi town row added (Mayapur data
   pull; user chose the Ballaldighi-row-at-the-Mayapur-point option).
   `data/ganga/people.geojson` + `people.csv` in lockstep: Ballaldighi,

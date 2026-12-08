@@ -321,6 +321,23 @@ const state = {
 };
 function activeRivers() { return state.riverFilter === 'all' ? Object.keys(RIVERS) : [state.riverFilter]; }
 function riverLabel(river) { return RIVERS[river].label; }
+/* Rivers A–Z by display label, for every user-facing river list (the
+   filter dropdown, the Data-view river sections). Case-insensitive, so
+   a river added to RIVERS sorts automatically. */
+function sortedRivers() {
+  return Object.keys(RIVERS).sort((a, b) => riverLabel(a).localeCompare(riverLabel(b), undefined, { sensitivity: 'base' }));
+}
+/* Rebuild the river-filter dropdown from RIVERS, A–Z by label, with
+   "All rivers" pinned first. Called once at init, before the first
+   setRiverFilter, so the select always matches RIVERS. */
+function renderRiverFilter() {
+  const sel = $('#riverFilter');
+  if (!sel) return;
+  const cur = sel.value;
+  sel.innerHTML = '<option value="all">All rivers</option>' +
+    sortedRivers().map((r) => '<option value="' + r + '">' + esc(riverLabel(r)) + '</option>').join('');
+  sel.value = (cur === 'all' || RIVERS[cur]) ? cur : 'all';
+}
 
 /* ============================== helpers ============================== */
 const $ = (s) => document.querySelector(s);
@@ -3442,6 +3459,15 @@ function renderDataTabSingle(river) {
     : [['drains.geojson', 'Drains — 97 records'], ['drains.csv', 'Drains — CSV'], ['stps.geojson', 'Treatment plants — 150 records'], ['stps.csv', 'Treatment plants — CSV'], ['stp_budgets.csv', 'Plant budgets — 150 rows'], ['water_quality.geojson', 'Water-quality stations — 86 records'], ['people.geojson', 'Towns — 87 records (Census 2011 + MLAs)'], ['drain_courses.geojson', 'Drain courses — 0 lines'], ['industries.geojson', 'Industries — 10 rows'], ['population.json', 'Corridor population method + totals']];
   dl.innerHTML = files.map(([f, label]) => '<li><a href="data/' + river + '/' + f + '" download>' + esc(label) + '</a> <span style="color:var(--muted)">(' + f + ')</span></li>').join('');
 }
+/* Compose one Data-view section's per-river blocks, A–Z by river label.
+   fmt wraps each river's label + captured HTML (h4 for prose sections,
+   li/b for list sections). Only the rivers that actually have content
+   for that section are included — see the unknownsText call below. */
+function h4Block(label, html) { return '<h4>' + label + '</h4>' + html; }
+function liBlock(label, html) { return '<li><b>' + label + '</b></li>' + html; }
+function riverBlocks(grab, id, fmt) {
+  return sortedRivers().map((r) => fmt(riverLabel(r), grab[id][r] || '')).join('');
+}
 function renderDataTab() {
   if (state.riverFilter !== 'all') {
     renderDataTabSingle(state.riverFilter);
@@ -3450,7 +3476,7 @@ function renderDataTab() {
     // combined view: render each river's sections, capture them, compose with headings
     const grab = {};
     ['kpiGrid', 'findingsText', 'unknownsText', 'accountabilityText', 'methodText', 'sourceList', 'gapsList', 'downloadList', 'treatmentGapText'].forEach((id) => { grab[id] = {}; });
-    ['ganga', 'yamuna', 'sabarmati', 'cauvery', 'godavari', 'hindon', 'gomti', 'musi', 'chambal', 'damodar', 'krishna', 'brahmaputra', 'narmada', 'periyar', 'subarnarekha', 'mahanadi', 'tapi', 'betwa', 'mahi', 'son', 'gandak', 'kosi', 'pennar', 'vaigai', 'ghaggar', 'cooum', 'adyar', 'brahmani', 'bharathapuzha'].forEach((river) => {
+    sortedRivers().forEach((river) => {
       renderDataTabSingle(river);
       document.getElementById('treatmentGapText').innerHTML = treatmentGapHTML(river);
       Object.keys(grab).forEach((id) => { grab[id][river] = document.getElementById(id).innerHTML; });
@@ -3462,14 +3488,14 @@ function renderDataTab() {
       '<div class="kpi"><div class="n">309–315M</div><div class="l">people in the 10 km corridors (2020)</div><div class="s">Ganga 76.9M + Yamuna 34.3–36.6M + Sabarmati 9.4M + Cauvery 9.0M + Godavari 10.6M + Hindon 10.5M + Gomti 14.7M + Musi 8.5M + Chambal 6.1M + Damodar 13.5M + Krishna 9.5M + Brahmaputra 6.9M + Narmada 7.2M + Periyar 3.0M + Subarnarekha 7.1M + Mahanadi 8.0M + Tapi 11.2–11.4M + Betwa 3.6M + Mahi 4.8–5.1M + Son 7.7–7.9M + Gandak 8.4–8.8M + Kosi 4.9–5.2M + Pennar 3.6–3.7M + Vaigai 4.1–4.4M + Ghaggar 4.0–4.2M + Cooum 8.1–8.4M + Adyar 7.7–8.3M + Brahmani 4.1–4.3M + Bharathapuzha 2.3–2.4M — ranges, not one number (Ganga, Sabarmati, Cauvery, Hindon, Gomti, Musi, Chambal, Damodar, Krishna, Brahmaputra, Narmada, Periyar, Subarnarekha &amp; Mahanadi GHSL only; WorldPop cross-check pending for those 14)</div></div>' +
       '<div class="kpi"><div class="n">₹7,466 cr</div><div class="l">verified sanctioned build cost — Ganga</div><div class="s">across 60 distinct projects · funds released/utilised disclosed for 0 of 151 plants</div></div>' +
       '<div class="kpi"><div class="n">60 of 100</div><div class="l">Yamuna plants disclose no budget at all</div><div class="s">only 4 fully disclosed · 36 partially</div></div>';
-    $('#findingsText').innerHTML = '<h4>Ganga</h4>' + grab.findingsText.ganga + '<h4>Yamuna</h4>' + grab.findingsText.yamuna + '<h4>Sabarmati</h4>' + grab.findingsText.sabarmati + '<h4>Cauvery</h4>' + grab.findingsText.cauvery + '<h4>Godavari</h4>' + grab.findingsText.godavari + '<h4>Hindon</h4>' + grab.findingsText.hindon + '<h4>Gomti</h4>' + grab.findingsText.gomti + '<h4>Musi</h4>' + grab.findingsText.musi + '<h4>Chambal</h4>' + grab.findingsText.chambal + '<h4>Damodar</h4>' + grab.findingsText.damodar + '<h4>Krishna</h4>' + grab.findingsText.krishna + '<h4>Brahmaputra</h4>' + grab.findingsText.brahmaputra + '<h4>Narmada</h4>' + grab.findingsText.narmada + '<h4>Periyar</h4>' + grab.findingsText.periyar + '<h4>Subarnarekha</h4>' + grab.findingsText.subarnarekha + '<h4>Mahanadi</h4>' + grab.findingsText.mahanadi + '<h4>Tapi</h4>' + grab.findingsText.tapi + '<h4>Betwa</h4>' + grab.findingsText.betwa + '<h4>Mahi</h4>' + grab.findingsText.mahi + '<h4>Son</h4>' + grab.findingsText.son + '<h4>Gandak</h4>' + grab.findingsText.gandak + '<h4>Kosi</h4>' + grab.findingsText.kosi + '<h4>Pennar</h4>' + grab.findingsText.pennar + '<h4>Vaigai</h4>' + grab.findingsText.vaigai + '<h4>Ghaggar</h4>' + grab.findingsText.ghaggar + '<h4>Cooum</h4>' + grab.findingsText.cooum + '<h4>Adyar</h4>' + grab.findingsText.adyar + '<h4>Brahmani</h4>' + grab.findingsText.brahmani + '<h4>Bharathapuzha</h4>' + grab.findingsText.bharathapuzha;
-    $('#unknownsText').innerHTML = '<h4>Ganga</h4>' + grab.unknownsText.ganga + '<h4>Yamuna</h4>' + grab.unknownsText.yamuna + '<h4>Sabarmati</h4>' + grab.unknownsText.sabarmati + '<h4>Cauvery</h4>' + grab.unknownsText.cauvery + '<h4>Godavari</h4>' + grab.unknownsText.godavari;
-    $('#accountabilityText').innerHTML = '<h4>Ganga</h4>' + grab.accountabilityText.ganga + '<h4>Yamuna</h4>' + grab.accountabilityText.yamuna + '<h4>Sabarmati</h4>' + grab.accountabilityText.sabarmati + '<h4>Cauvery</h4>' + grab.accountabilityText.cauvery + '<h4>Godavari</h4>' + grab.accountabilityText.godavari + '<h4>Hindon</h4>' + grab.accountabilityText.hindon + '<h4>Gomti</h4>' + grab.accountabilityText.gomti + '<h4>Musi</h4>' + grab.accountabilityText.musi + '<h4>Chambal</h4>' + grab.accountabilityText.chambal + '<h4>Damodar</h4>' + grab.accountabilityText.damodar + '<h4>Krishna</h4>' + grab.accountabilityText.krishna + '<h4>Brahmaputra</h4>' + grab.accountabilityText.brahmaputra + '<h4>Narmada</h4>' + grab.accountabilityText.narmada + '<h4>Periyar</h4>' + grab.accountabilityText.periyar + '<h4>Subarnarekha</h4>' + grab.accountabilityText.subarnarekha + '<h4>Mahanadi</h4>' + grab.accountabilityText.mahanadi + '<h4>Tapi</h4>' + grab.accountabilityText.tapi + '<h4>Betwa</h4>' + grab.accountabilityText.betwa + '<h4>Mahi</h4>' + grab.accountabilityText.mahi + '<h4>Son</h4>' + grab.accountabilityText.son + '<h4>Gandak</h4>' + grab.accountabilityText.gandak + '<h4>Kosi</h4>' + grab.accountabilityText.kosi + '<h4>Pennar</h4>' + grab.accountabilityText.pennar + '<h4>Vaigai</h4>' + grab.accountabilityText.vaigai + '<h4>Ghaggar</h4>' + grab.accountabilityText.ghaggar + '<h4>Cooum</h4>' + grab.accountabilityText.cooum + '<h4>Adyar</h4>' + grab.accountabilityText.adyar + '<h4>Brahmani</h4>' + grab.accountabilityText.brahmani + '<h4>Bharathapuzha</h4>' + grab.accountabilityText.bharathapuzha;
-    $('#methodText').innerHTML = '<h4>Ganga</h4>' + grab.methodText.ganga + '<h4>Yamuna</h4>' + grab.methodText.yamuna + '<h4>Sabarmati</h4>' + grab.methodText.sabarmati + '<h4>Cauvery</h4>' + grab.methodText.cauvery + '<h4>Godavari</h4>' + grab.methodText.godavari + '<h4>Hindon</h4>' + grab.methodText.hindon + '<h4>Gomti</h4>' + grab.methodText.gomti + '<h4>Musi</h4>' + grab.methodText.musi + '<h4>Chambal</h4>' + grab.methodText.chambal + '<h4>Damodar</h4>' + grab.methodText.damodar + '<h4>Krishna</h4>' + grab.methodText.krishna + '<h4>Brahmaputra</h4>' + grab.methodText.brahmaputra + '<h4>Narmada</h4>' + grab.methodText.narmada + '<h4>Periyar</h4>' + grab.methodText.periyar + '<h4>Subarnarekha</h4>' + grab.methodText.subarnarekha + '<h4>Mahanadi</h4>' + grab.methodText.mahanadi + '<h4>Tapi</h4>' + grab.methodText.tapi + '<h4>Betwa</h4>' + grab.methodText.betwa + '<h4>Mahi</h4>' + grab.methodText.mahi + '<h4>Son</h4>' + grab.methodText.son + '<h4>Gandak</h4>' + grab.methodText.gandak + '<h4>Kosi</h4>' + grab.methodText.kosi + '<h4>Pennar</h4>' + grab.methodText.pennar + '<h4>Vaigai</h4>' + grab.methodText.vaigai + '<h4>Ghaggar</h4>' + grab.methodText.ghaggar + '<h4>Cooum</h4>' + grab.methodText.cooum + '<h4>Adyar</h4>' + grab.methodText.adyar + '<h4>Brahmani</h4>' + grab.methodText.brahmani + '<h4>Bharathapuzha</h4>' + grab.methodText.bharathapuzha;
-    $('#sourceList').innerHTML = '<li><b>Ganga</b></li>' + grab.sourceList.ganga + '<li><b>Yamuna</b></li>' + grab.sourceList.yamuna + '<li><b>Sabarmati</b></li>' + grab.sourceList.sabarmati + '<li><b>Cauvery</b></li>' + grab.sourceList.cauvery + '<li><b>Godavari</b></li>' + grab.sourceList.godavari + '<li><b>Hindon</b></li>' + grab.sourceList.hindon + '<li><b>Gomti</b></li>' + grab.sourceList.gomti + '<li><b>Musi</b></li>' + grab.sourceList.musi + '<li><b>Chambal</b></li>' + grab.sourceList.chambal + '<li><b>Damodar</b></li>' + grab.sourceList.damodar + '<li><b>Krishna</b></li>' + grab.sourceList.krishna + '<li><b>Brahmaputra</b></li>' + grab.sourceList.brahmaputra + '<li><b>Narmada</b></li>' + grab.sourceList.narmada + '<li><b>Periyar</b></li>' + grab.sourceList.periyar + '<li><b>Subarnarekha</b></li>' + grab.sourceList.subarnarekha + '<li><b>Mahanadi</b></li>' + grab.sourceList.mahanadi + '<li><b>Tapi</b></li>' + grab.sourceList.tapi + '<li><b>Betwa</b></li>' + grab.sourceList.betwa + '<li><b>Mahi</b></li>' + grab.sourceList.mahi + '<li><b>Son</b></li>' + grab.sourceList.son + '<li><b>Gandak</b></li>' + grab.sourceList.gandak + '<li><b>Kosi</b></li>' + grab.sourceList.kosi + '<li><b>Pennar</b></li>' + grab.sourceList.pennar + '<li><b>Vaigai</b></li>' + grab.sourceList.vaigai + '<li><b>Ghaggar</b></li>' + grab.sourceList.ghaggar + '<li><b>Cooum</b></li>' + grab.sourceList.cooum + '<li><b>Adyar</b></li>' + grab.sourceList.adyar + '<li><b>Brahmani</b></li>' + grab.sourceList.brahmani + '<li><b>Bharathapuzha</b></li>' + grab.sourceList.bharathapuzha;
-    $('#gapsList').innerHTML = '<li><b>Ganga</b></li>' + grab.gapsList.ganga + '<li><b>Yamuna</b></li>' + grab.gapsList.yamuna + '<li><b>Sabarmati</b></li>' + grab.gapsList.sabarmati + '<li><b>Cauvery</b></li>' + grab.gapsList.cauvery + '<li><b>Godavari</b></li>' + grab.gapsList.godavari + '<li><b>Hindon</b></li>' + grab.gapsList.hindon + '<li><b>Gomti</b></li>' + grab.gapsList.gomti + '<li><b>Musi</b></li>' + grab.gapsList.musi + '<li><b>Chambal</b></li>' + grab.gapsList.chambal + '<li><b>Damodar</b></li>' + grab.gapsList.damodar + '<li><b>Krishna</b></li>' + grab.gapsList.krishna + '<li><b>Brahmaputra</b></li>' + grab.gapsList.brahmaputra + '<li><b>Narmada</b></li>' + grab.gapsList.narmada + '<li><b>Periyar</b></li>' + grab.gapsList.periyar + '<li><b>Subarnarekha</b></li>' + grab.gapsList.subarnarekha + '<li><b>Mahanadi</b></li>' + grab.gapsList.mahanadi + '<li><b>Tapi</b></li>' + grab.gapsList.tapi + '<li><b>Betwa</b></li>' + grab.gapsList.betwa + '<li><b>Mahi</b></li>' + grab.gapsList.mahi + '<li><b>Son</b></li>' + grab.gapsList.son + '<li><b>Gandak</b></li>' + grab.gapsList.gandak + '<li><b>Kosi</b></li>' + grab.gapsList.kosi + '<li><b>Pennar</b></li>' + grab.gapsList.pennar + '<li><b>Vaigai</b></li>' + grab.gapsList.vaigai + '<li><b>Ghaggar</b></li>' + grab.gapsList.ghaggar + '<li><b>Cooum</b></li>' + grab.gapsList.cooum + '<li><b>Adyar</b></li>' + grab.gapsList.adyar + '<li><b>Brahmani</b></li>' + grab.gapsList.brahmani + '<li><b>Bharathapuzha</b></li>' + grab.gapsList.bharathapuzha;
-    $('#downloadList').innerHTML = '<li><b>Ganga</b></li>' + grab.downloadList.ganga + '<li><b>Yamuna</b></li>' + grab.downloadList.yamuna + '<li><b>Sabarmati</b></li>' + grab.downloadList.sabarmati + '<li><b>Cauvery</b></li>' + grab.downloadList.cauvery + '<li><b>Godavari</b></li>' + grab.downloadList.godavari + '<li><b>Hindon</b></li>' + grab.downloadList.hindon + '<li><b>Gomti</b></li>' + grab.downloadList.gomti + '<li><b>Musi</b></li>' + grab.downloadList.musi + '<li><b>Chambal</b></li>' + grab.downloadList.chambal + '<li><b>Damodar</b></li>' + grab.downloadList.damodar + '<li><b>Krishna</b></li>' + grab.downloadList.krishna + '<li><b>Brahmaputra</b></li>' + grab.downloadList.brahmaputra + '<li><b>Narmada</b></li>' + grab.downloadList.narmada + '<li><b>Periyar</b></li>' + grab.downloadList.periyar + '<li><b>Subarnarekha</b></li>' + grab.downloadList.subarnarekha + '<li><b>Mahanadi</b></li>' + grab.downloadList.mahanadi + '<li><b>Tapi</b></li>' + grab.downloadList.tapi + '<li><b>Betwa</b></li>' + grab.downloadList.betwa + '<li><b>Mahi</b></li>' + grab.downloadList.mahi + '<li><b>Son</b></li>' + grab.downloadList.son + '<li><b>Gandak</b></li>' + grab.downloadList.gandak + '<li><b>Kosi</b></li>' + grab.downloadList.kosi + '<li><b>Pennar</b></li>' + grab.downloadList.pennar + '<li><b>Vaigai</b></li>' + grab.downloadList.vaigai + '<li><b>Ghaggar</b></li>' + grab.downloadList.ghaggar + '<li><b>Cooum</b></li>' + grab.downloadList.cooum + '<li><b>Adyar</b></li>' + grab.downloadList.adyar + '<li><b>Brahmani</b></li>' + grab.downloadList.brahmani + '<li><b>Bharathapuzha</b></li>' + grab.downloadList.bharathapuzha;
-    $('#treatmentGapText').innerHTML = '<h4>Ganga</h4>' + grab.treatmentGapText.ganga + '<h4>Yamuna</h4>' + grab.treatmentGapText.yamuna + '<h4>Sabarmati</h4>' + grab.treatmentGapText.sabarmati + '<h4>Cauvery</h4>' + grab.treatmentGapText.cauvery + '<h4>Godavari</h4>' + grab.treatmentGapText.godavari + '<h4>Hindon</h4>' + grab.treatmentGapText.hindon + '<h4>Gomti</h4>' + grab.treatmentGapText.gomti + '<h4>Musi</h4>' + grab.treatmentGapText.musi + '<h4>Chambal</h4>' + grab.treatmentGapText.chambal + '<h4>Damodar</h4>' + grab.treatmentGapText.damodar + '<h4>Krishna</h4>' + grab.treatmentGapText.krishna + '<h4>Brahmaputra</h4>' + grab.treatmentGapText.brahmaputra + '<h4>Narmada</h4>' + grab.treatmentGapText.narmada + '<h4>Periyar</h4>' + grab.treatmentGapText.periyar + '<h4>Subarnarekha</h4>' + grab.treatmentGapText.subarnarekha + '<h4>Mahanadi</h4>' + grab.treatmentGapText.mahanadi + '<h4>Tapi</h4>' + grab.treatmentGapText.tapi + '<h4>Betwa</h4>' + grab.treatmentGapText.betwa + '<h4>Mahi</h4>' + grab.treatmentGapText.mahi + '<h4>Son</h4>' + grab.treatmentGapText.son + '<h4>Gandak</h4>' + grab.treatmentGapText.gandak + '<h4>Kosi</h4>' + grab.treatmentGapText.kosi + '<h4>Pennar</h4>' + grab.treatmentGapText.pennar + '<h4>Vaigai</h4>' + grab.treatmentGapText.vaigai + '<h4>Ghaggar</h4>' + grab.treatmentGapText.ghaggar + '<h4>Cooum</h4>' + grab.treatmentGapText.cooum + '<h4>Adyar</h4>' + grab.treatmentGapText.adyar + '<h4>Brahmani</h4>' + grab.treatmentGapText.brahmani + '<h4>Bharathapuzha</h4>' + grab.treatmentGapText.bharathapuzha;
+    $('#findingsText').innerHTML = riverBlocks(grab, 'findingsText', h4Block);
+    $('#unknownsText').innerHTML = ['cauvery', 'ganga', 'godavari', 'sabarmati', 'yamuna'].map((r) => '<h4>' + riverLabel(r) + '</h4>' + (grab.unknownsText[r] || '')).join('');
+    $('#accountabilityText').innerHTML = riverBlocks(grab, 'accountabilityText', h4Block);
+    $('#methodText').innerHTML = riverBlocks(grab, 'methodText', h4Block);
+    $('#sourceList').innerHTML = riverBlocks(grab, 'sourceList', liBlock);
+    $('#gapsList').innerHTML = riverBlocks(grab, 'gapsList', liBlock);
+    $('#downloadList').innerHTML = riverBlocks(grab, 'downloadList', liBlock);
+    $('#treatmentGapText').innerHTML = riverBlocks(grab, 'treatmentGapText', h4Block);
   }
   // every KPI gets a hover tooltip with its full figure and source line
   document.querySelectorAll('#kpiGrid .kpi').forEach((el) => {
@@ -3901,6 +3927,21 @@ function updateHeaderCounts() {
     courses + ' drain courses · ' + ind + ' industries';
   $('#headerCounts').textContent = line + ' — located records only';
 }
+/* Reset every filter/control to its default in one click: river filter
+   back to "All rivers", town search cleared (and its suggestion box
+   hidden), all layers back on, shortcomings off, detail card closed,
+   map fitted to the whole-river scope. No reload and no refetch —
+   loadRiverData is cached, so setRiverFilter only fetches rivers not
+   already loaded. */
+async function resetFilters() {
+  const search = $('#townSearch');
+  if (search) search.value = '';
+  hideSuggest();
+  state.activeLayers = allLayerKeys();
+  state.shortcomingsOnly = false;
+  applyLayers();
+  await setRiverFilter('all');
+}
 async function setRiverFilter(filter) {
   state.riverFilter = filter;
   const sel = $('#riverFilter');
@@ -3942,6 +3983,7 @@ function fitScope() {
   if (bounds.isValid()) map.fitBounds(bounds.pad(0.08));
 }
 $('#riverFilter').addEventListener('change', (e) => setRiverFilter(e.target.value));
+$('#resetFilters').addEventListener('click', () => { resetFilters(); });
 
 /* ---- share links: ?lat=&lng=&zoom=&river=&layers= — read on load ---- */
 function readShareParams() {
@@ -3958,6 +4000,7 @@ function readShareParams() {
 
 /* ============================== init ============================== */
 (async function init() {
+  renderRiverFilter();
   try { state.religionRuling = await fetchJSON('data/religion_ruling.json'); } catch (e) { state.religionRuling = {}; }
   try { state.treatmentGap = await fetchJSON('data/treatment_gap.json'); } catch (e) { state.treatmentGap = null; }
   try { state.sourceDocuments = await fetchJSON('data/source_documents.json'); } catch (e) { state.sourceDocuments = null; }
