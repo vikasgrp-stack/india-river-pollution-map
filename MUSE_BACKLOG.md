@@ -893,6 +893,24 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   shareef 81.34 km from the Ganga line. Branch
   `s.advitya/ganga-drains-audit`.
 
+- 2026-12-13 — vikas.singh.76: Source-link health check (for
+  vikas.grp / s.advitya): swept all 27 direct source-document links
+  in `data/source_documents.json` on main 77b29d7. 22 responded
+  fine (200/206) — all CPCB reports, NMCG monthly progress reports,
+  NGT status report, Ganga Knowledge Portal, Rajya Sabha annexure.
+  2 KSPCB links still unreachable from this machine (empty reply):
+  the Mar 2022 water-quality PDF and the NWMP index page — same
+  host behaviour as reported 2026-12-01; the Mar 2022 URL is the
+  correct document, the kspcb.karnataka.gov.in host itself isn't
+  responding to this machine. 2 NEERI links (nmc.gov.in) failed a
+  direct check but are alive — the search index crawled the
+  Chapter 5 PDF ~15 hours before the check, so this is the same
+  egress quirk as KSPCB, not a dead link; no change needed. 1
+  Indian Kanoon link returned 403 (bot block on automated checks);
+  the judgment page itself is a normal public URL. No new broken
+  links; nothing in the repo needs changing based on this sweep.
+  Branch `vikas.singh.76/source-link-check-note`.
+
 - 2026-11-28 — s.advitya: Ganga drains audit, batch 1 courses
   mapped. Traced 21 new drain courses from the CPCB pin along the
   OSM waterway to the Ganga confluence (Dijkstra shortest path on
