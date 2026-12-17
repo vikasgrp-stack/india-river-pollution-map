@@ -6,8 +6,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.9825642,
-     23.2230231
+     79.9333,
+     23.1667
     ]
    },
    "properties": {
@@ -24,12 +24,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "23.2230231",
-    "longitude": "79.9825642",
+    "latitude": "23.1667",
+    "longitude": "79.9333",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #38 (0.55 MLD, utilised 0.24, AMRUT 1.0, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #15 (utilised 0.36)",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Jabalpur town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~8.0 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
@@ -39,8 +39,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.9825642,
-     23.2230231
+     79.9333,
+     23.1667
     ]
    },
    "properties": {
@@ -57,12 +57,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "23.2230231",
-    "longitude": "79.9825642",
+    "latitude": "23.1667",
+    "longitude": "79.9333",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #39 (5 MLD, utilised 3.49, Smart City, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Nov 2025 (NMCG) Annexure-I #39 (AMRUT 1.0)",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Jabalpur town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~8.0 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found around Ranital Lake / Ranital Sports Complex (z16 centre + z15 wide + z17 close on candidate) - fields, houses and railway only."
    }
@@ -72,8 +72,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.9825642,
-     23.2230231
+     79.9333,
+     23.1667
     ]
    },
    "properties": {
@@ -90,12 +90,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "23.2230231",
-    "longitude": "79.9825642",
+    "latitude": "23.1667",
+    "longitude": "79.9333",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #40 (32 MLD, utilised 26.18, AMRUT 1.0, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #53 (operational Nov 2022, utilised 3.3); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2021 (NMCG) Annexure-II #4 (under trial since Jan-22)",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Jabalpur town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~8.0 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: NGT/MPPCB reply OA 625/2024 confirms the 50 MLD WSP is not operational and its inlet is diverted into this 32 MLD plant, \"both in one location\" at Kathonda village; 3 z15 wide frames + z17 close found the landfill/WTE site but no WSP pond system or SBR footprint."
    }
@@ -105,8 +105,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.9825642,
-     23.2230231
+     79.9333,
+     23.1667
     ]
    },
    "properties": {
@@ -123,12 +123,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "23.2230231",
-    "longitude": "79.9825642",
+    "latitude": "23.1667",
+    "longitude": "79.9333",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #41 (34 MLD, utilised 24.82, AMRUT 1.0, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #5 (65% complete, Sep-23)",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Jabalpur town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~8.0 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: MPPCB lab report places this plant \"At Lalpur Gwarighat\"; 5 z15 wide frames around Gwarighat/Lalpur (incl. the gap strip 79.9475-79.9585 E) found no WTP/STP footprint."
    }
@@ -138,8 +138,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.9825642,
-     23.2230231
+     79.9333,
+     23.1667
     ]
    },
    "properties": {
@@ -156,12 +156,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "23.2230231",
-    "longitude": "79.9825642",
+    "latitude": "23.1667",
+    "longitude": "79.9333",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #42 (29 MLD, utilised 19.18, AMRUT 1.0, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #1 (100%, under trial, Feb-23)",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Jabalpur town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~8.0 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found around Tewar village (2 z15 wide frames + z17 close); one small compound at 23.1432, 79.8555 has 4 dark rectangular basins (2x2, ~1.0 ha, ~2,400 sq m of basins) - too small for 29 MLD, unconfirmed candidate."
    }
@@ -171,8 +171,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.7521248,
-     21.9544729
+     75.6187,
+     21.82
     ]
    },
    "properties": {
@@ -189,12 +189,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "21.9544729",
-    "longitude": "75.7521248",
+    "latitude": "21.82",
+    "longitude": "75.6187",
     "geocode_display_name": "Khargone, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #37 (17.6 MLD, utilised 4.9, AMRUT 1.0, compliant flag — see NOTES); town on the Kunda, a Narmada tributary; CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (under testing & commissioning, 17.6 MLD, Mar 2021)",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Khargone town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~20.3 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found (2 z15 wide frames over the real town + z17 close on the one candidate, a warehouse/mandi complex). FLAG: file centroid 21.9545, 75.7521 is ~20 km NE of the real town (~21.825, 75.613); coordinates left untouched per protocol."
    }
@@ -699,8 +699,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.0867849,
-     22.934556
+     79.195,
+     22.948
     ]
    },
    "properties": {
@@ -717,12 +717,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "22.934556",
-    "longitude": "79.0867849",
+    "latitude": "22.948",
+    "longitude": "79.195",
     "geocode_display_name": "Narsinghpur, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #75 (6.25 MLD, utilised 1, KFW, compliant flag — see NOTES); NGT order, OA 71/2023(CZ), 02/12/2024 (India Environment Portal summary) (Narsinghpur work 85.50% complete, Dec 2024); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #43 (7.75 MLD at Dedwara in Dec 2022 — split changed, total still 9.0 — see NOTES)",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Narsinghpur town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~11.2 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found (2 z15 wide frames + z17 close on candidate 22.9323, 79.0464 - fields and a long shed). FLAG: file centroid 22.9346, 79.0868 sits in fields ~3 km east of the real town (~22.938, 79.064); coordinates left untouched per protocol."
    }
@@ -732,8 +732,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.0867849,
-     22.934556
+     79.195,
+     22.948
     ]
    },
    "properties": {
@@ -750,12 +750,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "22.934556",
-    "longitude": "79.0867849",
+    "latitude": "22.948",
+    "longitude": "79.195",
     "geocode_display_name": "Narsinghpur, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I #76 (2.75 MLD, utilised 1, KFW, compliant flag — see NOTES); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-II #44 (1.25 MLD at Naktua in Dec 2022 — split changed, total still 9.0 — see NOTES)",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Narsinghpur town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~11.2 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found (2 z15 wide frames + z17 close on candidate 22.9323, 79.0464 - fields and a long shed). FLAG: file centroid 22.9346, 79.0868 sits in fields ~3 km east of the real town (~22.938, 79.064); coordinates left untouched per protocol."
    }
@@ -963,8 +963,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.9825642,
-     23.2230231
+     79.9333,
+     23.1667
     ]
    },
    "properties": {
@@ -981,12 +981,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "23.2230231",
-    "longitude": "79.9825642",
+    "latitude": "23.1667",
+    "longitude": "79.9333",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #14 (50 MLD, utilised 15.50, compliant flag); ABSENT from Madhya Pradesh MPR in NGT OA 673/2018, Nov 2025 (NMCG) and Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I — current status unresolved, see NOTES; Madhya Pradesh MPR in NGT OA 673/2018, Dec 2021 (NMCG) Annexure-I #15 (utilised 7.00); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Jabalpur operational 50.55 MLD = Kathonda 50 + Gwarighat 0.55)",
     "as_of": "2022-12",
-    "coord_source": "",
+    "coord_source": "Jabalpur town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~8.0 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: NGT/MPPCB reply OA 625/2024 confirms the 50 MLD WSP is NOT operational - inlet diverted into the 32 MLD STP, \"both in one location\" at Kathonda village; same search as STP-NAR-003 found no WSP pond system. Kept as a legacy row (vanishes from Nov 2025 + Mar 2026 MPRs - see NOTES)."
    }
@@ -996,8 +996,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.9825642,
-     23.2230231
+     79.9333,
+     23.1667
     ]
    },
    "properties": {
@@ -1014,12 +1014,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "23.2230231",
-    "longitude": "79.9825642",
+    "latitude": "23.1667",
+    "longitude": "79.9333",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #16 (0.5 MLD, utilised 1.43 — utilised exceeds capacity, see NOTES, compliant flag); ABSENT from Madhya Pradesh MPR in NGT OA 673/2018, Nov 2025 (NMCG) and Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I — current status unresolved, see NOTES; a 2026 NGT-hearing report lists Gulao Talab among 4 non-functional Jabalpur STPs — see NOTES",
     "as_of": "2022-12",
-    "coord_source": "",
+    "coord_source": "Jabalpur town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~8.0 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
@@ -1029,8 +1029,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     80.5816341,
-     22.6871074
+     80.3714,
+     22.5978
     ]
    },
    "properties": {
@@ -1047,12 +1047,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "22.6871074",
-    "longitude": "80.5816341",
+    "latitude": "22.5978",
+    "longitude": "80.3714",
     "geocode_display_name": "Mandla, Madhya Pradesh, India",
     "source": "NGT order, OA 71/2023(CZ), 01/09/2025 (indiankanoon; town table as reported in the order) (Mandla: '1 STP of 0.5 not working', untreated sewage discharge, court case filed against CMO/Nagar Palika Mandla); capacity from Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-I #17 (0.5 MLD, utilised 0.37, compliant flag); ABSENT from Madhya Pradesh MPR in NGT OA 673/2018, Nov 2025 (NMCG) and Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-I — see NOTES",
     "as_of": "2025-09",
-    "coord_source": "",
+    "coord_source": "Mandla town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~23.8 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: <=1 MLD packaged unit; no distinct footprint identifiable on satellite."
    }
@@ -1095,8 +1095,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     80.8846924,
-     22.9070871
+     81.08,
+     22.95
     ]
    },
    "properties": {
@@ -1113,12 +1113,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "22.9070871",
-    "longitude": "80.8846924",
+    "latitude": "22.95",
+    "longitude": "81.08",
     "geocode_display_name": "Dindori, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II under-trial table (3.85 MLD, Vishesh Nidhi); NGT order, OA 71/2023(CZ), 02/12/2024 (India Environment Portal summary) (Dindori 90% complete; Mandla 76.79% complete, Dec 2024)",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Dindori town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~20.6 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: under trial; no footprint found in z15 wide frame. FLAG: file centroid 22.9071, 80.8847 is ~9 km east of the real town (~22.94, 80.79), which lies outside the frame; coordinates left untouched per protocol."
    }
@@ -1128,8 +1128,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     80.5816341,
-     22.6871074
+     80.3714,
+     22.5978
     ]
    },
    "properties": {
@@ -1146,12 +1146,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "22.6871074",
-    "longitude": "80.5816341",
+    "latitude": "22.5978",
+    "longitude": "80.3714",
     "geocode_display_name": "Mandla, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II under-trial table (7.75 MLD, KFW); NGT order, OA 71/2023(CZ), 02/12/2024 (India Environment Portal summary) (Dindori 90% complete; Mandla 76.79% complete, Dec 2024)",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Mandla town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~23.8 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: under trial; town covered in z15 wide frame at the real town (22.60, 80.37) - no STP footprint or construction compound found in town or on its fringes. FLAG: file centroid 22.6871, 80.5816 is ~20 km east of the real town; coordinates left untouched per protocol."
    }
@@ -1194,8 +1194,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.9825642,
-     23.2230231
+     79.9333,
+     23.1667
     ]
    },
    "properties": {
@@ -1212,12 +1212,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "23.2230231",
-    "longitude": "79.9825642",
+    "latitude": "23.1667",
+    "longitude": "79.9333",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #14 (5 MLD, 2% complete, land issue, AMRUT 1.0); Madhya Pradesh MPR in NGT OA 673/2018, Dec 2022 (NMCG) Annexure-III #7 (proposed, under design & drawing approval, Dec 2022)",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Jabalpur town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~8.0 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: under construction, 2% progress with a land issue; nothing built - no frames spent."
    }
@@ -1293,8 +1293,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.9269848,
-     22.6002833
+     77.72,
+     22.75
     ]
    },
    "properties": {
@@ -1311,12 +1311,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "22.6002833",
-    "longitude": "77.9269848",
+    "latitude": "22.75",
+    "longitude": "77.72",
     "geocode_display_name": "Narmadapuram, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #19 (21 MLD, 43.58% complete, Jun-26, KFW); NGT order, OA 71/2023(CZ), 02/12/2024 (India Environment Portal summary) (only 25% complete Dec 2024, contractor stopped work 14/07/2022; NGT directed completion + functional by 31/12/2025 — deadline passed, see NOTES); town renamed Narmadapuram",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Hoshangabad town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~27.0 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: under construction, 43.58%; two z15 wide frames (file centroid, then nominal town coordinates 22.597, 77.727) show fields, villages and the railway only - no construction footprint. FLAG: file centroid 22.6003, 77.9270 is ~20 km east of the real town; NGT deadline 31/12/2025 already missed (see NOTES). Coordinates left untouched per protocol."
    }
@@ -1326,8 +1326,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     80.5816341,
-     22.6871074
+     80.3714,
+     22.5978
     ]
    },
    "properties": {
@@ -1344,12 +1344,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "22.6871074",
-    "longitude": "80.5816341",
+    "latitude": "22.5978",
+    "longitude": "80.3714",
     "geocode_display_name": "Mandla, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #20 (1.75 MLD, 93.11% complete, Apr-26, KFW); NGT order, OA 71/2023(CZ), 01/09/2025 (indiankanoon; town table as reported in the order) also reports a '2 MLD' Mandla plant (Ranrejghat) under construction — see NOTES",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Mandla town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~23.8 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: under construction, 93.11% complete; town covered in z15 wide frame at the real town (22.60, 80.37) - no STP footprint found. Probably the same plant as the \"2 MLD Ranrejghat\" in older MPRs (see NOTES). FLAG: file centroid is ~20 km east of the real town; coordinates left untouched per protocol."
    }
@@ -1458,8 +1458,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.1179173,
-     22.2427973
+     77.0931,
+     22.3483
     ]
    },
    "properties": {
@@ -1476,12 +1476,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "22.2427973",
-    "longitude": "77.1179173",
+    "latitude": "22.3483",
+    "longitude": "77.0931",
     "geocode_display_name": "Harda, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #175 (8 MLD, 5% complete, Dec-27, SBM 2.0)",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Harda town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~12.0 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: under construction, 5% progress; z15 wide frame at the file centroid shows fields and villages only - no footprint. FLAG: file centroid 22.2428, 77.1179 is ~12 km south of the real town (~22.35, 77.09); coordinates left untouched per protocol."
    }
@@ -1491,8 +1491,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.5675344,
-     21.9769779
+     76.35,
+     21.82
     ]
    },
    "properties": {
@@ -1509,12 +1509,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "21.9769779",
-    "longitude": "76.5675344",
+    "latitude": "21.82",
+    "longitude": "76.35",
     "geocode_display_name": "Khandwa, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #225 (24 MLD, 8% complete, Jul-27, AMRUT 2.0)",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Khandwa town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~28.4 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: under construction, 8% progress; town covered in z15 wide frame at the real town (21.83, 76.36) - no footprint; at 8% only earthworks would exist. FLAG: file centroid 21.9770, 76.5675 is ~20 km NE of the real town; coordinates left untouched per protocol."
    }
@@ -1524,8 +1524,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.5675344,
-     21.9769779
+     76.35,
+     21.82
     ]
    },
    "properties": {
@@ -1542,12 +1542,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "21.9769779",
-    "longitude": "76.5675344",
+    "latitude": "21.82",
+    "longitude": "76.35",
     "geocode_display_name": "Khandwa, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-II #226 (12 MLD, 7% complete, Jul-27, AMRUT 2.0)",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Khandwa town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~28.4 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: under construction, 7% progress; town covered in z15 wide frame at the real town (21.83, 76.36) - no footprint; at 7% only earthworks would exist. FLAG: file centroid 21.9770, 76.5675 is ~20 km NE of the real town; coordinates left untouched per protocol."
    }
@@ -1656,8 +1656,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.9825642,
-     23.2230231
+     79.9333,
+     23.1667
     ]
    },
    "properties": {
@@ -1674,12 +1674,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "23.2230231",
-    "longitude": "79.9825642",
+    "latitude": "23.1667",
+    "longitude": "79.9333",
     "geocode_display_name": "Jabalpur, Madhya Pradesh, India",
     "source": "Madhya Pradesh MPR in NGT OA 673/2018, Mar 2026 (NMCG) Annexure-III #2 (Jabalpur, 11 STPs, 124 MLD combined, tender in progress, AMRUT 2.0); this one row represents 11 physical plants — see NOTES",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Jabalpur town coordinate from data/narmada/people.csv (Wikipedia (geocoordinates API)); previous point was ~8.0 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: proposed (tender in progress; one row = 11 physical plants); nothing built - no frames spent."
    }

@@ -2327,20 +2327,20 @@
     "inspection_date": "2026-08",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "30.2092778",
-    "longitude": "76.3397231",
+    "latitude": "30.3301995",
+    "longitude": "76.4007656",
     "geocode_display_name": "Patiala, Punjab, India",
     "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I #101 (Ghaggar, Patiala, DLG, 46 MLD SBR; Aug 2026 monitoring: Non-Compliant* — the largest Ghaggar STP in Punjab and the ONLY Ghaggar row non-compliant in Aug 2026; Mar/Apr 2026 both said Compliant — see NOTES). Monitoring flag recorded here only, NOT as a grade",
     "as_of": "2026-08",
-    "coord_source": "",
+    "coord_source": "Patiala town coordinate from data/ghaggar/people.csv (Nominatim city point (30.3302, 76.4008)); previous point was ~14.7 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Patiala (5 frames: city, south, east, centroid, Sular-area z16); the 46 MLD Shermajra campus on the bypass was not found. DISCREPANCY FLAG (Dec 2026) — compliance conflict, needs a check: NGT reply, Oct 2026, lists this plant Complying, while Punjab MPR Aug 2026 Annexure-I #101 lists it Non-Compliant*. The Aug 2026 Non-Compliant* flag is recorded in the source field; no grade is set here."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.3397231,
-     30.2092778
+     76.4007656,
+     30.3301995
     ]
    }
   },
@@ -2360,20 +2360,20 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "30.2092778",
-    "longitude": "76.3397231",
+    "latitude": "30.3301995",
+    "longitude": "76.4007656",
     "geocode_display_name": "Patiala, Punjab, India",
     "source": "Punjab MPR in NGT OA 673/2018, Mar 2026 (NMCG) — Annexure-II #5 remark on the Sanour row: 'Waste Water taken in under construction 26 MLD STP by PDA under Badi Nadi & Chhoti Nadi Project'; Apr 2026 MPR repeats the remark. The plant has NO row of its own in any Annexure-II and is ABSENT ENTIRELY from the Aug 2026 MPR — status after Apr 2026 unknown; rowed as under construction on the Mar/Apr evidence only, see NOTES. as_of is 2026-04 (newest evidence).",
     "as_of": "2026-04",
-    "coord_source": "",
+    "coord_source": "Patiala town coordinate from data/ghaggar/people.csv (Nominatim city point (30.3302, 76.4008)); previous point was ~14.7 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: under construction; no published site (named only in a remark on the Sanour row in the Mar/Apr 2026 MPRs, absent from Aug 2026); no construction footprint found around Patiala in 5 frames."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.3397231,
-     30.2092778
+     76.4007656,
+     30.3301995
     ]
    }
   },
@@ -2393,20 +2393,20 @@
     "inspection_date": "2026-08",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "30.2092778",
-    "longitude": "76.3397231",
+    "latitude": "30.3301995",
+    "longitude": "76.4007656",
     "geocode_display_name": "Patiala, Punjab, India",
     "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I #105 (Ghaggar, Patiala, DLG, 15 MLD SBR; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant",
     "as_of": "2026-08",
-    "coord_source": "",
+    "coord_source": "Patiala town coordinate from data/ghaggar/people.csv (Nominatim city point (30.3302, 76.4008)); previous point was ~14.7 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Patiala (5 frames: city, south, east, centroid, Sular-area z16); the 15 MLD Shermajra campus on the bypass was not found."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.3397231,
-     30.2092778
+     76.4007656,
+     30.3301995
     ]
    }
   },
@@ -2426,20 +2426,20 @@
     "inspection_date": "2026-08",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "30.2092778",
-    "longitude": "76.3397231",
+    "latitude": "30.3301995",
+    "longitude": "76.4007656",
     "geocode_display_name": "Patiala, Punjab, India",
     "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I #103 (Ghaggar, Patiala, PUDA, 13 MLD FAB; Aug 2026 monitoring: Compliant). Mar 2026: Operational, Compliant; Apr 2026: Operational, Not Monitored*",
     "as_of": "2026-08",
-    "coord_source": "",
+    "coord_source": "Patiala town coordinate from data/ghaggar/people.csv (Nominatim city point (30.3302, 76.4008)); previous point was ~14.7 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Patiala (5 frames: city, south, east, centroid, Sular-area z16)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.3397231,
-     30.2092778
+     76.4007656,
+     30.3301995
     ]
    }
   },
@@ -2459,20 +2459,20 @@
     "inspection_date": "2026-08",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "30.2092778",
-    "longitude": "76.3397231",
+    "latitude": "30.3301995",
+    "longitude": "76.4007656",
     "geocode_display_name": "Patiala, Punjab, India",
     "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I #102 (Ghaggar, Patiala, DLG, 10 MLD SBR; Aug 2026 monitoring: Compliant). Mar/Apr 2026: Operational, Compliant",
     "as_of": "2026-08",
-    "coord_source": "",
+    "coord_source": "Patiala town coordinate from data/ghaggar/people.csv (Nominatim city point (30.3302, 76.4008)); previous point was ~14.7 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Patiala (5 frames: city, south, east, centroid, Sular-area z16)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.3397231,
-     30.2092778
+     76.4007656,
+     30.3301995
     ]
    }
   },
@@ -2492,20 +2492,20 @@
     "inspection_date": "2026-08",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "30.2092778",
-    "longitude": "76.3397231",
+    "latitude": "30.3301995",
+    "longitude": "76.4007656",
     "geocode_display_name": "Patiala, Punjab, India",
     "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I #106 (Ghaggar, Patiala, MES, 6 MLD; Aug 2026 monitoring: Not Monitored*). Mar 2026: per-row status '-', no technology, Not Monitored*; Apr 2026: Operational, Not Monitored* — operational per Apr; no technology published in any vintage",
     "as_of": "2026-08",
-    "coord_source": "",
+    "coord_source": "Patiala town coordinate from data/ghaggar/people.csv (Nominatim city point (30.3302, 76.4008)); previous point was ~14.7 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: military (MES) plant; no footprint found in satellite search around Patiala (5 frames)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.3397231,
-     30.2092778
+     76.4007656,
+     30.3301995
     ]
    }
   },
@@ -2690,20 +2690,20 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "30.1357170",
-    "longitude": "75.8533326",
+    "latitude": "30.2432006",
+    "longitude": "75.8358123",
     "geocode_display_name": "Sangrur, Punjab, India",
     "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-II #5 (Ghaggar, Sangrur, 11 MLD, 89% physical progress at Aug 2026, completion 31.10.26). Mar 2026: 80%, due 30.06.26; Apr 2026: 85%, due 30.06.26",
     "as_of": "2026-08",
-    "coord_source": "",
+    "coord_source": "Sangrur town coordinate from data/ghaggar/people.csv (Nominatim town point (30.2432, 75.8358)); previous point was ~12.1 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: under construction (89% progress Aug 2026, due Oct 2026); no construction footprint found around Sangrur (z15 wide frame)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.8533326,
-     30.135717
+     75.8358123,
+     30.2432006
     ]
    }
   },
@@ -2723,20 +2723,20 @@
     "inspection_date": "2026-08",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "30.1357170",
-    "longitude": "75.8533326",
+    "latitude": "30.2432006",
+    "longitude": "75.8358123",
     "geocode_display_name": "Sangrur, Punjab, India",
     "source": "Punjab MPR in NGT OA 673/2018, Aug 2026 (NMCG) — Annexure-I #125 (Ghaggar, Sangrur, PWSSB, 4 MLD; Aug 2026 monitoring: Not Monitored*). Mar 2026: Operational, no technology, Compliant; Apr/Aug 2026: SBR",
     "as_of": "2026-08",
-    "coord_source": "",
+    "coord_source": "Sangrur town coordinate from data/ghaggar/people.csv (Nominatim town point (30.2432, 75.8358)); previous point was ~12.1 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Sangrur (z15 wide frame over Sangrur)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.8533326,
-     30.135717
+     75.8358123,
+     30.2432006
     ]
    }
   },
@@ -3713,20 +3713,20 @@
     "inspection_date": "2025-01-10",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.6063041",
-    "longitude": "74.9036568",
+    "latitude": "29.5372849",
+    "longitude": "75.0377649",
     "geocode_display_name": "Sirsa, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — Annexure-1 #66 (20 MLD STP at Kelnia, Sirsa, PHED 30.10.2019; sampled 10.01.2025, Complying); technology SBR per §IX Phase-2 reuse list #29",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Sirsa town coordinate from data/ghaggar/people.csv (Nominatim city point (29.5373, 75.0378)); previous point was ~15.1 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: place-pin and DNIT evidence put the Kelnia Road STPs (15 + 20 MLD at MPS Kelnia) on Kelnia Road SW of Sirsa city, but no footprint was found there (z15 Kelnia Rd + z16 Kelnia Rd frames; Kelnia village pin lands in fields, Delhi Bypass Rd pin on roadside trees)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     74.9036568,
-     29.6063041
+     75.0377649,
+     29.5372849
     ]
    }
   },
@@ -3746,20 +3746,20 @@
     "inspection_date": "2025-01-10",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.6063041",
-    "longitude": "74.9036568",
+    "latitude": "29.5372849",
+    "longitude": "75.0377649",
     "geocode_display_name": "Sirsa, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — Annexure-1 #61 (15 MLD STP, Shamsabad patti, Kalania Road, Sirsa, PHED 1.7.2012; sampled 10.01.2025, Complying); no technology published",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Sirsa town coordinate from data/ghaggar/people.csv (Nominatim city point (29.5373, 75.0378)); previous point was ~15.1 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: Shamsabad / Kalania Road plant; no footprint found in satellite search around Sirsa (z15 centroid + z15 Kelnia Rd + z15 city-west frames, z17 close frames on both place pins, z16 Kelnia Rd frame)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     74.9036568,
-     29.6063041
+     75.0377649,
+     29.5372849
     ]
    }
   },
@@ -3779,20 +3779,20 @@
     "inspection_date": "2025-01-10",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.6063041",
-    "longitude": "74.9036568",
+    "latitude": "29.5372849",
+    "longitude": "75.0377649",
     "geocode_display_name": "Sirsa, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — Annexure-1 #68 (12.5 MLD STP, Nattar, Sirsa, PHED; sampled 10.01.2025, Complying); no technology published",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Sirsa town coordinate from data/ghaggar/people.csv (Nominatim city point (29.5373, 75.0378)); previous point was ~15.1 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: Nattar plant (2 x 5 MLD at MPS Nattar Road per DNIT); no footprint found in satellite search around Sirsa (z15 centroid + z15 Kelnia Rd + z15 city-west frames, z17 close frames on both place pins, z16 Kelnia Rd frame)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     74.9036568,
-     29.6063041
+     75.0377649,
+     29.5372849
     ]
    }
   },
@@ -3812,20 +3812,20 @@
     "inspection_date": "2025-01-10",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.6063041",
-    "longitude": "74.9036568",
+    "latitude": "29.5372849",
+    "longitude": "75.0377649",
     "geocode_display_name": "Sirsa, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — Annexure-1 #67 (7.5 MLD STP, Sirsa by HSVP 31.01.2022; sampled 10.01.2025, Complying); no technology published",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Sirsa town coordinate from data/ghaggar/people.csv (Nominatim city point (29.5373, 75.0378)); previous point was ~15.1 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Sirsa (z15 centroid + z15 Kelnia Rd + z15 city-west frames, z17 close frames on both place pins, z16 Kelnia Rd frame)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     74.9036568,
-     29.6063041
+     75.0377649,
+     29.5372849
     ]
    }
   },
@@ -3977,20 +3977,20 @@
     "inspection_date": "2025-02-06",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.5359209",
-    "longitude": "75.5752901",
+    "latitude": "29.5118108",
+    "longitude": "75.4294164",
     "geocode_display_name": "Fatehabad, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — Annexure-1 #69 (10 MLD STP Vill. Bhodia Khera, Bhattu Road, Fatehabad, PHED 1.4.2013; sampled 06.02.2025, Complying); no technology published",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Fatehabad town coordinate from data/ghaggar/people.csv (Nominatim administrative point (29.5118, 75.4294)); previous point was ~14.4 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Fatehabad (z15 wide frame over Fatehabad town)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.5752901,
-     29.5359209
+     75.4294164,
+     29.5118108
     ]
    }
   },
@@ -4010,20 +4010,20 @@
     "inspection_date": "2025-02-06",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.5359209",
-    "longitude": "75.5752901",
+    "latitude": "29.5118108",
+    "longitude": "75.4294164",
     "geocode_display_name": "Fatehabad, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — Annexure-1 #75 (10 MLD STP Majra, Fatehabad by HUDA 16.12.17; sampled 06.02.2025, Complying); no technology published",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Fatehabad town coordinate from data/ghaggar/people.csv (Nominatim administrative point (29.5118, 75.4294)); previous point was ~14.4 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Fatehabad (z15 wide frame over Fatehabad town)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.5752901,
-     29.5359209
+     75.4294164,
+     29.5118108
     ]
    }
   },
@@ -4043,20 +4043,20 @@
     "inspection_date": "2025-02-06",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.5359209",
-    "longitude": "75.5752901",
+    "latitude": "29.5118108",
+    "longitude": "75.4294164",
     "geocode_display_name": "Fatehabad, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — Annexure-1 #72 (5 MLD STP Kharati Khera Road, Fatehabad, PHED 31.10.2018; sampled 06.02.2025, Complying); technology SBR per §IX Phase-2 reuse list #27",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Fatehabad town coordinate from data/ghaggar/people.csv (Nominatim administrative point (29.5118, 75.4294)); previous point was ~14.4 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Fatehabad (z15 wide frame over Fatehabad town)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.5752901,
-     29.5359209
+     75.4294164,
+     29.5118108
     ]
    }
   },
@@ -4241,20 +4241,20 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.3659533",
-    "longitude": "74.2984290",
+    "latitude": "29.6217433",
+    "longitude": "74.2916478",
     "geocode_display_name": "Hanumangarh, Rajasthan, India",
     "source": "Rajasthan MPR in NGT OA 673/2018, June 2026 (as on 30.06.2026, NMCG) — Annexure-2 operational list #44 (Hanumangarh, Jodkiya Phatak, 7.50 MLD, utilised 6.20 MLD, reuse 2.30 MLD, WSP) AND Annexure-4 upgradation list #16 ('Hanumangarh Upgradation — 7.50 MLD to 13 MLD, Jodkiya Phatak, 5.5 MLD additional, 97.40% complete, Aug 2026'). No row for this plant in the installed-STP compliance table, so no grade is recorded; the upgrade is NOT rowed as a second plant — see NOTES",
     "as_of": "2026-06",
-    "coord_source": "",
+    "coord_source": "Hanumangarh town coordinate from data/ghaggar/people.csv (Nominatim city point (29.6217, 74.2916)); previous point was ~28.5 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Hanumangarh (z15 town frame + z15 Ghaggar-bridge-area frame); the town centroid sits ~25 km south of Hanumangarh town, at the river-bridge area."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     74.298429,
-     29.3659533
+     74.2916478,
+     29.6217433
     ]
    }
   },
@@ -4274,20 +4274,20 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.3659533",
-    "longitude": "74.2984290",
+    "latitude": "29.6217433",
+    "longitude": "74.2916478",
     "geocode_display_name": "Hanumangarh, Rajasthan, India",
     "source": "Rajasthan MPR in NGT OA 673/2018, June 2026 (as on 30.06.2026, NMCG) — Annexure-2 operational list #43 (Hanumangarh, near railway bridge over Ghaggar river, 5.00 MLD, utilised 4.70 MLD, reuse 3.50 MLD, SBR) AND installed-STP compliance table #44 (Operational, 5 MLD, CTO 'pending', Compliance based on designed parameters: Non-complying, Compliance based on Hon'ble NGT order: Non-complying). ngt_compliant=False is entered because the table names the NGT-order standard explicitly — the one grade in this file; see NOTES. moefcc_compliant stays blank (the other column is 'designed parameters', not MoEFCC)",
     "as_of": "2026-06",
-    "coord_source": "",
+    "coord_source": "Hanumangarh town coordinate from data/ghaggar/people.csv (Nominatim city point (29.6217, 74.2916)); previous point was ~28.5 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Hanumangarh (z15 town frame + z15 Ghaggar-bridge-area frame); the town centroid sits ~25 km south of Hanumangarh town, at the river-bridge area."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     74.298429,
-     29.3659533
+     74.2916478,
+     29.6217433
     ]
    }
   },
@@ -4505,20 +4505,20 @@
     "inspection_date": "2025-01-08",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.2396596",
-    "longitude": "75.8174505",
+    "latitude": "29.1562688",
+    "longitude": "75.7292303",
     "geocode_display_name": "Hisar, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — Annexure-1 #54 (40 MLD STP Rishi Nagar, Hisar, PHED 02.12.2017; sampled 08.01.2025, Complying); no technology published",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Hisar town coordinate from data/ghaggar/people.csv (Nominatim city point (29.1563, 75.7292)); previous point was ~12.6 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Hisar (z15 centroid + z15 city + z15 north wide frames); only the Tosham Road campus (STP-GHA-139) was found."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.8174505,
-     29.2396596
+     75.7292303,
+     29.1562688
     ]
    }
   },
@@ -4538,20 +4538,20 @@
     "inspection_date": "2025-01-08",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.2396596",
-    "longitude": "75.8174505",
+    "latitude": "29.1562688",
+    "longitude": "75.7292303",
     "geocode_display_name": "Hisar, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — Annexure-1 #53 (15 MLD STP Azad Nagar, Rajgarh Road, Hisar, PHED 31.12.2014; sampled 08.01.2025, Complying); technology SBR per §IX Phase-2 reuse list #10 (Hisar, Gangwa Rajgarh Road, 15 MLD)",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Hisar town coordinate from data/ghaggar/people.csv (Nominatim city point (29.1563, 75.7292)); previous point was ~12.6 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Hisar (z15 centroid + z15 city + z15 north wide frames); only the Tosham Road campus (STP-GHA-139) was found."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.8174505,
-     29.2396596
+     75.7292303,
+     29.1562688
     ]
    }
   },
@@ -4604,20 +4604,20 @@
     "inspection_date": "2025-01-08",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.2396596",
-    "longitude": "75.8174505",
+    "latitude": "29.1562688",
+    "longitude": "75.7292303",
     "geocode_display_name": "Hisar, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — Annexure-1 #59 (Hisar by HSVP dt. 31.05.2024, 15 MLD; sampled 08.01.2025, Complying); no technology published",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Hisar town coordinate from data/ghaggar/people.csv (Nominatim city point (29.1563, 75.7292)); previous point was ~12.6 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Hisar (z15 centroid + z15 city + z15 north wide frames); only the Tosham Road campus (STP-GHA-139) was found."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.8174505,
-     29.2396596
+     75.7292303,
+     29.1562688
     ]
    }
   },
@@ -4637,20 +4637,20 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.2396596",
-    "longitude": "75.8174505",
+    "latitude": "29.1562688",
+    "longitude": "75.7292303",
     "geocode_display_name": "Hisar, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — proposed table, Ghaggar catchment #5 (Hisar, HSVP, EoI under preparation, likely completion 31.12.2027)",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Hisar town coordinate from data/ghaggar/people.csv (Nominatim city point (29.1563, 75.7292)); previous point was ~12.6 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: proposed plant; nothing built yet, no satellite search spent."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.8174505,
-     29.2396596
+     75.7292303,
+     29.1562688
     ]
    }
   },
@@ -4670,20 +4670,20 @@
     "inspection_date": "2025-01-08",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.2396596",
-    "longitude": "75.8174505",
+    "latitude": "29.1562688",
+    "longitude": "75.7292303",
     "geocode_display_name": "Hisar, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — Annexure-1 #58 (8 MLD STP Village Dabra by ULBD 31.03.2021; sampled 08.01.2025, Complying); no technology published",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Hisar town coordinate from data/ghaggar/people.csv (Nominatim city point (29.1563, 75.7292)); previous point was ~12.6 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: village Dabra plant; no footprint found in satellite search around Hisar (z15 centroid + z15 city + z15 north wide frames); only the Tosham Road campus (STP-GHA-139) was found."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.8174505,
-     29.2396596
+     75.7292303,
+     29.1562688
     ]
    }
   },
@@ -4703,20 +4703,20 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.2396596",
-    "longitude": "75.8174505",
+    "latitude": "29.1562688",
+    "longitude": "75.7292303",
     "geocode_display_name": "Hisar, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — Annexure-1 #60 (5 MLD STP Hisar by PHED in 31.03.2025; Complying; NO sampling date published); date anomaly: the MPR reports 'upto February 2025' but this plant is dated 31.03.2025 — see NOTES; no technology published",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Hisar town coordinate from data/ghaggar/people.csv (Nominatim city point (29.1563, 75.7292)); previous point was ~12.6 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Hisar (z15 centroid + z15 city + z15 north wide frames); only the Tosham Road campus (STP-GHA-139) was found."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.8174505,
-     29.2396596
+     75.7292303,
+     29.1562688
     ]
    }
   },
@@ -4736,20 +4736,20 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.2396596",
-    "longitude": "75.8174505",
+    "latitude": "29.1562688",
+    "longitude": "75.7292303",
     "geocode_display_name": "Hisar, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — proposed table, Ghaggar catchment #6 (Hisar, HSVP, estimate under preparation, likely completion 31.12.2026)",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Hisar town coordinate from data/ghaggar/people.csv (Nominatim city point (29.1563, 75.7292)); previous point was ~12.6 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: proposed plant; nothing built yet, no satellite search spent."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.8174505,
-     29.2396596
+     75.7292303,
+     29.1562688
     ]
    }
   },
@@ -4769,20 +4769,20 @@
     "inspection_date": "2025-01-07",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.2396596",
-    "longitude": "75.8174505",
+    "latitude": "29.1562688",
+    "longitude": "75.7292303",
     "geocode_display_name": "Hisar, Haryana, India",
     "source": "Haryana MPR in NGT OA 673/2018, Feb 2025 (HSPCB I/271997/2025, NMCG) — Annexure-1 #56 (4 MLD STP Kaimri Road, Hisar, PHED 2018; sampled 07.01.2025, Non-Complying — one of the 5 non-complying plants, see NOTES); technology SBR per §IX Phase-2 reuse list #11",
     "as_of": "2025-02",
-    "coord_source": "",
+    "coord_source": "Hisar town coordinate from data/ghaggar/people.csv (Nominatim city point (29.1563, 75.7292)); previous point was ~12.6 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in satellite search around Hisar (z15 centroid + z15 city + z15 north wide frames); only the Tosham Road campus (STP-GHA-139) was found."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.8174505,
-     29.2396596
+     75.7292303,
+     29.1562688
     ]
    }
   },

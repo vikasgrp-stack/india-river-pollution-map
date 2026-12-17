@@ -512,20 +512,20 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "22.4739858",
-    "longitude": "72.7361779",
+    "latitude": "22.556",
+    "longitude": "72.951",
     "geocode_display_name": "Anand, Gujarat, India",
     "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #33 (Anand-2, 13.5 MLD, utilised 9.000, Operational, Compliance — self-reported flag, not a grade, see NOTES)",
     "as_of": "2026-08",
-    "coord_source": "",
+    "coord_source": "Anand town coordinate from data/mahi/people.csv (Wikipedia coordinate (22.556, 72.951); Nominatim point (22.474, 72.736) rejected — about 26 km off); previous point was ~23.9 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no place pin; no footprint found in Anand town wide frame (real Anand is at 22.56, 72.93 - the file's Anand town centroid 22.474, 72.736 is ~25 km SW of the real town, see NOTES); TP-8 STP location unknown."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.7361779,
-     22.4739858
+     72.951,
+     22.556
     ]
    }
   },
@@ -578,20 +578,20 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "22.4739858",
-    "longitude": "72.7361779",
+    "latitude": "22.556",
+    "longitude": "72.951",
     "geocode_display_name": "Anand, Gujarat, India",
     "source": "Gujarat MPR in NGT OA 673/2018, Aug 2026 (NMCG) — https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/5_Gujarat%20-%20MPR%20August-%202026.pdf — Annexure-I(A) 'Details of existing STPs in the State' #41 (Anand-3, 6.5 MLD, utilised 2.000, Operational, Compliance — self-reported flag, not a grade, see NOTES)",
     "as_of": "2026-08",
-    "coord_source": "",
+    "coord_source": "Anand town coordinate from data/mahi/people.csv (Wikipedia coordinate (22.556, 72.951); Nominatim point (22.474, 72.736) rejected — about 26 km off); previous point was ~23.9 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no place pin; no footprint found in Anand town wide frame (real Anand is at 22.56, 72.93 - the file's Anand town centroid 22.474, 72.736 is ~25 km SW of the real town, see NOTES)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     72.7361779,
-     22.4739858
+     72.951,
+     22.556
     ]
    }
   },

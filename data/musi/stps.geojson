@@ -1458,8 +1458,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.745297,
-     17.2702855
+     77.9,
+     17.33
     ]
    },
    "properties": {
@@ -1476,12 +1476,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "17.2702855",
-    "longitude": "77.745297",
+    "latitude": "17.33",
+    "longitude": "77.9",
     "geocode_display_name": "Vikarabad, Telangana, India",
     "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-I (Annex-I #46; MPR compliance: Meeting); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Telangana annexure, pp. 159-161) (Vikarabad Sakaliguda 13 MLD, MBBR)",
     "as_of": "2026-02",
-    "coord_source": "",
+    "coord_source": "Vikarabad town coordinate from data/musi/people.csv (Wikipedia); previous point was ~17.7 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: 13 MLD plant at Vikarabad (Chakali Gadda/Allampally); no treatment footprint in two town-wide z15 frames; the only candidate compound (17.2593, 77.7616) proved to be poultry sheds in z17 close frame."
    }
@@ -3207,8 +3207,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.2669235,
-     17.0504406
+     79.2989,
+     16.5962
     ]
    },
    "properties": {
@@ -3225,12 +3225,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "17.0504406",
-    "longitude": "79.2669235",
+    "latitude": "16.5962",
+    "longitude": "79.2989",
     "geocode_display_name": "Nandikonda, Nalgonda, Telangana, India (no Nominatim entry; Nalgonda town centroid used as fallback)",
     "source": "Telangana MPR in NGT OA 673/2018, Jun 2025-Feb 2026 (NMCG), Annex-III (SBM 2.0 proposed, 115 STPs / 455 MLD in 101 ULBs; G.O.Rt.No.388, 21-08-2024, Rs 3,769.34 cr programme sanction; tenders invited 3 times with no bidders; revised sanction Rs 3,705.75 cr sought Jul 2025)",
     "as_of": "2026-02",
-    "coord_source": "",
+    "coord_source": "Nandikonda village coordinate from Maps of India village page (Peddavoora Tehsil, Nalgonda district), verified 2026-12-13 — NOT Wikipedia (no Wikipedia town article; user may revert this one for strict Wikipedia-only); previous point was the Nalgonda town centroid used as fallback; previous point was ~50.6 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: proposed plant (SBM 2.0); nothing built."
    }

@@ -1986,8 +1986,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.1510394,
-     28.9895406
+     77.022,
+     28.99
     ]
    },
    "properties": {
@@ -2004,12 +2004,12 @@
     "inspection_date": "2023-06",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "28.9895406",
-    "longitude": "77.1510394",
+    "latitude": "28.99",
+    "longitude": "77.022",
     "geocode_display_name": "IIIT Sonepat, Sonipat-Baghpat Road, Khewra, Sonipat, Haryana, India",
     "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2",
     "as_of": "2023-12",
-    "coord_source": "",
+    "coord_source": "Sonipat town coordinate from data/yamuna/people.csv (Wikipedia article coordinates); STP rows spell the town Sonepat; previous point was ~12.6 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in 2 wide frames (Sonepat town + NW Rathdana Rd area)."
    }
@@ -2019,8 +2019,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.1510394,
-     28.9895406
+     77.022,
+     28.99
     ]
    },
    "properties": {
@@ -2037,12 +2037,12 @@
     "inspection_date": "2023-06",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "28.9895406",
-    "longitude": "77.1510394",
+    "latitude": "28.99",
+    "longitude": "77.022",
     "geocode_display_name": "IIIT Sonepat, Sonipat-Baghpat Road, Khewra, Sonipat, Haryana, India",
     "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2",
     "as_of": "2023-12",
-    "coord_source": "",
+    "coord_source": "Sonipat town coordinate from data/yamuna/people.csv (Wikipedia article coordinates); STP rows spell the town Sonepat; previous point was ~12.6 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in 2 wide frames (Sonepat town + NW Rathdana Rd area)."
    }
@@ -2052,8 +2052,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.1510394,
-     28.9895406
+     77.022,
+     28.99
     ]
    },
    "properties": {
@@ -2070,12 +2070,12 @@
     "inspection_date": "2023-06",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "28.9895406",
-    "longitude": "77.1510394",
+    "latitude": "28.99",
+    "longitude": "77.022",
     "geocode_display_name": "IIIT Sonepat, Sonipat-Baghpat Road, Khewra, Sonipat, Haryana, India",
     "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2",
     "as_of": "2023-12",
-    "coord_source": "",
+    "coord_source": "Sonipat town coordinate from data/yamuna/people.csv (Wikipedia article coordinates); STP rows spell the town Sonepat; previous point was ~12.6 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in 2 wide frames (Sonepat town + NW Rathdana Rd area)."
    }
@@ -2151,8 +2151,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.6705443,
-     29.1189406
+     76.70247,
+     29.13777
     ]
    },
    "properties": {
@@ -2169,12 +2169,12 @@
     "inspection_date": "2023-06",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.1189406",
-    "longitude": "76.6705443",
+    "latitude": "29.13777",
+    "longitude": "76.70247",
     "geocode_display_name": "Gohana, Sonipat, Haryana, India",
     "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2",
     "as_of": "2023-12",
-    "coord_source": "",
+    "coord_source": "Gohana town coordinate from GeoNames town centre, verified 2026-12-13 (Wikipedia Geography text 29.13, 76.7 agrees; the Wikipedia infobox longitude 76.9 in people.csv is a typo ~19 km east and also needs correction); previous point was ~22.3 km from the people.csv town point. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in 2 wide frames (Gohana area + Gohana town)."
    }
@@ -2184,8 +2184,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.6705443,
-     29.1189406
+     76.70247,
+     29.13777
     ]
    },
    "properties": {
@@ -2202,12 +2202,12 @@
     "inspection_date": "2023-06",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.1189406",
-    "longitude": "76.6705443",
+    "latitude": "29.13777",
+    "longitude": "76.70247",
     "geocode_display_name": "Gohana, Sonipat, Haryana, India",
     "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2",
     "as_of": "2023-12",
-    "coord_source": "",
+    "coord_source": "Gohana town coordinate from GeoNames town centre, verified 2026-12-13 (Wikipedia Geography text 29.13, 76.7 agrees; the Wikipedia infobox longitude 76.9 in people.csv is a typo ~19 km east and also needs correction); previous point was ~22.3 km from the people.csv town point. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in 2 wide frames (Gohana area + Gohana town)."
    }
@@ -2448,8 +2448,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.9106924,
-     29.7255766
+     76.989,
+     29.686
     ]
    },
    "properties": {
@@ -2466,12 +2466,12 @@
     "inspection_date": "2023-06",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.7255766",
-    "longitude": "76.9106924",
+    "latitude": "29.686",
+    "longitude": "76.989",
     "geocode_display_name": "Karnal, Haryana, India",
     "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2",
     "as_of": "2023-12",
-    "coord_source": "",
+    "coord_source": "Karnal town coordinate from data/yamuna/people.csv (Wikipedia article coordinates (Nov 2026)); previous point was ~8.8 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in 2 wide frames (Karnal north + Karnal city)."
    }
@@ -2481,8 +2481,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.9106924,
-     29.7255766
+     76.989,
+     29.686
     ]
    },
    "properties": {
@@ -2499,12 +2499,12 @@
     "inspection_date": "2023-06",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.7255766",
-    "longitude": "76.9106924",
+    "latitude": "29.686",
+    "longitude": "76.989",
     "geocode_display_name": "Karnal, Haryana, India",
     "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2",
     "as_of": "2023-12",
-    "coord_source": "",
+    "coord_source": "Karnal town coordinate from data/yamuna/people.csv (Wikipedia article coordinates (Nov 2026)); previous point was ~8.8 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in 2 wide frames (Karnal north + Karnal city)."
    }
@@ -2514,8 +2514,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.9106924,
-     29.7255766
+     76.989,
+     29.686
     ]
    },
    "properties": {
@@ -2532,12 +2532,12 @@
     "inspection_date": "2023-06",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.7255766",
-    "longitude": "76.9106924",
+    "latitude": "29.686",
+    "longitude": "76.989",
     "geocode_display_name": "Karnal, Haryana, India",
     "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2",
     "as_of": "2023-12",
-    "coord_source": "",
+    "coord_source": "Karnal town coordinate from data/yamuna/people.csv (Wikipedia article coordinates (Nov 2026)); previous point was ~8.8 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in 2 wide frames (Karnal north + Karnal city)."
    }
@@ -2580,8 +2580,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.9106924,
-     29.7255766
+     76.989,
+     29.686
     ]
    },
    "properties": {
@@ -2598,12 +2598,12 @@
     "inspection_date": "2023-06",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "29.7255766",
-    "longitude": "76.9106924",
+    "latitude": "29.686",
+    "longitude": "76.989",
     "geocode_display_name": "Karnal, Haryana, India",
     "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2",
     "as_of": "2023-12",
-    "coord_source": "",
+    "coord_source": "Karnal town coordinate from data/yamuna/people.csv (Wikipedia article coordinates (Nov 2026)); previous point was ~8.8 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in 2 wide frames (Karnal north + Karnal city)."
    }
@@ -2844,8 +2844,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4641519,
-     30.2948425
+     77.37,
+     30.25
     ]
    },
    "properties": {
@@ -2862,12 +2862,12 @@
     "inspection_date": "2023-06",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "30.2948425",
-    "longitude": "77.4641519",
+    "latitude": "30.25",
+    "longitude": "77.37",
     "geocode_display_name": "Chhachhrauli, Yamunanagar, Haryana, India",
     "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 3 + Annexure-II Table 2",
     "as_of": "2023-12",
-    "coord_source": "",
+    "coord_source": "Chhachhrauli town coordinate from data/yamuna/people.csv (Wikipedia article coordinates (Nov 2026)); previous point was ~10.3 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: small 3 MLD plant; no footprint found in town wide frame."
    }
@@ -2976,8 +2976,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.3223422,
-     28.0599426
+     77.329,
+     28.143
     ]
    },
    "properties": {
@@ -2994,12 +2994,12 @@
     "inspection_date": "2023-12",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "28.0599426",
-    "longitude": "77.3223422",
+    "latitude": "28.143",
+    "longitude": "77.329",
     "geocode_display_name": "Palwal, Haryana, India",
     "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 5",
     "as_of": "2023-12",
-    "coord_source": "",
+    "coord_source": "Palwal town coordinate from data/yamuna/people.csv (Wikipedia article coordinates (Nov 2026)); previous point was ~9.3 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in town wide frame."
    }
@@ -3042,8 +3042,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     77.4586967,
-     28.7749966
+     77.42,
+     28.67
     ]
    },
    "properties": {
@@ -3060,12 +3060,12 @@
     "inspection_date": "2023-12",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "28.7749966",
-    "longitude": "77.4586967",
+    "latitude": "28.67",
+    "longitude": "77.42",
     "geocode_display_name": "Ghaziabad, Uttar Pradesh, India",
     "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 5; technology from CPCB National Inventory of STPs, Mar 2021",
     "as_of": "2023-12",
-    "coord_source": "",
+    "coord_source": "Ghaziabad town coordinate from data/yamuna/people.csv (Wikipedia article coordinates (Nov 2026)); previous point was ~12.3 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in wide frame centred 28.745, 77.295; no municipal STP location found in search. Possible identity with Hindon Loni Sadullabad 30 MLD (also not verified) — flag."
    }
@@ -3141,8 +3141,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     79.0917098,
-     26.7155629
+     79.03,
+     26.77
     ]
    },
    "properties": {
@@ -3159,12 +3159,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "26.7155629",
-    "longitude": "79.0917098",
+    "latitude": "26.77",
+    "longitude": "79.03",
     "geocode_display_name": "Etawah, Uttar Pradesh, India",
     "source": "CPCB National Inventory of Sewage Treatment Plants, Mar 2021",
     "as_of": "2021-03",
-    "coord_source": "",
+    "coord_source": "Etawah town coordinate from data/yamuna/people.csv (Wikipedia article coordinates (Nov 2026)); previous point was ~8.6 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: no footprint found in 2 wide frames (first missed the city; second covers Etawah city)."
    }

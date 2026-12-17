@@ -548,17 +548,17 @@
         "geocode_display_name": "Ghaziabad, Uttar Pradesh, India",
         "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 5 (compliance, inspection Dec 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2014)",
         "as_of": "2026-11",
-        "coord_source": "",
+        "coord_source": "Ghaziabad town coordinate from data/hindon/people.csv (Wikipedia article coordinates); previous point was ~12.3 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
         "coord_confidence": "",
         "notes": "Not verified: no footprint found in satellite search around Govindpuram (place pin lands on park/sports ground, no basins in z17 close or z15 wide frames).",
-        "latitude": 28.775,
-        "longitude": 77.4587
+        "latitude": "28.67",
+        "longitude": "77.42"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          77.4586967,
-          28.7749966
+          77.42,
+          28.67
         ]
       }
     },
@@ -647,17 +647,17 @@
         "geocode_display_name": "Ghaziabad, Uttar Pradesh, India",
         "source": "CPCB Status Report in OA No. 06/2012 (NGT), Dec 2023, Table 5 (compliance, inspection Dec 2023); JJM UP portal, Existing STP Details, Nov 2026 (utilisation); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (technology SBR, commissioned 2014)",
         "as_of": "2026-11",
-        "coord_source": "",
+        "coord_source": "Ghaziabad town coordinate from data/hindon/people.csv (Wikipedia article coordinates); previous point was ~12.3 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
         "coord_confidence": "",
         "notes": "Not verified: no footprint found in satellite search around Madhuban Bapudham / Raj Nagar / NH-58 toward Duhai (3 z15 wide frames); JJM reports only 1.50 MLD utilisation of 56 MLD, plant may be dormant.",
-        "latitude": 28.775,
-        "longitude": 77.4587
+        "latitude": "28.67",
+        "longitude": "77.42"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          77.4586967,
-          28.7749966
+          77.42,
+          28.67
         ]
       }
     },

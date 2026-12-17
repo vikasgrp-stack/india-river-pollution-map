@@ -330,15 +330,15 @@
     "geocode_display_name": "Sultanpur, Uttar Pradesh, India",
     "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 25, COD 76.80, TSS 36, FC 780 vs NGT 10/50/20/230; updated 26-Nov-2026; \"STP UNDER O&M\"); UP Jal Nigam, Weekly Progress of Namami Gange Projects (jjmup.com), Nov 2026 (2 MLD STP work completed, SCADA under progress)",
     "as_of": "2026-11",
-    "coord_source": "",
+    "coord_source": "Sultanpur town coordinate from data/gomti/people.csv (Wikipedia article coordinates (Sultanpur, Uttar Pradesh)); previous point was ~16.5 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: small 2 MLD plant near Karondiya/Karaundia (Ward No. 1, near Police Line, Sultanpur city); no distinct footprint found in the city-wide satellite search."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     82.2380532,
-     26.2604732
+     82.0722222,
+     26.2583333
     ]
    }
   },
@@ -361,15 +361,15 @@
     "geocode_display_name": "Sultanpur, Uttar Pradesh, India",
     "source": "JJM UP portal, Existing STP Details, Nov 2026 (Compliant; BOD 24, COD 76.80, TSS 36, FC 610 vs NGT 10/50/20/230; updated 26-Nov-2026; \"STP UNDER O&M\"); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Uttar Pradesh) (Sultanpur Hathia Nala 5 MLD, Oxidation Pond, utilised 5, Not complying); UP Jal Nigam, Weekly Progress of Namami Gange Projects (jjmup.com), Nov 2026 (5 MLD STP work completed, SCADA under progress)",
     "as_of": "2026-11",
-    "coord_source": "",
+    "coord_source": "Sultanpur town coordinate from data/gomti/people.csv (Wikipedia article coordinates (Sultanpur, Uttar Pradesh)); previous point was ~16.5 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: documented as Palhipur (village ~4 km west of Sultanpur HQ); Palhipur-area search showed farmland/villages only, no treatment footprint. The only pond complex found in Sultanpur fits the 10 MLD Hathia Nala plant — see NOTES (possible double-count of one site)."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     82.2380532,
-     26.2604732
+     82.0722222,
+     26.2583333
     ]
    }
   },

@@ -446,20 +446,20 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "20.9946183",
-    "longitude": "75.8396297",
+    "latitude": "21.05",
+    "longitude": "75.77",
     "geocode_display_name": "Bhusawal, Jalgaon, Maharashtra, India",
     "source": "Maharashtra MPR in NGT OA 673/2018, Jul 2025 (NMCG) — river-wise gap-analysis table (Tapi, Raver to Shahada: Bhusawal Municipal Council, sewage generation 11 MLD, treatment 0, gap 11 MLD, proposed STP 11 MLD, 'Proposal for closed drain system and STP is submitted to Government for approval', 'At present no treatment facility at Bhusawal', timeline not provided)",
     "as_of": "2025-07",
-    "coord_source": "",
+    "coord_source": "Bhusawal town coordinate from data/tapi/people.csv (Wikipedia coordinate (21.05, 75.77); Nominatim first hit is the Bhusawal taluka relation centroid (20.9946, 75.8396), ~7 km off — not used); previous point was ~9.5 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: proposed; nothing built — no frames spent."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     75.8396297,
-     20.9946183
+     75.77,
+     21.05
     ]
    }
   },
