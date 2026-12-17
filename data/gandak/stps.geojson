@@ -50,20 +50,20 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "26.9252650",
-    "longitude": "83.9469090",
+    "latitude": "27.1784",
+    "longitude": "83.8715",
     "geocode_display_name": "Khadda, Kushinagar, Uttar Pradesh, India",
     "source": "Uttar Pradesh MPR in NGT OA 673/2018, Sep 2024 (NMCG) — Annexure-3B (SBM 2.0 proposed STPs) #65 (Khadda (NP), 1.60 MLD, DPR under preparation, approval 01.11.22/02.11.22); the Gandaki River passes 4 km from the town (Wikipedia, Khadda) — see NOTES (Nominatim/Photon place a 'Khadda' node at 27.1784, 83.8715, PIN 273415; the town's own PIN is 274802 at 26.9253, 83.9469 — the Wikipedia coordinate is used)",
     "as_of": "2024-09",
-    "coord_source": "",
+    "coord_source": "Khadda town coordinate from data/gandak/people.csv (Nominatim town point (27.1784, 83.8715)); previous point was ~29.1 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: proposed (DPR under preparation, SBM 2.0); nothing built — no satellite search made."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     83.946909,
-     26.925265
+     83.8715,
+     27.1784
     ]
    }
   },

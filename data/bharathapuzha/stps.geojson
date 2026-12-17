@@ -39,8 +39,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     76.4742172,
-     10.7873692
+     76.65813,
+     10.77581
     ]
    },
    "properties": {
@@ -57,12 +57,12 @@
     "inspection_date": "",
     "data_status": "measured",
     "coord_accuracy": "town-centroid",
-    "latitude": "10.7873692",
-    "longitude": "76.4742172",
+    "latitude": "10.77581",
+    "longitude": "76.65813",
     "geocode_display_name": "Palakkad, Kerala, India",
     "source": "Kerala MPR in NGT OA 673/2018, Mar 2026 (NMCG) https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/30_Kerala - MPR March 2026.pdf — proposed-STP table #21, Palakkad district (STP for Municipal Buildings, Palakkad Municipality (AMRUT-2.0), 0.030 MLD, DPR Stage, AS to be issued, 'DPR is expected to be submitted by 15.04.2026'). Earlier vintage: Kerala MPR in NGT OA 673/2018, Dec 2025 (NMCG, dated 05.02.2026) https://nmcg.nic.in/writereaddata/fileupload/ngtmpr/34_Kerala - MPR December 2025.pdf — proposed-STP table #24 (0.030 MLD, DPR Stage, DPR being prepared by the DBOT contractor, expected to be submitted by 31.01.2026) — the DPR date slipped 31.01.2026 to 15.04.2026, see NOTES. No technology, contractor, cost or completion date is published.",
     "as_of": "2026-03",
-    "coord_source": "",
+    "coord_source": "Palakkad town coordinate from data/bharathapuzha/people.csv (Geocode lookup (map.geocode town point, 29 Nov 2026)); previous point was ~20.1 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
     "coord_confidence": "",
     "notes": "Not verified: proposed (DPR stage, 0.03 MLD for municipal buildings only); nothing built — no satellite search made."
    }

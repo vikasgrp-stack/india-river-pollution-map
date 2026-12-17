@@ -1307,17 +1307,17 @@
         "geocode_display_name": "Ratlam, Madhya Pradesh, India",
         "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 35 (Ratlam Khetalpur 16 MLD, utilised 13.10, reuse 3.89, AMRUT 1.0, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 60 (Ratlam 16 MLD work in progress); technology not published",
         "as_of": "2026-03",
-        "coord_source": "",
+        "coord_source": "Ratlam town coordinate from data/chambal/people.csv (Wikipedia article coordinates); previous point was ~20.5 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
         "coord_confidence": "",
         "notes": "Not verified: no footprint found in satellite search around Ratlam (z15 frame at the CSV centroid, farmland ~19 km NNW of Ratlam city, + z15 frame over the real city at 23.33, 75.04); town centroid appears wrong — see NOTES.",
-        "latitude": 23.5022,
-        "longitude": 74.9552
+        "latitude": "23.334",
+        "longitude": "75.037"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.9551534,
-          23.50222
+          75.037,
+          23.334
         ]
       }
     },
@@ -1340,17 +1340,17 @@
         "geocode_display_name": "Ratlam, Madhya Pradesh, India",
         "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 36 (Ratlam Trenching Ground 21.5 MLD, utilised 9.21, reuse 2.76, AMRUT 1.0, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 61 (Ratlam 21.5 MLD work in progress); technology not published",
         "as_of": "2026-03",
-        "coord_source": "",
+        "coord_source": "Ratlam town coordinate from data/chambal/people.csv (Wikipedia article coordinates); previous point was ~20.5 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
         "coord_confidence": "",
         "notes": "Not verified: no footprint found in satellite search around Ratlam (z15 frame at the CSV centroid, farmland ~19 km NNW of Ratlam city, + z15 frame over the real city at 23.33, 75.04); town centroid appears wrong — see NOTES.",
-        "latitude": 23.5022,
-        "longitude": 74.9552
+        "latitude": "23.334",
+        "longitude": "75.037"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.9551534,
-          23.50222
+          75.037,
+          23.334
         ]
       }
     },
@@ -1373,17 +1373,17 @@
         "geocode_display_name": "Morena, Madhya Pradesh, India",
         "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-I row 47 (Morena Ward No. 4, Atarsuma Area 25 MLD, utilised 8.10, reuse 5.00, AMRUT 1.0, Compliant); CPCB National Inventory of Sewage Treatment Plants, Mar 2021 (Madhya Pradesh) row 54 (Morena 25 MLD work in progress); technology not published",
         "as_of": "2026-03",
-        "coord_source": "",
+        "coord_source": "Morena town coordinate from data/chambal/people.csv (Wikipedia article coordinates); previous point was ~18.8 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
         "coord_confidence": "",
         "notes": "Not verified: no footprint found in satellite search around Morena (z15 frames over the real city at 26.50, 78.00 and south of it; CSV centroid lands ~18 km SW of the city); town centroid appears wrong — see NOTES.",
-        "latitude": 26.385,
-        "longitude": 77.8613
+        "latitude": "26.5",
+        "longitude": "78.0"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          77.8612721,
-          26.3849794
+          78.0,
+          26.5
         ]
       }
     },
@@ -1802,17 +1802,17 @@
         "geocode_display_name": "Mandsaur, Madhya Pradesh, India",
         "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-II row 228 (Mandsaur, 24 MLD, 1 STP, physical progress 14%, work in progress, completion Jul-27, AMRUT 2.0); Mandsaur town is on the Shivna, a Chambal tributary — see NOTES",
         "as_of": "2026-03",
-        "coord_source": "",
+        "coord_source": "Mandsaur town coordinate from data/chambal/people.csv (Wikipedia article coordinates); previous point was ~38.5 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
         "coord_confidence": "",
         "notes": "Not verified: under construction (14% progress, AMRUT 2.0); no construction footprint found in the Mandsaur city frame (real city 24.07, 75.07; CSV centroid lands ~28 km NE).",
-        "latitude": 24.2628,
-        "longitude": 75.3857
+        "latitude": "24.072",
+        "longitude": "75.069"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          75.385692,
-          24.2628148
+          75.069,
+          24.072
         ]
       }
     },
@@ -2000,17 +2000,17 @@
         "geocode_display_name": "Morena, Madhya Pradesh, India",
         "source": "MP MPR, Mar 2026 (NMCG, NGT OA 673/2018) Annexure-III row 17 (Morena, 2 STPs, 21 MLD, Tender in progress, AMRUT 2.0); grouped row — only the 2-plant aggregate capacity is published",
         "as_of": "2026-03",
-        "coord_source": "",
+        "coord_source": "Morena town coordinate from data/chambal/people.csv (Wikipedia article coordinates); previous point was ~18.8 km from the town centre. Town-centroid only — plant site not satellite-verified (town-centroids v3, 2026-12-13)",
         "coord_confidence": "",
         "notes": "Not verified: proposed (tender in progress); nothing built.",
-        "latitude": 26.385,
-        "longitude": 77.8613
+        "latitude": "26.5",
+        "longitude": "78.0"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          77.8612721,
-          26.3849794
+          78.0,
+          26.5
         ]
       }
     },
