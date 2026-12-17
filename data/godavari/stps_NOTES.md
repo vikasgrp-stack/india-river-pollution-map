@@ -15,15 +15,15 @@ work/stps/stps_NOTES.md if wiring wants them later).
 ## Coverage
 
 - **149 plants, 2,648.0 MLD designed capacity.**
-- **Status**: operational 44 (1,391.25 MLD), under construction 18
-  (714.25 MLD), not in operation 7 (32.0 MLD), proposed 80 (510.5 MLD).
+- **Status**: operational 46 (1,411.25 MLD), under construction 16
+  (694.25 MLD), not in operation 7 (32.0 MLD), proposed 80 (510.5 MLD).
   Proposed and under-construction plants are included so towns without a
   working plant do not vanish; `operational_status` therefore uses four
   values (Sabarmati used two).
-- **Utilisation** published for 46 plants: **1,053.95 MLD (74.7% of the
-  1,410.25 MLD assessed capacity)**. Sharp state split: Maharashtra
-  1,007.95 of 1,264.5 MLD (79.7%); Telangana just 16.0 of 115.75 MLD
-  (13.8%) — Karimnagar's 38 MLD plant treats 2 MLD, Nizamabad's 31.5 MLD
+- **Utilisation** published for 48 plants: **1,069.95 MLD (74.8% of the
+  1,430.25 MLD assessed capacity)**. Sharp state split: Maharashtra
+  1,007.95 of 1,264.5 MLD (79.7%); Telangana 32.0 of 135.75 MLD
+  (23.6%) — Karimnagar's 38 MLD plant treats 2 MLD, Nizamabad's 31.5 MLD
   treats 6.5 MLD.
 - **Compliance**: NGT — True 3, False 23, null 123. MoEFCC — True 20,
   False 21, null 108. The 3 NGT-True plants are Shirdi 16 MLD, Chandrapur
@@ -34,7 +34,7 @@ work/stps/stps_NOTES.md if wiring wants them later).
   All 12 Nagpur plants are Non-Comply; 8 of them pass BOD/COD/TSS on
   paper, so their NGT flag is null (TN/FC may be the reason).
 - **No existing STP**: Jalna city, Parbhani, Kopargaon, Paithan, Gangakhed,
-  Warangal (only 2 FSTPs, 25 KLD), Kothagudem municipal (nil sewer
+  Kothagudem municipal (nil sewer
   connections), Adilabad (₹215.46 cr UGD awarded, no STP capacity
   published).
 
@@ -56,6 +56,16 @@ work/stps/stps_NOTES.md if wiring wants them later).
   50.5 vs 28 MLD proposed.
 - **Warangal Reddypuram 100 MLD (STP-TS-014) — completion conflict (Dec 2026 flag, row unchanged):** India Investment Grid (updated 27-Oct-2023) claims the Warangal package (Reddypuram 100 + Pragathinagar 15 + Ursugutta 5 MLD) has 'Completion Certificate/COD', completion 30-Jun-2023 — but Telangana MPR Oct–Dec 2021 records Reddypuram 100 at 0% with 'site alienation not completed', and the satellite pass found no label and no STP footprint within ~1 km. Left at the town centroid flagged; do NOT move or delete — needs a newer MPR or ground check to resolve.
 - **Latur 40 MLD (STP-MH-054) — possible re-scoping (Dec 2026 flag, row unchanged):** the Manjara plan / MPR proposed table lists Latur 40 MLD proposed, but Latur DPR Jul 2024 records 32 MLD under construction and 53 + 11.5 MLD proposed. Capacity and status (40 MLD, proposed) left unchanged pending reconciliation.
+- **Warangal Pragathinagar 15 + Ursugutta 5 MLD operational (Dec 2026)** —
+  Telangana MPR Jun 2025–Feb 2026 (NMCG) Annex-I lists both Working,
+  compliance Meeting, utilised 12.5 + 3.5 = 16.0 MLD; SBR, completed
+  Jun 2023 / Jun 2021 per NIUA NULP GWSCCL case. Ursugutta satellite-
+  verified MEDIUM at 17.9666, 79.5817 (walled SBR compound beside the
+  drain west of Hunter Road, north of the bypass/Ursugutta dump).
+  Pragathinagar site NOT verified — no footprint positively identified
+  around Pragathi Nagar/Waddepally (round-tank compound north of
+  Waddepally lake is the drinking-water filters); town centroid kept.
+  Reddypuram 100 MLD absent from that MPR's existing-STP list; flag kept.
 - **Telangana post-2022 status unknown** — newest MPR obtained is
   Jun–Aug 2022; its due dates (Dec 2022, Mar 2023) have passed with no
   newer source checked. MPR PDFs could not be downloaded via curl

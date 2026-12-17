@@ -1631,25 +1631,6 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
 
 
 
-- 2026-12-13 — vikas.grp: Yamuna STP accountability rebuilt here
-  (step 2 of the four-item sequence; the vikas.singh.76 bundle was
-  not transferable, this account has taken over). New file
-  `data/yamuna/stp_accountability.csv`: 100 rows (post-dedupe
-  stps.csv ids) x 85 columns, exact Ganga template, CRLF. Budget
-  block from existing stp_budgets.csv (sanctioned cost 40/100,
-  funds released/utilised 0/100, contractor 0/100 — not published
-  in NMCG At a Glance). Operator 100/100 (DJB Delhi, PHED/municipal
-  Haryana per HSPCB OA 887/2019 Annexure-2, UP Jal Nigam + named
-  private O&M in Agra/Mathura/Vrindavan, HP Jal Shakti Vibhag).
-  Effluent measured values 64/100 (Haryana BOD/FC HSPCB 2022
-  samples; UP BOD/COD/TSS/FC JJM-UP Dec 2023; Delhi only 7 —
-  DPCC MPRs disclose exceedance values for failures only, CPCB
-  OA 06/2012 Annexure-II values not retrievable this pass; gap
-  recorded in-row, not estimated). Annual O&M 0/100, built party
-  19/100 (commissioning year published). CSV is inert until wired
-  (geojson/validator/app.js card = separate build). Validator
-  1 error (pre-existing Yamuna industries GPI) / 1,094 warnings
-  (+53 town-reference from the new file, same kind as Ganga's).
 - 2026-11-30 — s.advitya: John dropped the drinking-water contamination project after the viability check (PARTIAL) — habitation list unverified and shrinking, sample points already mapped; not going that route.
 
 - 2026-11-29 — s.advitya: Google Maps-style left panels on desktop
@@ -1724,3 +1705,14 @@ No open issues. No LICENSE, tests, or data-validation script in the repo.
   Branch `vikas.singh.76/collation-features-backlog`.
 
 - 2026-11-29 — s.advitya: Claimed the zoom-relative marker icons task (P0, John's Kasganj report) and started work on branch `s.advitya/zoom-marker-icons`.
+
+- 2026-12-13 — vikas.grp: Warangal STP batch v3 (rebuild of the unpushed
+  v2 to its spec, branch `warangal-stp-batch-v3`). Pragathinagar 15 MLD
+  and Ursugutta 5 MLD flipped operational, utilised 12.5 + 3.5 MLD,
+  SBR — Telangana MPR Jun 2025–Feb 2026 (NMCG) + NIUA NULP GWSCCL case.
+  Ursugutta satellite-verified MEDIUM 17.9666, 79.5817; Pragathinagar
+  site NOT verified (no footprint positively identified; Waddepally
+  round-tank compound is drinking-water filters) — town centroid kept,
+  flagged in row notes. Reddypuram 100 MLD flagged, not moved/flipped
+  (absent from the MPR existing-STP list). treatment_gap regenerated:
+  Warangal operational 0 → 20.0, treated 0 → 16.0.
